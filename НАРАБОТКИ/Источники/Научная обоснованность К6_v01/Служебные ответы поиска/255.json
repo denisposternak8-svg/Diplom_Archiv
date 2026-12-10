@@ -1,0 +1,159 @@
+{
+  "IDFE": "255",
+  "name": "Зависимость электрической проводимости эвтектических сплавовот их структуры",
+  "query": "Зависимость электрической проводимости эвтектических сплавовот их структуры",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25633/etn.2026.09.14",
+      "title": "Зависимость электрической проводимости жидкой фазы цементного клинкера от степени разбавления",
+      "authors": [
+        "А.Л. Даудова"
+      ],
+      "journal": "Естественные и технические науки",
+      "published": [
+        [
+          2026,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.25633/etn.2026.09.14",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "проводи",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.01.51871.18998",
+      "title": "Зависимость электрической проводимости никель-саленовых полимеров от напряжения затвор-исток в электрохимическом транзисторе",
+      "authors": [
+        "E.А. Смирнова",
+        "И.А. Чепурная"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.01.51871.18998",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "проводи",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32523/2616-6836-2019-127-2-67-71",
+      "title": "Расчет электрической проводимости суперионного проводника",
+      "authors": [
+        "А Рахымбеков"
+      ],
+      "journal": "BULLETIN OF THE L.N. GUMILYOV EURASIAN NATIONAL UNIVERSITY PHYSICS. ASTRONOMY SERIES",
+      "published": [
+        [
+          2022,
+          7,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.32523/2616-6836-2019-127-2-67-71",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://bulphysast.enu.kz/index.php/physast/article/download/184/184",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "проводи",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2017.09.44878.8510",
+      "title": "Температурная зависимость атомной структуры и электрической активности дефектов в термоэлектрике ZnSb, слабо легированном медью",
+      "authors": [
+        "Л.В. Прокофьева",
+        "Ф.С. Насрединов",
+        "П.П. Константинов",
+        "А.А. Шабалдин"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2017.09.44878.8510",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "структу",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2018.07.46106.330",
+      "title": "Особенности электрической проводимости наноостровковых металлических пленок",
+      "authors": [
+        "С.В. Томилин",
+        "В.Н. Бержанский",
+        "Е.Т. Милюкова",
+        "О.А. Томилина",
+        "А.С. Яновский"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.07.46106.330",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "проводи",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

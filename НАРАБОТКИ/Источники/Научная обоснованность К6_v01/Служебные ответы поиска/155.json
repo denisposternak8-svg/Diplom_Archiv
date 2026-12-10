@@ -1,0 +1,192 @@
+{
+  "IDFE": "155",
+  "name": "Явление термоупругости",
+  "query": "thermoelasticity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1115/1.3564578",
+      "title": "Thermoelasticity",
+      "authors": [
+        "H. Parkus",
+        "J. D. Achenbach"
+      ],
+      "journal": "Journal of Applied Mechanics",
+      "published": [
+        [
+          1969,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1115/1.3564578",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://asmedigitalcollection.asme.org/appliedmechanics/article-pdf/36/1/142/5449514/142_2.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "thermoe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf00045689",
+      "title": "Thermoelasticity",
+      "authors": [
+        "A. E. Green",
+        "K. A. Lindsay"
+      ],
+      "journal": "Journal of Elasticity",
+      "published": [
+        [
+          1972,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00045689",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00045689.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1972-03-01T00:00:00Z",
+            "timestamp": 68256000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "thermoe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/imamat/hxm010",
+      "title": "Thermoelasticity and generalized thermoelasticity viewed as wave hierarchies",
+      "authors": [
+        "N. H. Scott"
+      ],
+      "journal": "IMA Journal of Applied Mathematics",
+      "published": [
+        [
+          2007,
+          10,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.1093/imamat/hxm010",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "thermoe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0013-7944(91)90203-d",
+      "title": "for thermoelasticity",
+      "authors": [
+        "Li Xu"
+      ],
+      "journal": "Engineering Fracture Mechanics",
+      "published": [
+        [
+          1991,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0013-7944(91)90203-d",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1991,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1991-01-01T00:00:00Z",
+            "timestamp": 662688000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "thermoe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/014957399280832",
+      "title": "GENERALIZED THERMOELASTICITY",
+      "authors": [
+        "Richard B. Hetnarski, Jozef Ignacza"
+      ],
+      "journal": "Journal of Thermal Stresses",
+      "published": [
+        [
+          1999,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1080/014957399280832",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "thermoe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

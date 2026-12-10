@@ -1,0 +1,146 @@
+{
+  "IDFE": "1004",
+  "name": "Погружной альфа-счетчик на алмазе",
+  "query": "Погружной альфа-счетчик на алмазе",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0032816219010117",
+      "title": "Счетчик корреляций на базе осциллографа и компьютера",
+      "authors": [
+        "М. В. Казачек",
+        "Т. В. Гордейчук"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0032816219010117",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "счетчик"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0544126913030083",
+      "title": "Квантовая память на ансамблевых состояниях NV-центров в алмазе",
+      "authors": [
+        "А. В. Цуканов"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0544126913030083",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "алмазе"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0002188120100063",
+      "title": "Выявление фальсифицированной продукции на основе альфа-нафтилтиомочевины",
+      "authors": [
+        "Л. А. Носикова",
+        "А. Н. Кочетов",
+        "Л. Г. Кузьмина"
+      ],
+      "journal": "Агрохимия",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002188120100063",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "альфа"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-7296.fros.2025.19.7.578.586",
+      "title": "УФ-детектор на алмазе с графитовыми электродами, сформированными лазерной абляцией",
+      "authors": [
+        "В.Г. Ральченко",
+        "В.П. Пашинин",
+        "А.Ф. Попович",
+        "А.П. Большаков",
+        "А.К. Мартьянов",
+        "К.В. Захарченко",
+        "В.И. Конов",
+        "Б. Дай"
+      ],
+      "journal": "Photonics Russia",
+      "published": [
+        [
+          2025,
+          11,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-7296.fros.2025.19.7.578.586",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "алмазе"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1028096022100168",
+      "title": "МНОГОСЛОЙНЫЙ ВЫСОКОЭФФЕКТИВНЫЙ СЦИНТИЛЛЯЦИОННЫЙ СЧЕТЧИК НЕЙТРОНОВ НА ОСНОВЕ SIPM И ОРГАНИЧЕСКОГО СВЕТОВОДА",
+      "authors": [],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2022,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1028096022100168",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "счетчик"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

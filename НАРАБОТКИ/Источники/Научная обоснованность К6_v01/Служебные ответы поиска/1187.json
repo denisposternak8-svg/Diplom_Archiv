@@ -1,0 +1,159 @@
+{
+  "IDFE": "1187",
+  "name": "Дельта Е - эффект в аморфных ферромагнитных сплавах",
+  "query": "Дельта Е - эффект в аморфных ферромагнитных сплавах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.59251/2181-1296.v3.1271.1211",
+      "title": "ИЗУЧЕНИЕ ПРИРОДЫ СПИНОВЫХ ВОЛН В АМОРФНЫХ ФЕРРОМАГНИТНЫХ СПЛАВАХ",
+      "authors": [
+        "",
+        "О К Кувандиков",
+        "И С у б х а н к у л о в",
+        "Д Х Имамназаров",
+        "Ш А Хомитов",
+        "Г С Бакаев"
+      ],
+      "journal": "2022-yil, 3-son (133/1) ANIQ FANLAR SERIYASI",
+      "published": [
+        [
+          2021,
+          4,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.59251/2181-1296.v3.1271.1211",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аморфны",
+        "сплавах",
+        "феррома"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676515090203",
+      "title": "Электропластический эффект и фазовые превращения в аморфных и нанокристаллических сплавах под влиянием растяжения с током",
+      "authors": [
+        "В. В. Столяров"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676515090203",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавах"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676518070335",
+      "title": "Магнитопластический эффект в алюминиевых сплавах",
+      "authors": [
+        "А. В. Покоев",
+        "Ю. В. Осинская",
+        "С. Г. Шахбанова",
+        "К. С. Ямщикова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676518070335",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сплавах"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2018.10.46519.026",
+      "title": "Интерференция нейтронных волн при малоугловом рассеянии на ферромагнитных сплавах",
+      "authors": [
+        "А.В. Ковалев"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.10.46519.026",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сплавах",
+        "феррома"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2016.8.214",
+      "title": "Рентгеновские и мёссбауэровские исследования аморфных и кристаллизованных ферромагнитных микропроводов",
+      "authors": [
+        "Ларин В.С.",
+        "Коровушкин В.В.",
+        "Морченко А.Т.",
+        "Панина Л.В.",
+        "Костишин В.Г.",
+        "Лопатина Ю.А.",
+        "Салем М.М.",
+        "Труханов А.В."
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2016,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2016.8.214",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "феррома"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

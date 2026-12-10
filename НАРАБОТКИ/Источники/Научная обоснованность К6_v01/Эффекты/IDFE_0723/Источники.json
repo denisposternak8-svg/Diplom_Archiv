@@ -1,0 +1,182 @@
+{
+  "IDFE": "723",
+  "name": "Аномальный отрицательный осмос",
+  "text": "Если мембрана разделяет растворы электролитов одинакового состава,но разной концентрации,то возникает поток растворителя (Р) из раствора с повышенной концентрацией в более разбавленный раствор.Однако,в ряде случаев наблюдается обратное направление потока Р,такой эффект получил название аномального отрицательного осмоса.Эффект объясняют влиянием взаимодействия между движущимся растворенным веществом и Р.Общий поток Р представляет собой разность между обычным осмотическим потоком Р и потоком,возникающим при трении между молекулами Р и ионами,перемещающимися вследствие разности их концентраций.",
+  "textInp": "Разность концентрации (м**-3).",
+  "textObj": "Гетерогенная система: электролит(1)/ионообменная мембрана/ электролит(2).",
+  "textOut": "Поток вещества. Растворитель. Объемный расход (м**3/c).",
+  "query": "Аномальный отрицательный осмос",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.6060/rcj.2021653.1",
+      "title": "ОТРИЦАТЕЛЬНЫЙ ФОТОХРОМИЗМ: ПОСЛЕДНИЕ ДОСТИЖЕНИЯ",
+      "authors": [
+        "V.A. Barachevsky"
+      ],
+      "journal": "Российский химический журнал",
+      "published": [
+        [
+          2021,
+          9,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.6060/rcj.2021653.1",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.isuct.ru/rcj/article/download/3810/2206",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "отрицат"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.70413/ejmns-v03-i08-s9718",
+      "title": "ЯВЛЕНИЕ ОСМОС В ЖИЗНИ ЧЕЛОВЕКА",
+      "authors": [
+        "Наргиза Назарбаева",
+        "Дилмурад Янгибаев"
+      ],
+      "journal": "Eurasian Journal of Medical and Natural Sciences",
+      "published": [
+        [
+          2023,
+          8,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.70413/ejmns-v03-i08-s9718",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                8,
+                26
+              ]
+            ],
+            "date-time": "2023-08-26T00:00:00Z",
+            "timestamp": 1693008000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "осмос"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2019.09.48109.16n",
+      "title": "Аномальный эффект Холла в фрустрированных магнетиках",
+      "authors": [
+        "В.В. Глушков",
+        "М.А. Анисимов",
+        "А.В. Богач",
+        "А.Д. Божко",
+        "С.В. Демишев",
+        "В.Н. Краснорусский",
+        "А.Н. Самарин",
+        "В.Б. Филипов",
+        "Н.Ю. Шицевалова"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2019.09.48109.16n",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аномаль"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367292121090080",
+      "title": "Турбулентная релаксация и аномальный перенос плазмы",
+      "authors": [
+        "В. П. Пастухов"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367292121090080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аномаль"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31912/pvrli-2020.1.9",
+      "title": "Отрицательный императив в древнерусском языке",
+      "authors": [
+        "",
+        "Е. А. Мишина"
+      ],
+      "journal": "Proceedings of the V.V. Vinogradov Russian Language Institute",
+      "published": [
+        [
+          2020,
+          3,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.31912/pvrli-2020.1.9",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "отрицат"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

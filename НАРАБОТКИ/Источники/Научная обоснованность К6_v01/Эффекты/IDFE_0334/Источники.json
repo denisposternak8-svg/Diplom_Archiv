@@ -1,0 +1,195 @@
+{
+  "IDFE": "334",
+  "name": "Охлаждение паров воды при прохождении лазерного излучения с длиной волны 2.8 мкм",
+  "text": "При прохождении лазерного излучения с длиной волны 2.8 мкм через среду, содержащую пары воды, имеет место аномальный эффект охлаждения газа в канале луча, если длительность импульсов излучения меньше времени колебательно-поступательной релаксации поглощенной молекулами воды энергии. Охлаждение происходит вследствие перекачки энергии из поступательных степеней свободы в колебательные. Время существования эффекта зависит от начальной температуры газа, его давления, концентрации паров воды и колеблется от 0.1 до 25 мкс (после одного импульса).",
+  "textInp": "Электромагнитное излучение. Импульсное. Лазерное. Длина волны (м).",
+  "textObj": "Газ, содержащий пары воды.",
+  "textOut": "Температура (К). Уменьшение. Величина изменения от 0 до 70градусов.",
+  "query": "Охлаждение паров воды при прохождении лазерного излучения с длиной волны 2.8 мкм",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22184/1993-7296.fros.2019.13.1.108.116",
+      "title": "Влияние лазерного излучения с длиной волны 0,97 и 1,94 мкм на регенерацию слизистой оболочки рта в эксперименте",
+      "authors": [
+        "С.В. Тарасенко",
+        "А.Б. Шехтер",
+        "В.П. Минаев",
+        "Е.А. Морозова",
+        "А.М. Гуторова",
+        "А.Н. Журавлёв"
+      ],
+      "journal": "PHOTONICS Russia",
+      "published": [
+        [
+          2019,
+          2,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-7296.fros.2019.13.1.108.116",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волны",
+        "длиной",
+        "излучен",
+        "лазерно",
+        "мкм"
+      ],
+      "title_overlap_ratio": 0.556,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.6060/rcj.2021653.8",
+      "title": "ИСПОЛЬЗОВАНИЕ ИМПУЛЬСНОГО ЛАЗЕРНОГО ИК-ИЗЛУЧЕНИЯ  С ДЛИНОЙ ВОЛНЫ 1,06 МКМ ДЛЯ ФОРМИРОВАНИЯ СПЕЦИАЛЬНОЙ  МИКРОСТРУКТУРЫ В ХРЯЩЕВОЙ ТКАНИ",
+      "authors": [
+        "A.S. Shakh",
+        "E.I. Isaev",
+        "D.S. Baranovsky",
+        "G.A. Demyashkin",
+        "I.D. Klabukov"
+      ],
+      "journal": "Российский химический журнал",
+      "published": [
+        [
+          2021,
+          9,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.6060/rcj.2021653.8",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.isuct.ru/rcj/article/download/3817/2213",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волны",
+        "длиной",
+        "излучен",
+        "лазерно",
+        "мкм"
+      ],
+      "title_overlap_ratio": 0.556,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-8578.2019.12.2.86.95",
+      "title": "Воздействие лазерного излучения с длиной волны 1265 нм на культуру клеток аденокарциномы человека",
+      "authors": [
+        "А.В. Хохлова",
+        "И.О. Золотковский",
+        "Е.С. Погодина",
+        "Ю.В. Саенко",
+        "Д.А. Столяров",
+        "С.Н. Ворсина",
+        "С.Г. Соколовский",
+        "А.А. Фотиади",
+        "Д.А. Лямина",
+        "Э.У. Рафаилов"
+      ],
+      "journal": "NANOINDUSTRY Russia",
+      "published": [
+        [
+          2019,
+          4,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-8578.2019.12.2.86.95",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волны",
+        "длиной",
+        "излучен",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2016.12.43902.48",
+      "title": "Терагерцовые инжекционные лазеры на основе твердого раствора PbSnSe с длиной волны излучения до 46.5 мкм",
+      "authors": [
+        "К.В. Маремьянин",
+        "В.В. Румянцев",
+        "А.В. Иконников",
+        "Л.С. Бовкун",
+        "Е.Г. Чижевский",
+        "И.И. Засавицкий",
+        "В.И. Гавриленко"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2016.12.43902.48",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волны",
+        "длиной",
+        "излучен",
+        "мкм"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34077/rcsp2019-161",
+      "title": "Фотоприемники лазерного излучения с λ=1.06 мкм",
+      "authors": [],
+      "journal": "Тезисы докладов Российской конференции и школы молодых ученых по актуальным проблемам полупроводниковой фотоэлектроники «ФОТОНИКА-2019»",
+      "published": [
+        [
+          2019,
+          5,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.34077/rcsp2019-161",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "лазерно",
+        "мкм"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

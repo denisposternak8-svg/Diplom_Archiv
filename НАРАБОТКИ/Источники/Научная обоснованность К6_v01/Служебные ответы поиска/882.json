@@ -1,0 +1,157 @@
+{
+  "IDFE": "882",
+  "name": "Закономерность изменения термостойкости металлсодержащихэпоксиполимеров в зависимости от радиусов ионов металлов",
+  "query": "Закономерность изменения термостойкости металлсодержащихэпоксиполимеров в зависимости от радиусов ионов металлов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.14498/vsgtu124",
+      "title": "Математическое описание зависимости коэффициента сжимаемости, атомного и ковалентного радиусов металлов VB-группы периодической системы от заряда их ядра",
+      "authors": [
+        "М А Кузьмин",
+        "M A Kuz'min",
+        "Иван Константинович Гаркушин",
+        "Ivan Constantinovich Garkushin",
+        "О В Лаврентьева",
+        "O V Lavrent'eva"
+      ],
+      "journal": "Вестник Самарского государственного технического университета. Серия «Физико-математические науки»; Vestnik Samarskogo Gosudarstvennogo Tekhnicheskogo Universiteta. Seriya Fiziko-Matematicheskie Nauki",
+      "published": [
+        [
+          2002
+        ]
+      ],
+      "url": "https://doi.org/10.14498/vsgtu124",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "металло",
+        "радиусо"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32743/26870142.2021.45.221.318919",
+      "title": "МОРФОЛОГИЧЕСКИЕ ИЗМЕНЕНИЯ ПОЧЕК ПЕРЕПЕЛОВ В ЗАВИСИМОСТИ ОТ ПОЛА",
+      "authors": [
+        "Алабдаллах Зиад"
+      ],
+      "journal": "Internauka",
+      "published": [
+        [
+          2021,
+          12,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.32743/26870142.2021.45.221.318919",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "изменен"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26104/nntik.2023.15.74.012",
+      "title": "БИОХИМИЧЕСКИЕ ИЗМЕНЕНИЯ КРОВИ У ЯГНЯТ В ЗАВИСИМОСТИ ОТ ВОЗРАСТА",
+      "authors": [
+        "Е.В. Дорофеева",
+        "Р.С. Ногойбаева"
+      ],
+      "journal": "НАУКА, НОВЫЕ ТЕХНОЛОГИИ И ИННОВАЦИИ КЫРГЫЗСТАНА",
+      "published": [
+        [
+          2023,
+          2,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.26104/nntik.2023.15.74.012",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "зависим",
+        "изменен"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31618/esu.2413-9335.2019.6.64.254",
+      "title": "ОЧИСТКА СТОЧНЫХ ВОД ОТ ИОНОВ ТЯЖЕЛЫХ МЕТАЛЛОВ С ПОМОЩЬЮ СОРБЕНТОВ",
+      "authors": [
+        "Yu.N. Petukhova",
+        "S.I. Ilyina",
+        "A.V. Fursenko",
+        "M.A. Nosyrev"
+      ],
+      "journal": "EurasianUnionScientists",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.31618/esu.2413-9335.2019.6.64.254",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионов",
+        "металло"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0023117713030055",
+      "title": "Изменения состава гуминовых веществ в зависимости от глубины залегания торфа",
+      "authors": [
+        "В. В. Марыганова",
+        "Н. Н. Бамбалов",
+        "В. П. Стригуцкий",
+        "С. В. Пармон"
+      ],
+      "journal": "Химия твердого топлива",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023117713030055",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "изменен"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

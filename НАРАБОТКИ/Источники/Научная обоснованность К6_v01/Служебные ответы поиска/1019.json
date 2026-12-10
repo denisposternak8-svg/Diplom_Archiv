@@ -1,0 +1,185 @@
+{
+  "IDFE": "1019",
+  "name": "Ионная имплантация алмаза",
+  "query": "Ионная имплантация алмаза",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0544126914010037",
+      "title": "Ионная имплантация позитивных фоторезистов",
+      "authors": [
+        "Д. И. Бринкевич",
+        "С. Д. Бринкевич",
+        "Н. В. Вабищевич",
+        "В. Б. Оджаев",
+        "В. С. Просолович"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0544126914010037",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "имплант",
+        "ионная"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s1992722318050059",
+      "title": "ИОННАЯ ИМПЛАНТАЦИЯ КАК СПОСОБ ФОРМИРОВАНИЯ ПОРИСТОГО ГЕРМАНИЯ С НАНОЧАСТИЦАМИ МЕДИ",
+      "authors": [
+        "А.М. РОГОВ",
+        "В.И. НУЖДИН",
+        "В.Ф. ВАЛЕЕВ",
+        "Ю.Н. ОСИН",
+        "И.А. РОМАНОВ",
+        "И.М. КЛИМОВИЧ",
+        "А.Л. СТЕПАНОВ"
+      ],
+      "journal": "Российские нанотехнологии",
+      "published": [
+        [
+          2018,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s1992722318050059",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "имплант",
+        "ионная"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.24022/1997-3187-2024-18-1-28-35",
+      "title": "Торакоскопическая имплантация эпикардиальных электродов",
+      "authors": [
+        "К.В. Шаталов",
+        "С.Ю. Сергуладзе",
+        "М.А. Абдуразаков",
+        "Б.И. Кваша",
+        "О.В. Сопов"
+      ],
+      "journal": "Kreativnaya kardiologiya",
+      "published": [
+        [
+          2024,
+          3,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.24022/1997-3187-2024-18-1-28-35",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "имплант"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26583/vestnik.2025.5.8",
+      "title": "Полиэнергетическая имплантация ионов гелия в кремний",
+      "authors": [
+        "С. Г. Шемардов",
+        "А. В. Беклемишева",
+        "П. А. Александров",
+        "А. Л. Васильев",
+        "В. Н. Беклемишев"
+      ],
+      "journal": "Вестник НИЯУ МИФИ",
+      "published": [
+        [
+          2025,
+          10,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.26583/vestnik.2025.5.8",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://vestnikmephi.elpub.ru/jour/article/viewFile/451/375",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                10,
+                26
+              ]
+            ],
+            "date-time": "2025-10-26T00:00:00Z",
+            "timestamp": 1761436800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://vestnikmephi.elpub.ru/jour/about/editorialPolicies#openAccessPolicy"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "имплант"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0018.193708g.0542",
+      "title": "Ионная проводимость в твердых солях",
+      "authors": [
+        "W. Seitz"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1937
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0018.193708g.0542",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионная"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

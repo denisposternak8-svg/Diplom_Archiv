@@ -1,0 +1,185 @@
+{
+  "IDFE": "1046",
+  "name": "Разрушение горных пород комбинированным воздействием на нееударной волны и породоразрушающего инструмента",
+  "text": "Замкнутую камеру заполняют жидкостью или газом под давлением, а затем пропускают через них импульсные высоковольтные электрические разряды между электродами. Образующаяся ударная волна (УВ), проходя через стенки камеры, перемещается на забой. Действие УВ подобно взрыву на забое скважины. Внедрение породоразрушающего инструмента (ПИ) в горную породу (ГП) осуществляется за счет скачка давления в замкнутой камере при взрыве в заполняющей ее среде. ГП, предварительно обработанная УВ и имеющая в результате этого наряду с необратимыми сдвигами хрупкое разрушение в виде трещин, воспринимает в течение некоторого времени механическое воздействие ПИ.",
+  "textInp": "Вход1. Силовое (механическое) воздействие. Давление ударной волны (Па).Вход2. Силовое (механическое) воздействие. Давление породо разрушающего инструмента (Па).",
+  "textObj": "Контакт горной породы с жидкостью или газом.",
+  "textOut": "Силовое (механическое) воздействие. Давление (Па). Выше предела прочности горной породы.",
+  "query": "Разрушение горных пород комбинированным воздействием на нееударной волны и породоразрушающего инструмента",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.48498/minmag.2025.237.1.008",
+      "title": "ДИНАМИЧЕСКОЕ РАЗРУШЕНИЕ ГОРНЫХ ПОРОД: ЭКСПЕРИМЕНТАЛЬНЫЕ И ЧИСЛЕННЫЕ МЕТОДЫ",
+      "authors": [
+        "К.Т. Атагелдиев",
+        "Н.Б. Бахтыбаев",
+        "О.А. Абиль"
+      ],
+      "journal": "Горный журнал Казахстана",
+      "published": [
+        [
+          2025,
+          1,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.48498/minmag.2025.237.1.008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2018.1-2018.12476",
+      "title": "РАЗРУШЕНИЕ ГОРНЫХ ПОРОД ЭЛЕКТРОИМПУЛЬСНЫМ споСОБОМ в технологиях шахтного строительства",
+      "authors": [
+        "И.Л. Абрамов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2018,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2018.1-2018.12476",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21455/gpb2024.2-5",
+      "title": "ТРЕЩИНЫ И РАЗРУШЕНИЕ ГОРНЫХ ПОРОД В ПЛАСТОВЫХ УСЛОВИЯХ: СОСТОЯНИЕ ПРОБЛЕМЫ",
+      "authors": [],
+      "journal": "ГEOФИЗИЧЕСКИЕ ПРОЦЕССЫ И БИОСФЕРА",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.21455/gpb2024.2-5",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0002333720040109",
+      "title": "Экспериментальные исследования влияния трещиноватости горных пород и модельных материалов на скорость распространения продольной волны",
+      "authors": [
+        "В. С. Жуков",
+        "Ю. О. Кузьмин"
+      ],
+      "journal": "Физика Земли",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002333720040109",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "горных",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48076/2413-9890.2018-98-05",
+      "title": "СТЕКЛА И ВОЛОКНА НА ОСНОВЕ ГОРНЫХ ПОРОД",
+      "authors": [
+        "Юрий Чувашов",
+        "Ирина Дидук",
+        "Ольга Ященко",
+        "Наталья Кошеленко"
+      ],
+      "journal": "Будівельні матеріали та вироби",
+      "published": [
+        [
+          2018,
+          7,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.48076/2413-9890.2018-98-05",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.building-journal.com.ua/index.php/bmap/article/download/bmap-98-05/85",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                7,
+                31
+              ]
+            ],
+            "date-time": "2018-07-31T00:00:00Z",
+            "timestamp": 1532995200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

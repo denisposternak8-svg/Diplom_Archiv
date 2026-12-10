@@ -1,0 +1,256 @@
+{
+  "IDFE": "60",
+  "name": "Зависимость давления от температуры в политропном процессе",
+  "query": "polytropic pressure temperature",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1093/mnras/151.1.81",
+      "title": "Gravitational Instability of Polytropic Gas Spheres Under External Pressure",
+      "authors": [
+        "G. Horedt"
+      ],
+      "journal": "Monthly Notices of the Royal Astronomical Society",
+      "published": [
+        [
+          1970,
+          12,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1093/mnras/151.1.81",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "polytro",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.872780",
+      "title": "Kelvin–Helmholtz instability of magnetized plasma with polytropic pressure laws",
+      "authors": [
+        "P. K. Sharma",
+        "R. K. Chhajlani"
+      ],
+      "journal": "Physics of Plasmas",
+      "published": [
+        [
+          1998,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.872780",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/pop/article-pdf/5/3/625/19029434/625_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "polytro",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3847/1538-4357/abda44",
+      "title": "Relationship between Polytropic Index and Temperature Anisotropy in Space Plasmas",
+      "authors": [
+        "G. Livadiotis",
+        "G. Nicolaou"
+      ],
+      "journal": "The Astrophysical Journal",
+      "published": [
+        [
+          2021,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.3847/1538-4357/abda44",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.3847/1538-4357/abda44/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.3847/1538-4357/abda44/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.3847/1538-4357/abda44/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                3,
+                11
+              ]
+            ],
+            "date-time": "2021-03-11T00:00:00Z",
+            "timestamp": 1615420800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 10,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                3,
+                11
+              ]
+            ],
+            "date-time": "2021-03-11T00:00:00Z",
+            "timestamp": 1615420800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 10,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "polytro"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/mnras/96.3.184",
+      "title": "Polytropic Equilibrium. I. The Radii of Configurations Under Given External Pressure",
+      "authors": [
+        "E. A. Milne"
+      ],
+      "journal": "Monthly Notices of the Royal Astronomical Society",
+      "published": [
+        [
+          1936,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1093/mnras/96.3.184",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "polytro",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s12648-023-02857-y",
+      "title": "Core-envelope polytropic star with distinct polytropic indexes",
+      "authors": [
+        "R. N. Nasheeha",
+        "S. Thirukkanesh",
+        "F. C. Ragel"
+      ],
+      "journal": "Indian Journal of Physics",
+      "published": [
+        [
+          2023,
+          8,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s12648-023-02857-y",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s12648-023-02857-y.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s12648-023-02857-y.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                8,
+                22
+              ]
+            ],
+            "date-time": "2023-08-22T00:00:00Z",
+            "timestamp": 1692662400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                8,
+                22
+              ]
+            ],
+            "date-time": "2023-08-22T00:00:00Z",
+            "timestamp": 1692662400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "polytro"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

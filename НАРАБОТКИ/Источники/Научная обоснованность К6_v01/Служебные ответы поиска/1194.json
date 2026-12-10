@@ -1,0 +1,163 @@
+{
+  "IDFE": "1194",
+  "name": "Влияние облучения на упругие свойства некоторых аморфныхсплавов",
+  "query": "Влияние облучения на упругие свойства некоторых аморфныхсплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22364/mkm.58.1.04",
+      "title": "Влияние гамма-облучения на прочностные свойства базальтокомпозитов",
+      "authors": [
+        "",
+        "Ю. Л. Макаревич",
+        "В. Д. Онискив",
+        "В. Ю. Столбов",
+        "И. Гитман",
+        "",
+        ""
+      ],
+      "journal": "Механика композитных материалов",
+      "published": [
+        [
+          2022,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.22364/mkm.58.1.04",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "облучен",
+        "свойств"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2021.03.50580.240",
+      "title": "Влияние ионного облучения на магнитные свойства пленок CoPt",
+      "authors": [
+        "И.Л. Калентьева",
+        "О.В. Вихрова",
+        "Ю.А. Данилов",
+        "А.В. Здоровейщев",
+        "М.В. Дорохин",
+        "Ю.А. Дудин",
+        "А.В. Кудрин",
+        "М.П. Темирязева",
+        "А.Г. Темирязев",
+        "С.А. Никитов",
+        "А.В. Садовников"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.03.50580.240",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "облучен",
+        "свойств"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/ftprpi20240102",
+      "title": "ВЛИЯНИЕ УСЛОВИЙ ВОДОНАСЫЩЕНИЯ НА СТАТИЧЕСКИЕ УПРУГИЕ СВОЙСТВА КАРБОНАТНЫХ ПОРОД",
+      "authors": [
+        "С.В. СУКНЕВ"
+      ],
+      "journal": "Физико-технические проблемы разработки полезных ископаемых",
+      "published": [
+        [
+          2024,
+          3,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.15372/ftprpi20240102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "свойств",
+        "упругие"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2019.11.48521.49-19",
+      "title": "Влияние протонного облучения на свойства стекла с покрытием ITO",
+      "authors": [
+        "Р.Х. Хасаншин",
+        "Л.С. Новиков"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2019.11.48521.49-19",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "облучен",
+        "свойств"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023119321060127",
+      "title": "Влияние облучения ионами гелия на поверхностные свойства поливинилиденфторида “Kynar”",
+      "authors": [
+        "И. Ф. Шаймухаметова",
+        "С. А. Богданова",
+        "С. Р. Аллаяров",
+        "Д. А. Диксон"
+      ],
+      "journal": "Химия высоких энергий",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023119321060127",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "облучен",
+        "свойств"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

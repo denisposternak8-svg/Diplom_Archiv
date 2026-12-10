@@ -1,0 +1,183 @@
+{
+  "IDFE": "1118",
+  "name": "Разрушение твердых материалов смесями, затвердевающими приреакции гидратации",
+  "text": "В объеме твердого тела бурят шпуры и заливают их водной смесью веществ, расширяюшихся и затвердевающих в результате реакции гидратации. До начала затвердевания устья шпуров запирают и сжимают смесь в шпурах (до уменьшения ее первоначального объема на величину до 12 %). Давление сжатия поддерживают в течение всего времени протекания реакции. Это приводит к увеличению давления и скорости нарастания давления, развиваемого твердеющей смесью, что повышает, в свою очередь, эффективность разрушения.",
+  "textInp": "Силовое (механическое) воздействие. Давление (Па).",
+  "textObj": "Твердое тело в контакте с водной смесью веществ.",
+  "textOut": "Силовое (механическое)воздействие. Напряжение (Па). Увеличение выше предела прочности тверлого тела.",
+  "query": "Разрушение твердых материалов смесями, затвердевающими приреакции гидратации",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22227/1997-0935.2012.6.88-91",
+      "title": "РАЗРУШЕНИЕ ВЛАЖНЫХ МАТЕРИАЛОВ УДАРОМ",
+      "authors": [
+        "N. M. Ladaev",
+        "P. P. Guyumdzhyan",
+        "E. V. Zhbanova"
+      ],
+      "journal": "Vestnik MGSU",
+      "published": [
+        [
+          2012,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.22227/1997-0935.2012.6.88-91",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1992-4178.2026.253.1.66.70",
+      "title": "МЕТОДЫ ЩАДЯЩЕЙ ОБРАБОТКИ ТВЕРДЫХ И ЧУВСТВИТЕЛЬНЫХ МАТЕРИАЛОВ",
+      "authors": [
+        "В. Леляев"
+      ],
+      "journal": "ELECTRONICS Science Technology Business",
+      "published": [
+        [
+          2026,
+          1,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1992-4178.2026.253.1.66.70",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22227/1997-0935.2024.7.1151-1160",
+      "title": "Теплозвуковая аналогия для исследования теплозвукофизических свойств твердых материалов",
+      "authors": [
+        "В. М. Фокин",
+        "А. В. Ковылин"
+      ],
+      "journal": "Vestnik MGSU",
+      "published": [
+        [
+          2024,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.22227/1997-0935.2024.7.1151-1160",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.vestnikmgsu.ru/jour/article/viewFile/313/154",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2024-08-01T00:00:00Z",
+            "timestamp": 1722470400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.vestnikmgsu.ru/jour/about/editorialPolicies#openAccessPolicy"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0032823520030078",
+      "title": "ВАРИАНТ СВЯЗИ МЕХАНИЧЕСКИХ И АДГЕЗИОННЫХ СВОЙСТВ ТВЕРДЫХ МАТЕРИАЛОВ",
+      "authors": [
+        "С. Н. Ромашин",
+        "В. С. Шоркин"
+      ],
+      "journal": "Прикладная математика и механика",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0032823520030078",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2023.05.54660.19381",
+      "title": "Исследование упругих свойств твердых полимерных материалов методом индентирования",
+      "authors": [
+        "С.Ш. Рехвиашвили",
+        "Д.С. Гаев",
+        "С.Ю. Хаширова",
+        "М.М. Ошхунов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2023.05.54660.19381",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,220 @@
+{
+  "IDFE": "199",
+  "name": "Акустическая кавитация",
+  "text": "Кавитация - образование в жидкости полостей, заполненних газом, паром или их смесью. При излучении в жидкость интенсивной звуковой волны с амплитудой звукового давления, превосходящей некоторую пороговую величину, во время полупериодов разрежения возникают кавитационные пузырьки в так называемых кавитационных зародышах. Пузырьки схлопываются во время полупериодов сжатия, создавая кратковременные (длительностью примерно 10**-6 с) импульсы давления (до 10**8 Па и более), способные разрушить даже весьма прочные материалы.",
+  "textInp": "Упругие (акустические) волны. Звук. Ультразвук. Интенсивность звука (Вт/м**2). Выше порогового значения.",
+  "textObj": "Жидкости, эмульсии, золи.",
+  "textOut": "Силовое (механическое) воздействие. Импульсное. Давление(Па). Локальное резкое изменение.",
+  "query": "acoustic cavitation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0041-624x(78)90102-6",
+      "title": "Acoustic cavitation",
+      "authors": [],
+      "journal": "Ultrasonics",
+      "published": [
+        [
+          1978,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0041-624x(78)90102-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1978,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1978-03-01T00:00:00Z",
+            "timestamp": 257558400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousti",
+        "cavitat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0370-1573(80)90115-5",
+      "title": "Acoustic cavitation",
+      "authors": [
+        "E.A. Neppiras"
+      ],
+      "journal": "Physics Reports",
+      "published": [
+        [
+          1980,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0370-1573(80)90115-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1980,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1980-05-01T00:00:00Z",
+            "timestamp": 325987200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousti",
+        "cavitat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0041-624x(84)90032-5",
+      "title": "Acoustic cavitation inception",
+      "authors": [
+        "R.E. Apfel"
+      ],
+      "journal": "Ultrasonics",
+      "published": [
+        [
+          1984,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0041-624x(84)90032-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1984,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1984-07-01T00:00:00Z",
+            "timestamp": 457488000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousti",
+        "cavitat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1121/1.385939",
+      "title": "Acoustic cavitation prediction",
+      "authors": [
+        "R. E. Apfel"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          1981,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/1.385939",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/asa/jasa/article-pdf/69/6/1624/9426585/1624_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "acousti",
+        "cavitat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1121/1.389524",
+      "title": "Acoustic Cavitation Studies",
+      "authors": [
+        "L. A. Crum"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          1983,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/1.389524",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/asa/jasa/article-pdf/73/6/2230/11835099/2230_9_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousti",
+        "cavitat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "S07",
+    "S12"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

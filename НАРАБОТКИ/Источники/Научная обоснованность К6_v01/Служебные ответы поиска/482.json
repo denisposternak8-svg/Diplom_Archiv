@@ -1,0 +1,188 @@
+{
+  "IDFE": "482",
+  "name": "Влияние электронной температуры на частоту электронных пла зменных волн",
+  "query": "Влияние электронной температуры на частоту электронных пла зменных волн",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.17805/zpu.2019.4.9",
+      "title": "Влияние повседневности на частоту самоубийств",
+      "authors": [
+        "Петр Анатольевич Коротков",
+        "Алексей Борисович Трубянов",
+        "Екатерина Андреевна Загайнова"
+      ],
+      "journal": "Znanie. Ponimanie. Umenie",
+      "published": [
+        [
+          2019,
+          12,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.17805/zpu.2019.4.9",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://journals.mosgu.ru/zpu/article/viewFile/1073/1271",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                23
+              ]
+            ],
+            "date-time": "2019-12-23T00:00:00Z",
+            "timestamp": 1577059200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "частоту"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.70413/ejar-v02-i11-s1190",
+      "title": "Влияние температуры на характеристики кремния",
+      "authors": [
+        "Жахонгир Зиёитдинов",
+        "Назирахон Таджибаева",
+        "Улугбек Каримбердиев"
+      ],
+      "journal": "Eurasian Journal of Academic Research",
+      "published": [
+        [
+          2022,
+          10,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.70413/ejar-v02-i11-s1190",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                10,
+                31
+              ]
+            ],
+            "date-time": "2022-10-31T00:00:00Z",
+            "timestamp": 1667174400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0023117718060075",
+      "title": "ВЛИЯНИЕ ТЕМПЕРАТУРЫ НА ГИДРОТЕРМАЛЬНУЮ КАРБОНИЗАЦИЮ ТОРФА",
+      "authors": [
+        "К. О. Крысанова",
+        "В. М. Зайченко",
+        "Г. А. Сычев",
+        "А. Ю. Крылова"
+      ],
+      "journal": "Химия твердого топлива",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0023117718060075",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0065.195808d.0665",
+      "title": "Интерференция электронных волн",
+      "authors": [
+        "V.I. Milyutin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1958
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0065.195808d.0665",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14451/1.178.39",
+      "title": "Влияние электронных денег на денежно-кредитную систему",
+      "authors": [],
+      "journal": "Экономические науки",
+      "published": [
+        [
+          2019,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.14451/1.178.39",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электро"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

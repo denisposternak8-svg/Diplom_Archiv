@@ -1,0 +1,149 @@
+{
+  "IDFE": "793",
+  "name": "Возникновение пузырьковых доменов в холестерическом жидкомкристалле при периодической деформации",
+  "text": "В холестерическом жидком кристалле с шагом спирали, удовлетворяющем условию 1.2 < P/d < 2 (Р - шаг спирали, d - толщина образца), под действием звука в образце с гомеотропными граничными условиями наблюдается образование пузырьковых доменов. Этот эффект инициируется периодической деформацией слоя, создаваемой звуковой волной. Если сила звука превышает порог неоднородного искажения, то после прекращения озвучивания формируется новая текстура: на фоне гомеотропной или пальчиковой текстуры возникают круглые домены правильной формы. Пузырьки зарождаются в областях с наиболее высокой плотностью дефектов (нитевидные дисклинации) в точках выхода дисклинаций на поверхность, при этом их число зависит как от толщины слоя, времени озвучивания, так и от частоты колебаний. Переменное электрическое поле (60 В, 20 кГц) осуществляет искусственное восстановление исходной ориентации: пузырьки увеличиваются в размерах, объединяются и один за другим исчезают.Н",
+  "textInp": "Упругие (акустические) волны. Звук. Частота колебаний (Гц).Увеличение.",
+  "textObj": "Холестерический жидкий кристалл.",
+  "textOut": "Относительная деформация (безразм.). Периодическая. Увеличение.",
+  "query": "Возникновение пузырьковых доменов в холестерическом жидкомкристалле при периодической деформации",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s3034641x25100068",
+      "title": "ВОЗНИКНОВЕНИЕ ОДНОНАПРАВЛЕННОЙ АНИЗОТРОПИИ И СВЯЗАННЫХ МАГНИТНЫХ ДОМЕНОВ В ГЕТЕРОСТРУКТУРАХ SrMnO/LaSrMnO ПРИ КОМНАТНОЙ ТЕМПЕРАТУРЕ",
+      "authors": [
+        "T.A. Sajhulov"
+      ],
+      "journal": "Журнал экспериментальной и теоретической физики / Journal of Experimental and Theoretical Physics",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034641x25100068",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "возникн",
+        "доменов"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-06-2022-51",
+      "title": "Потери энергии при деформации почвы",
+      "authors": [
+        "Е.С. Кочергина"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-06-2022-51",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформа"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0062.195707c.0305",
+      "title": "Поверхностные явления при пластической деформации металлов",
+      "authors": [
+        "A.F. Brown"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0062.195707c.0305",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26211/2658-4522-2020-2-2-35-50",
+      "title": "ОБЗОР МЕТОДОВ ИССЛЕДОВАНИЯ ДЕФОРМАЦИИ ТУЛОВИЩА И ИНДЕКСОВ ДЕФОРМАЦИИ ПРИ СКОЛИОЗЕ",
+      "authors": [
+        "З.И. Федотова",
+        "А.А. Першин"
+      ],
+      "journal": "«Физическая и реабилитационная медицина»",
+      "published": [
+        [
+          2020,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.26211/2658-4522-2020-2-2-35-50",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33764/2618-981x-2024-6-9-13",
+      "title": "Возникновение торцевых дефектов оптоволокна при его обработке",
+      "authors": [
+        "К. А. Бендюков",
+        "Д. М. Никулин"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2024,
+          5,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2024-6-9-13",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возникн"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

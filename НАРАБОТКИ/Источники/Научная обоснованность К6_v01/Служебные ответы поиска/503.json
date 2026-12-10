@@ -1,0 +1,151 @@
+{
+  "IDFE": "503",
+  "name": "Инверсия магнитного поля",
+  "query": "Инверсия магнитного поля",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0016794019030106",
+      "title": "Предстоящая инверсия магнитного поля и возможные изменения структуры магнитосферы",
+      "authors": [
+        "В. Г. Петров"
+      ],
+      "journal": "Геомагнетизм и аэрономия",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0016794019030106",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "инверси",
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s003281621306013x",
+      "title": "Цифровой стабилизатор магнитного поля",
+      "authors": [
+        "А. Л. Столыпко"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s003281621306013x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37539/2782-3075.2023.17.5.003",
+      "title": "ЗАВИСИМОСТЬ ВЛИЯНИЯ МАГНИТНОГО ПОЛЯ НА ВЯЗКОСТЬ КРОВИ ПРИ РАЗЛИЧНЫХ ПАРАМЕТРАХ МАГНИТНОГО ПОЛЯ",
+      "authors": [
+        "Ю.Б. Захаров",
+        "Ю.М. Перов",
+        "Б.Л. Минасян",
+        "М.М. Скугарь",
+        "Э.А. Рефатов"
+      ],
+      "journal": "Нацразвитие. Наука и образование",
+      "published": [
+        [
+          2023,
+          7,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.37539/2782-3075.2023.17.5.003",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0094.196804e.0719",
+      "title": "Изменения полярности магнитного поля Земли",
+      "authors": [
+        "A. Koks",
+        "G. Del'rimpl",
+        "R. Doul"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1968
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0094.196804e.0719",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25633/apsn.2019.01.01",
+      "title": "СЕКРЕТ ТЕХНОЛОГИИ – СЕКРЕТ МАГНИТНОГО ПОЛЯ",
+      "authors": [
+        "И.В. Подковыров"
+      ],
+      "journal": "Актуальные проблемы современной науки",
+      "published": [
+        [
+          2019,
+          2,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.25633/apsn.2019.01.01",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

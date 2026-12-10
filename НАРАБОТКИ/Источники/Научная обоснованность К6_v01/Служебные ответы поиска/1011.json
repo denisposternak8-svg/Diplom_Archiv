@@ -1,0 +1,147 @@
+{
+  "IDFE": "1011",
+  "name": "Двойное лучепреломление в алмазе",
+  "query": "Двойное лучепреломление в алмазе",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0013.193302c.0209",
+      "title": "Двойное лучепреломление в электрическом и магнитном поле",
+      "authors": [
+        "J.W. Beams"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1933
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0013.193302c.0209",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "двойное",
+        "лучепре"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676513080218",
+      "title": "Ориентационный порядок и двойное лучепреломление в нанослоях полимерных пленок",
+      "authors": [
+        "А. В. Максимов",
+        "Т. А. Валькова",
+        "О. Г. Максимова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513080218",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "двойное",
+        "лучепре"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403416020094",
+      "title": "ДВОЙНОЕ ЛУЧЕПРЕЛОМЛЕНИЕ И РАССЕЯНИЕ СВЕТА В КОЛЛОИДНЫХ РАСТВОРАХ МАГНЕТИТА В КЕРОСИНЕ",
+      "authors": [
+        "К. В. Ерин"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403416020094",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "двойное",
+        "лучепре"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413030148",
+      "title": "Двойное лучепреломление кристаллов PbGa<sub>2</sub>S<sub>4</sub>",
+      "authors": [
+        "В. Н. Каменщиков",
+        "В. А. Стефанович",
+        "Л. М. Сусликов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413030148",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "двойное",
+        "лучепре"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0507547513040053",
+      "title": "Двойное лучепреломление в потоке и оптическая анизотропия молекул поли-N-винилпирролидона",
+      "authors": [
+        "А. И. Кононов",
+        "М. А. Сибилева",
+        "Н. А. Михайлова",
+        "А. Е. Грищенко"
+      ],
+      "journal": "Высокомолекулярные соединения",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0507547513040053",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "двойное",
+        "лучепре"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

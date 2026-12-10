@@ -1,0 +1,136 @@
+{
+  "IDFE": "387",
+  "name": "Угловая зависимость катодного распыления",
+  "query": "Угловая зависимость катодного распыления",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0002337x15110020",
+      "title": "Угловая зависимость спектров люминесценции и отражения света искусственных опалов",
+      "authors": [
+        "А. Н. Грузинцев"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x15110020",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "угловая"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023291220040023",
+      "title": "Угловая зависимость тензора давления в клиновидной полости твердого тела",
+      "authors": [
+        "Е. Н. Бродская",
+        "А. И. Русанов"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023291220040023",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "угловая"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1234567822190028",
+      "title": "УГЛОВАЯ ЗАВИСИМОСТЬ ПЕРЕДАННОЙ ПРОТОНУ ПОЛЯРИЗАЦИИ В ПРОЦЕССЕ EP... → EP",
+      "authors": [],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2022,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567822190028",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "угловая"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0207352818090147",
+      "title": "Эмиссионная теория распыления аморфных материалов: зависимость коэффициента распыления от угла падения первичного ионного пучка",
+      "authors": [
+        "А. Н. Пустовит"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0207352818090147",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "распыле"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2022.05.52369.2-22",
+      "title": "Зависимость коэффициента распыления от угла падения ионов на поверхность мишени",
+      "authors": [
+        "А.И. Толмачев",
+        "Л. Форлано"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2022.05.52369.2-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "распыле"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

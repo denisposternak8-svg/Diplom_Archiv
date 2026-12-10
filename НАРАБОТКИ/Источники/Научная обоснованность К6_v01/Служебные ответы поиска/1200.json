@@ -1,0 +1,165 @@
+{
+  "IDFE": "1200",
+  "name": "Аномалия температурной зависимости коэрцитивной силы вблизиточки компенсации аморфных сплавов",
+  "query": "Аномалия температурной зависимости коэрцитивной силы вблизиточки компенсации аморфных сплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s1234567820100080",
+      "title": "РАСЧЕТ ТЕМПЕРАТУРНОЙ ЗАВИСИМОСТИ НЕРЕЛАКСИРОВАННОГО МОДУЛЯ СДВИГА ВЫСОКОЭНТРОПИЙНЫХ ОБЪЕМНЫХ АМОРФНЫХ СПЛАВОВ НА ОСНОВЕ КАЛОРИМЕТРИЧЕСКИХ ДАННЫХ",
+      "authors": [
+        "А. С. МАКАРОВ",
+        "Е. В. ГОНЧАРОВА",
+        "Г. В. АФОНИН",
+        "Ц. Ч. ЦЗИАО",
+        "Н. П. КОБЕЛЕВ",
+        "В. А. ХОНИК"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567820100080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "зависим",
+        "сплавов",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565216030117",
+      "title": "Аномалия температурной зависимости ударной вязкости низкоуглеродистой стали с ультрамелкозернистой структурой",
+      "authors": [
+        "И. М. Сафаров",
+        "А. В. Корзников",
+        "Р. М. Галеев",
+        "С. Н. Сергеев",
+        "С. В. Гладковский",
+        "И. Ю. Пышминцев"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565216030117",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аномали",
+        "зависим",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323014020119",
+      "title": "О зависимости точки Кюри аморфных сплавов от температуры отжига",
+      "authors": [
+        "Б. А. Корниенков",
+        "М. А. Либман",
+        "Э. И. Эстрин"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014020119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "зависим",
+        "сплавов",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676521090143",
+      "title": "Исследование температурной зависимости намагниченности быстрозакаленных сплавов Fe–Cu–Nb–Si–B",
+      "authors": [
+        "Н. В. Ильин",
+        "В. С. Комогорцев",
+        "Г. С. Крайнова",
+        "В. А. Иванов",
+        "И. А. Ткаченко",
+        "В. В. Ткачев",
+        "В. С. Плотников",
+        "Р. С. Исхаков"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676521090143",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "сплавов",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676519100211",
+      "title": "Эффекты травления аморфных сплавов",
+      "authors": [
+        "И. Е. Пермякова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519100211",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

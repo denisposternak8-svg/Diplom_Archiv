@@ -1,0 +1,316 @@
+{
+  "IDFE": "307",
+  "name": "Эффект Зеебека",
+  "query": "Seebeck effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/physreve.86.011505",
+      "title": "Seebeck effect in electrolytes",
+      "authors": [
+        "I. Chikina",
+        "V. Shikin",
+        "A. A. Varlamov"
+      ],
+      "journal": "Physical Review E",
+      "published": [
+        [
+          2012,
+          7,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physreve.86.011505",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                7,
+                24
+              ]
+            ],
+            "date-time": "2012-07-24T00:00:00Z",
+            "timestamp": 1343088000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "seebeck"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.114.186602",
+      "title": "Paramagnetic Spin Seebeck Effect",
+      "authors": [
+        "Stephen M. Wu",
+        "John E. Pearson",
+        "Anand Bhattacharya"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          2015,
+          5,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.114.186602",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.aps.org/accepted/10.1103/PhysRevLett.114.186602",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "unspecified"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                5,
+                5
+              ]
+            ],
+            "date-time": "2015-05-05T00:00:00Z",
+            "timestamp": 1430784000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                5,
+                4
+              ]
+            ],
+            "date-time": "2016-05-04T00:00:00Z",
+            "timestamp": 1462320000000
+          },
+          "content-version": "am",
+          "delay-in-days": 365,
+          "URL": "http://link.aps.org/licenses/aps-default-accepted-manuscript-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "seebeck"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/1361-648x/ac3b26",
+      "title": "Seebeck effect in nanomagnets",
+      "authors": [
+        "Dmitry V Fedorov",
+        "Martin Gradhand",
+        "Katarina Tauber",
+        "Gerrit E W Bauer",
+        "Ingrid Mertig"
+      ],
+      "journal": "Journal of Physics: Condensed Matter",
+      "published": [
+        [
+          2021,
+          12,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1361-648x/ac3b26",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-648X/ac3b26/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-648X/ac3b26/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-648X/ac3b26/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-648X/ac3b26/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-648X/ac3b26/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-648X/ac3b26/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                12,
+                2
+              ]
+            ],
+            "date-time": "2021-12-02T00:00:00Z",
+            "timestamp": 1638403200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                12,
+                2
+              ]
+            ],
+            "date-time": "2021-12-02T00:00:00Z",
+            "timestamp": 1638403200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "seebeck"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.103.054436",
+      "title": "Cryogenic spin Seebeck effect",
+      "authors": [
+        "Mehrdad Elyasi",
+        "Gerrit E. W. Bauer"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2021,
+          2,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.103.054436",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                2,
+                24
+              ]
+            ],
+            "date-time": "2021-02-24T00:00:00Z",
+            "timestamp": 1614124800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "seebeck"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrev.98.940",
+      "title": "Seebeck Effect in Silicon",
+      "authors": [
+        "T. H. Geballe",
+        "G. W. Hull"
+      ],
+      "journal": "Physical Review",
+      "published": [
+        [
+          1955,
+          5,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrev.98.940",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1955,
+                5,
+                15
+              ]
+            ],
+            "date-time": "1955-05-15T00:00:00Z",
+            "timestamp": -461808000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "seebeck"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

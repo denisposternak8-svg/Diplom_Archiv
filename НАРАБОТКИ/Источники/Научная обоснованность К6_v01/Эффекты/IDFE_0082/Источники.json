@@ -1,0 +1,210 @@
+{
+  "IDFE": "82",
+  "name": "Зависимость электрической емкости плоского конденсатора от расстояния между пластинами",
+  "text": "Плоский конденсатор - это система из двух параллельных металлических пластин, расположенных на близком расстоянии одна от другой и несущие заряды положительные и отрицатель ные.Электроемкость такого конденсатора обратно пропорциона льна расстоянию между пластинами.",
+  "textInp": "Расстояние между пластинами (м).Больше пробойного расстоя ния.Увеличение.",
+  "textObj": "Система из двух параллельных металлических пластин с про слойкой диэлектрика.",
+  "textOut": "Электрическая емкость (Ф).Уменьшение.",
+  "query": "capacitor capacitance plate separation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/0031-9120/13/7/414",
+      "title": "Fringe capacitance of a parallel-plate capacitor",
+      "authors": [
+        "D P Hale"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1978,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/13/7/414",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "plate"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9120/17/2/412",
+      "title": "Fringe capacitance of a parallel-plate capacitor",
+      "authors": [
+        "F Thompson",
+        "J K Gagon"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1982,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/17/2/412",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "plate"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.elstat.2005.05.002",
+      "title": "The electrostatic capacitance of an inclined plate capacitor",
+      "authors": [
+        "Yumin Xiang"
+      ],
+      "journal": "Journal of Electrostatics",
+      "published": [
+        [
+          2006,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.elstat.2005.05.002",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2006-01-01T00:00:00Z",
+            "timestamp": 1136073600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "plate"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevresearch.2.013289",
+      "title": "Analytical results for the capacitance of a circular plate capacitor",
+      "authors": [
+        "Benjamin Reichert",
+        "Zoran Ristivojevic"
+      ],
+      "journal": "Physical Review Research",
+      "published": [
+        [
+          2020,
+          3,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevresearch.2.013289",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                3,
+                10
+              ]
+            ],
+            "date-time": "2020-03-10T00:00:00Z",
+            "timestamp": 1583798400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "plate"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.elstat.2008.03.001",
+      "title": "Further study on electrostatic capacitance of an inclined plate capacitor",
+      "authors": [
+        "Yumin Xiang"
+      ],
+      "journal": "Journal of Electrostatics",
+      "published": [
+        [
+          2008,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.elstat.2008.03.001",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2008-07-01T00:00:00Z",
+            "timestamp": 1214870400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "plate"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

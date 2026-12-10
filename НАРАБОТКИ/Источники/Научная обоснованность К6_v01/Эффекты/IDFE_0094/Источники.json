@@ -1,0 +1,201 @@
+{
+  "IDFE": "94",
+  "name": "Линейный дихроизм",
+  "text": "Падающий на оптически анизотропный кристалл луч света разделяется внутри кристалла на два луча (обыкновенный и необыкновенный), распространяющиеся с разными скоростями и в различных направлениях.Эти лучи при прохождении через кристалл поглощаются по-разному.Коэффициент поглощения для обыкновенного луча, как правило, больше, чем для необыкно венного.Интенсивности обоих лучей убывают по экспоненциаль ному закону.При определенной толщине кристалла из него вы ходит только необыкновенный луч, обыкновенный полностью по глощается.",
+  "textInp": "Электромагнитное излучение.Видимое.Естественное или поляри зованное.Интенсивность излучения (Вт/м**2).",
+  "textObj": "Оптически изотропные среды, например, турмалин, герапатит.",
+  "textOut": "Электромагнитное излучение.Видимое.Линейно-поляризованное. Интенсивность излучения (Вт/м**2).Уменьшение.",
+  "query": "linear dichroism",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1524/zpch.1999.212.part_1.118",
+      "title": "Circular Dichroism and Linear Dichroism",
+      "authors": [
+        "Hans-Georg Kuball"
+      ],
+      "journal": "Zeitschrift für Physikalische Chemie",
+      "published": [
+        [
+          1999,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1524/zpch.1999.212.part_1.118",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dichroi",
+        "linear"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1364/ao.14.000454",
+      "title": "Infrared Circular Dichroism and Linear Dichroism Spectrophotometer",
+      "authors": [
+        "Ilan Chabay",
+        "G. Holzwarth"
+      ],
+      "journal": "Applied Optics",
+      "published": [
+        [
+          1975,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1364/ao.14.000454",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1975-02-01T00:00:00Z",
+            "timestamp": 160444800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1975-02-01T00:00:00Z",
+            "timestamp": 160444800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dichroi",
+        "linear"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s11120-009-9424-4",
+      "title": "Linear dichroism and circular dichroism in photosynthesis research",
+      "authors": [
+        "Győző Garab",
+        "Herbert van Amerongen"
+      ],
+      "journal": "Photosynthesis Research",
+      "published": [
+        [
+          2009,
+          5,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s11120-009-9424-4",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dichroi",
+        "linear"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00268978900102611",
+      "title": "Magnetic circular dichroism and magnetic linear dichroism of randomly oriented linear molecules",
+      "authors": [
+        "Robert Pellow",
+        "Martin Vala"
+      ],
+      "journal": "Molecular Physics",
+      "published": [
+        [
+          1989,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00268978900102611",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dichroi",
+        "linear"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1679064",
+      "title": "Infrared circular dichroism and linear dichroism of liquid crystals",
+      "authors": [
+        "G. Holzwarth",
+        "Ilan Chabay",
+        "N. A. W. Holzwarth"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          1973,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1679064",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/58/11/4816/18885088/4816_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "dichroi",
+        "linear"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

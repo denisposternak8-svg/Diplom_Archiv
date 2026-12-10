@@ -1,0 +1,229 @@
+{
+  "IDFE": "93",
+  "name": "Двойное лучепреломление",
+  "query": "birefringence",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1126/science.301.5634.729c",
+      "title": "Balancing Birefringence",
+      "authors": [],
+      "journal": "Science",
+      "published": [
+        [
+          2003,
+          8,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1126/science.301.5634.729c",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "birefri"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01973490",
+      "title": "Streaming birefringence",
+      "authors": [
+        "Petr Munk",
+        "A. Peterlin"
+      ],
+      "journal": "Rheologica Acta",
+      "published": [
+        [
+          1970,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01973490",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01973490.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1970,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1970-04-01T00:00:00Z",
+            "timestamp": 7776000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "birefri"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01973491",
+      "title": "Streaming birefringence",
+      "authors": [
+        "Petr Munk",
+        "A. Peterlin"
+      ],
+      "journal": "Rheologica Acta",
+      "published": [
+        [
+          1970,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01973491",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01973491.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1970,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1970-04-01T00:00:00Z",
+            "timestamp": 7776000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "birefri"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1001/jama.1982.03320260059035",
+      "title": "Corneal Birefringence",
+      "authors": [
+        "Ronald C. Pruett"
+      ],
+      "journal": "JAMA: The Journal of the American Medical Association",
+      "published": [
+        [
+          1982,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1001/jama.1982.03320260059035",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "birefri"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1364/ol.21.001661",
+      "title": "Reversibility of photoinduced birefringence in ultralow-birefringence fibers",
+      "authors": [
+        "T. Meyer",
+        "D. Varelas",
+        "H.-G. Limberger",
+        "P.-A. Nicati",
+        "P. A. Robert",
+        "R. P. Salathé"
+      ],
+      "journal": "Optics Letters",
+      "published": [
+        [
+          1996,
+          10,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1364/ol.21.001661",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1996,
+                10,
+                15
+              ]
+            ],
+            "date-time": "1996-10-15T00:00:00Z",
+            "timestamp": 845337600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1996,
+                10,
+                15
+              ]
+            ],
+            "date-time": "1996-10-15T00:00:00Z",
+            "timestamp": 845337600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "birefri"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

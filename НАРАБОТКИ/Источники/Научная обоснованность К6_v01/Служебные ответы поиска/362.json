@@ -1,0 +1,175 @@
+{
+  "IDFE": "362",
+  "name": "Зависимость дифференциальной магнитной восприимчивости ферромагнетиков от напряженности намагничивающего поля",
+  "query": "Зависимость дифференциальной магнитной восприимчивости ферромагнетиков от напряженности намагничивающего поля",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/phys.math.1976.2.18",
+      "title": "ОБ ИЗМЕРЕНИИ ДИФФЕРЕНЦИАЛЬНОЙ МАГНИТНОЙ ВОСПРИИМЧИВОСТИ ЦТМП",
+      "authors": [
+        "H. Vallaste"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1976,
+          1,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1976.2.18",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-2-1976-212-214_20230428165359.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1976,
+                1,
+                17
+              ]
+            ],
+            "date-time": "1976-01-17T00:00:00Z",
+            "timestamp": 190684800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "восприи",
+        "диффере",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25514/chs.2025.1.28009",
+      "title": "Зависимость оценок аэрозольного загрязнения мегаполиса на базе напряженности атмосферного электрического поля от невозмущенного профиля проводимости",
+      "authors": [
+        "А.В. Крашенинников",
+        "Д.Н. Локтев",
+        "С.П. Соловьев"
+      ],
+      "journal": "Химическая безопасность / Chemical Safety Science",
+      "published": [
+        [
+          2025,
+          6,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.25514/chs.2025.1.28009",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "напряже",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207401x15100064",
+      "title": "Оценка напряженности электрического поля, проникающего от поверхности Земли в ионосферу",
+      "authors": [
+        "В. В. Денисенко"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x15100064",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "напряже",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565213320182",
+      "title": "Суточные вариации напряженности электрического поля в дымах от лесных пожаров",
+      "authors": [
+        "И. И. Ипполитов",
+        "М. В. Кабанов",
+        "П. М. Нагорский",
+        "Ю. А. Пхалагов",
+        "С. В. Смирнов"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565213320182",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "напряже",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2304487x13020089",
+      "title": "Зависимость анизотропии раствора осесимметричных молекул от частоты электромагнитного поля",
+      "authors": [
+        "В. М. Дубовик",
+        "М. И. Рязанов"
+      ],
+      "journal": "Вестник НИЯУ МИФИ",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2304487x13020089",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

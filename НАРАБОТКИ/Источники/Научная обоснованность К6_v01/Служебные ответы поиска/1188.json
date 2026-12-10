@@ -1,0 +1,189 @@
+{
+  "IDFE": "1188",
+  "name": "Зависимость Дельта Е - эффекта от предшествующей термомагнитной обработки",
+  "query": "Зависимость Дельта Е - эффекта от предшествующей термомагнитной обработки",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.30906/1999-5636-2023-7-9-12",
+      "title": "Зависимость урожайности нута от приёмов основной обработки почвы и стимуляторов роста",
+      "authors": [
+        "Денис Евгеньевич Михальков",
+        "В. С. Губанов"
+      ],
+      "journal": "Аграрная Россия",
+      "published": [
+        [
+          2023,
+          7,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.30906/1999-5636-2023-7-9-12",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://agros.folium.ru/index.php/agros/article/viewFile/3372/2794",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "обработ"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0002337x21060038",
+      "title": "Зависимость фазового состава фосфатных плазменных покрытий от температуры подложки и гидротермической обработки",
+      "authors": [
+        "В. И. Калита",
+        "Д. И. Комлев",
+        "А. А. Радюк",
+        "В. С. Комлев",
+        "В. Ф. Шамрай",
+        "В. П. Сиротинкин",
+        "А. Ю. Федотов"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002337x21060038",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "обработ"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/biol.1981.4.07",
+      "title": "ЗАВИСИМОСТЬ МУТАГЕННОЙ ЭФФЕКТИВНОСТИ РАЗНЫХ НИТРОЗОАЛКИЛМОЧЕВИН И ХАРАКТЕРА СПЕКТРА МУТАЦИЙ ОТ pH СРЕДЫ ОБРАБОТКИ СЕМЯН",
+      "authors": [
+        "Ivi Orav",
+        "Toivo Orav",
+        "Helja Rauk"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Biology",
+      "published": [
+        [
+          1981,
+          3,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.3176/biol.1981.4.07",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/biol-4-1981-307-312_20230417174921.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1981,
+                3,
+                30
+              ]
+            ],
+            "date-time": "1981-03-30T00:00:00Z",
+            "timestamp": 354758400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "обработ"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665124010058",
+      "title": "Зависимость микротвердости стекол от температуры",
+      "authors": [
+        "Юрий Станиславович Тверьянович"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665124010058",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0132-6651/article/viewFile/261831/240593",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v25i2.418",
+      "title": "Зависимость характеристик фотоэлемента от температуры",
+      "authors": [
+        "Г. Гулямов",
+        "Г.Н. Мажидова",
+        "Ф.Р. Мухитдинова",
+        "Б.Т. Абдулазизов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2023,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v25i2.418",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

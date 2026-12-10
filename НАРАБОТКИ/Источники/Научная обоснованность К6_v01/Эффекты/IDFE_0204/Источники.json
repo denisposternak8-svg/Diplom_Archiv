@@ -1,0 +1,187 @@
+{
+  "IDFE": "204",
+  "name": "Силовое действие сжатого газа",
+  "text": "Сжатый газ оказывает силовое действие на любую поверхность, соприкасающуюся с ним. Увеличение степени сжатия при неизменном объеме приводит к возрастанию силы давления газа на поверхность граничащего с ним твердого тела.",
+  "textInp": "Относительное изменение объема (безразмерная величина). Сжатие. Увеличение.",
+  "textObj": "Твердое тело в газовой среде.",
+  "textOut": "Силовое (механическое) воздействие. Сила (Н). Увеличение.",
+  "query": "compressed gas force",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/scientificamerican04121879-2719esupp",
+      "title": "Compressed Gas",
+      "authors": [],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1879,
+          4,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican04121879-2719esupp",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "compres",
+        "gas"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/cen-v039n008.p036",
+      "title": "Compressed Gas Notes",
+      "authors": [],
+      "journal": "Chemical &amp; Engineering News Archive",
+      "published": [
+        [
+          1961,
+          2,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.1021/cen-v039n008.p036",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "compres",
+        "gas"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1177/194336548202700837",
+      "title": "Compressed Gas Regulators",
+      "authors": [],
+      "journal": "Respiratory Care",
+      "published": [
+        [
+          1982,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1177/194336548202700837",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.sagepub.com/doi/pdf/10.1177/194336548202700837",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1982,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1982-08-01T00:00:00Z",
+            "timestamp": 397008000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "compres",
+        "gas"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2345/0899-8205(2008)42[43:cgc]2.0.co;2",
+      "title": "Compressed Gas Cylinders",
+      "authors": [
+        "Robert M. Dondelinger"
+      ],
+      "journal": "Biomedical Instrumentation &amp; Technology",
+      "published": [
+        [
+          2008,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.2345/0899-8205(2008)42[43:cgc]2.0.co;2",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "compres",
+        "gas"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s1464-2859(01)80124-3",
+      "title": "Storing compressed gas",
+      "authors": [],
+      "journal": "Fuel Cells Bulletin",
+      "published": [
+        [
+          2001,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s1464-2859(01)80124-3",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2001,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2001-02-01T00:00:00Z",
+            "timestamp": 980985600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "compres",
+        "gas"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

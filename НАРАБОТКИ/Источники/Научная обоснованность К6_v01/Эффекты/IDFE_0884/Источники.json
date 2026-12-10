@@ -1,0 +1,151 @@
+{
+  "IDFE": "884",
+  "name": "Зависимость прочности металлсодержащих эпоксиполимеровот радиусов ионов металлов и их потенциалов ионизации",
+  "text": "Упругопрочностные свойства металлсодержащих эпоксиполи-Н\nмеров зависят от природы входящих в их структуру металлов,Н\nа именно от радиусов ионов металлов R и их потенциаловН\nионизации U. Установлено, что прочность закономерно зависитН\nот отношения U/R^2.При изменении U/R^2 от 0 (отсутствиеН\nметалла в эпоксиполимерах) до 200 эВ/Лангстрем изменениеН\nпрочности имеет ярко выраженный экстремальный характер: зна-Н\nчения прочности резко возрастают в интервале 40< U/R^2 <41.",
+  "textInp": "Вход1. Радиус ионов металла (А). Увеличение от 0 (отсутствие металла) до 0,9 А в ряду ионов Mn(4)(+)-->Fe(3)(+)-->Cu(2)(+) -->Ni(2)(+)-->Co(2)(+)-->Zn(2)(+).Вход2. Потенциал ионизации металла (эВ). Изменение в томже ряду ( 53,00 ->30,64 ->20,29 ->25,78 ->24,91 ->27,36 эВ).",
+  "textObj": "Металлсодержащие эпоксиполимеры, полученные отверждениемН\nэпоксидных олигомеров различного строения комплексными от-Н\nвердителями.",
+  "textOut": "Предел прочности (объединенный, Па). Hемонотонное изменение(кривая с максимумом).",
+  "query": "Зависимость прочности металлсодержащих эпоксиполимеровот радиусов ионов металлов и их потенциалов ионизации",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0044451022080053",
+      "title": "АНАЛИТИЧЕСКАЯ ОЦЕНКА ПОТЕНЦИАЛОВ ИОНИЗАЦИИ МНОГОЗАРЯДНЫХ ИОНОВ ЭЛЕМЕНТОВ ОТ АРГОНА ДО КСЕНОНА",
+      "authors": [],
+      "journal": "Журнал экспериментальной и теоретической физики",
+      "published": [
+        [
+          2022,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044451022080053",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионизац",
+        "ионов",
+        "потенци"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/kvant20210806",
+      "title": "Энергия ионизации водородоподобных ионов",
+      "authors": [
+        "Sergei Dmitrievich Varlamov"
+      ],
+      "journal": "Квант; Kvant",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.4213/kvant20210806",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионизац",
+        "ионов"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2017.07.44666.1786",
+      "title": "Разброс в измерениях времени жизни отрицательных ионов как следствие их адсорбции на стенках камеры ионизации",
+      "authors": [
+        "В.Г. Лукин",
+        "О.Г. Хвостенко",
+        "Г.М. Туймедов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2017.07.44666.1786",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионизац",
+        "ионов"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26902/jsc_id65927",
+      "title": "Строение ионов и энергия процессов их образования  в насыщенном паре трис-дипивалоилметаната алюминия  при ионизации электронами",
+      "authors": [
+        "Г.В. Гиричев",
+        "Н.И. Гиричева"
+      ],
+      "journal": "Журнал структурной химии",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.26902/jsc_id65927",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "ионизац",
+        "ионов"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002337x17070065",
+      "title": "ЗАВИСИМОСТЬ СВОЙСТВ МЕТАЛЛСОДЕРЖАЩИХ\nКРЕМНИЙ-УГЛЕРОДНЫХ НАНОКОМПОЗИТОВ\nОТ КОНЦЕНТРАЦИИ НАНОФАЗЫ",
+      "authors": [
+        "А. Баринов",
+        "А. Попов",
+        "М. Пресняков"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x17070065",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металлс"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

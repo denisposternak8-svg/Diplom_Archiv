@@ -1,0 +1,148 @@
+{
+  "IDFE": "727",
+  "name": "Лазеры на центрах окраски",
+  "query": "Лазеры на центрах окраски",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s1234567820240052",
+      "title": "ВЫСОКОТЕМПЕРАТУРНЫЕ СПИНОВЫЕ МАНИПУЛЯЦИИ НА ЦЕНТРАХ ОКРАСКИ В РОМБИЧЕСКОМ ПОЛИТИПЕ КАРБИДА КРЕМНИЯ 21R-SIC",
+      "authors": [
+        "А. Н. АНИСИМОВ",
+        "Р. А. БАБУНЦ",
+        "И. Д. БРЕЕВ",
+        "В. А. СОЛТАМОВ",
+        "Е. Н. МОХОВ",
+        "П. Г. БАРАНОВ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567820240052",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "окраски",
+        "центрах"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0105.197111e.0521",
+      "title": "Лазеры на красителях",
+      "authors": [
+        "M. Bass",
+        "T.F. Deutsch",
+        "M.J. Weber"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1971
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0105.197111e.0521",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазеры"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2022.04.52269.60-21",
+      "title": "Измерение коэффициента двухфотонного поглощения ультракоротких лазерных импульсов с длиной волны 1030 nm на центрах окраски природного алмаза",
+      "authors": [
+        "Ю.С. Гулина"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2022.04.52269.60-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "окраски",
+        "центрах"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0097.196904e.0697",
+      "title": "Мощные лазеры на двуокиси углерода",
+      "authors": [
+        "K. Patel"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1969
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0097.196904e.0697",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазеры"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33622/0869-7019.2022.06.58-62",
+      "title": "Влияние окраски отопительного прибора на его теплоотдачу",
+      "authors": [
+        "Самвел Володяевич САРГСЯН",
+        "Елена Валерьевна ВОЙТОВИЧ",
+        "Валерий Юрьевич КРАВЧУК"
+      ],
+      "journal": "Promyshlennoe i Grazhdanskoe Stroitel'stvo",
+      "published": [
+        [
+          2022,
+          6,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.33622/0869-7019.2022.06.58-62",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "окраски"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

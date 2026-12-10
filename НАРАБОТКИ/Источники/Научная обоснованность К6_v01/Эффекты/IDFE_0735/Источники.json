@@ -1,0 +1,212 @@
+{
+  "IDFE": "735",
+  "name": "Газодинамический лазер",
+  "text": "Газодинамический лазер (ГДЛ) - газовый лазер, в котором инверсия населенностей создается в системе колебательных уровней энергии молекул путем адиабатического охлаждения нагретых газовых масс, движущихся со сверхзвуковой скоростью. В ГДЛ тепловая энергия газа в форме колебательного движения молекул непосредственно преобразуется в энергию когерентного электромагнитного излучения. Большие выходные мощности ГДЛ в непрерывном режиме работы обусловлены тем, что сверхзвуковой поток газа проносит через оптический резонатор в единицу времени большое число молекул, энергия которых преобразуется в энергию излучения.",
+  "textInp": "Вход 1. Адиабатическое охлаждение газа. Температура (К). Уменьшение.Вход 2. Скорость перемещения газа (м/с). Сверхзвуковая.",
+  "textObj": "Рабочее вещество лазера - газовая смесь, например, C(O)2+Ar, C(O)2+Ne, C(O)2+(H)2O+(N)2, C(S)2+CO+He, (N)2O+CO+He, CO+(N)2+Ar и др.",
+  "textOut": "Электромагнитное излучение. Непрерывное. Импульсное. Лазерное. Инфракрасное. 1. Поток (мощность) излучения (Вт).2. Круговая (циклическая) частота (с**-1).",
+  "query": "Газодинамический лазер",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0098.196908n.0745",
+      "title": "Лазер",
+      "authors": [],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1969
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0098.196908n.0745",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазер"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0106.197204i.0723",
+      "title": "Лазер на окиси углерода",
+      "authors": [
+        "G.B. Bubyakin",
+        "Aleksandr V. Eletskii",
+        "V.F. Papulovskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1972
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0106.197204i.0723",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазер"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1983.1.17",
+      "title": "ЭЛЕКТРОРАЗРЯДНЫЙ ЭКСИМЕРНЫЙ ИМПУЛЬСНО-ПЕРИОДИЧЕСКИЙ ЛАЗЕР",
+      "authors": [
+        "A. Vill",
+        "T. Klementi",
+        "Virgo Mihkelsoo",
+        "V. Altuhhov"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1983,
+          1,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1983.1.17",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-1-1983-109-113_20230425164322.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1983,
+                1,
+                26
+              ]
+            ],
+            "date-time": "1983-01-26T00:00:00Z",
+            "timestamp": 412387200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "лазер"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676519020273",
+      "title": "Новосибирский лазер на свободных электронах",
+      "authors": [
+        "О. А. Шевченко",
+        "Н. А. Винокуров",
+        "В. С. Арбузов",
+        "К. Н. Чернов",
+        "И. В. Давидюк",
+        "О. И. Дейчули",
+        "Е. Н. Дементьев",
+        "Б. А. Довженко",
+        "Я. В. Гетманов",
+        "Я. И. Горбачев",
+        "Б. А. Князев",
+        "Е. И. Колобанов",
+        "А. А. Кондаков",
+        "В. Р. Козак",
+        "Е. В. Козырев",
+        "С. А. Крутихин",
+        "В. В. Кубарев",
+        "Г. Н. Кулипанов",
+        "Е. А. Купер",
+        "И. В. Купцов",
+        "Г. Я. Куркин",
+        "Л. Э. Медведев",
+        "С. В. Мотыгин",
+        "В. К. Овчар",
+        "В. Н. Осипов",
+        "В. М. Петров",
+        "А. М. Пилан",
+        "В. М. Попик",
+        "В. В. Репков",
+        "Т. В. Саликова",
+        "М. А. Щеглов",
+        "И. К. Седляров",
+        "С. С. Середняков",
+        "А. Н. Скринский",
+        "С. В. Тарарышкин",
+        "А. Г. Трибендис",
+        "В. Г. Ческидов",
+        "П. Д. Воблый",
+        "В. Н. Волков"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519020273",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазер"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18356/22202331-2025-3-8",
+      "title": "Мексика: лазер раскрывает секреты Теотиуакана",
+      "authors": [
+        "",
+        ""
+      ],
+      "journal": "Kurʹer ÛNESKO",
+      "published": [
+        [
+          2025,
+          7,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.18356/22202331-2025-3-8",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазер"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

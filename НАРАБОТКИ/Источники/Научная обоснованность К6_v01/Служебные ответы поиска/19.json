@@ -1,0 +1,212 @@
+{
+  "IDFE": "19",
+  "name": "Тепловое расширение твердых тел",
+  "query": "thermal expansion solids",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.4236/jmp.2012.38104",
+      "title": "Thermal Expansion of Solids",
+      "authors": [
+        "Zdzisław Pluta",
+        "Tadeusz Hryniewicz"
+      ],
+      "journal": "Journal of Modern Physics",
+      "published": [
+        [
+          2012
+        ]
+      ],
+      "url": "https://doi.org/10.4236/jmp.2012.38104",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.scirp.org/journal/doi.aspx?DOI=10.4236/jmp.2012.38104",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2012-01-01T00:00:00Z",
+            "timestamp": 1325376000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "expansi",
+        "solids"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9120/11/7/304",
+      "title": "Thermal expansion of solids",
+      "authors": [
+        "J W Warren"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1976,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/11/7/304",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "expansi",
+        "solids"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0011-2275(70)80033-9",
+      "title": "Thermal expansion of solids",
+      "authors": [
+        "R.O. Simmons"
+      ],
+      "journal": "Cryogenics",
+      "published": [
+        [
+          1970,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0011-2275(70)80033-9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1970,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1970-02-01T00:00:00Z",
+            "timestamp": 2678400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "expansi",
+        "solids"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1071/ph590237",
+      "title": "The Thermal Expansion of Solids",
+      "authors": [
+        "GC Fletcher"
+      ],
+      "journal": "Australian Journal of Physics",
+      "published": [
+        [
+          1959,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1071/ph590237",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://connectsci.au/ph/article-pdf/12/3/237/1346961/ph590237.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                6
+              ]
+            ],
+            "date-time": "2025-09-06T00:00:00Z",
+            "timestamp": 1757116800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 24112,
+          "URL": "https://doi.org/10.1071/journalslicense"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "expansi",
+        "solids"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/14786435708242706",
+      "title": "The thermal expansion of solids",
+      "authors": [
+        "G. C. Fletcher"
+      ],
+      "journal": "Philosophical Magazine",
+      "published": [
+        [
+          1957,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1080/14786435708242706",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "expansi",
+        "solids"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

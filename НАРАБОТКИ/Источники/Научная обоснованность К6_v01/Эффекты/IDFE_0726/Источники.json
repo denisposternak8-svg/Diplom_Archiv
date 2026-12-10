@@ -1,0 +1,177 @@
+{
+  "IDFE": "726",
+  "name": "Лазеры на красителях",
+  "text": "Лазеры на красителях (ЛК) - лазеры,у которых активная средасложные органические соединения, обладающие интенсивным поглощением в ультрафиолетовой, видимой и инфракрасной частях спектра. Hакачка ЛК осуществляется излучением импульсных ламп и лазеров других типов. Вынужденное излучение красителей возникает при переходах между различными колебательными уровнями первого возбужденного и основного синглетных электронных состояний. Особенность лазеров на красителях - возможность перестройки длины волны в широком диапазоне (0,331,8 мкм). Особый класс составляют лазеры с распределенной обратной связью (РОС).",
+  "textInp": "Электромагнитное излучение. Ультрафиолетовое, видимое(свет), инфракрасное, лазерное, свет импульсных ламп.1. Поток (мощность) излучения (Вт). 2. Круговая (циклическая) частота (с**-1).",
+  "textObj": "Рабочее вещество лазера-растворы красителей,например,кумарины,родамины,оксадиазолы,оксазолы,активированные красителями полимеры (полиметилметакрилат,эпоксидные смолы,полиуретан), пары органических соединений.",
+  "textOut": "Электромагнитное излучение.Непрерывное,импульсное.Лазерное,ультрафиолетовое,видимое (свет),инфракрасное. 1.Поток (мощность)излучения (Вт).2.Круговая(циклическая) частота (с**-1)",
+  "query": "Лазеры на красителях",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0105.197111e.0521",
+      "title": "Лазеры на красителях",
+      "authors": [
+        "M. Bass",
+        "T.F. Deutsch",
+        "M.J. Weber"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1971
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0105.197111e.0521",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "красите",
+        "лазеры"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-7296.fros.2019.13.8.710.713",
+      "title": "Laser World of Photonics 2019: semiconductor and dye lasers\nLaser World of Photonics 2019: полупроводниковые лазеры и лазеры на красителях",
+      "authors": [
+        "O.N. Azarova",
+        "N.L. Istomina",
+        "L.V. Kariakina"
+      ],
+      "journal": "PHOTONICS Russia",
+      "published": [
+        [
+          2019,
+          12,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-7296.fros.2019.13.8.710.713",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "красите",
+        "лазеры"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0097.196904e.0697",
+      "title": "Мощные лазеры на двуокиси углерода",
+      "authors": [
+        "K. Patel"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1969
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0097.196904e.0697",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазеры"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf03157488",
+      "title": "Уазер на красителях с распределенной обратной связью второго порядка",
+      "authors": [
+        "Э. Ш. Зфендиев",
+        "А. Н. Рубинов",
+        "А. Л. Киседевцкий"
+      ],
+      "journal": "Acta Physica Academiae Scientiarum Hungaricae",
+      "published": [
+        [
+          1977,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf03157488",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF03157488.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1977,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1977-03-01T00:00:00Z",
+            "timestamp": 226022400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "красите"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0098.196906c.0295",
+      "title": "Инжекционные лазеры",
+      "authors": [
+        "M. Pilkun"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1969
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0098.196906c.0295",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазеры"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

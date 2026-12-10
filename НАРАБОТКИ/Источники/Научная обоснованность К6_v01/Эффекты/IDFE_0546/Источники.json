@@ -1,0 +1,165 @@
+{
+  "IDFE": "546",
+  "name": "Термодиффузия в бинарных твердых растворах",
+  "text": "Явление термодиффузии есть результат влияния градиента температуры на перемещение растворенного вещества в твердом растворе. Опыт показывает, что если в однородной двухкомпонентной фазе создать градиент температуры, то происходит разделение компонентов. Один из них диффундирует преимущественно к горячему концу и обогащает его.",
+  "textInp": "Градиент температуры (К/м).",
+  "textObj": "Твердый раствор.",
+  "textOut": "Поток вещества. Плотность потока (кг/м**2*с).",
+  "query": "Термодиффузия в бинарных твердых растворах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0207352815100042",
+      "title": "Ближний порядок в твердых растворах системы железо–рений",
+      "authors": [
+        "Л. Энхтор",
+        "В. М. Силонов"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352815100042",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "раствор",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002337x17020014",
+      "title": "Парамагнетизм в твердых растворах CoZn CrS, \"Неорганические материалы\"",
+      "authors": [
+        "Т. Г. Аминов",
+        "Г. Г. Шабунина",
+        "Е. В. Бушева",
+        "В. М. Новоторцев"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x17020014",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "раствор",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0015323022600770",
+      "title": "РЕНТГЕНОСТРУКТУРНЫЙ АНАЛИЗ БЛИЖНЕГО ПОРЯДКА В ТВЕРДЫХ РАСТВОРАХ ЖЕЛЕЗО–ГАЛЛИЙ",
+      "authors": [],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2022,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0015323022600770",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "раствор",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2018.02.45390.140",
+      "title": "Релаксация колебательно-возбужденных состояний в твердых бинарных системах карбонат--сульфат",
+      "authors": [
+        "А.Р. Алиев",
+        "И.Р. Ахмедов",
+        "М.Г. Какагасанов",
+        "З.А. Алиев",
+        "М.М. Гафуров",
+        "К.Ш. Рабаданов",
+        "А.М. Амиров"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.02.45390.140",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "бинарны",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2019.11.47819.17782",
+      "title": "Исследование разупорядочения в твердых растворах теллуридов кадмия-ртути оптическими методами",
+      "authors": [
+        "В.И. Иванов-Омский",
+        "К.Д. Мынбаев",
+        "И.Н. Трапезникова",
+        "Д.А. Андрющенко",
+        "Н.Л. Баженов",
+        "Н.Н. Михайлов",
+        "В.С. Варавин",
+        "В.Г. Ремесник",
+        "С.А. Дворецкий",
+        "М.В. Якушев"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.11.47819.17782",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "раствор",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

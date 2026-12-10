@@ -1,0 +1,181 @@
+{
+  "IDFE": "821",
+  "name": "Явление проникновения жидкофазной системы в твердую однофазную или многофазную систему (2)",
+  "query": "Явление проникновения жидкофазной системы в твердую однофазную или многофазную систему (2)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1524/slaw.1990.35.16.388",
+      "title": "Проза ,,cорокалетних“ — изобретение критики или явление литературного процесса?",
+      "authors": [
+        "Л. Ролльберг"
+      ],
+      "journal": "Zeitschrift für Slawistik",
+      "published": [
+        [
+          1990,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1524/slaw.1990.35.16.388",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "или",
+        "явление"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.24866/2311-2271/2024-3/1239",
+      "title": "Уровень убийств в регионах Российской Федерации: локальная проблема или  «заразное явление»",
+      "authors": [
+        "Артур Нагапетян",
+        "Дмитрий Субботовский"
+      ],
+      "journal": "Известия Дальневосточного федерального университета. Экономика и управление",
+      "published": [
+        [
+          2024,
+          12,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.24866/2311-2271/2024-3/1239",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "или",
+        "явление"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17323/tis.2022.16349",
+      "title": "ЦИФРОВЫЕ ПРАВООТНОШЕНИЯ КАК НОВОЕ ЯВЛЕНИЕ  ДЛЯ СИСТЕМЫ ПРАВОВОГО РЕГУЛИРОВАНИЯ",
+      "authors": [
+        "Илья Юрьевич ПАЩЕНКО"
+      ],
+      "journal": "Труды по Интеллектуальной Собственности",
+      "published": [
+        [
+          2022,
+          11,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.17323/tis.2022.16349",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://tis.hse.ru/article/download/16349/15409",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "системы",
+        "явление"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1969.3.10",
+      "title": "ГЛУБИНА ПРОНИКНОВЕНИЯ ОДНОРЯДНОЙ СИСТЕМЫ КРУГЛЫХ СТРУЙ, РАЗВИВАЮЩИХСЯ В ОГРАНИЧЕННОМ ПОПЕРЕЧНОМ ПОТОКЕ",
+      "authors": [
+        "N. Zlobin",
+        "J. V. Ivanov"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1969,
+          1,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1969.3.10",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1969-331-335_20230508175413.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                1,
+                4
+              ]
+            ],
+            "date-time": "1969-01-04T00:00:00Z",
+            "timestamp": -31276800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "проникн",
+        "системы"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14451/2.137.19",
+      "title": "Будущее права: устойчивость системы или смена качества",
+      "authors": [],
+      "journal": "Вопросы экономики и права",
+      "published": [
+        [
+          2019,
+          11,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.14451/2.137.19",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "или",
+        "системы"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

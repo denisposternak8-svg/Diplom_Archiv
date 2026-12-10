@@ -1,0 +1,183 @@
+{
+  "IDFE": "859",
+  "name": "Явление оптического гистерезиса при отражении света награнице с нелинейной средой",
+  "text": "При отражении света на границе раздела с нелинейной сре-Н\nдой в определенном интервале углов падения для любых фикси-Н\nрованных угла падения и интенсивности падающего света могутН\nреализоваться не один, а два различных режима отраженияН\n(прохождения) с разными коэффициентами отражения, обуслов-Н\nленные неоднозначностью показателя преломления отражающейН\nсреды из-за влияния действующего на нее излучения. Конкрет-Н\nный режим отражения зависит от направления изменения интен-Н\nсивности или угла падения света, при этом коэффициент отра-Н\nжения описывает замкнутую кривую - петлю гистерезиса.",
+  "textInp": "Электромагнитное излучение. Плоские волны. МонохроматическоеВидимое.1).Интенсивность излучения (Вт/м^2).Порядка 10^13 Вт/м^2Увеличение, уменьшение.2).Угол падения (град). Увеличение, уменьшение в окрестностипредельного угла падения (порядка 88 градусов).",
+  "textObj": "Граница раздела прозрачных изотропных сред: первая - од-Н\nнородная (например, стекло), вторая - нелинейная (жидкий се-Н\nроуглерод, нитробензол и др.).",
+  "textOut": "Коэффициент отражения (пропускания). Hеоднозначная зависимость в виде замкнутой кривой - петли гистерезиса.",
+  "query": "Явление оптического гистерезиса при отражении света награнице с нелинейной средой",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0044.195106i.0283",
+      "title": "Сдвиг фазы при отражении света тонкими плёнками",
+      "authors": [
+        "V. Yur'ev"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1951,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0044.195106i.0283",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "отражен",
+        "света"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1985.1.14",
+      "title": "БОКОВОЕ СМЕЩЕНИЕ ЛУЧА СВЕТА ПРИ ОТРАЖЕНИИ И ПРЕЛОМЛЕНИИ",
+      "authors": [
+        "V. Fedossejev"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1985,
+          1,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1985.1.14",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-1-1985-106-108_20230425152742.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                1,
+                27
+              ]
+            ],
+            "date-time": "1985-01-27T00:00:00Z",
+            "timestamp": 475632000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "отражен",
+        "света"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2019.06.47781.113-18",
+      "title": "Измерение поляризации света при зеркальном и диффузном отражении от растительного покрова",
+      "authors": [
+        "Б.М. Азизов",
+        "Д.С. Мехтиев",
+        "С.Г. Кулиева"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2019.06.47781.113-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "отражен",
+        "света"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25686/2306-2819.2019.1.6",
+      "title": "ИСКАЖЕНИЯ КОРОТКОГО ОПТИЧЕСКОГО ИМПУЛЬСА  ПРИ ИЗМЕНЕНИИ ДЛИНЫ ОПТОВОЛОКНА В УСЛОВИЯХ НЕЛИНЕЙНОЙ МАТЕРИАЛЬНОЙ ФАЗОВОЙ ДИСПЕРСИИ",
+      "authors": [
+        "Д.В. Иванов",
+        "В.А. Иванов",
+        "Н.В. Рябова",
+        "М.И. Рябова",
+        "В.В. Овчинников"
+      ],
+      "journal": "Vestnik of Volga State University of Technology. Series Radio Engineering and Infocommunication Systems",
+      "published": [
+        [
+          2019,
+          4,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.25686/2306-2819.2019.1.6",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "нелиней",
+        "оптичес"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0044.195106h.0277",
+      "title": "Новый источник света, использующий явление электролюминесценции",
+      "authors": [
+        "D.Sh."
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1951,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0044.195106h.0277",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "света",
+        "явление"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

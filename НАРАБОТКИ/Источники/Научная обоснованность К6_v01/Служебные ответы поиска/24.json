@@ -1,0 +1,185 @@
+{
+  "IDFE": "24",
+  "name": "Зависимость температуры кипения жидкости от внешнего давления",
+  "query": "pressure dependence boiling temperature",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.36719/2707-1146/04/26-28",
+      "title": "An empirical model expressing the dependence of the boiling temperature on pressure",
+      "authors": [
+        "",
+        "Mahiyaddin Sadig Mehdiyev"
+      ],
+      "journal": "NATURE AND SCIENCE",
+      "published": [
+        [
+          2020,
+          10,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.36719/2707-1146/04/26-28",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "boiling",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1299/jsmecs.005.2.149",
+      "title": "508 The Pressure Dependence of Boiling Incipience Condition for Ethaeo",
+      "authors": [
+        "Koichi MIZUKAMI",
+        "Masamichi HIRAMA",
+        "Shinobu MUKASA"
+      ],
+      "journal": "The Proceedings of Conference of Chugoku-Shikoku Branch",
+      "published": [
+        [
+          2000
+        ]
+      ],
+      "url": "https://doi.org/10.1299/jsmecs.005.2.149",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "boiling",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2514/2.92",
+      "title": "Temperature Dependence of Pressure Sensitive Paints",
+      "authors": [
+        "Kirk S. Schanze",
+        "Bruce F. Carroll",
+        "Svetlana Korotkevitch",
+        "Martin J. Morris"
+      ],
+      "journal": "AIAA Journal",
+      "published": [
+        [
+          1997,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.2514/2.92",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "pressur"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.85.3037",
+      "title": "Temperature and Pressure Dependence of Sonoluminescence",
+      "authors": [
+        "G. E. Vazquez",
+        "S. J. Putterman"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          2000,
+          10,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.85.3037",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                10,
+                2
+              ]
+            ],
+            "date-time": "2000-10-02T00:00:00Z",
+            "timestamp": 970444800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pressur"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3390/lubricants12120434",
+      "title": "The Temperature Dependence of Divergence Pressure",
+      "authors": [
+        "Scott Bair"
+      ],
+      "journal": "Lubricants",
+      "published": [
+        [
+          2024,
+          12,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.3390/lubricants12120434",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                12,
+                6
+              ]
+            ],
+            "date-time": "2024-12-06T00:00:00Z",
+            "timestamp": 1733443200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "pressur"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

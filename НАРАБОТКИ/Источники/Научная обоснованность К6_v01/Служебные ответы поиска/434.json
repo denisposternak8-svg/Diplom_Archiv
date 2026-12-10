@@ -1,0 +1,203 @@
+{
+  "IDFE": "434",
+  "name": "Зависимость теплоты адсорбции от количества адсорбированноговещества",
+  "query": "Зависимость теплоты адсорбции от количества адсорбированноговещества",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.30888/2663-5712.2020-05-01-019",
+      "title": "ЗАВИСИМОСТЬ КОЛИЧЕСТВА ВЫБРОСОВ ВРЕДНЫХ ВЕЩЕСТВ В ОКРУЖАЮЩУЮ СРЕДУ ОТ СОСТАВА ТВЕРДОГО ТОПЛИВА",
+      "authors": [
+        "Дмитрий Рындюк",
+        "Татьяна Шелеш",
+        "Инна Беднарская",
+        "Яна Беднарская",
+        "Денис Качкивский"
+      ],
+      "journal": "SWorldJournal",
+      "published": [
+        [
+          2018,
+          11,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.30888/2663-5712.2020-05-01-019",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.sworldjournal.com/index.php/swj/article/download/swj05-01-019/463",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                11,
+                30
+              ]
+            ],
+            "date-time": "2018-11-30T00:00:00Z",
+            "timestamp": 1543536000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "количес"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30888/2410-6615.2020-05-01-019",
+      "title": "ЗАВИСИМОСТЬ КОЛИЧЕСТВА ВЫБРОСОВ ВРЕДНЫХ ВЕЩЕСТВ В ОКРУЖАЮЩУЮ СРЕДУ ОТ СОСТАВА ТВЕРДОГО ТОПЛИВА",
+      "authors": [
+        "Дмитрий Рындюк",
+        "Татьяна Шелеш",
+        "Инна Беднарская",
+        "Яна Беднарская",
+        "Денис Качкивский"
+      ],
+      "journal": "SWorldJournal",
+      "published": [
+        [
+          2018,
+          11,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.30888/2410-6615.2020-05-01-019",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.sworldjournal.com/index.php/swj/article/download/swj05-01-019/463",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                11,
+                30
+              ]
+            ],
+            "date-time": "2018-11-30T00:00:00Z",
+            "timestamp": 1543536000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "количес"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665124010058",
+      "title": "Зависимость микротвердости стекол от температуры",
+      "authors": [
+        "Юрий Станиславович Тверьянович"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665124010058",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0132-6651/article/viewFile/261831/240593",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v25i2.418",
+      "title": "Зависимость характеристик фотоэлемента от температуры",
+      "authors": [
+        "Г. Гулямов",
+        "Г.Н. Мажидова",
+        "Ф.Р. Мухитдинова",
+        "Б.Т. Абдулазизов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2023,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v25i2.418",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023291220040102",
+      "title": "Зависимость краевого угла от давления газа",
+      "authors": [
+        "А. И. Русанов"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023291220040102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

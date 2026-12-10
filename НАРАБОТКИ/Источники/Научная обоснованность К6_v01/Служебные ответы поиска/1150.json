@@ -1,0 +1,166 @@
+{
+  "IDFE": "1150",
+  "name": "Оценка распределения трещиноватости угольного пласта порапределению начальной скорости газовыделения",
+  "query": "Оценка распределения трещиноватости угольного пласта порапределению начальной скорости газовыделения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25558/vostnii.2024.11.56.001",
+      "title": "НАТУРНЫЕ ИССЛЕДОВАНИЯ РАСПРЕДЕЛЕНИЯ ГАЗОВОГО ДАВЛЕНИЯ В ПРИЗАБОЙНОЙ ЧАСТИ УГОЛЬНОГО ПЛАСТА",
+      "authors": [
+        "М.С. Плаксин",
+        "Р.И. Родин",
+        "Г.В. Иванов",
+        "И.В. Радиковский"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2024,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2024.11.56.001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "пласта",
+        "распред",
+        "угольно"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s003282352102003x",
+      "title": "Оценка геомеханического состояния краевой зоны угольного пласта, вмещающего непрочный прослоек",
+      "authors": [
+        "Н. В. Черданцев"
+      ],
+      "journal": "Прикладная математика и механика",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s003282352102003x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "оценка",
+        "пласта",
+        "угольно"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18799/24131830/2019/5/277",
+      "title": "ОЦЕНКА ГАЗОНОСНОСТИ ПЛАСТА К10 В ПРЕДЕЛАХ ШЕРУБАЙНУРИНСКОГО УЧАСТКА КАРАГАНДИНСКОГО УГОЛЬНОГО БАССЕЙНА",
+      "authors": [
+        "Светлана Васильевна Кабирова",
+        "Валерий Гаврилович Ворошилов",
+        "Василий Сергеевич Портнов",
+        "Денис Рамильевич Ахматнуров"
+      ],
+      "journal": "Izvestiya Tomskogo Politekhnicheskogo Universiteta Inziniring Georesursov",
+      "published": [
+        [
+          2019,
+          5,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.18799/24131830/2019/5/277",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya.tpu.ru/archive/article/download/277/177",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "оценка",
+        "пласта",
+        "угольно"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2022.97.85.001",
+      "title": "ОЦЕНКА ВЛИЯНИЯ НЕКОТОРЫХ ПАРАМЕТРОВ ОТРАБАТЫВАЕМОГО УГОЛЬНОГО ПЛАСТА,НА РАСКРЫТИЕ МЕТАНОМ ТРЕЩИН В ЕГО КРАЕВОЙ ЗОНЕ",
+      "authors": [
+        "Н.В. Черданцев",
+        "С.И. Голоскоков",
+        "К.С. Лебедев"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2022,
+          9,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2022.97.85.001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "оценка",
+        "пласта",
+        "угольно"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0023117713010039",
+      "title": "Самонагревание угольного пласта в условиях затрудненного доступа кислорода",
+      "authors": [
+        "Э. П. Фельдман",
+        "И. Г. Старикова"
+      ],
+      "journal": "Химия твердого топлива",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023117713010039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "пласта",
+        "угольно"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

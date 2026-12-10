@@ -1,0 +1,301 @@
+{
+  "IDFE": "253",
+  "name": "Нестационарный эффект Джозефсона",
+  "query": "AC Josephson effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0375-9601(75)90115-2",
+      "title": "Spatial AC Josephson effect",
+      "authors": [
+        "M. Sugahara"
+      ],
+      "journal": "Physics Letters A",
+      "published": [
+        [
+          1975,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0375-9601(75)90115-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1975-01-01T00:00:00Z",
+            "timestamp": 157766400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "josephs"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.346798",
+      "title": "Enhanced ac Josephson effect",
+      "authors": [
+        "R. Monaco"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1990,
+          7,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.346798",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/68/2/679/18635509/679_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "josephs"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.crhy.2013.10.008",
+      "title": "Ac Josephson effect in topological Josephson junctions",
+      "authors": [
+        "Driss M. Badiane",
+        "Leonid I. Glazman",
+        "Manuel Houzet",
+        "Julia S. Meyer"
+      ],
+      "journal": "Comptes Rendus. Physique",
+      "published": [
+        [
+          2013,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.crhy.2013.10.008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "josephs"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/1361-6668/adca0a",
+      "title": "Inverse ac Josephson effect in Josephson diode",
+      "authors": [
+        "Huarong Zhong",
+        "Zhi Wang"
+      ],
+      "journal": "Superconductor Science and Technology",
+      "published": [
+        [
+          2025,
+          4,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1361-6668/adca0a",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6668/adca0a/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6668/adca0a/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6668/adca0a/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6668/adca0a/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6668/adca0a/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6668/adca0a/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                4,
+                16
+              ]
+            ],
+            "date-time": "2025-04-16T00:00:00Z",
+            "timestamp": 1744761600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/page/copyright"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                4,
+                16
+              ]
+            ],
+            "date-time": "2025-04-16T00:00:00Z",
+            "timestamp": 1744761600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "josephs"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/acs.nanolett.1c03474",
+      "title": "Multiterminal Inverse AC Josephson Effect",
+      "authors": [
+        "Ethan G. Arnault",
+        "Trevyn F. Q. Larson",
+        "Andrew Seredinski",
+        "Lingfei Zhao",
+        "Sara Idris",
+        "Aeron McConnell",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Ivan Borzenets",
+        "François Amet",
+        "Gleb Finkelstein"
+      ],
+      "journal": "Nano Letters",
+      "published": [
+        [
+          2021,
+          11,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1021/acs.nanolett.1c03474",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                11,
+                15
+              ]
+            ],
+            "date-time": "2021-11-15T00:00:00Z",
+            "timestamp": 1636934400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                11,
+                15
+              ]
+            ],
+            "date-time": "2021-11-15T00:00:00Z",
+            "timestamp": 1636934400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                11,
+                15
+              ]
+            ],
+            "date-time": "2021-11-15T00:00:00Z",
+            "timestamp": 1636934400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-045"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "josephs"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

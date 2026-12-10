@@ -1,0 +1,151 @@
+{
+  "IDFE": "778",
+  "name": "Вращение диэлектрических тел в электрическом поле в слабопроводящих средах (эффект Квинке-Ричардсона-Сумото)",
+  "query": "Вращение диэлектрических тел в электрическом поле в слабопроводящих средах (эффект Квинке-Ричардсона-Сумото)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0367676520020131",
+      "title": "Электростатическое зондирование тел в слабопроводящих средах",
+      "authors": [
+        "Е. С. Громова",
+        "Г. М. Николадзе",
+        "П. А. Поляков",
+        "Н. Е. Русакова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676520020131",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "слабопр",
+        "средах",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2018.16.46473.17303",
+      "title": "Эффект фотовращения Квинке",
+      "authors": [
+        "А.И. Грачев"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.16.46473.17303",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "квинке"
+      ],
+      "title_overlap_ratio": 0.1,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.18.53395.19281",
+      "title": "Вращение атомно-молекулярной частицы, находящейся в поле линейно поляризованной световой волны и постоянном электрическом или магнитном поле",
+      "authors": [
+        "А.И. Грачев"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.18.53395.19281",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "вращени",
+        "поле",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2018.04.45672.284",
+      "title": "Вращение в постоянном электрическом поле сферической частицы при непрерывном освещении, индуцирующем электрический дипольный момент",
+      "authors": [
+        "А.И. Грачев"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.04.45672.284",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "вращени",
+        "поле",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413010170",
+      "title": "Свойства эванесцентных волн в поляризованных средах в постоянном внешнем электрическом поле. I. Скомпенсированный антиферромагнетик",
+      "authors": [
+        "Д. В. Кулагин",
+        "Г. Г. Левченко",
+        "А. С. Савченко",
+        "А. С. Тарасенко",
+        "С. В. Тарасенко",
+        "В. Г. Шавров"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413010170",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поле",
+        "средах",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

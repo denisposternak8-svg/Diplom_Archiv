@@ -1,0 +1,163 @@
+{
+  "IDFE": "819",
+  "name": "Многозначная анизотропия электропроводности полупроводниковых кристаллов в сильных электрических полях",
+  "query": "Многозначная анизотропия электропроводности полупроводниковых кристаллов в сильных электрических полях",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0207401x15070110",
+      "title": "Радиационно-импульсная электропроводность полимеров в сильных электрических полях",
+      "authors": [
+        "А. П. Тютнев",
+        "Б. Л. Линецкий",
+        "А. В. Никеров",
+        "В. С. Саенко"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x15070110",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полях",
+        "сильных",
+        "электри",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2022.05.52340.264",
+      "title": "Графен/нанотрубные квази-1D-структуры в сильных электрических полях",
+      "authors": [
+        "О.Е. Глухова",
+        "М.М. Слепченков"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2022.05.52340.264",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "полях",
+        "сильных",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2020.07.49465.031",
+      "title": "Анизотропия намагниченности текстурированного ВТСП Bi-2223 в сильных магнитных полях",
+      "authors": [
+        "Д.М. Гохфельд",
+        "Д.А. Балаев"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.07.49465.031",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "анизотр",
+        "полях",
+        "сильных"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367292122030039",
+      "title": "Параметры лавины электронов в гелии в сильных электрических полях",
+      "authors": [
+        "Е. И. Бочков",
+        "Л. П. Бабич"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367292122030039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полях",
+        "сильных",
+        "электри",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367292123600048",
+      "title": "Расчет параметров лавины электронов в неоне в сильных электрических полях",
+      "authors": [
+        "Е. И. Бочков"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2023,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367292123600048",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0367-2921/article/viewFile/139590/117526",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полях",
+        "сильных",
+        "электри",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

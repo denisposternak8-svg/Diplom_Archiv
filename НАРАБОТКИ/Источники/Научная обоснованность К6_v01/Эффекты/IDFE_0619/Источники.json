@@ -1,0 +1,180 @@
+{
+  "IDFE": "619",
+  "name": "Металлические стекла",
+  "text": "Металлические стекла - металлические сплавы в стеклообразном состоянии, образующиеся при сверхбыстром охлаждении металлического расплава. Быстрый теплоотвод достигается, если, по крайней мере, один из размеров изготовляемого образца достаточно мал (фольга, лента, проволока). Расплющиванием капли расплава между охлаждаемыми наковальнями получают фольгу диаметром 15-25 мм и толщиной 40-70 мкм, а охлаждением на вращающемся барабане (диске) или прокаткой струи между двумя валками - ленту шириной 3-6 мм и толщиной 40-100 мкм. Выдавливанием расплава в охлажденную жидкость могут быть изготовлены металлические стекла в виде проволоки.",
+  "textInp": "Скорость изменения температуры (К/с). Скорость охлажденияпорядка 10**6 К/с.",
+  "textObj": "Металлический расплав.",
+  "textOut": "Динамическая вязкость (Па*с). Постепенное увеличение выше10**14 Па*c.",
+  "query": "Металлические стекла",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s3034613425050026",
+      "title": "КРИСТАЛЛИЗАЦИЯ КВАРЦЕВОГО СТЕКЛА",
+      "authors": [
+        "A. I. Nepomnasih",
+        "A. P. Zaboedov",
+        "M. D. Zimin",
+        "T. U. Garmyseva",
+        "E. V. Kaneva",
+        "A. M. Fedorov",
+        "A. A. Salaev",
+        "A. K. Subanakov"
+      ],
+      "journal": "Физика и химия стекла / Glass Physics and Chemistry",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034613425050026",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "стекла"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/kvant20210907",
+      "title": "Загадка плоского стекла",
+      "authors": [
+        "Leonid Aleksandrovich Ashkinazi"
+      ],
+      "journal": "Квант; Kvant",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.4213/kvant20210907",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "стекла"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665121010042",
+      "title": "Боросиликатные стекла радиозащитного назначения",
+      "authors": [
+        "М. В. Дяденко",
+        "Е. Е. Трусова",
+        "А. Г. Сидоревич"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665121010042",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "стекла"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040357113010120",
+      "title": "Инженерная биотехнология поверхности стекла",
+      "authors": [
+        "П. Д. Саркисов",
+        "Е. Г. Винокуров",
+        "Н. Б. Градова",
+        "Е. С. Бабусенко",
+        "В. В. Бондарь"
+      ],
+      "journal": "Теоретические основы химической технологии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040357113010120",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "стекла"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01603691",
+      "title": "МЕТАЛЛИЧЕСКИЕ БОЛОМ ЕТРЫ С ПЕРИОДИЧЕСКИМ ОСВЕЩЕНИЕМ",
+      "authors": [
+        "Rudolf Novák"
+      ],
+      "journal": "Czechoslovak Journal of Physics",
+      "published": [
+        [
+          1958,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01603691",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01603691.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1958,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1958-03-01T00:00:00Z",
+            "timestamp": -373593600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "металли"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

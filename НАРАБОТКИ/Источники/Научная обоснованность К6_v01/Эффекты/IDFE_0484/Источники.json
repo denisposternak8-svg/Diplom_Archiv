@@ -1,0 +1,159 @@
+{
+  "IDFE": "484",
+  "name": "Возбуждение электронных плазменных волн потоком электронов",
+  "text": "Если на плазму направить поток электронов, сгруппирова нных в сгустки, которые следуют с частотой 10**6-10**9 с**-1, то в плазме возникают продольные электронные волны. Поток электронов будет генерировать на частоте следования сгустков электрическое поле, которое приводит к колебанию электронных слоев плазмы.Эти колебания, благодаря тепловому движению электронов, распространяются в виде волн, частота этих волн совпадает с частотой импульсов электронов.",
+  "textInp": "Поток микрочастиц.Электроны.Последовательность импульсов. Частота испульсов.Увеличение от 10**6 до 10**9 с**-1.",
+  "textObj": "Классическая идеальная газовая плазма.Однородная.В ограни ченной области пространства.",
+  "textOut": "Электронные плазменные волны.Плоские.Продольные.Частота. Увеличение от 10**6 до 10**9 с**-1.",
+  "query": "Возбуждение электронных плазменных волн потоком электронов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s004445101404003x",
+      "title": "РАССЕЯНИЕ ЭЛЕКТРОНОВ ВАКУУМНЫМИ ФЛУКТУАЦИЯМИ ПЛАЗМЕННЫХ ВОЛН",
+      "authors": [
+        "Б. А. Векленко",
+        "В. П. Афанасьев",
+        "А. В. Лубенченко"
+      ],
+      "journal": "Журнал Экспериментальной и Теоретической Физики",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s004445101404003x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "плазмен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292117030064",
+      "title": "Возбуждение плазменных волн нелинейными токами, возникающими под воздействием импульса высокочастотного излучения, \"Физика плазмы\"",
+      "authors": [
+        "В. Е. Гришков",
+        "С. А. Урюпин"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292117030064",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возбужд",
+        "волн",
+        "плазмен"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0065.195808d.0665",
+      "title": "Интерференция электронных волн",
+      "authors": [
+        "V.I. Milyutin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1958
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0065.195808d.0665",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292113050041",
+      "title": "Возбуждение высокочастотных азимутальных поверхностных волн кольцевым пучком электронов в волноводе с некруглой границей плазменного столба",
+      "authors": [
+        "В. А. Гирка",
+        "И. А. Гирка",
+        "И. В. Павленко"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292113050041",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возбужд",
+        "волн",
+        "плазмен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.8,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040364418030043",
+      "title": "ВОЗБУЖДЕНИЕ ПОВЕРХНОСТНЫХ ПЛАЗМЕННЫХ ВОЛН В СВЧ- ИСТОЧНИКАХ ИЗЛУЧЕНИЯ ЭЛЕКТРОННЫМ ПУЧКОМ С УЧЕТОМ ТЕПЛОВОГО РАЗБРОСА, \"Теплофизика высоких температур\"",
+      "authors": [
+        "И.Н. Карташов",
+        "М.В. Кузелев"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364418030043",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возбужд",
+        "волн",
+        "плазмен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.8,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

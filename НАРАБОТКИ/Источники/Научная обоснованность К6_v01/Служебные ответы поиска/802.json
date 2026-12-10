@@ -1,0 +1,164 @@
+{
+  "IDFE": "802",
+  "name": "Явление пьезоэффекта в керамических сегнетоэлектриках",
+  "query": "Явление пьезоэффекта в керамических сегнетоэлектриках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-05-2023-205",
+      "title": "Афоризм как лингвистическое явление",
+      "authors": [
+        "Э.С Комикова .,",
+        "Ж.Н. Сарангаева"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-05-2023-205",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33876/2687-119x/2023-32/3-13",
+      "title": "Русский патриотизм как историческое явление",
+      "authors": [
+        "Олег Викторович Кириченко"
+      ],
+      "journal": "Традиции и современность",
+      "published": [
+        [
+          2023,
+          5,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.33876/2687-119x/2023-32/3-13",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7498/aps.18.670",
+      "title": "НЕИЗОХРОННОЕ ЯВЛЕНИЕ В ИЗОХРОННОМ ЦИКЛОТРОНЕ",
+      "authors": [
+        "方守贤,魏开煜"
+      ],
+      "journal": "Acta Physica Sinica",
+      "published": [
+        [
+          1962
+        ]
+      ],
+      "url": "https://doi.org/10.7498/aps.18.670",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15388/knygotyra.1977.21790",
+      "title": "Явление конвергенции в антропонимии",
+      "authors": [
+        "Ю. Юркенас"
+      ],
+      "journal": "Kalbotyra",
+      "published": [
+        [
+          1977,
+          12,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.15388/knygotyra.1977.21790",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.journals.vu.lt/kalbotyra/article/download/21790/20883",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1977,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1977-12-01T00:00:00Z",
+            "timestamp": 249782400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

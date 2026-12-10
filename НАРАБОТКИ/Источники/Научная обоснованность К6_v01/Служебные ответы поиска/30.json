@@ -1,0 +1,200 @@
+{
+  "IDFE": "30",
+  "name": "Размагничивание нагреванием",
+  "query": "thermal demagnetization",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1111/j.1365-246x.2007.03378.x",
+      "title": "Oceanic basalt continuous thermal demagnetization curves",
+      "authors": [
+        "Jürgen Matzka",
+        "David Krása"
+      ],
+      "journal": "Geophysical Journal International",
+      "published": [
+        [
+          2007,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1111/j.1365-246x.2007.03378.x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1029/jb093ib10p12196",
+      "title": "Thermal demagnetization of partial thermoremanent magnetization",
+      "authors": [
+        "H.‐U. Worm",
+        "M. Jackson",
+        "P. Kelso",
+        "S. K. Banerjee"
+      ],
+      "journal": "Journal of Geophysical Research: Solid Earth",
+      "published": [
+        [
+          1988,
+          10,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1029/jb093ib10p12196",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                9,
+                20
+              ]
+            ],
+            "date-time": "2012-09-20T00:00:00Z",
+            "timestamp": 1348099200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 8746,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1029/2008ja013361",
+      "title": "Electron diffusion region and thermal demagnetization",
+      "authors": [
+        "J. D. Scudder",
+        "R. D. Holdaway",
+        "R. Glassberg",
+        "S. L. Rodriguez"
+      ],
+      "journal": "Journal of Geophysical Research: Space Physics",
+      "published": [
+        [
+          2008,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1029/2008ja013361",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1029%2F2008JA013361",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                10,
+                16
+              ]
+            ],
+            "date-time": "2008-10-16T00:00:00Z",
+            "timestamp": 1224115200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 15,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.322779",
+      "title": "Thermal demagnetization and the nonlinear reversible loop",
+      "authors": [
+        "A. Feu"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1976,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.322779",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/47/4/1608/18373134/1608_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2138/am-2015-5306",
+      "title": "Thermal, compositional, and compressional demagnetization of cementite",
+      "authors": [
+        "David Walker",
+        "Jie Li",
+        "Bora Kalkan",
+        "Simon M. Clark"
+      ],
+      "journal": "American Mineralogist",
+      "published": [
+        [
+          2015,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.2138/am-2015-5306",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

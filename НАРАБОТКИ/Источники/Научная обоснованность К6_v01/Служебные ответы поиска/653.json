@@ -1,0 +1,164 @@
+{
+  "IDFE": "653",
+  "name": "Механическое сжатие газа",
+  "query": "Механическое сжатие газа",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.18334/ppib.11.4.122026",
+      "title": "Пространственное сжатие молочного подкомплекса",
+      "authors": [
+        "Е.М. Кот",
+        "П.В. Черданцев",
+        "В.П. Черданцев",
+        "М.В. Тронина"
+      ],
+      "journal": "Prodovolʹstvennaâ politika i bezopasnostʹ",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.18334/ppib.11.4.122026",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сжатие"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25709/gr.2024.16.41.003",
+      "title": "ГОРОДСКОЕ «СЖАТИЕ»: ПРИЧИНЫ И ПОСЛЕДСТВИЯ ФЕНОМЕНА",
+      "authors": [
+        "Разинков Д.А."
+      ],
+      "journal": "Новое Русское Возрождение",
+      "published": [
+        [
+          2024,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.25709/gr.2024.16.41.003",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                9,
+                30
+              ]
+            ],
+            "date-time": "2024-09-30T00:00:00Z",
+            "timestamp": 1727654400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://gridnica.ru/gallery/%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB%D0%B0%20%D0%9D%D0%BE%D0%B2%D0%BE%D0%B5%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5%20%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5.pdf"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "сжатие"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565215110080",
+      "title": "Динамическое сжатие холодного газового шара",
+      "authors": [
+        "В. Ф. Куропатенко",
+        "Е. С. Шестаковская",
+        "М. Н. Якимова"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565215110080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сжатие"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0033831119040038",
+      "title": "АКТИНИДНОЕ СЖАТИЕ В КИСЛОРОДСОДЕРЖАЩИХ СОЕДИНЕНИЯХ AN(VI)",
+      "authors": [
+        "В. Н. СЕРЕЖКИН",
+        "А. В. САВЧЕНКОВ",
+        "Г. В. СИДОРЕНКО",
+        "Л. Б. СЕРЕЖКИНА"
+      ],
+      "journal": "РАДИОХИМИЯ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0033831119040038",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сжатие"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36773/1818-1112-2026-139-1-59-63",
+      "title": "АНИЗОТРОПИЯ ПРОЧНОСТИ НА СЖАТИЕ КЕРАМИЧЕСКОГО КИРПИЧА",
+      "authors": [
+        "Матяс П. И.",
+        "Деркач В. Н.",
+        "Галалюк А. В."
+      ],
+      "journal": "Vestnik of Brest State Technical University. Civil Engineering and Architecture",
+      "published": [
+        [
+          2026
+        ]
+      ],
+      "url": "https://doi.org/10.36773/1818-1112-2026-139-1-59-63",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сжатие"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

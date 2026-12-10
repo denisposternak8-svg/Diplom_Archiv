@@ -1,0 +1,188 @@
+{
+  "IDFE": "451",
+  "name": "Зависимость звукового давления в жидкостях от мощности ла зерного излучения (оптико-акустический эффект)",
+  "query": "Зависимость звукового давления в жидкостях от мощности ла зерного излучения (оптико-акустический эффект)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0023291220040102",
+      "title": "Зависимость краевого угла от давления газа",
+      "authors": [
+        "А. И. Русанов"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023291220040102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22353/physics.v29i518.1180",
+      "title": "Зависимость газодинамического явления от температуры и давления",
+      "authors": [
+        "Г. Шилагарди",
+        "П Түвшинтур",
+        "Т Отгончимэг",
+        "Д Улам-Оргих",
+        "С Мөнхцэцэг"
+      ],
+      "journal": "Физик сэтгүүл",
+      "published": [
+        [
+          2022,
+          10,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.22353/physics.v29i518.1180",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journal.num.edu.mn/physics/article/download/1180/1086",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                10,
+                13
+              ]
+            ],
+            "date-time": "2022-10-13T00:00:00Z",
+            "timestamp": 1665619200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791918020107",
+      "title": "ИНЕРЦИОННАЯ ПРИСОЕДИНЕННАЯ ДЛИНА ОТВЕРСТИЯ ПРИ ВЫСОКИХ УРОВНЯХ ЗВУКОВОГО ДАВЛЕНИЯ, \"Акустический журнал\"",
+      "authors": [
+        "А.И. Комкин",
+        "А.И. Быков",
+        "М.А. Миронов"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791918020107",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич",
+        "давлени",
+        "звуково"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0040364424020051",
+      "title": "Зависимость эффективной теплопроводности гранитов от давления и температуры",
+      "authors": [
+        "А. А. Аливердиев",
+        "Р. М. Алиев",
+        "А. А. Амирова",
+        "В. Д. Бейбалаев",
+        "Б. А. Григорьев",
+        "Ю. П. Заричняк",
+        "М. Р. Эфендиева"
+      ],
+      "journal": "Teplofizika vysokih temperatur",
+      "published": [
+        [
+          2024,
+          12,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364424020051",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0040-3644/article/viewFile/273116/252102",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0016794013010045",
+      "title": "Зависимость параметров магнитных пульсаций диапазона<i>Рc</i>4 от мощности излучения КВ нагревного стенда EISCAT/Heating",
+      "authors": [
+        "Т. Д. Борисова",
+        "Н. Ф. Благовещенская",
+        "И. М. Иванова",
+        "М. Т. Риетвельд"
+      ],
+      "journal": "Геомагнетизм и аэрономия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0016794013010045",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "мощност"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

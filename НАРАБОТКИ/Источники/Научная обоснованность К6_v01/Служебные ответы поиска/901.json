@@ -1,0 +1,141 @@
+{
+  "IDFE": "901",
+  "name": "Явление горячей фотолюминесценции кристаллов",
+  "query": "Явление горячей фотолюминесценции кристаллов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0002337x20070064",
+      "title": "Оптическая модуляция антистоксовой фотолюминесценции кристаллов CaF\n            <sub>\n              2\n            </sub>\n            :Er",
+      "authors": [
+        "А. Н. Грузинцев"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002337x20070064",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кристал",
+        "фотолюм"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2023.03.55394.3563-22",
+      "title": "Обработка фотографических спектров фотолюминесценции с помощью компьютерной микрофотометрии на примере кристаллов иодида меди",
+      "authors": [
+        "С.М. Кокин",
+        "С.Г. Стоюхин",
+        "В.А. Евстропов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2023.03.55394.3563-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "кристал",
+        "фотолюм"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.01.43960.212",
+      "title": "Двухфотонное возбуждение антистоксовой фотолюминесценции кристаллов Ca-=SUB=-1-x-=/SUB=-Er-=SUB=-x-=/SUB=-F-=SUB=-2+x-=/SUB=-",
+      "authors": [
+        "А.Н. Грузинцев",
+        "Д.Н. Каримов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.01.43960.212",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "кристал",
+        "фотолюм"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2018.08.46237.04gr",
+      "title": "Магнитная циркулярная поляризация фотолюминесценции экситонов",
+      "authors": [
+        "Е.Л. Ивченко"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.08.46237.04gr",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "фотолюм"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

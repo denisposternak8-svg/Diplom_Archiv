@@ -1,0 +1,257 @@
+{
+  "IDFE": "169",
+  "name": "Удар",
+  "query": "impact mechanics",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.5860/choice.38-1589",
+      "title": "Impact mechanics",
+      "authors": [],
+      "journal": "Choice Reviews Online",
+      "published": [
+        [
+          2000,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.5860/choice.38-1589",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "impact",
+        "mechani"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.ijimpeng.2008.07.080",
+      "title": "Hypervelocity impact penetration mechanics",
+      "authors": [
+        "C. McFarland",
+        "P. Papados",
+        "M. Giltrud"
+      ],
+      "journal": "International Journal of Impact Engineering",
+      "published": [
+        [
+          2008,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.ijimpeng.2008.07.080",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2008-12-01T00:00:00Z",
+            "timestamp": 1228089600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2008-12-01T00:00:00Z",
+            "timestamp": 1228089600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "impact",
+        "mechani"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1023/a:1010378114694",
+      "title": "W.J. Stronge, Impact Mechanics",
+      "authors": [
+        "Piero Villaggio"
+      ],
+      "journal": "Meccanica",
+      "published": [
+        [
+          2000,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1023/a:1010378114694",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1023/A:1010378114694.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1023/A:1010378114694.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2000-09-01T00:00:00Z",
+            "timestamp": 967766400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2000-09-01T00:00:00Z",
+            "timestamp": 967766400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "impact",
+        "mechani"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0261-3069(86)90142-1",
+      "title": "Metal forming and impact mechanics",
+      "authors": [
+        "O.C. Zienkiewicz"
+      ],
+      "journal": "Materials &amp; Design",
+      "published": [
+        [
+          1986,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0261-3069(86)90142-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1986,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1986-07-01T00:00:00Z",
+            "timestamp": 520560000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "impact",
+        "mechani"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0734-743x(89)90017-1",
+      "title": "Mechanics of impact energy absorption",
+      "authors": [],
+      "journal": "International Journal of Impact Engineering",
+      "published": [
+        [
+          1989,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0734-743x(89)90017-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1989,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1989-01-01T00:00:00Z",
+            "timestamp": 599616000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "impact",
+        "mechani"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

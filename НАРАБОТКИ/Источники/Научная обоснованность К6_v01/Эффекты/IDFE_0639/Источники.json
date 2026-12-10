@@ -1,0 +1,156 @@
+{
+  "IDFE": "639",
+  "name": "Зависимость скорости звуковых волн от намагниченности ферромагнетика",
+  "text": "При увеличении намагниченности происходит увеличение модуля Юнга ферромагнетика (дельта Е-эффект). Значение эффекта велико в материалах с высокой магнитострикцией, слабо выраженной магнитной кристаллографической анизотропией и низким уровнем внутренних напряжений. Скорость продольных и поперечных акустических волн при дельта E-эффекте увеличивается пропорционально корню квадратному из величины модуля Юнга.",
+  "textInp": "Намагниченность (А/м). Увеличение до насыщения.",
+  "textObj": "Ферромагнетик.",
+  "textOut": "Упругие (акустические) волны. Фазовая скорость (м/с). Увеличение.",
+  "query": "Зависимость скорости звуковых волн от намагниченности ферромагнетика",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.51194/inasan.2025.10.4.012",
+      "title": "Зависимость шкалы радиовеличины от скорости метеоров",
+      "authors": [
+        "М. Нарзиев"
+      ],
+      "journal": "Научные труды Института астрономии РАН",
+      "published": [
+        [
+          2025,
+          12,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.51194/inasan.2025.10.4.012",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.08.52365.19076",
+      "title": "Зависимость скорости удаления диэлектриков от формы катода",
+      "authors": [
+        "А.А. Зарипов",
+        "Х.Б. Ашуров"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.08.52365.19076",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18101/2306-2363-2016-2-3-40-46",
+      "title": "ЗАВИСИМОСТЬ ТЕМПЕРАТУРЫ СТЕКЛОВАНИЯ ОТ СКОРОСТИ ОХЛАЖДЕНИЯ РАСПЛАВА",
+      "authors": [
+        "",
+        "Машанов А. А.",
+        "Бадмаев С. С.",
+        "Сандитов Д. С."
+      ],
+      "journal": "Chemistry Physics",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.18101/2306-2363-2016-2-3-40-46",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015330313020139",
+      "title": "Зависимость распределения цитокининов в растениях от скорости транспирации",
+      "authors": [
+        "А. В. Коробова",
+        "А. Н. Васинская",
+        "Г. Р. Ахиярова",
+        "С. Ю. Веселов",
+        "Г. Р. Кудоярова",
+        "W. Hartung"
+      ],
+      "journal": "Физиология растений",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015330313020139",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0475145019050112",
+      "title": "Зависимость скорости роста корня от голоплоидного содержания ДНК",
+      "authors": [
+        "Н. В. Жуковская",
+        "Е. И. Быстрова",
+        "Н. Ф. Лунькова",
+        "В. Б. Иванов"
+      ],
+      "journal": "Онтогенез",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0475145019050112",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

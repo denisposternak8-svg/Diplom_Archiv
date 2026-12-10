@@ -1,0 +1,78 @@
+[
+    {
+        "name":  "Код",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "KOD_FE",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "VX_OR_VIX",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VNUTR",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VNESH",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS1",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS2",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM1",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM2",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM3",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM4",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM5",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM6",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM7",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC1",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC2",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC3",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "FIZVEL",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "IZMEN",
+        "type":  "System.String"
+    }
+]

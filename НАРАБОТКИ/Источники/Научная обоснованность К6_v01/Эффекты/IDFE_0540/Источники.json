@@ -1,0 +1,149 @@
+{
+  "IDFE": "540",
+  "name": "Электронно-пластический эффект (ЭПЭ)",
+  "text": "ЭПЭ - повышение пластичности металлов при прямом (нетепловом) действии электрического тока большой плотности в зоне деформации металла или под влиянием интенсивного электронного облучения. Использование тока позволяет интенсифицировать процесс обработки давлением (волочение, прокатка ) особенно тугоплавких и труднодеформируемых металлов и сплавов.",
+  "textInp": "Электрический ток. Постоянный, переменный. Плотность электрического тока (А/м**2). Увеличение.",
+  "textObj": "Металлы, сплавы.",
+  "textOut": "Пластическая деформация. Относительная деформация (безразмерная величина). Увеличение.",
+  "query": "Электронно-пластический эффект (ЭПЭ)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367292113110024",
+      "title": "Эффект отражения волн от области электронно-циклотронного нагрева плазмы в стеллараторе Л-2M",
+      "authors": [
+        "",
+        "Л. В. Колик",
+        "Е. М. Кончеков",
+        "Д. В. Малахов",
+        "А. Е. Петров",
+        "К. А. Сарксян",
+        "А. С. Сахаров",
+        "Н. Н. Скворцова",
+        "В. Д. Степахин",
+        "Н. К. Харчев"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292113110024",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электро"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0005.192501e.0080",
+      "title": "Эффект Зеемана",
+      "authors": [
+        "S.E. Frish"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1925
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0005.192501e.0080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26006/29490995_2024_16_3_7",
+      "title": "ЭФФЕКТ САДОВСКОГО",
+      "authors": [
+        "Адушкин В. В."
+      ],
+      "journal": "ДИНАМИЧЕСКИЕ ПРОЦЕССЫ В ГЕОСФЕРАХ",
+      "published": [
+        [
+          2024,
+          11,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.26006/29490995_2024_16_3_7",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0042.195011j.0498",
+      "title": "Электронно-оптический пирометр",
+      "authors": [
+        "I.L."
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1950,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0042.195011j.0498",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электро"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

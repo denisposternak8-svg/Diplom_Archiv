@@ -1,0 +1,12 @@
+[
+  {
+    "Algorithm": "SHA256",
+    "Hash": "7A89AB48F5038C704480F60781F9B8D4035351F5F6BEB7D11FAD80001FDE23F9",
+    "Path": "C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\НАРАБОТКИ\\Локальный ИИ\\Модели\\Ternary-Bonsai-2-9B-PQ2_0.gguf"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "3907DC1658DB1F78A9826BF8D5BCB8DC65DB0D466388937AF57F2294FAE62EC1",
+    "Path": "C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\НАРАБОТКИ\\Локальный ИИ\\Модели\\Ternary-Bonsai-2-27B-PQ2_0.gguf"
+  }
+]

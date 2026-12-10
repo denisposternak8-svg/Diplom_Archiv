@@ -1,0 +1,191 @@
+{
+  "IDFE": "632",
+  "name": "Сдвиг края собственного поглощения в электрическом поле (эффект Франца-Келдыша)",
+  "query": "Сдвиг края собственного поглощения в электрическом поле (эффект Франца-Келдыша)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0367676522070274",
+      "title": "ФОРМИРОВАНИЕ КРАЯ СОБСТВЕННОГО ПОГЛОЩЕНИЯ В НАНОСТРУКТУРИРОВАННОМ ПОРОШКЕ ДИОКСИДА ГАФНИЯ",
+      "authors": [],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2022,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676522070274",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "края",
+        "поглоще",
+        "собстве"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf03158550",
+      "title": "Eine Verschiebung der Absorptionskante von ZnS-Einkristallen im Elektrischen Feld; Сдвиг красной границы поглощения монокристаллов ZnS в электрическом поле",
+      "authors": [
+        "S. Damašková",
+        "K. Pátek"
+      ],
+      "journal": "Acta Physica Academiae Scientiarum Hungaricae",
+      "published": [
+        [
+          1962,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf03158550",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF03158550.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1962,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1962-04-01T00:00:00Z",
+            "timestamp": -244684800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "поглоще",
+        "поле",
+        "сдвиг",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0033849420110029",
+      "title": "Эффект Френкеля–Пула при ионизации акцепторной примеси бора в алмазе в сильном электрическом поле",
+      "authors": [
+        "И. В. Алтухов",
+        "М. С. Каган",
+        "С. К. Папроцкий",
+        "Н. А. Хвальковский",
+        "Н. Б. Родионов",
+        "А. П. Большаков",
+        "В. Г. Ральченко",
+        "Р. А. Хмельницкий"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0033849420110029",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поле",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0370274x18210130",
+      "title": "ПОЛУПРОВОДНИКОВАЯ НАНОЧАСТИЦА В ЭЛЕКТРИЧЕСКОМ ПОЛЕ",
+      "authors": [
+        "М.А. КОЖУШНЕР",
+        "Б.В. ЛИДСКИЙ",
+        "В.С. ПОСВЯНСКИЙ",
+        "Л.И. ТРАХТЕНБЕРГ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x18210130",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поле",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30826/ce25180303",
+      "title": "САМОВОСПЛАМЕНЕНИЕ МЕТАНА В ЭЛЕКТРИЧЕСКОМ ПОЛЕ",
+      "authors": [
+        "",
+        "В. С. АРУТЮНОВ",
+        "К. Я. ТРОШИН",
+        "",
+        "А. А. ЗАХАРОВ",
+        "",
+        "А. А. БЕЛЯЕВ",
+        "",
+        "А. В. АРУТЮНОВ",
+        "",
+        "И. О. ШАМШИН",
+        ""
+      ],
+      "journal": "Gorenie i vzryv (Moskva) - Combustion and Explosion",
+      "published": [
+        [
+          2025,
+          8,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.30826/ce25180303",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поле",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

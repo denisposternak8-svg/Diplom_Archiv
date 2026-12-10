@@ -1,0 +1,383 @@
+{
+  "IDFE": "218",
+  "name": "Ультразвуковое упрочнение поверхности металлов",
+  "text": "При обработке поверхности детали инструментом, совершающим колебания с ультразвуковой частотой, происходит уменьшение высоты микронеровностей поверхности и в поверхностном слое возникают остаточные сжимающие напряжения. Ультразвуковая обработка поверхности является упрочняюще-очищающей; она производится при частоте колебаний 18 - 44 кГц, с амплитудой (8 - 10)*10**-6 м при мощности 0.25 - 0.60 кВт, прижимающей силе ў 80 - 100 H и скорости инструмента вдоль обрабатываемой поверхности 0.1 - 2.5 м/с. Hапример, при ультразвуковой обработке алмазным инструментом обеспечивается повышение предела выносливости деталей из аустенитных и мартенситных сталей на 36 - 44 % по сравнению с полированием и увеличение износостойкости в 1.5 раза.",
+  "textInp": "Вход 1. Упругие (акустические) волны. Ультразвук. Частотаколебаний (Гц). 18 - 44 кГц.Вход 2. Силовое (механическое) воздействие. Прижимающееусилие (H).",
+  "textObj": "Контакт металлической детали (из аустенитной или мартенситной стали) с наконечником из алмаза или твердого сплава.",
+  "textOut": "Остаточные сжимающие напряжения в твердом теле (Па). Увеличение от 0.",
+  "query": "ultrasonic surface strengthening",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/j.procir.2016.03.007",
+      "title": "Ultrasonic Surface Strengthening of Train Axle Material 30CrMoA",
+      "authors": [
+        "Zhang Qinjian",
+        "Cao Jianguo",
+        "Wang Huiying"
+      ],
+      "journal": "Procedia CIRP",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.procir.2016.03.007",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2016-01-01T00:00:00Z",
+            "timestamp": 1451606400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                3,
+                2
+              ]
+            ],
+            "date-time": "2016-03-02T00:00:00Z",
+            "timestamp": 1456876800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 61,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "strengt",
+        "surface",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1177/1687814019896960",
+      "title": "Research on path planning of robotic ultrasonic surface strengthening for turbine blade based on dynamic response of ultrasonic surface strengthening",
+      "authors": [
+        "Shanxiang Fang",
+        "Qinjian Zhang",
+        "Weidong Cheng",
+        "Jiwu Wang",
+        "Chang Liu",
+        "Kang Han"
+      ],
+      "journal": "Advances in Mechanical Engineering",
+      "published": [
+        [
+          2019,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1177/1687814019896960",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.sagepub.com/doi/pdf/10.1177/1687814019896960",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2019-12-01T00:00:00Z",
+            "timestamp": 1575158400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "strengt",
+        "surface",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4028/www.scientific.net/msf.952.22",
+      "title": "Solving Selected Problems with Ultrasonic Surface Strengthening of Metal Components",
+      "authors": [
+        "Marian Králik",
+        "Vladimír Jerz"
+      ],
+      "journal": "Materials Science Forum",
+      "published": [
+        [
+          2019,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.4028/www.scientific.net/msf.952.22",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                4,
+                24
+              ]
+            ],
+            "date-time": "2019-04-24T00:00:00Z",
+            "timestamp": 1556064000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 23,
+          "URL": "https://www.scientific.net/PolicyAndEthics/PublishingPolicies"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                4,
+                24
+              ]
+            ],
+            "date-time": "2019-04-24T00:00:00Z",
+            "timestamp": 1556064000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 23,
+          "URL": "https://www.scientific.net/license/TDM_Licenser.pdf"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "strengt",
+        "surface",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.matdes.2023.112156",
+      "title": "Ultrasonic surface rolling strengthening and its parameter optimization on bearing raceway",
+      "authors": [
+        "Yongjie Cheng",
+        "Yanshuang Wang",
+        "Zijun Wang",
+        "Pengcheng Huang",
+        "Pu Zhang",
+        "Qixian Guo"
+      ],
+      "journal": "Materials &amp; Design",
+      "published": [
+        [
+          2023,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.matdes.2023.112156",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2023-08-01T00:00:00Z",
+            "timestamp": 1690848000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2023-08-01T00:00:00Z",
+            "timestamp": 1690848000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                7,
+                9
+              ]
+            ],
+            "date-time": "2023-07-09T00:00:00Z",
+            "timestamp": 1688860800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "strengt",
+        "surface",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/2051-672x/ad2cb4",
+      "title": "Effect of surface strengthening by ultrasonic shot peening on TC17 alloy",
+      "authors": [
+        "Mingxin Tan",
+        "Jin Cai",
+        "Jinglong Qu",
+        "Xingfei Xie",
+        "Shaomin Lv"
+      ],
+      "journal": "Surface Topography: Metrology and Properties",
+      "published": [
+        [
+          2024,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/2051-672x/ad2cb4",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/2051-672X/ad2cb4/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/2051-672X/ad2cb4/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/2051-672X/ad2cb4/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/2051-672X/ad2cb4/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/2051-672X/ad2cb4/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/2051-672X/ad2cb4/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                6
+              ]
+            ],
+            "date-time": "2024-03-06T00:00:00Z",
+            "timestamp": 1709683200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 5,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                6
+              ]
+            ],
+            "date-time": "2024-03-06T00:00:00Z",
+            "timestamp": 1709683200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 5,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "strengt",
+        "surface",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

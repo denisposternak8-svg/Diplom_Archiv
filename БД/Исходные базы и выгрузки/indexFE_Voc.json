@@ -1,0 +1,5868 @@
+[
+    {
+        "Id_Role":  1,
+        "Id_child":  1,
+        "Id_parent":  0,
+        "Class":  "14215/1                                           ",
+        "Word":  "ПОЛЕ                                              "
+    },
+    {
+        "Id_Role":  1,
+        "Id_child":  2,
+        "Id_parent":  1,
+        "Class":  "14215/2                                           ",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ                                     "
+    },
+    {
+        "Id_Role":  2,
+        "Id_child":  3,
+        "Id_parent":  0,
+        "Class":  "14215/1                                           ",
+        "Word":  "ПОЛЕ                                              "
+    },
+    {
+        "Id_Role":  2,
+        "Id_child":  4,
+        "Id_parent":  3,
+        "Class":  "12126                                             ",
+        "Word":  "МАГНИТНЫЙ                                         "
+    },
+    {
+        "Id_Role":  3,
+        "Id_child":  5,
+        "Id_parent":  0,
+        "Class":  "14215/1                                           ",
+        "Word":  "ПОЛЕ                                              "
+    },
+    {
+        "Id_Role":  3,
+        "Id_child":  6,
+        "Id_parent":  5,
+        "Class":  "14215/2                                           ",
+        "Word":  "ГРАВИТАЦИОННЫЙ                                    "
+    },
+    {
+        "Id_Role":  4,
+        "Id_child":  7,
+        "Id_parent":  0,
+        "Class":  "15142                                             ",
+        "Word":  "ВОЗДЕЙСТВИЕ                                       "
+    },
+    {
+        "Id_Role":  4,
+        "Id_child":  8,
+        "Id_parent":  7,
+        "Class":  "121322                                            ",
+        "Word":  "МЕХАНИЧЕСКИЙ                                      "
+    },
+    {
+        "Id_Role":  5,
+        "Id_child":  10,
+        "Id_parent":  0,
+        "Class":  "157                                               ",
+        "Word":  "ПОТОК                                             "
+    },
+    {
+        "Id_Role":  5,
+        "Id_child":  11,
+        "Id_parent":  10,
+        "Class":  "1211                                              ",
+        "Word":  "ВЕЩЕСТВО                                          "
+    },
+    {
+        "Id_Role":  6,
+        "Id_child":  12,
+        "Id_parent":  0,
+        "Class":  "157                                               ",
+        "Word":  "ПОТОК                                             "
+    },
+    {
+        "Id_Role":  6,
+        "Id_child":  13,
+        "Id_parent":  12,
+        "Class":  "12/0102                                           ",
+        "Word":  "ТЕПЛО                                             "
+    },
+    {
+        "Id_Role":  7,
+        "Id_child":  14,
+        "Id_parent":  0,
+        "Class":  "157                                               ",
+        "Word":  "ПОТОК                                             "
+    },
+    {
+        "Id_Role":  7,
+        "Id_child":  15,
+        "Id_parent":  14,
+        "Class":  "1226                                              ",
+        "Word":  "МИКРОЧАСТИЦА                                      "
+    },
+    {
+        "Id_Role":  8,
+        "Id_child":  16,
+        "Id_parent":  0,
+        "Class":  "14215/2                                           ",
+        "Word":  "ВОЛНА                                             "
+    },
+    {
+        "Id_Role":  8,
+        "Id_child":  17,
+        "Id_parent":  16,
+        "Class":  "12/006                                            ",
+        "Word":  "АКУСТИЧЕСКИЙ                                      "
+    },
+    {
+        "Id_Role":  9,
+        "Id_child":  19,
+        "Id_parent":  0,
+        "Class":  "12/007                                            ",
+        "Word":  "ИЗЛУЧЕНИЕ                                         "
+    },
+    {
+        "Id_Role":  9,
+        "Id_child":  20,
+        "Id_parent":  19,
+        "Class":  "1213235                                           ",
+        "Word":  "ЭЛЕКТРОМАГНИТНЫЙ                                  "
+    },
+    {
+        "Id_Role":  10,
+        "Id_child":  21,
+        "Id_parent":  0,
+        "Class":  "14215/2                                           ",
+        "Word":  "ТОК                                               "
+    },
+    {
+        "Id_Role":  10,
+        "Id_child":  22,
+        "Id_parent":  21,
+        "Class":  "14215/2                                           ",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ                                     "
+    },
+    {
+        "Id_Role":  11,
+        "Id_child":  23,
+        "Id_parent":  0,
+        "Class":  "14215/2                                           ",
+        "Word":  "ВОЛНА                                             "
+    },
+    {
+        "Id_Role":  11,
+        "Id_child":  24,
+        "Id_parent":  23,
+        "Class":  "12119                                             ",
+        "Word":  "ПЛАЗМЕННЫЙ                                        "
+    },
+    {
+        "Id_Role":  11,
+        "Id_child":  25,
+        "Id_parent":  23,
+        "Class":  "1226                                              ",
+        "Word":  "ЭЛЕКТРОННЫЙ                                       "
+    },
+    {
+        "Id_Role":  12,
+        "Id_child":  26,
+        "Id_parent":  0,
+        "Class":  "14215/2                                           ",
+        "Word":  "ВОЛНА                                             "
+    },
+    {
+        "Id_Role":  12,
+        "Id_child":  27,
+        "Id_parent":  26,
+        "Class":  "1226                                              ",
+        "Word":  "ИОННО-ЗВУКОВОЙ                                    "
+    },
+    {
+        "Id_Role":  12,
+        "Id_child":  28,
+        "Id_parent":  26,
+        "Class":  "12119                                             ",
+        "Word":  "ПЛАЗМЕННЫЙ                                        "
+    },
+    {
+        "Id_Role":  13,
+        "Id_child":  29,
+        "Id_parent":  0,
+        "Class":  "15142",
+        "Word":  "ВОЗДЕЙСТВИЕ"
+    },
+    {
+        "Id_Role":  13,
+        "Id_child":  30,
+        "Id_parent":  29,
+        "Class":  "15422",
+        "Word":  "СИЛОВОЙ"
+    },
+    {
+        "Id_Role":  14,
+        "Id_child":  31,
+        "Id_parent":  0,
+        "Class":  "14215/2 ",
+        "Word":  "ВОЛНА"
+    },
+    {
+        "Id_Role":  14,
+        "Id_child":  32,
+        "Id_parent":  31,
+        "Class":  "12/01909 ",
+        "Word":  "УПРУГИЙ"
+    },
+    {
+        "Id_Role":  20,
+        "Id_child":  49,
+        "Id_parent":  0,
+        "Class":  "1211",
+        "Word":  "ПОЛУПРОВОДНИК"
+    },
+    {
+        "Id_Role":  21,
+        "Id_child":  50,
+        "Id_parent":  0,
+        "Class":  "1211",
+        "Word":  "ПРОВОДНИК"
+    },
+    {
+        "Id_Role":  22,
+        "Id_child":  51,
+        "Id_parent":  0,
+        "Class":  "12",
+        "Word":  "ТЕЛО"
+    },
+    {
+        "Id_Role":  22,
+        "Id_child":  52,
+        "Id_parent":  51,
+        "Class":  "12/01902",
+        "Word":  "ТВЕРДЫЙ"
+    },
+    {
+        "Id_Role":  22,
+        "Id_child":  53,
+        "Id_parent":  51,
+        "Class":  "12125",
+        "Word":  "КРИСТАЛЛИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  23,
+        "Id_child":  54,
+        "Id_parent":  0,
+        "Class":  "12",
+        "Word":  "ТЕЛО"
+    },
+    {
+        "Id_Role":  23,
+        "Id_child":  55,
+        "Id_parent":  54,
+        "Class":  "12/01902",
+        "Word":  "ТВЕРДЫЙ"
+    },
+    {
+        "Id_Role":  24,
+        "Id_child":  56,
+        "Id_parent":  0,
+        "Class":  "121112  ",
+        "Word":  "ЖИДКОСТЬ"
+    },
+    {
+        "Id_Role":  25,
+        "Id_child":  57,
+        "Id_parent":  0,
+        "Class":  "12115                                             ",
+        "Word":  "ГАЗ                                               "
+    },
+    {
+        "Id_Role":  26,
+        "Id_child":  58,
+        "Id_parent":  0,
+        "Class":  "12119                                             ",
+        "Word":  "ПЛАЗМА                                            "
+    },
+    {
+        "Id_Role":  27,
+        "Id_child":  59,
+        "Id_parent":  0,
+        "Class":  "12                                                ",
+        "Word":  "ТЕЛО                                              "
+    },
+    {
+        "Id_Role":  27,
+        "Id_child":  60,
+        "Id_parent":  59,
+        "Class":  "12/01902                                          ",
+        "Word":  "ТВЕРДЫЙ                                           "
+    },
+    {
+        "Id_Role":  27,
+        "Id_child":  61,
+        "Id_parent":  59,
+        "Class":  "12/003                                            ",
+        "Word":  "АМОРФНЫЙ                                          "
+    },
+    {
+        "Id_Role":  28,
+        "Id_child":  62,
+        "Id_parent":  0,
+        "Class":  "12                                                ",
+        "Word":  "ТЕЛО                                              "
+    },
+    {
+        "Id_Role":  28,
+        "Id_child":  63,
+        "Id_parent":  62,
+        "Class":  "12/01902                                          ",
+        "Word":  "ТВЕРДЫЙ                                           "
+    },
+    {
+        "Id_Role":  28,
+        "Id_child":  64,
+        "Id_parent":  62,
+        "Class":  "12125                                             ",
+        "Word":  "МОНОКРИСТАЛЛИЧЕСКИЙ                               "
+    },
+    {
+        "Id_Role":  29,
+        "Id_child":  65,
+        "Id_parent":  0,
+        "Class":  "12                                                ",
+        "Word":  "ТЕЛО                                              "
+    },
+    {
+        "Id_Role":  29,
+        "Id_child":  66,
+        "Id_parent":  65,
+        "Class":  "12/01902                                          ",
+        "Word":  "ТВЕРДЫЙ                                           "
+    },
+    {
+        "Id_Role":  29,
+        "Id_child":  67,
+        "Id_parent":  65,
+        "Class":  "12125                                             ",
+        "Word":  "ПОЛИКРИСТАЛЛИЧЕСКИЙ                               "
+    },
+    {
+        "Id_Role":  30,
+        "Id_child":  68,
+        "Id_parent":  0,
+        "Class":  "121112                                            ",
+        "Word":  "ЖИДКОСТЬ                                          "
+    },
+    {
+        "Id_Role":  30,
+        "Id_child":  69,
+        "Id_parent":  68,
+        "Class":  "11092                                             ",
+        "Word":  "НОРМАЛЬНЫЙ                                        "
+    },
+    {
+        "Id_Role":  31,
+        "Id_child":  70,
+        "Id_parent":  0,
+        "Class":  "121112                                            ",
+        "Word":  "ЖИДКОСТЬ                                          "
+    },
+    {
+        "Id_Role":  31,
+        "Id_child":  71,
+        "Id_parent":  70,
+        "Class":  "1226                                              ",
+        "Word":  "КВАНТОВЫЙ                                         "
+    },
+    {
+        "Id_Role":  32,
+        "Id_child":  72,
+        "Id_parent":  0,
+        "Class":  "12125                                             ",
+        "Word":  "КРИСТАЛЛ                                          "
+    },
+    {
+        "Id_Role":  32,
+        "Id_child":  73,
+        "Id_parent":  72,
+        "Class":  "121112/02                                         ",
+        "Word":  "ЖИДКИЙ                                            "
+    },
+    {
+        "Id_Role":  33,
+        "Id_child":  74,
+        "Id_parent":  0,
+        "Class":  "1211                                              ",
+        "Word":  "ДИАМАГНЕТИК                                       "
+    },
+    {
+        "Id_Role":  34,
+        "Id_child":  75,
+        "Id_parent":  0,
+        "Class":  "1211                                              ",
+        "Word":  "ПАРАМАГНЕТИК                                      "
+    },
+    {
+        "Id_Role":  35,
+        "Id_child":  76,
+        "Id_parent":  0,
+        "Class":  "121221                                            ",
+        "Word":  "ФЕРРОМАГНЕТИК                                     "
+    },
+    {
+        "Id_Role":  36,
+        "Id_child":  77,
+        "Id_parent":  0,
+        "Class":  "121221                                            ",
+        "Word":  "АНТИФЕРРОМАГНЕТИК                                 "
+    },
+    {
+        "Id_Role":  37,
+        "Id_child":  78,
+        "Id_parent":  0,
+        "Class":  "121221                                            ",
+        "Word":  "ФЕРРИМАГНЕТИК                                     "
+    },
+    {
+        "Id_Role":  38,
+        "Id_child":  79,
+        "Id_parent":  0,
+        "Class":  "1211                                              ",
+        "Word":  "ПРОВОДНИК                                         "
+    },
+    {
+        "Id_Role":  38,
+        "Id_child":  80,
+        "Id_parent":  79,
+        "Class":  "12122                                             ",
+        "Word":  "МЕТАЛЛИЧЕСКИЙ                                     "
+    },
+    {
+        "Id_Role":  39,
+        "Id_child":  81,
+        "Id_parent":  0,
+        "Class":  "121112                                            ",
+        "Word":  "ЭЛЕКТРОЛИТ                                        "
+    },
+    {
+        "Id_Role":  40,
+        "Id_child":  82,
+        "Id_parent":  0,
+        "Class":  "1211                                              ",
+        "Word":  "СВЕРХПРОВОДНИК                                    "
+    },
+    {
+        "Id_Role":  41,
+        "Id_child":  83,
+        "Id_parent":  0,
+        "Class":  "1211                                              ",
+        "Word":  "ДИЭЛЕКТРИК                                        "
+    },
+    {
+        "Id_Role":  42,
+        "Id_child":  84,
+        "Id_parent":  0,
+        "Class":  "1211                                              ",
+        "Word":  "ПЬЕЗОЭЛЕКТРИК                                     "
+    },
+    {
+        "Id_Role":  43,
+        "Id_child":  85,
+        "Id_parent":  0,
+        "Class":  "1211                                              ",
+        "Word":  "ПИРОЭЛЕКТРИК                                      "
+    },
+    {
+        "Id_Role":  44,
+        "Id_child":  86,
+        "Id_parent":  0,
+        "Class":  "1211                                              ",
+        "Word":  "СЕГНЕТОЭЛЕКТРИК                                   "
+    },
+    {
+        "Id_Role":  45,
+        "Id_child":  87,
+        "Id_parent":  0,
+        "Class":  "1211                                              ",
+        "Word":  "ПОЛУПРОВОДНИК                                     "
+    },
+    {
+        "Id_Role":  45,
+        "Id_child":  88,
+        "Id_parent":  87,
+        "Class":  "153                                               ",
+        "Word":  "С                                                 "
+    },
+    {
+        "Id_Role":  45,
+        "Id_child":  89,
+        "Id_parent":  88,
+        "Class":  "153                                               ",
+        "Word":  "ПРОВОДИМОСТЬ                                      "
+    },
+    {
+        "Id_Role":  45,
+        "Id_child":  90,
+        "Id_parent":  89,
+        "Class":  "12411/08                                          ",
+        "Word":  "СОБСТВЕННЫЙ                                       "
+    },
+    {
+        "Id_Role":  46,
+        "Id_child":  91,
+        "Id_parent":  0,
+        "Class":  "1211                                              ",
+        "Word":  "ПОЛУПРОВОДНИК                                     "
+    },
+    {
+        "Id_Role":  46,
+        "Id_child":  92,
+        "Id_parent":  91,
+        "Class":  "153                                               ",
+        "Word":  "С                                                 "
+    },
+    {
+        "Id_Role":  46,
+        "Id_child":  93,
+        "Id_parent":  92,
+        "Class":  "153                                               ",
+        "Word":  "ПРОВОДИМОСТЬ                                      "
+    },
+    {
+        "Id_Role":  46,
+        "Id_child":  94,
+        "Id_parent":  93,
+        "Class":  "12411/08                                          ",
+        "Word":  "НЕСОБСТВЕННЫЙ                                     "
+    },
+    {
+        "Id_Role":  47,
+        "Id_child":  95,
+        "Id_parent":  0,
+        "Class":  "1211                                              ",
+        "Word":  "ПРОВОДНИК                                         "
+    },
+    {
+        "Id_Role":  47,
+        "Id_child":  96,
+        "Id_parent":  95,
+        "Class":  "153                                               ",
+        "Word":  "СО                                                "
+    },
+    {
+        "Id_Role":  47,
+        "Id_child":  97,
+        "Id_parent":  96,
+        "Class":  "153                                               ",
+        "Word":  "ПРОВОДИМОСТЬЮ                                     "
+    },
+    {
+        "Id_Role":  47,
+        "Id_child":  98,
+        "Id_parent":  97,
+        "Class":  "15419                                             ",
+        "Word":  "СМЕШАННОЙ                                         "
+    },
+    {
+        "Id_Role":  48,
+        "Id_child":  99,
+        "Id_parent":  0,
+        "Class":  "1210/062                                          ",
+        "Word":  "ПОВЕРХНОСТЬ                                       "
+    },
+    {
+        "Id_Role":  49,
+        "Id_child":  100,
+        "Id_parent":  0,
+        "Class":  "121316                                            ",
+        "Word":  "ПЛЕНКА                                            "
+    },
+    {
+        "Id_Role":  49,
+        "Id_child":  101,
+        "Id_parent":  100,
+        "Class":  "12/01405                                          ",
+        "Word":  "ТОНКИЙ                                            "
+    },
+    {
+        "Id_Role":  50,
+        "Id_child":  102,
+        "Id_parent":  0,
+        "Class":  "12/0151",
+        "Word":  "МАССА"
+    },
+    {
+        "Id_Role":  51,
+        "Id_child":  103,
+        "Id_parent":  0,
+        "Class":  "1600",
+        "Word":  "МОМЕНТ"
+    },
+    {
+        "Id_Role":  51,
+        "Id_child":  104,
+        "Id_parent":  103,
+        "Class":  "1100/12",
+        "Word":  "ИНЕРЦИЯ"
+    },
+    {
+        "Id_Role":  52,
+        "Id_child":  105,
+        "Id_parent":  0,
+        "Class":  "12/014",
+        "Word":  "РАЗМЕР"
+    },
+    {
+        "Id_Role":  52,
+        "Id_child":  106,
+        "Id_parent":  105,
+        "Class":  "140031",
+        "Word":  "ЛИНЕЙНЫЙ"
+    },
+    {
+        "Id_Role":  53,
+        "Id_child":  107,
+        "Id_parent":  0,
+        "Class":  "12/014",
+        "Word":  "ПЛОЩАДЬ"
+    },
+    {
+        "Id_Role":  54,
+        "Id_child":  108,
+        "Id_parent":  0,
+        "Class":  "12/016",
+        "Word":  "ОБЪЕМ"
+    },
+    {
+        "Id_Role":  55,
+        "Id_child":  109,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  56,
+        "Id_child":  110,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  57,
+        "Id_child":  111,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "УСКОРЕНИЕ"
+    },
+    {
+        "Id_Role":  58,
+        "Id_child":  112,
+        "Id_parent":  0,
+        "Class":  "12/002",
+        "Word":  "ГРАДИЕНТ"
+    },
+    {
+        "Id_Role":  58,
+        "Id_child":  113,
+        "Id_parent":  112,
+        "Class":  "154222",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  59,
+        "Id_child":  114,
+        "Id_parent":  0,
+        "Class":  "14214/2",
+        "Word":  "УГОЛ"
+    },
+    {
+        "Id_Role":  59,
+        "Id_child":  115,
+        "Id_parent":  114,
+        "Class":  "14214/2",
+        "Word":  "ПЛОСКИЙ"
+    },
+    {
+        "Id_Role":  60,
+        "Id_child":  116,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  60,
+        "Id_child":  117,
+        "Id_parent":  116,
+        "Class":  "14214/2",
+        "Word":  "УГЛОВОЙ"
+    },
+    {
+        "Id_Role":  61,
+        "Id_child":  118,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "УСКОРЕНИЕ"
+    },
+    {
+        "Id_Role":  61,
+        "Id_child":  119,
+        "Id_parent":  118,
+        "Class":  "14214/2",
+        "Word":  "УГЛОВОЙ"
+    },
+    {
+        "Id_Role":  62,
+        "Id_child":  120,
+        "Id_parent":  0,
+        "Class":  "153",
+        "Word":  "ПЕРЕМЕЩЕНИЕ"
+    },
+    {
+        "Id_Role":  63,
+        "Id_child":  121,
+        "Id_parent":  0,
+        "Class":  "11051",
+        "Word":  "ИМПУЛЬС"
+    },
+    {
+        "Id_Role":  64,
+        "Id_child":  122,
+        "Id_parent":  0,
+        "Class":  "1600",
+        "Word":  "МОМЕНТ"
+    },
+    {
+        "Id_Role":  64,
+        "Id_child":  123,
+        "Id_parent":  122,
+        "Class":  "11051",
+        "Word":  "ИМПУЛЬС"
+    },
+    {
+        "Id_Role":  65,
+        "Id_child":  124,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "МОДУЛЬ"
+    },
+    {
+        "Id_Role":  65,
+        "Id_child":  125,
+        "Id_parent":  124,
+        "Class":  "1241303000",
+        "Word":  "ЮНГ"
+    },
+    {
+        "Id_Role":  66,
+        "Id_child":  126,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "МОДУЛЬ"
+    },
+    {
+        "Id_Role":  66,
+        "Id_child":  127,
+        "Id_parent":  126,
+        "Class":  "153",
+        "Word":  "СДВИГ"
+    },
+    {
+        "Id_Role":  67,
+        "Id_child":  128,
+        "Id_parent":  0,
+        "Class":  "12/003",
+        "Word":  "ДЕФОРМАЦИЯ"
+    },
+    {
+        "Id_Role":  67,
+        "Id_child":  129,
+        "Id_parent":  128,
+        "Class":  "1100/03",
+        "Word":  "ОТНОСИТЕЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  68,
+        "Id_child":  130,
+        "Id_parent":  0,
+        "Class":  "12/016",
+        "Word":  "ОБЪЕМ"
+    },
+    {
+        "Id_Role":  68,
+        "Id_child":  131,
+        "Id_parent":  130,
+        "Class":  "1100/03",
+        "Word":  "ОТНОСИТЕЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  69,
+        "Id_child":  132,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  69,
+        "Id_child":  133,
+        "Id_parent":  132,
+        "Class":  "12/003",
+        "Word":  "ДЕФОРМАЦИЯ"
+    },
+    {
+        "Id_Role":  69,
+        "Id_child":  134,
+        "Id_parent":  133,
+        "Class":  "1100/03",
+        "Word":  "ОТНОСИТЕЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  70,
+        "Id_child":  135,
+        "Id_parent":  0,
+        "Class":  "12/01404",
+        "Word":  "УДЛИНЕНИЕ"
+    },
+    {
+        "Id_Role":  70,
+        "Id_child":  136,
+        "Id_parent":  135,
+        "Class":  "1100/03",
+        "Word":  "АБСОЛЮТНЫЙ"
+    },
+    {
+        "Id_Role":  71,
+        "Id_child":  137,
+        "Id_parent":  0,
+        "Class":  "15412",
+        "Word":  "СЖАТИЕ"
+    },
+    {
+        "Id_Role":  71,
+        "Id_child":  138,
+        "Id_parent":  137,
+        "Class":  "1100/03",
+        "Word":  "АБСОЛЮТНЫЙ"
+    },
+    {
+        "Id_Role":  72,
+        "Id_child":  139,
+        "Id_parent":  0,
+        "Class":  "12/01909",
+        "Word":  "НАТЯЖЕНИЕ"
+    },
+    {
+        "Id_Role":  72,
+        "Id_child":  140,
+        "Id_parent":  139,
+        "Class":  "12/01403",
+        "Word":  "ПОВЕРХНОСТНЫЙ"
+    },
+    {
+        "Id_Role":  73,
+        "Id_child":  141,
+        "Id_parent":  0,
+        "Class":  "11093",
+        "Word":  "ПРЕДЕЛ"
+    },
+    {
+        "Id_Role":  73,
+        "Id_child":  142,
+        "Id_parent":  141,
+        "Class":  "12/01903",
+        "Word":  "ПРОЧНОСТЬ"
+    },
+    {
+        "Id_Role":  74,
+        "Id_child":  143,
+        "Id_parent":  0,
+        "Class":  "11093",
+        "Word":  "ПРЕДЕЛ"
+    },
+    {
+        "Id_Role":  74,
+        "Id_child":  144,
+        "Id_parent":  143,
+        "Class":  "157",
+        "Word":  "ТЕКУЧЕСТЬ"
+    },
+    {
+        "Id_Role":  75,
+        "Id_child":  145,
+        "Id_parent":  0,
+        "Class":  "121112/03",
+        "Word":  "ВЯЗКОСТЬ"
+    },
+    {
+        "Id_Role":  75,
+        "Id_child":  146,
+        "Id_parent":  145,
+        "Class":  "154",
+        "Word":  "ДИНАМИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  76,
+        "Id_child":  147,
+        "Id_parent":  0,
+        "Class":  "121112/03",
+        "Word":  "ВЯЗКОСТЬ"
+    },
+    {
+        "Id_Role":  76,
+        "Id_child":  148,
+        "Id_parent":  147,
+        "Class":  "14214",
+        "Word":  "КИНЕМАТИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  77,
+        "Id_child":  149,
+        "Id_parent":  0,
+        "Class":  "12/01902",
+        "Word":  "ТВЕРДОСТЬ"
+    },
+    {
+        "Id_Role":  78,
+        "Id_child":  150,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  78,
+        "Id_child":  151,
+        "Id_parent":  150,
+        "Class":  "121323/1",
+        "Word":  "СОПРОТИВЛЕНИЕ"
+    },
+    {
+        "Id_Role":  78,
+        "Id_child":  152,
+        "Id_parent":  151,
+        "Class":  "14214",
+        "Word":  "ГИДРОДИНАМИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  79,
+        "Id_child":  153,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  79,
+        "Id_child":  154,
+        "Id_parent":  153,
+        "Class":  "152102",
+        "Word":  "ПОГЛОЩЕНИЕ"
+    },
+    {
+        "Id_Role":  79,
+        "Id_child":  155,
+        "Id_parent":  154,
+        "Class":  "14215/2 ",
+        "Word":  "ВОЛНА"
+    },
+    {
+        "Id_Role":  79,
+        "Id_child":  156,
+        "Id_parent":  155,
+        "Class":  "12/006",
+        "Word":  "АКУСТИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  80,
+        "Id_child":  157,
+        "Id_parent":  0,
+        "Class":  "12/02004",
+        "Word":  "КРИВИЗНА"
+    },
+    {
+        "Id_Role":  80,
+        "Id_child":  158,
+        "Id_parent":  157,
+        "Class":  "1210/062",
+        "Word":  "ПОВЕРХНОСТЬ"
+    },
+    {
+        "Id_Role":  81,
+        "Id_child":  159,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  81,
+        "Id_child":  160,
+        "Id_parent":  159,
+        "Class":  "15320",
+        "Word":  "ДИСЛОКАЦИЯ"
+    },
+    {
+        "Id_Role":  82,
+        "Id_child":  161,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  82,
+        "Id_child":  162,
+        "Id_parent":  161,
+        "Class":  "12/003",
+        "Word":  "ДЕФОРМАЦИЯ"
+    },
+    {
+        "Id_Role":  83,
+        "Id_child":  163,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  83,
+        "Id_child":  164,
+        "Id_parent":  163,
+        "Class":  "15314",
+        "Word":  "ПОЛЗУЧЕСТЬ"
+    },
+    {
+        "Id_Role":  84,
+        "Id_child":  165,
+        "Id_parent":  0,
+        "Class":  "121112/03",
+        "Word":  "ВЯЗКОСТЬ"
+    },
+    {
+        "Id_Role":  84,
+        "Id_child":  166,
+        "Id_parent":  165,
+        "Class":  "1520310",
+        "Word":  "УДАРНЫЙ"
+    },
+    {
+        "Id_Role":  85,
+        "Id_child":  167,
+        "Id_parent":  0,
+        "Class":  "120",
+        "Word":  "КОЛИЧЕСТВО"
+    },
+    {
+        "Id_Role":  85,
+        "Id_child":  168,
+        "Id_parent":  167,
+        "Class":  "1210/07",
+        "Word":  "ТРЕЩИНА"
+    },
+    {
+        "Id_Role":  85,
+        "Id_child":  169,
+        "Id_parent":  168,
+        "Class":  "",
+        "Word":  "В"
+    },
+    {
+        "Id_Role":  85,
+        "Id_child":  170,
+        "Id_parent":  169,
+        "Class":  "1210/08",
+        "Word":  "ЕДИНИЦА"
+    },
+    {
+        "Id_Role":  85,
+        "Id_child":  171,
+        "Id_parent":  170,
+        "Class":  "12/016",
+        "Word":  "ОБЪЕМ"
+    },
+    {
+        "Id_Role":  86,
+        "Id_child":  172,
+        "Id_parent":  0,
+        "Class":  "110162",
+        "Word":  "ПОКАЗАТЕЛЬ"
+    },
+    {
+        "Id_Role":  86,
+        "Id_child":  173,
+        "Id_parent":  172,
+        "Class":  "1210/07",
+        "Word":  "ПОРИСТОСТЬ"
+    },
+    {
+        "Id_Role":  86,
+        "Id_child":  174,
+        "Id_parent":  173,
+        "Class":  "1100/07",
+        "Word":  "ОБЩИЙ"
+    },
+    {
+        "Id_Role":  87,
+        "Id_child":  175,
+        "Id_parent":  0,
+        "Class":  "16/03",
+        "Word":  "ЧАСТОТА"
+    },
+    {
+        "Id_Role":  87,
+        "Id_child":  176,
+        "Id_parent":  175,
+        "Class":  "15406",
+        "Word":  "ВРАЩЕНИЕ"
+    },
+    {
+        "Id_Role":  88,
+        "Id_child":  177,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КПД"
+    },
+    {
+        "Id_Role":  89,
+        "Id_child":  178,
+        "Id_parent":  0,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРА"
+    },
+    {
+        "Id_Role":  90,
+        "Id_child":  179,
+        "Id_parent":  0,
+        "Class":  "12/002",
+        "Word":  "ГРАДИЕНТ"
+    },
+    {
+        "Id_Role":  90,
+        "Id_child":  180,
+        "Id_parent":  179,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРА"
+    },
+    {
+        "Id_Role":  91,
+        "Id_child":  181,
+        "Id_parent":  0,
+        "Class":  "1100/11",
+        "Word":  "РАЗНОСТЬ"
+    },
+    {
+        "Id_Role":  91,
+        "Id_child":  182,
+        "Id_parent":  181,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРА"
+    },
+    {
+        "Id_Role":  92,
+        "Id_child":  183,
+        "Id_parent":  0,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРА"
+    },
+    {
+        "Id_Role":  92,
+        "Id_child":  184,
+        "Id_parent":  183,
+        "Class":  "1100/11",
+        "Word":  "НЕОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  93,
+        "Id_child":  185,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  93,
+        "Id_child":  186,
+        "Id_parent":  185,
+        "Class":  "150",
+        "Word":  "ИЗМЕНЕНИЕ"
+    },
+    {
+        "Id_Role":  93,
+        "Id_child":  187,
+        "Id_parent":  186,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРА"
+    },
+    {
+        "Id_Role":  94,
+        "Id_child":  188,
+        "Id_parent":  0,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРА"
+    },
+    {
+        "Id_Role":  94,
+        "Id_child":  189,
+        "Id_parent":  188,
+        "Class":  "12/001",
+        "Word":  "ПЕРЕХОД"
+    },
+    {
+        "Id_Role":  94,
+        "Id_child":  190,
+        "Id_parent":  189,
+        "Class":  "11321",
+        "Word":  "ФАЗОВЫЙ"
+    },
+    {
+        "Id_Role":  95,
+        "Id_child":  191,
+        "Id_parent":  0,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРА"
+    },
+    {
+        "Id_Role":  95,
+        "Id_child":  192,
+        "Id_parent":  191,
+        "Class":  "12/0104",
+        "Word":  "ПЛАВЛЕНИЕ"
+    },
+    {
+        "Id_Role":  96,
+        "Id_child":  193,
+        "Id_parent":  0,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРА"
+    },
+    {
+        "Id_Role":  96,
+        "Id_child":  194,
+        "Id_parent":  193,
+        "Class":  "12/0104",
+        "Word":  "КИПЕНИЕ"
+    },
+    {
+        "Id_Role":  97,
+        "Id_child":  195,
+        "Id_parent":  0,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРА"
+    },
+    {
+        "Id_Role":  97,
+        "Id_child":  196,
+        "Id_parent":  195,
+        "Class":  "12/001",
+        "Word":  "ПЕРЕХОД"
+    },
+    {
+        "Id_Role":  97,
+        "Id_child":  197,
+        "Id_parent":  196,
+        "Class":  "",
+        "Word":  "В"
+    },
+    {
+        "Id_Role":  97,
+        "Id_child":  198,
+        "Id_parent":  197,
+        "Class":  "1113",
+        "Word":  "СОСТОЯНИЕ"
+    },
+    {
+        "Id_Role":  97,
+        "Id_child":  199,
+        "Id_parent":  198,
+        "Class":  "14215/2",
+        "Word":  "СВЕРХПРОВОДЯЩИЙ"
+    },
+    {
+        "Id_Role":  98,
+        "Id_child":  200,
+        "Id_parent":  0,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРА"
+    },
+    {
+        "Id_Role":  98,
+        "Id_child":  201,
+        "Id_parent":  200,
+        "Class":  "14215/302",
+        "Word":  "КЮРИ"
+    },
+    {
+        "Id_Role":  99,
+        "Id_child":  202,
+        "Id_parent":  0,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРА"
+    },
+    {
+        "Id_Role":  99,
+        "Id_child":  203,
+        "Id_parent":  202,
+        "Class":  "1226",
+        "Word":  "ЭЛЕКТРОННЫЙ"
+    },
+    {
+        "Id_Role":  100,
+        "Id_child":  204,
+        "Id_parent":  0,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРА"
+    },
+    {
+        "Id_Role":  100,
+        "Id_child":  205,
+        "Id_parent":  204,
+        "Class":  "15204",
+        "Word":  "ШУМОВОЙ"
+    },
+    {
+        "Id_Role":  101,
+        "Id_child":  206,
+        "Id_parent":  0,
+        "Class":  "154221",
+        "Word":  "ДАВЛЕНИЕ"
+    },
+    {
+        "Id_Role":  102,
+        "Id_child":  207,
+        "Id_parent":  0,
+        "Class":  "1100/11",
+        "Word":  "РАЗНОСТЬ"
+    },
+    {
+        "Id_Role":  102,
+        "Id_child":  208,
+        "Id_parent":  207,
+        "Class":  "154221",
+        "Word":  "ДАВЛЕНИЕ"
+    },
+    {
+        "Id_Role":  103,
+        "Id_child":  209,
+        "Id_parent":  0,
+        "Class":  "12/002",
+        "Word":  "ГРАДИЕНТ"
+    },
+    {
+        "Id_Role":  103,
+        "Id_child":  210,
+        "Id_parent":  209,
+        "Class":  "154221",
+        "Word":  "ДАВЛЕНИЕ"
+    },
+    {
+        "Id_Role":  104,
+        "Id_child":  211,
+        "Id_parent":  0,
+        "Class":  "12/0102",
+        "Word":  "ТЕПЛОЕМКОСТЬ"
+    },
+    {
+        "Id_Role":  104,
+        "Id_child":  212,
+        "Id_parent":  211,
+        "Class":  "14215/308",
+        "Word":  "МОЛЯРНЫЙ"
+    },
+    {
+        "Id_Role":  105,
+        "Id_child":  213,
+        "Id_parent":  0,
+        "Class":  "12/0102",
+        "Word":  "ТЕПЛОЕМКОСТЬ"
+    },
+    {
+        "Id_Role":  105,
+        "Id_child":  214,
+        "Id_parent":  213,
+        "Class":  "1109",
+        "Word":  "УДЕЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  106,
+        "Id_child":  215,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  106,
+        "Id_child":  216,
+        "Id_parent":  215,
+        "Class":  "12/0102",
+        "Word":  "ТЕПЛОПРОВОДНОСТЬ"
+    },
+    {
+        "Id_Role":  107,
+        "Id_child":  217,
+        "Id_parent":  0,
+        "Class":  "1210/0802",
+        "Word":  "КОНЦЕНТРАЦИЯ"
+    },
+    {
+        "Id_Role":  108,
+        "Id_child":  219,
+        "Id_parent":  0,
+        "Class":  "1210/0802",
+        "Word":  "КОНЦЕНТРАЦИЯ"
+    },
+    {
+        "Id_Role":  108,
+        "Id_child":  220,
+        "Id_parent":  219,
+        "Class":  "12/0151",
+        "Word":  "МАССОВЫЙ"
+    },
+    {
+        "Id_Role":  109,
+        "Id_child":  221,
+        "Id_parent":  0,
+        "Class":  "1210/0802",
+        "Word":  "КОНЦЕНТРАЦИЯ"
+    },
+    {
+        "Id_Role":  109,
+        "Id_child":  222,
+        "Id_parent":  221,
+        "Class":  "14215/308",
+        "Word":  "МОЛЯРНЫЙ"
+    },
+    {
+        "Id_Role":  110,
+        "Id_child":  223,
+        "Id_parent":  0,
+        "Class":  "1210/0802",
+        "Word":  "КОНЦЕНТРАЦИЯ"
+    },
+    {
+        "Id_Role":  110,
+        "Id_child":  224,
+        "Id_parent":  223,
+        "Class":  "1100/03",
+        "Word":  "ОТНОСИТЕЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  111,
+        "Id_child":  225,
+        "Id_parent":  0,
+        "Class":  "1210/0802",
+        "Word":  "КОНЦЕНТРАЦИЯ"
+    },
+    {
+        "Id_Role":  111,
+        "Id_child":  226,
+        "Id_parent":  225,
+        "Class":  "1210/0841",
+        "Word":  "ДОЛЕВОЙ"
+    },
+    {
+        "Id_Role":  112,
+        "Id_child":  227,
+        "Id_parent":  0,
+        "Class":  "12/002",
+        "Word":  "ГРАДИЕНТ"
+    },
+    {
+        "Id_Role":  112,
+        "Id_child":  228,
+        "Id_parent":  227,
+        "Class":  "1210/0802",
+        "Word":  "КОНЦЕНТРАЦИЯ"
+    },
+    {
+        "Id_Role":  113,
+        "Id_child":  229,
+        "Id_parent":  0,
+        "Class":  "1100/11",
+        "Word":  "РАЗНОСТЬ"
+    },
+    {
+        "Id_Role":  113,
+        "Id_child":  230,
+        "Id_parent":  229,
+        "Class":  "1210/0802",
+        "Word":  "КОНЦЕНТРАЦИЯ"
+    },
+    {
+        "Id_Role":  114,
+        "Id_child":  231,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  114,
+        "Id_child":  232,
+        "Id_parent":  231,
+        "Class":  "150",
+        "Word":  "ИЗМЕНЕНИЕ"
+    },
+    {
+        "Id_Role":  114,
+        "Id_child":  233,
+        "Id_parent":  232,
+        "Class":  "1210/0802",
+        "Word":  "КОНЦЕНТРАЦИЯ"
+    },
+    {
+        "Id_Role":  114,
+        "Id_child":  234,
+        "Id_parent":  233,
+        "Class":  "12/0151",
+        "Word":  "МАССОВЫЙ"
+    },
+    {
+        "Id_Role":  115,
+        "Id_child":  235,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  115,
+        "Id_child":  236,
+        "Id_parent":  235,
+        "Class":  "150",
+        "Word":  "ИЗМЕНЕНИЕ"
+    },
+    {
+        "Id_Role":  115,
+        "Id_child":  237,
+        "Id_parent":  236,
+        "Class":  "1210/0802",
+        "Word":  "КОНЦЕНТРАЦИЯ"
+    },
+    {
+        "Id_Role":  116,
+        "Id_child":  238,
+        "Id_parent":  0,
+        "Class":  "13155",
+        "Word":  "СПОСОБНОСТЬ"
+    },
+    {
+        "Id_Role":  116,
+        "Id_child":  239,
+        "Id_parent":  238,
+        "Class":  "12111",
+        "Word":  "АДСОРБЦИОННЫЙ"
+    },
+    {
+        "Id_Role":  117,
+        "Id_child":  240,
+        "Id_parent":  0,
+        "Class":  "12/0102",
+        "Word":  "ТЕПЛОТА"
+    },
+    {
+        "Id_Role":  117,
+        "Id_child":  241,
+        "Id_parent":  240,
+        "Class":  "14215/308",
+        "Word":  "МОЛЯРНЫЙ"
+    },
+    {
+        "Id_Role":  117,
+        "Id_child":  242,
+        "Id_parent":  240,
+        "Class":  "1211",
+        "Word":  "АДСОРБЦИЯ"
+    },
+    {
+        "Id_Role":  118,
+        "Id_child":  243,
+        "Id_parent":  0,
+        "Class":  "1574",
+        "Word":  "РАСТВОРИМОСТЬ"
+    },
+    {
+        "Id_Role":  119,
+        "Id_child":  244,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  119,
+        "Id_child":  245,
+        "Id_parent":  244,
+        "Class":  "1210/0801",
+        "Word":  "РАСПЫЛЕНИЕ"
+    },
+    {
+        "Id_Role":  120,
+        "Id_child":  246,
+        "Id_parent":  0,
+        "Class":  "110113",
+        "Word":  "СТЕПЕНЬ"
+    },
+    {
+        "Id_Role":  120,
+        "Id_child":  247,
+        "Id_parent":  246,
+        "Class":  "1103",
+        "Word":  "ПОРЯДОК"
+    },
+    {
+        "Id_Role":  120,
+        "Id_child":  248,
+        "Id_parent":  247,
+        "Class":  "12/0010",
+        "Word":  "ДАЛЬНИЙ"
+    },
+    {
+        "Id_Role":  121,
+        "Id_child":  249,
+        "Id_parent":  0,
+        "Class":  "1100/11",
+        "Word":  "РАЗНОСТЬ"
+    },
+    {
+        "Id_Role":  121,
+        "Id_child":  250,
+        "Id_parent":  249,
+        "Class":  "12/0151",
+        "Word":  "МАССА"
+    },
+    {
+        "Id_Role":  121,
+        "Id_child":  251,
+        "Id_parent":  250,
+        "Class":  "14215/308",
+        "Word":  "МОЛЯРНЫЙ"
+    },
+    {
+        "Id_Role":  122,
+        "Id_child":  252,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  122,
+        "Id_child":  253,
+        "Id_parent":  252,
+        "Class":  "12/01912",
+        "Word":  "ТЕРМОСТОЙКОСТЬ"
+    },
+    {
+        "Id_Role":  123,
+        "Id_child":  254,
+        "Id_parent":  0,
+        "Class":  "15422",
+        "Word":  "АКТИВНОСТЬ"
+    },
+    {
+        "Id_Role":  124,
+        "Id_child":  255,
+        "Id_parent":  0,
+        "Class":  "110113",
+        "Word":  "СТЕПЕНЬ"
+    },
+    {
+        "Id_Role":  124,
+        "Id_child":  256,
+        "Id_parent":  255,
+        "Class":  "16/011",
+        "Word":  "НЕСТЕХИОМЕТРИЧНОСТЬ"
+    },
+    {
+        "Id_Role":  125,
+        "Id_child":  257,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  125,
+        "Id_child":  258,
+        "Id_parent":  257,
+        "Class":  "153",
+        "Word":  "ДИФФУЗИЯ"
+    },
+    {
+        "Id_Role":  126,
+        "Id_child":  259,
+        "Id_parent":  0,
+        "Class":  "14215/2",
+        "Word":  "ЭНТРОПИЯ"
+    },
+    {
+        "Id_Role":  127,
+        "Id_child":  260,
+        "Id_parent":  0,
+        "Class":  "15422",
+        "Word":  "АКТИВНОСТЬ"
+    },
+    {
+        "Id_Role":  127,
+        "Id_child":  261,
+        "Id_parent":  260,
+        "Class":  "14216/1",
+        "Word":  "КАТАЛИТИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  128,
+        "Id_child":  262,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  128,
+        "Id_child":  263,
+        "Id_parent":  262,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРНЫЙ"
+    },
+    {
+        "Id_Role":  128,
+        "Id_child":  264,
+        "Id_parent":  262,
+        "Class":  "12/01406",
+        "Word":  "РАСШИРЕНИЕ"
+    },
+    {
+        "Id_Role":  128,
+        "Id_child":  265,
+        "Id_parent":  264,
+        "Class":  "140031",
+        "Word":  "ЛИНЕЙНЫЙ"
+    },
+    {
+        "Id_Role":  129,
+        "Id_child":  266,
+        "Id_parent":  0,
+        "Class":  "1210/0802",
+        "Word":  "КОНЦЕНТРАЦИЯ"
+    },
+    {
+        "Id_Role":  129,
+        "Id_child":  267,
+        "Id_parent":  266,
+        "Class":  "1101112",
+        "Word":  "ДЕФЕКТ"
+    },
+    {
+        "Id_Role":  130,
+        "Id_child":  268,
+        "Id_parent":  0,
+        "Class":  "1574",
+        "Word":  "РАСТВОРИМОСТЬ"
+    },
+    {
+        "Id_Role":  130,
+        "Id_child":  269,
+        "Id_parent":  268,
+        "Class":  "1100/03",
+        "Word":  "ОТНОСИТЕЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  131,
+        "Id_child":  270,
+        "Id_parent":  0,
+        "Class":  "110113",
+        "Word":  "СТЕПЕНЬ"
+    },
+    {
+        "Id_Role":  131,
+        "Id_child":  271,
+        "Id_parent":  270,
+        "Class":  "152102",
+        "Word":  "ПЕРЕСЫЩЕНИЕ"
+    },
+    {
+        "Id_Role":  131,
+        "Id_child":  272,
+        "Id_parent":  271,
+        "Class":  "12116",
+        "Word":  "РАСТВОР"
+    },
+    {
+        "Id_Role":  132,
+        "Id_child":  273,
+        "Id_parent":  0,
+        "Class":  "12/016",
+        "Word":  "ОБЪЕМ"
+    },
+    {
+        "Id_Role":  132,
+        "Id_child":  274,
+        "Id_parent":  273,
+        "Class":  "1226",
+        "Word":  "АТОМНЫЙ"
+    },
+    {
+        "Id_Role":  133,
+        "Id_child":  275,
+        "Id_parent":  0,
+        "Class":  "11091",
+        "Word":  "ДОЗА"
+    },
+    {
+        "Id_Role":  133,
+        "Id_child":  276,
+        "Id_parent":  275,
+        "Class":  "1114",
+        "Word":  "КРИТИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  133,
+        "Id_child":  277,
+        "Id_parent":  275,
+        "Class":  "111001",
+        "Word":  "ОБРАЗОВАНИЕ"
+    },
+    {
+        "Id_Role":  133,
+        "Id_child":  278,
+        "Id_parent":  277,
+        "Class":  "11016/06",
+        "Word":  "ДЕФИЦИТА"
+    },
+    {
+        "Id_Role":  134,
+        "Id_child":  279,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  134,
+        "Id_child":  280,
+        "Id_parent":  279,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРОПРОВОДНОСТЬ"
+    },
+    {
+        "Id_Role":  135,
+        "Id_child":  281,
+        "Id_parent":  0,
+        "Class":  "15422",
+        "Word":  "ЗАРЯД"
+    },
+    {
+        "Id_Role":  135,
+        "Id_child":  282,
+        "Id_parent":  281,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  136,
+        "Id_child":  283,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  136,
+        "Id_child":  284,
+        "Id_parent":  283,
+        "Class":  "12/01403",
+        "Word":  "ПОВЕРХНОСТНЫЙ"
+    },
+    {
+        "Id_Role":  136,
+        "Id_child":  285,
+        "Id_parent":  283,
+        "Class":  "15422",
+        "Word":  "ЗАРЯД"
+    },
+    {
+        "Id_Role":  136,
+        "Id_child":  286,
+        "Id_parent":  285,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  137,
+        "Id_child":  287,
+        "Id_parent":  0,
+        "Class":  "1600",
+        "Word":  "МОМЕНТ"
+    },
+    {
+        "Id_Role":  137,
+        "Id_child":  288,
+        "Id_parent":  287,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  137,
+        "Id_child":  289,
+        "Id_parent":  287,
+        "Class":  "14215/1",
+        "Word":  "ДИПОЛЬ"
+    },
+    {
+        "Id_Role":  138,
+        "Id_child":  290,
+        "Id_parent":  0,
+        "Class":  "1210/06",
+        "Word":  "ПОЛЯРИЗОВАННОСТЬ"
+    },
+    {
+        "Id_Role":  139,
+        "Id_child":  291,
+        "Id_parent":  0,
+        "Class":  "153",
+        "Word":  "ПРОНИЦАЕМОСТЬ"
+    },
+    {
+        "Id_Role":  139,
+        "Id_child":  292,
+        "Id_parent":  291,
+        "Class":  "14215/2",
+        "Word":  "ДИЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  140,
+        "Id_child":  293,
+        "Id_parent":  0,
+        "Class":  "124/00",
+        "Word":  "ВОСПРИИМЧИВОСТЬ"
+    },
+    {
+        "Id_Role":  140,
+        "Id_child":  294,
+        "Id_parent":  293,
+        "Class":  "14215/2",
+        "Word":  "ДИЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  141,
+        "Id_child":  295,
+        "Id_parent":  0,
+        "Class":  "12/016",
+        "Word":  "ЕМКОСТЬ"
+    },
+    {
+        "Id_Role":  141,
+        "Id_child":  296,
+        "Id_parent":  295,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  142,
+        "Id_child":  297,
+        "Id_parent":  0,
+        "Class":  "121323/1",
+        "Word":  "СОПРОТИВЛЕНИЕ"
+    },
+    {
+        "Id_Role":  142,
+        "Id_child":  298,
+        "Id_parent":  297,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  143,
+        "Id_child":  299,
+        "Id_parent":  0,
+        "Class":  "153",
+        "Word":  "ПРОВОДИМОСТЬ"
+    },
+    {
+        "Id_Role":  143,
+        "Id_child":  300,
+        "Id_parent":  299,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  144,
+        "Id_child":  301,
+        "Id_parent":  0,
+        "Class":  "121323/1",
+        "Word":  "СОПРОТИВЛЕНИЕ"
+    },
+    {
+        "Id_Role":  144,
+        "Id_child":  302,
+        "Id_parent":  301,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  144,
+        "Id_child":  303,
+        "Id_parent":  301,
+        "Class":  "1109",
+        "Word":  "УДЕЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  145,
+        "Id_child":  304,
+        "Id_parent":  0,
+        "Class":  "153",
+        "Word":  "ПРОВОДИМОСТЬ"
+    },
+    {
+        "Id_Role":  145,
+        "Id_child":  305,
+        "Id_parent":  304,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  145,
+        "Id_child":  306,
+        "Id_parent":  304,
+        "Class":  "1109",
+        "Word":  "УДЕЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  146,
+        "Id_child":  307,
+        "Id_parent":  0,
+        "Class":  "14215/1",
+        "Word":  "ПОТЕНЦИАЛ"
+    },
+    {
+        "Id_Role":  146,
+        "Id_child":  308,
+        "Id_parent":  307,
+        "Class":  "1226",
+        "Word":  "ИОНИЗАЦИЯ"
+    },
+    {
+        "Id_Role":  147,
+        "Id_child":  309,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  147,
+        "Id_child":  310,
+        "Id_parent":  309,
+        "Class":  "1226",
+        "Word":  "ИОНИЗАЦИИ"
+    },
+    {
+        "Id_Role":  148,
+        "Id_child":  311,
+        "Id_parent":  0,
+        "Class":  "110113",
+        "Word":  "СТЕПЕНЬ"
+    },
+    {
+        "Id_Role":  148,
+        "Id_child":  312,
+        "Id_parent":  311,
+        "Class":  "1226",
+        "Word":  "ИОНИЗАЦИЯ"
+    },
+    {
+        "Id_Role":  148,
+        "Id_child":  313,
+        "Id_parent":  312,
+        "Class":  "12/01403",
+        "Word":  "ПОВЕРХНОСТНЫЙ"
+    },
+    {
+        "Id_Role":  149,
+        "Id_child":  314,
+        "Id_parent":  0,
+        "Class":  "16/011",
+        "Word":  "КОНСТАНТА"
+    },
+    {
+        "Id_Role":  149,
+        "Id_child":  315,
+        "Id_parent":  314,
+        "Class":  "1241303000",
+        "Word":  "ХОЛЛ"
+    },
+    {
+        "Id_Role":  150,
+        "Id_child":  316,
+        "Id_parent":  0,
+        "Class":  "121323/1",
+        "Word":  "СОПРОТИВЛЕНИЕ"
+    },
+    {
+        "Id_Role":  150,
+        "Id_child":  317,
+        "Id_parent":  316,
+        "Class":  "1241303000",
+        "Word":  "ХОЛЛ"
+    },
+    {
+        "Id_Role":  151,
+        "Id_child":  318,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  151,
+        "Id_child":  319,
+        "Id_parent":  318,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРНЫЙ"
+    },
+    {
+        "Id_Role":  151,
+        "Id_child":  320,
+        "Id_parent":  318,
+        "Class":  "121323/1",
+        "Word":  "СОПРОТИВЛЕНИЕ"
+    },
+    {
+        "Id_Role":  152,
+        "Id_child":  321,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  152,
+        "Id_child":  322,
+        "Id_parent":  321,
+        "Class":  "121324",
+        "Word":  "НОСИТЕЛЬ"
+    },
+    {
+        "Id_Role":  152,
+        "Id_child":  323,
+        "Id_parent":  322,
+        "Class":  "14215/2",
+        "Word":  "ТОК"
+    },
+    {
+        "Id_Role":  153,
+        "Id_child":  324,
+        "Id_parent":  0,
+        "Class":  "1116",
+        "Word":  "ЭФФЕКТИВНОСТЬ"
+    },
+    {
+        "Id_Role":  153,
+        "Id_child":  325,
+        "Id_parent":  324,
+        "Class":  "14215/2",
+        "Word":  "ТЕРМОЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  154,
+        "Id_child":  326,
+        "Id_parent":  0,
+        "Class":  "1210/0841",
+        "Word":  "ДОЛЯ"
+    },
+    {
+        "Id_Role":  154,
+        "Id_child":  327,
+        "Id_parent":  326,
+        "Class":  "153",
+        "Word":  "ПРОВОДИМОСТЬ"
+    },
+    {
+        "Id_Role":  154,
+        "Id_child":  328,
+        "Id_parent":  327,
+        "Class":  "1226",
+        "Word":  "ЭЛЕКТРОННЫЙ"
+    },
+    {
+        "Id_Role":  155,
+        "Id_child":  329,
+        "Id_parent":  0,
+        "Class":  "1210/0841",
+        "Word":  "ДОЛЯ"
+    },
+    {
+        "Id_Role":  155,
+        "Id_child":  330,
+        "Id_parent":  329,
+        "Class":  "153",
+        "Word":  "ПРОВОДИМОСТЬ"
+    },
+    {
+        "Id_Role":  155,
+        "Id_child":  331,
+        "Id_parent":  330,
+        "Class":  "1226",
+        "Word":  "ИОННЫЙ"
+    },
+    {
+        "Id_Role":  156,
+        "Id_child":  332,
+        "Id_parent":  0,
+        "Class":  "1515022",
+        "Word":  "СЕЧЕНИЕ"
+    },
+    {
+        "Id_Role":  156,
+        "Id_child":  333,
+        "Id_parent":  332,
+        "Class":  "1210/0801",
+        "Word":  "РАССЕЯНИЕ"
+    },
+    {
+        "Id_Role":  156,
+        "Id_child":  334,
+        "Id_parent":  332,
+        "Class":  "1116",
+        "Word":  "ЭФФЕКТИВНЫЙ"
+    },
+    {
+        "Id_Role":  157,
+        "Id_child":  335,
+        "Id_parent":  0,
+        "Class":  "14214/1",
+        "Word":  "ТАНГЕНС"
+    },
+    {
+        "Id_Role":  157,
+        "Id_child":  336,
+        "Id_parent":  335,
+        "Class":  "14214/2",
+        "Word":  "УГОЛ"
+    },
+    {
+        "Id_Role":  157,
+        "Id_child":  337,
+        "Id_parent":  336,
+        "Class":  "151531231",
+        "Word":  "ПОТЕРЬ"
+    },
+    {
+        "Id_Role":  157,
+        "Id_child":  338,
+        "Id_parent":  337,
+        "Class":  "14215/2",
+        "Word":  "ДИЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  158,
+        "Id_child":  339,
+        "Id_parent":  0,
+        "Class":  "1210/0802",
+        "Word":  "КОНЦЕНТРАЦИЯ"
+    },
+    {
+        "Id_Role":  158,
+        "Id_child":  340,
+        "Id_parent":  339,
+        "Class":  "1226",
+        "Word":  "ЭКСИТОН"
+    },
+    {
+        "Id_Role":  159,
+        "Id_child":  341,
+        "Id_parent":  0,
+        "Class":  "12/01903",
+        "Word":  "ПРОЧНОСТЬ"
+    },
+    {
+        "Id_Role":  159,
+        "Id_child":  342,
+        "Id_parent":  341,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  160,
+        "Id_child":  343,
+        "Id_parent":  0,
+        "Class":  "153",
+        "Word":  "ПРОНИЦАЕМОСТЬ"
+    },
+    {
+        "Id_Role":  160,
+        "Id_child":  344,
+        "Id_parent":  343,
+        "Class":  "12126",
+        "Word":  "МАГНИТНЫЙ"
+    },
+    {
+        "Id_Role":  161,
+        "Id_child":  345,
+        "Id_parent":  0,
+        "Class":  "124/00",
+        "Word":  "ВОСПРИИМЧИВОСТЬ"
+    },
+    {
+        "Id_Role":  161,
+        "Id_child":  346,
+        "Id_parent":  345,
+        "Class":  "12126",
+        "Word":  "МАГНИТНЫЙ"
+    },
+    {
+        "Id_Role":  162,
+        "Id_child":  347,
+        "Id_parent":  0,
+        "Class":  "1600",
+        "Word":  "МОМЕНТ"
+    },
+    {
+        "Id_Role":  162,
+        "Id_child":  348,
+        "Id_parent":  347,
+        "Class":  "12126",
+        "Word":  "МАГНИТНЫЙ"
+    },
+    {
+        "Id_Role":  162,
+        "Id_child":  349,
+        "Id_parent":  347,
+        "Class":  "14214/1",
+        "Word":  "ДИПОЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  163,
+        "Id_child":  350,
+        "Id_parent":  0,
+        "Class":  "12126",
+        "Word":  "НАМАГНИЧЕННОСТЬ"
+    },
+    {
+        "Id_Role":  164,
+        "Id_child":  351,
+        "Id_parent":  0,
+        "Class":  "11051",
+        "Word":  "ИНДУКТИВНОСТЬ"
+    },
+    {
+        "Id_Role":  165,
+        "Id_child":  352,
+        "Id_parent":  0,
+        "Class":  "11051",
+        "Word":  "ИНДУКТИВНОСТЬ"
+    },
+    {
+        "Id_Role":  165,
+        "Id_child":  353,
+        "Id_parent":  352,
+        "Class":  "1100/071",
+        "Word":  "ВЗАИМНЫЙ"
+    },
+    {
+        "Id_Role":  166,
+        "Id_child":  354,
+        "Id_parent":  0,
+        "Class":  "124/00",
+        "Word":  "ВОСПРИИМЧИВОСТЬ"
+    },
+    {
+        "Id_Role":  166,
+        "Id_child":  355,
+        "Id_parent":  354,
+        "Class":  "12126",
+        "Word":  "МАГНИТНЫЙ"
+    },
+    {
+        "Id_Role":  166,
+        "Id_child":  356,
+        "Id_parent":  354,
+        "Class":  "1109",
+        "Word":  "УДЕЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  167,
+        "Id_child":  357,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  167,
+        "Id_child":  358,
+        "Id_parent":  357,
+        "Class":  "12/010",
+        "Word":  "ТЕМПЕРАТУРНЫЙ"
+    },
+    {
+        "Id_Role":  167,
+        "Id_child":  359,
+        "Id_parent":  357,
+        "Class":  "124/00",
+        "Word":  "ВОСПРИИМЧИВОСТИ"
+    },
+    {
+        "Id_Role":  167,
+        "Id_child":  360,
+        "Id_parent":  359,
+        "Class":  "12126",
+        "Word":  "МАГНИТНЫЙ"
+    },
+    {
+        "Id_Role":  167,
+        "Id_child":  361,
+        "Id_parent":  359,
+        "Class":  "1109",
+        "Word":  "УДЕЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  168,
+        "Id_child":  362,
+        "Id_parent":  0,
+        "Class":  "110162",
+        "Word":  "ПОКАЗАТЕЛЬ"
+    },
+    {
+        "Id_Role":  168,
+        "Id_child":  363,
+        "Id_parent":  362,
+        "Class":  "150",
+        "Word":  "ПРЕЛОМЛЕНИЕ"
+    },
+    {
+        "Id_Role":  169,
+        "Id_child":  364,
+        "Id_parent":  0,
+        "Class":  "1100/11",
+        "Word":  "РАЗНОСТЬ"
+    },
+    {
+        "Id_Role":  169,
+        "Id_child":  365,
+        "Id_parent":  364,
+        "Class":  "110162",
+        "Word":  "ПОКАЗАТЕЛЬ"
+    },
+    {
+        "Id_Role":  169,
+        "Id_child":  366,
+        "Id_parent":  365,
+        "Class":  "150",
+        "Word":  "ПРЕЛОМЛЕНИЕ"
+    },
+    {
+        "Id_Role":  170,
+        "Id_child":  367,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  170,
+        "Id_child":  368,
+        "Id_parent":  367,
+        "Class":  "152102",
+        "Word":  "ПОГЛОЩЕНИЕ"
+    },
+    {
+        "Id_Role":  171,
+        "Id_child":  369,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  171,
+        "Id_child":  370,
+        "Id_parent":  369,
+        "Class":  "140031",
+        "Word":  "ЛИНЕЙНЫЙ"
+    },
+    {
+        "Id_Role":  171,
+        "Id_child":  371,
+        "Id_parent":  369,
+        "Class":  "152102",
+        "Word":  "ПОГЛОЩЕНИЕ"
+    },
+    {
+        "Id_Role":  172,
+        "Id_child":  372,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  172,
+        "Id_child":  373,
+        "Id_parent":  372,
+        "Class":  "12/0073",
+        "Word":  "ОТРАЖЕНИЕ"
+    },
+    {
+        "Id_Role":  173,
+        "Id_child":  374,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  173,
+        "Id_child":  375,
+        "Id_parent":  374,
+        "Class":  "151531231",
+        "Word":  "ПРОПУСКАНИЕ"
+    },
+    {
+        "Id_Role":  174,
+        "Id_child":  376,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  174,
+        "Id_child":  377,
+        "Id_parent":  376,
+        "Class":  "1210/0801",
+        "Word":  "РАССЕЯНИЕ"
+    },
+    {
+        "Id_Role":  175,
+        "Id_child":  378,
+        "Id_parent":  0,
+        "Class":  "13155",
+        "Word":  "СПОСОБНОСТЬ"
+    },
+    {
+        "Id_Role":  175,
+        "Id_child":  379,
+        "Id_parent":  378,
+        "Class":  "1210/0803",
+        "Word":  "ИСПУСКАТЕЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  176,
+        "Id_child":  380,
+        "Id_parent":  0,
+        "Class":  "16/011",
+        "Word":  "КОНСТАНТА"
+    },
+    {
+        "Id_Role":  176,
+        "Id_child":  381,
+        "Id_parent":  380,
+        "Class":  "15406",
+        "Word":  "ВРАЩЕНИЕ"
+    },
+    {
+        "Id_Role":  177,
+        "Id_child":  382,
+        "Id_parent":  0,
+        "Class":  "1210/061",
+        "Word":  "ГРАНИЦА"
+    },
+    {
+        "Id_Role":  177,
+        "Id_child":  383,
+        "Id_parent":  382,
+        "Class":  "12/0121",
+        "Word":  "КРАСНЫЙ"
+    },
+    {
+        "Id_Role":  177,
+        "Id_child":  384,
+        "Id_parent":  382,
+        "Class":  "114",
+        "Word":  "ФОТОЭФФЕКТ"
+    },
+    {
+        "Id_Role":  178,
+        "Id_child":  385,
+        "Id_parent":  0,
+        "Class":  "1210/061",
+        "Word":  "КРАЙ"
+    },
+    {
+        "Id_Role":  178,
+        "Id_child":  386,
+        "Id_parent":  385,
+        "Class":  "152102",
+        "Word":  "ПОГЛОЩЕНИЕ"
+    },
+    {
+        "Id_Role":  178,
+        "Id_child":  387,
+        "Id_parent":  386,
+        "Class":  "12411/08",
+        "Word":  "СОБСТВЕННЫЙ"
+    },
+    {
+        "Id_Role":  179,
+        "Id_child":  388,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  179,
+        "Id_child":  389,
+        "Id_parent":  388,
+        "Class":  "15421",
+        "Word":  "РЕКОМБИНАЦИЯ"
+    },
+    {
+        "Id_Role":  180,
+        "Id_child":  390,
+        "Id_parent":  0,
+        "Class":  "1515022",
+        "Word":  "СЕЧЕНИЕ"
+    },
+    {
+        "Id_Role":  180,
+        "Id_child":  391,
+        "Id_parent":  390,
+        "Class":  "153/04",
+        "Word":  "ПОПЕРЕЧНЫЙ"
+    },
+    {
+        "Id_Role":  180,
+        "Id_child":  392,
+        "Id_parent":  390,
+        "Class":  "152102",
+        "Word":  "ПОГЛОЩЕНИЕ"
+    },
+    {
+        "Id_Role":  180,
+        "Id_child":  393,
+        "Id_parent":  392,
+        "Class":  "1226",
+        "Word":  "Г-КВАНТ"
+    },
+    {
+        "Id_Role":  181,
+        "Id_child":  394,
+        "Id_parent":  0,
+        "Class":  "121320",
+        "Word":  "ПЬЕЗОМОДУЛЬ"
+    },
+    {
+        "Id_Role":  182,
+        "Id_child":  395,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  182,
+        "Id_child":  396,
+        "Id_parent":  395,
+        "Class":  "15410",
+        "Word":  "ТРЕНИЕ"
+    },
+    {
+        "Id_Role":  183,
+        "Id_child":  397,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  183,
+        "Id_child":  398,
+        "Id_parent":  397,
+        "Class":  "12/01910",
+        "Word":  "ЖЕСТКОСТЬ"
+    },
+    {
+        "Id_Role":  183,
+        "Id_child":  399,
+        "Id_parent":  398,
+        "Class":  "15213",
+        "Word":  "ИЗНОС"
+    },
+    {
+        "Id_Role":  184,
+        "Id_child":  400,
+        "Id_parent":  0,
+        "Class":  "1210/07",
+        "Word":  "ПОРИСТОСТЬ"
+    },
+    {
+        "Id_Role":  185,
+        "Id_child":  401,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  185,
+        "Id_child":  402,
+        "Id_parent":  401,
+        "Class":  "153",
+        "Word":  "ПРОНИЦАЕМОСТЬ"
+    },
+    {
+        "Id_Role":  186,
+        "Id_child":  403,
+        "Id_parent":  0,
+        "Class":  "121112/04",
+        "Word":  "ВЛАЖНОСТЬ"
+    },
+    {
+        "Id_Role":  186,
+        "Id_child":  404,
+        "Id_parent":  403,
+        "Class":  "1100/03",
+        "Word":  "ОТНОСИТЕЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  187,
+        "Id_child":  405,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  187,
+        "Id_child":  406,
+        "Id_parent":  405,
+        "Class":  "14214/4",
+        "Word":  "ИНТЕГРАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  187,
+        "Id_child":  407,
+        "Id_parent":  405,
+        "Class":  "14215/2",
+        "Word":  "ЭМИССИЯ"
+    },
+    {
+        "Id_Role":  187,
+        "Id_child":  408,
+        "Id_parent":  407,
+        "Class":  "1226",
+        "Word":  "ИОННО-ИОННЫЙ"
+    },
+    {
+        "Id_Role":  188,
+        "Id_child":  409,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  188,
+        "Id_child":  410,
+        "Id_parent":  409,
+        "Class":  "14214/4",
+        "Word":  "ИНТЕГРАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  188,
+        "Id_child":  411,
+        "Id_parent":  409,
+        "Class":  "14215/2",
+        "Word":  "ЭМИССИЯ"
+    },
+    {
+        "Id_Role":  188,
+        "Id_child":  412,
+        "Id_parent":  411,
+        "Class":  "1226",
+        "Word":  "ИОННО–ЭЛЕКТРОННЫЙ "
+    },
+    {
+        "Id_Role":  189,
+        "Id_child":  413,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "КОЭФФИЦИЕНТ"
+    },
+    {
+        "Id_Role":  189,
+        "Id_child":  414,
+        "Id_parent":  413,
+        "Class":  "14214/4",
+        "Word":  "ИНТЕГРАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  189,
+        "Id_child":  415,
+        "Id_parent":  413,
+        "Class":  "14215/2",
+        "Word":  "ЭМИССИЯ"
+    },
+    {
+        "Id_Role":  189,
+        "Id_child":  416,
+        "Id_parent":  415,
+        "Class":  "1226",
+        "Word":  "ЭЛЕКТРОННО–ЭЛЕКТРОННЫЙ "
+    },
+    {
+        "Id_Role":  190,
+        "Id_child":  417,
+        "Id_parent":  0,
+        "Class":  "1613",
+        "Word":  "ВРЕМЯ"
+    },
+    {
+        "Id_Role":  190,
+        "Id_child":  418,
+        "Id_parent":  417,
+        "Class":  "1210/06",
+        "Word":  "ПЕРЕПОЛЯРИЗАЦИЯ"
+    },
+    {
+        "Id_Role":  336,
+        "Id_child":  744,
+        "Id_parent":  0,
+        "Class":  "14215/1",
+        "Word":  "НАПРЯЖЕННОСТЬ"
+    },
+    {
+        "Id_Role":  336,
+        "Id_child":  745,
+        "Id_parent":  744,
+        "Class":  "14215/1",
+        "Word":  "ПОЛЕ"
+    },
+    {
+        "Id_Role":  336,
+        "Id_child":  746,
+        "Id_parent":  745,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  337,
+        "Id_child":  747,
+        "Id_parent":  0,
+        "Class":  "1100/11",
+        "Word":  "РАЗНОСТЬ"
+    },
+    {
+        "Id_Role":  337,
+        "Id_child":  748,
+        "Id_parent":  747,
+        "Class":  "14215/1",
+        "Word":  "ПОТЕНЦИАЛ"
+    },
+    {
+        "Id_Role":  338,
+        "Id_child":  749,
+        "Id_parent":  0,
+        "Class":  "15422",
+        "Word":  "СИЛА"
+    },
+    {
+        "Id_Role":  338,
+        "Id_child":  750,
+        "Id_parent":  749,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРОДВИЖУЩИЙ"
+    },
+    {
+        "Id_Role":  339,
+        "Id_child":  751,
+        "Id_parent":  0,
+        "Class":  "16/07",
+        "Word":  "ДЛИТЕЛЬНОСТЬ"
+    },
+    {
+        "Id_Role":  339,
+        "Id_child":  752,
+        "Id_parent":  751,
+        "Class":  "11051",
+        "Word":  "ИМПУЛЬС"
+    },
+    {
+        "Id_Role":  400,
+        "Id_child":  753,
+        "Id_parent":  0,
+        "Class":  "16/03",
+        "Word":  "ЧАСТОТА"
+    },
+    {
+        "Id_Role":  400,
+        "Id_child":  754,
+        "Id_parent":  753,
+        "Class":  "15413",
+        "Word":  "КОЛЕБАНИЕ"
+    },
+    {
+        "Id_Role":  400,
+        "Id_child":  755,
+        "Id_parent":  754,
+        "Class":  "14215/1",
+        "Word":  "ПОЛЕ"
+    },
+    {
+        "Id_Role":  400,
+        "Id_child":  756,
+        "Id_parent":  755,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  401,
+        "Id_child":  757,
+        "Id_parent":  0,
+        "Class":  "1100/13",
+        "Word":  "МОЩНОСТЬ"
+    },
+    {
+        "Id_Role":  401,
+        "Id_child":  758,
+        "Id_parent":  757,
+        "Class":  "11051",
+        "Word":  "ИМПУЛЬС"
+    },
+    {
+        "Id_Role":  402,
+        "Id_child":  759,
+        "Id_parent":  0,
+        "Class":  "12/002",
+        "Word":  "ГРАДИЕНТ"
+    },
+    {
+        "Id_Role":  402,
+        "Id_child":  760,
+        "Id_parent":  759,
+        "Class":  "14215/1",
+        "Word":  "НАПРЯЖЕННОСТЬ"
+    },
+    {
+        "Id_Role":  402,
+        "Id_child":  761,
+        "Id_parent":  760,
+        "Class":  "14215/1",
+        "Word":  "ПОЛЕ"
+    },
+    {
+        "Id_Role":  402,
+        "Id_child":  762,
+        "Id_parent":  761,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  403,
+        "Id_child":  763,
+        "Id_parent":  0,
+        "Class":  "11051",
+        "Word":  "ИНДУКЦИЯ"
+    },
+    {
+        "Id_Role":  403,
+        "Id_child":  764,
+        "Id_parent":  763,
+        "Class":  "12126",
+        "Word":  "МАГНИТНЫЙ"
+    },
+    {
+        "Id_Role":  404,
+        "Id_child":  765,
+        "Id_parent":  0,
+        "Class":  "14215/1",
+        "Word":  "НАПРЯЖЕННОСТЬ"
+    },
+    {
+        "Id_Role":  404,
+        "Id_child":  766,
+        "Id_parent":  765,
+        "Class":  "14215/1",
+        "Word":  "ПОЛЕ"
+    },
+    {
+        "Id_Role":  404,
+        "Id_child":  767,
+        "Id_parent":  766,
+        "Class":  "12126",
+        "Word":  "МАГНИТНЫЙ"
+    },
+    {
+        "Id_Role":  405,
+        "Id_child":  768,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  405,
+        "Id_child":  769,
+        "Id_parent":  768,
+        "Class":  "11051",
+        "Word":  "ИНДУКЦИЯ"
+    },
+    {
+        "Id_Role":  405,
+        "Id_child":  770,
+        "Id_parent":  769,
+        "Class":  "12126",
+        "Word":  "МАГНИТНЫЙ"
+    },
+    {
+        "Id_Role":  406,
+        "Id_child":  771,
+        "Id_parent":  0,
+        "Class":  "12/002",
+        "Word":  "ГРАДИЕНТ"
+    },
+    {
+        "Id_Role":  406,
+        "Id_child":  772,
+        "Id_parent":  771,
+        "Class":  "14215/1",
+        "Word":  "НАПРЯЖЕННОСТЬ"
+    },
+    {
+        "Id_Role":  406,
+        "Id_child":  773,
+        "Id_parent":  772,
+        "Class":  "14215/1",
+        "Word":  "ПОЛЕ"
+    },
+    {
+        "Id_Role":  406,
+        "Id_child":  774,
+        "Id_parent":  773,
+        "Class":  "12126",
+        "Word":  "МАГНИТНЫЙ"
+    },
+    {
+        "Id_Role":  407,
+        "Id_child":  775,
+        "Id_parent":  0,
+        "Class":  "14215/1",
+        "Word":  "НАПРЯЖЕННОСТЬ"
+    },
+    {
+        "Id_Role":  407,
+        "Id_child":  776,
+        "Id_parent":  775,
+        "Class":  "14215/1",
+        "Word":  "ПОЛЕ"
+    },
+    {
+        "Id_Role":  407,
+        "Id_child":  777,
+        "Id_parent":  776,
+        "Class":  "14215/2",
+        "Word":  "ГРАВИТАЦИОННЫЙ"
+    },
+    {
+        "Id_Role":  408,
+        "Id_child":  778,
+        "Id_parent":  0,
+        "Class":  "1100/11",
+        "Word":  "РАЗНОСТЬ"
+    },
+    {
+        "Id_Role":  408,
+        "Id_child":  779,
+        "Id_parent":  778,
+        "Class":  "14215/1",
+        "Word":  "ПОТЕНЦИАЛ"
+    },
+    {
+        "Id_Role":  408,
+        "Id_child":  780,
+        "Id_parent":  779,
+        "Class":  "14215/1",
+        "Word":  "ПОЛЕ"
+    },
+    {
+        "Id_Role":  408,
+        "Id_child":  781,
+        "Id_parent":  780,
+        "Class":  "14215/2",
+        "Word":  "ГРАВИТАЦИОННЫЙ"
+    },
+    {
+        "Id_Role":  409,
+        "Id_child":  782,
+        "Id_parent":  0,
+        "Class":  "12/002",
+        "Word":  "ГРАДИЕНТ"
+    },
+    {
+        "Id_Role":  409,
+        "Id_child":  783,
+        "Id_parent":  782,
+        "Class":  "14215/1",
+        "Word":  "ПОТЕНЦИАЛ"
+    },
+    {
+        "Id_Role":  409,
+        "Id_child":  784,
+        "Id_parent":  783,
+        "Class":  "14215/1",
+        "Word":  "ПОЛЕ"
+    },
+    {
+        "Id_Role":  409,
+        "Id_child":  785,
+        "Id_parent":  784,
+        "Class":  "14215/2",
+        "Word":  "ГРАВИТАЦИОННЫЙ"
+    },
+    {
+        "Id_Role":  410,
+        "Id_child":  788,
+        "Id_parent":  0,
+        "Class":  "15422",
+        "Word":  "СИЛА"
+    },
+    {
+        "Id_Role":  411,
+        "Id_child":  789,
+        "Id_parent":  0,
+        "Class":  "1100/11",
+        "Word":  "РАЗНОСТЬ"
+    },
+    {
+        "Id_Role":  411,
+        "Id_child":  790,
+        "Id_parent":  789,
+        "Class":  "15422",
+        "Word":  "СИЛА"
+    },
+    {
+        "Id_Role":  412,
+        "Id_child":  791,
+        "Id_parent":  0,
+        "Class":  "14215/1",
+        "Word":  "НАПРЯЖЕНИЕ"
+    },
+    {
+        "Id_Role":  413,
+        "Id_child":  792,
+        "Id_parent":  0,
+        "Class":  "1600",
+        "Word":  "МОМЕНТ"
+    },
+    {
+        "Id_Role":  413,
+        "Id_child":  793,
+        "Id_parent":  792,
+        "Class":  "15422",
+        "Word":  "СИЛА"
+    },
+    {
+        "Id_Role":  414,
+        "Id_child":  794,
+        "Id_parent":  0,
+        "Class":  "1100/13",
+        "Word":  "МОЩНОСТЬ"
+    },
+    {
+        "Id_Role":  415,
+        "Id_child":  795,
+        "Id_parent":  0,
+        "Class":  "16/03",
+        "Word":  "ЧАСТОТА"
+    },
+    {
+        "Id_Role":  415,
+        "Id_child":  796,
+        "Id_parent":  795,
+        "Class":  "11051",
+        "Word":  "ИМПУЛЬС"
+    },
+    {
+        "Id_Role":  416,
+        "Id_child":  797,
+        "Id_parent":  0,
+        "Class":  "121400",
+        "Word":  "РАСХОД"
+    },
+    {
+        "Id_Role":  416,
+        "Id_child":  798,
+        "Id_parent":  797,
+        "Class":  "12/016",
+        "Word":  "ОБЪЕМНЫЙ"
+    },
+    {
+        "Id_Role":  417,
+        "Id_child":  799,
+        "Id_parent":  0,
+        "Class":  "121400",
+        "Word":  "РАСХОД"
+    },
+    {
+        "Id_Role":  417,
+        "Id_child":  800,
+        "Id_parent":  799,
+        "Class":  "12/015",
+        "Word":  "МАССОВЫЙ"
+    },
+    {
+        "Id_Role":  418,
+        "Id_child":  801,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  418,
+        "Id_child":  802,
+        "Id_parent":  801,
+        "Class":  "121400",
+        "Word":  "РАСХОД"
+    },
+    {
+        "Id_Role":  418,
+        "Id_child":  803,
+        "Id_parent":  802,
+        "Class":  "12/016",
+        "Word":  "ОБЪЕМНЫЙ"
+    },
+    {
+        "Id_Role":  419,
+        "Id_child":  804,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  419,
+        "Id_child":  805,
+        "Id_parent":  804,
+        "Class":  "121400",
+        "Word":  "РАСХОД"
+    },
+    {
+        "Id_Role":  419,
+        "Id_child":  806,
+        "Id_parent":  805,
+        "Class":  "12/015",
+        "Word":  "МАССОВЫЙ"
+    },
+    {
+        "Id_Role":  420,
+        "Id_child":  807,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  420,
+        "Id_child":  808,
+        "Id_parent":  807,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  421,
+        "Id_child":  809,
+        "Id_parent":  0,
+        "Class":  "120",
+        "Word":  "КОЛИЧЕСТВО"
+    },
+    {
+        "Id_Role":  421,
+        "Id_child":  810,
+        "Id_parent":  809,
+        "Class":  "12/0102",
+        "Word":  "ТЕПЛОТА"
+    },
+    {
+        "Id_Role":  422,
+        "Id_child":  811,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  422,
+        "Id_child":  812,
+        "Id_parent":  811,
+        "Class":  "12/0102",
+        "Word":  "ТЕПЛОВОЙ"
+    },
+    {
+        "Id_Role":  423,
+        "Id_child":  813,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  423,
+        "Id_child":  814,
+        "Id_parent":  813,
+        "Class":  "12/01403",
+        "Word":  "ПОВЕРХНОСТНЫЙ"
+    },
+    {
+        "Id_Role":  423,
+        "Id_child":  815,
+        "Id_parent":  813,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  423,
+        "Id_child":  816,
+        "Id_parent":  815,
+        "Class":  "12/0102",
+        "Word":  "ТЕПЛОВОЙ"
+    },
+    {
+        "Id_Role":  424,
+        "Id_child":  817,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  424,
+        "Id_child":  818,
+        "Id_parent":  817,
+        "Class":  "12/016",
+        "Word":  "ОБЪЕМНЫЙ"
+    },
+    {
+        "Id_Role":  424,
+        "Id_child":  819,
+        "Id_parent":  817,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  424,
+        "Id_child":  820,
+        "Id_parent":  819,
+        "Class":  "12/0102",
+        "Word":  "ТЕПЛОВОЙ"
+    },
+    {
+        "Id_Role":  425,
+        "Id_child":  821,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  425,
+        "Id_child":  822,
+        "Id_parent":  821,
+        "Class":  "1226",
+        "Word":  "ЧАСТИЦА"
+    },
+    {
+        "Id_Role":  426,
+        "Id_child":  823,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  426,
+        "Id_child":  824,
+        "Id_parent":  823,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  426,
+        "Id_child":  825,
+        "Id_parent":  824,
+        "Class":  "1226",
+        "Word":  "ЧАСТИЦА"
+    },
+    {
+        "Id_Role":  427,
+        "Id_child":  826,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  427,
+        "Id_child":  827,
+        "Id_parent":  826,
+        "Class":  "1226",
+        "Word":  "ЧАСТИЦА"
+    },
+    {
+        "Id_Role":  428,
+        "Id_child":  828,
+        "Id_parent":  0,
+        "Class":  "15422",
+        "Word":  "ЭНЕРГИЯ"
+    },
+    {
+        "Id_Role":  428,
+        "Id_child":  829,
+        "Id_parent":  828,
+        "Class":  "1226",
+        "Word":  "ЧАСТИЦА"
+    },
+    {
+        "Id_Role":  429,
+        "Id_child":  830,
+        "Id_parent":  0,
+        "Class":  "110113",
+        "Word":  "СТЕПЕНЬ"
+    },
+    {
+        "Id_Role":  429,
+        "Id_child":  831,
+        "Id_parent":  830,
+        "Class":  "1226",
+        "Word":  "ИОНИЗАЦИЯ"
+    },
+    {
+        "Id_Role":  430,
+        "Id_child":  832,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  430,
+        "Id_child":  833,
+        "Id_parent":  832,
+        "Class":  "111001",
+        "Word":  "ОБРАЗОВАНИЕ"
+    },
+    {
+        "Id_Role":  430,
+        "Id_child":  834,
+        "Id_parent":  833,
+        "Class":  "12421",
+        "Word":  "ПАРА"
+    },
+    {
+        "Id_Role":  430,
+        "Id_child":  835,
+        "Id_parent":  834,
+        "Class":  "1226",
+        "Word":  "ИОН"
+    },
+    {
+        "Id_Role":  431,
+        "Id_child":  836,
+        "Id_parent":  0,
+        "Class":  "14214/2",
+        "Word":  "УГОЛ"
+    },
+    {
+        "Id_Role":  431,
+        "Id_child":  837,
+        "Id_parent":  836,
+        "Class":  "15404",
+        "Word":  "ПАДЕНИЕ"
+    },
+    {
+        "Id_Role":  432,
+        "Id_child":  838,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  432,
+        "Id_child":  839,
+        "Id_parent":  838,
+        "Class":  "14214/4",
+        "Word":  "ИНТЕГРАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  432,
+        "Id_child":  840,
+        "Id_parent":  838,
+        "Class":  "1226",
+        "Word":  "ЧАСТИЦА"
+    },
+    {
+        "Id_Role":  433,
+        "Id_child":  841,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  433,
+        "Id_child":  842,
+        "Id_parent":  841,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  433,
+        "Id_child":  843,
+        "Id_parent":  842,
+        "Class":  "14214/4",
+        "Word":  "ИНТЕГРАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  434,
+        "Id_child":  844,
+        "Id_parent":  0,
+        "Class":  "12/01403",
+        "Word":  "ГЛУБИНА"
+    },
+    {
+        "Id_Role":  434,
+        "Id_child":  845,
+        "Id_parent":  844,
+        "Class":  "153",
+        "Word":  "ПРОНИКНОВЕНИЕ"
+    },
+    {
+        "Id_Role":  434,
+        "Id_child":  846,
+        "Id_parent":  845,
+        "Class":  "1221",
+        "Word":  "ПУЧОК"
+    },
+    {
+        "Id_Role":  435,
+        "Id_child":  847,
+        "Id_parent":  0,
+        "Class":  "16/03",
+        "Word":  "ЧАСТОТА"
+    },
+    {
+        "Id_Role":  435,
+        "Id_child":  848,
+        "Id_parent":  847,
+        "Class":  "15413",
+        "Word":  "КОЛЕБАНИЙ"
+    },
+    {
+        "Id_Role":  436,
+        "Id_child":  849,
+        "Id_parent":  0,
+        "Class":  "16/03",
+        "Word":  "ЧАСТОТА"
+    },
+    {
+        "Id_Role":  436,
+        "Id_child":  850,
+        "Id_parent":  849,
+        "Class":  "14214/2",
+        "Word":  "КРУГОВОЙ"
+    },
+    {
+        "Id_Role":  437,
+        "Id_child":  851,
+        "Id_parent":  0,
+        "Class":  "16/03",
+        "Word":  "ЧАСТОТА"
+    },
+    {
+        "Id_Role":  437,
+        "Id_child":  852,
+        "Id_parent":  851,
+        "Class":  "1201",
+        "Word":  "ЦИКЛИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  438,
+        "Id_child":  853,
+        "Id_parent":  0,
+        "Class":  "12/01404",
+        "Word":  "ДЛИНА"
+    },
+    {
+        "Id_Role":  438,
+        "Id_child":  854,
+        "Id_parent":  853,
+        "Class":  "14215/2",
+        "Word":  "ВОЛНА"
+    },
+    {
+        "Id_Role":  439,
+        "Id_child":  855,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  439,
+        "Id_child":  856,
+        "Id_parent":  855,
+        "Class":  "14215/1",
+        "Word":  "ФАЗОВЫЙ"
+    },
+    {
+        "Id_Role":  440,
+        "Id_child":  857,
+        "Id_parent":  0,
+        "Class":  "14215/1",
+        "Word":  "АМПЛИТУДА"
+    },
+    {
+        "Id_Role":  440,
+        "Id_child":  858,
+        "Id_parent":  857,
+        "Class":  "15413",
+        "Word":  "КОЛЕБАНИЕ"
+    },
+    {
+        "Id_Role":  441,
+        "Id_child":  859,
+        "Id_parent":  0,
+        "Class":  "1100/12",
+        "Word":  "ИНТЕНСИВНОСТЬ"
+    },
+    {
+        "Id_Role":  441,
+        "Id_child":  860,
+        "Id_parent":  859,
+        "Class":  "12/006",
+        "Word":  "ЗВУК"
+    },
+    {
+        "Id_Role":  442,
+        "Id_child":  861,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  442,
+        "Id_child":  862,
+        "Id_parent":  861,
+        "Class":  "15422",
+        "Word":  "ЭНЕРГИЯ"
+    },
+    {
+        "Id_Role":  442,
+        "Id_child":  863,
+        "Id_parent":  862,
+        "Class":  "12/006",
+        "Word":  "ЗВУКОВОЙ"
+    },
+    {
+        "Id_Role":  443,
+        "Id_child":  864,
+        "Id_parent":  0,
+        "Class":  "110113",
+        "Word":  "УРОВЕНЬ"
+    },
+    {
+        "Id_Role":  443,
+        "Id_child":  865,
+        "Id_parent":  864,
+        "Class":  "1542212",
+        "Word":  "ДАВЛЕНИЕ"
+    },
+    {
+        "Id_Role":  443,
+        "Id_child":  866,
+        "Id_parent":  865,
+        "Class":  "12/006",
+        "Word":  "ЗВУКОВОЙ"
+    },
+    {
+        "Id_Role":  444,
+        "Id_child":  867,
+        "Id_parent":  0,
+        "Class":  "1542212",
+        "Word":  "ДАВЛЕНИЕ"
+    },
+    {
+        "Id_Role":  444,
+        "Id_child":  868,
+        "Id_parent":  867,
+        "Class":  "12/007",
+        "Word":  "ИЗЛУЧЕНИЕ"
+    },
+    {
+        "Id_Role":  444,
+        "Id_child":  869,
+        "Id_parent":  868,
+        "Class":  "12/006",
+        "Word":  "ЗВУКОВОЙ"
+    },
+    {
+        "Id_Role":  445,
+        "Id_child":  870,
+        "Id_parent":  0,
+        "Class":  "14214/2",
+        "Word":  "УГОЛ"
+    },
+    {
+        "Id_Role":  445,
+        "Id_child":  871,
+        "Id_parent":  870,
+        "Class":  "12/0073",
+        "Word":  "ОТРАЖЕНИЕ"
+    },
+    {
+        "Id_Role":  446,
+        "Id_child":  872,
+        "Id_parent":  0,
+        "Class":  "1100/12",
+        "Word":  "ИНТЕНСИВНОСТЬ"
+    },
+    {
+        "Id_Role":  446,
+        "Id_child":  873,
+        "Id_parent":  872,
+        "Class":  "12/007",
+        "Word":  "ИЗЛУЧЕНИЕ"
+    },
+    {
+        "Id_Role":  447,
+        "Id_child":  874,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  447,
+        "Id_child":  875,
+        "Id_parent":  874,
+        "Class":  "12/016",
+        "Word":  "ОБЪЕМНЫЙ"
+    },
+    {
+        "Id_Role":  447,
+        "Id_child":  876,
+        "Id_parent":  874,
+        "Class":  "15422",
+        "Word":  "ЭНЕРГИЯ"
+    },
+    {
+        "Id_Role":  448,
+        "Id_child":  877,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  448,
+        "Id_child":  878,
+        "Id_parent":  877,
+        "Class":  "12/007",
+        "Word":  "ИЗЛУЧЕНИЕ"
+    },
+    {
+        "Id_Role":  449,
+        "Id_child":  879,
+        "Id_parent":  0,
+        "Class":  "12/0121",
+        "Word":  "ЯРКОСТЬ"
+    },
+    {
+        "Id_Role":  450,
+        "Id_child":  880,
+        "Id_parent":  0,
+        "Class":  "14214/2",
+        "Word":  "УГОЛ"
+    },
+    {
+        "Id_Role":  450,
+        "Id_child":  881,
+        "Id_parent":  880,
+        "Class":  "150",
+        "Word":  "ПРЕЛОМЛЕНИЕ"
+    },
+    {
+        "Id_Role":  451,
+        "Id_child":  882,
+        "Id_parent":  0,
+        "Class":  "14214/2",
+        "Word":  "УГОЛ"
+    },
+    {
+        "Id_Role":  451,
+        "Id_child":  883,
+        "Id_parent":  882,
+        "Class":  "111031",
+        "Word":  "РАССЕИВАНИЕ"
+    },
+    {
+        "Id_Role":  452,
+        "Id_child":  884,
+        "Id_parent":  0,
+        "Class":  "14214/2",
+        "Word":  "УГОЛ"
+    },
+    {
+        "Id_Role":  452,
+        "Id_child":  885,
+        "Id_parent":  884,
+        "Class":  "15410",
+        "Word":  "СКОЛЬЖЕНИЕ"
+    },
+    {
+        "Id_Role":  453,
+        "Id_child":  886,
+        "Id_parent":  0,
+        "Class":  "14214/2",
+        "Word":  "УГОЛ"
+    },
+    {
+        "Id_Role":  453,
+        "Id_child":  887,
+        "Id_parent":  886,
+        "Class":  "153",
+        "Word":  "РАСХОЖДЕНИЕ"
+    },
+    {
+        "Id_Role":  454,
+        "Id_child":  888,
+        "Id_parent":  0,
+        "Class":  "14214/2",
+        "Word":  "УГОЛ"
+    },
+    {
+        "Id_Role":  454,
+        "Id_child":  889,
+        "Id_parent":  888,
+        "Class":  "15401",
+        "Word":  "ПОВОРОТ"
+    },
+    {
+        "Id_Role":  454,
+        "Id_child":  890,
+        "Id_parent":  889,
+        "Class":  "14214/2",
+        "Word":  "ПЛОСКОСТЬ"
+    },
+    {
+        "Id_Role":  454,
+        "Id_child":  891,
+        "Id_parent":  890,
+        "Class":  "1210/06",
+        "Word":  "ПОЛЯРИЗАЦИЯ"
+    },
+    {
+        "Id_Role":  455,
+        "Id_child":  892,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  455,
+        "Id_child":  893,
+        "Id_parent":  892,
+        "Class":  "12/007",
+        "Word":  "СПЕКТРАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  455,
+        "Id_child":  894,
+        "Id_parent":  892,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  456,
+        "Id_child":  895,
+        "Id_parent":  0,
+        "Class":  "1200",
+        "Word":  "ЧИСЛО"
+    },
+    {
+        "Id_Role":  456,
+        "Id_child":  896,
+        "Id_parent":  895,
+        "Class":  "14215/2",
+        "Word":  "ВОЛНОВОЙ"
+    },
+    {
+        "Id_Role":  457,
+        "Id_child":  897,
+        "Id_parent":  0,
+        "Class":  "14215/1",
+        "Word":  "ФАЗА"
+    },
+    {
+        "Id_Role":  457,
+        "Id_child":  898,
+        "Id_parent":  897,
+        "Class":  "15413",
+        "Word":  "КОЛЕБАНИЕ"
+    },
+    {
+        "Id_Role":  458,
+        "Id_child":  899,
+        "Id_parent":  0,
+        "Class":  "110113",
+        "Word":  "СТЕПЕНЬ"
+    },
+    {
+        "Id_Role":  458,
+        "Id_child":  900,
+        "Id_parent":  899,
+        "Class":  "1210/06",
+        "Word":  "ПОЛЯРИЗАЦИИ"
+    },
+    {
+        "Id_Role":  460,
+        "Id_child":  901,
+        "Id_parent":  0,
+        "Class":  "12/007",
+        "Word":  "ОСВЕЩЕННОСТЬ"
+    },
+    {
+        "Id_Role":  461,
+        "Id_child":  902,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  461,
+        "Id_child":  903,
+        "Id_parent":  902,
+        "Class":  "12/007",
+        "Word":  "СПЕКТРАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  461,
+        "Id_child":  904,
+        "Id_parent":  902,
+        "Class":  "15422",
+        "Word":  "ЭНЕРГИЯ"
+    },
+    {
+        "Id_Role":  461,
+        "Id_child":  905,
+        "Id_parent":  904,
+        "Class":  "12/007",
+        "Word":  "ОСВЕЩЕНИЕ"
+    },
+    {
+        "Id_Role":  462,
+        "Id_child":  906,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  462,
+        "Id_child":  907,
+        "Id_parent":  906,
+        "Class":  "12/007",
+        "Word":  "СВЕТОВОЙ"
+    },
+    {
+        "Id_Role":  463,
+        "Id_child":  908,
+        "Id_parent":  0,
+        "Class":  "15422",
+        "Word":  "ЭНЕРГИЯ"
+    },
+    {
+        "Id_Role":  463,
+        "Id_child":  909,
+        "Id_parent":  908,
+        "Class":  "1226",
+        "Word":  "ФОТОН"
+    },
+    {
+        "Id_Role":  464,
+        "Id_child":  910,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  464,
+        "Id_child":  911,
+        "Id_parent":  910,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  464,
+        "Id_child":  912,
+        "Id_parent":  911,
+        "Class":  "1226",
+        "Word":  "ФОТОН"
+    },
+    {
+        "Id_Role":  465,
+        "Id_child":  913,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  465,
+        "Id_child":  914,
+        "Id_parent":  913,
+        "Class":  "1101703",
+        "Word":  "СКАНИРОВАНИЕ"
+    },
+    {
+        "Id_Role":  465,
+        "Id_child":  915,
+        "Id_parent":  914,
+        "Class":  "12/007",
+        "Word":  "ЛУЧ"
+    },
+    {
+        "Id_Role":  466,
+        "Id_child":  916,
+        "Id_parent":  0,
+        "Class":  "15422",
+        "Word":  "ЭНЕРГИЯ"
+    },
+    {
+        "Id_Role":  466,
+        "Id_child":  917,
+        "Id_parent":  916,
+        "Class":  "12/007",
+        "Word":  "ИЗЛУЧЕНИЕ"
+    },
+    {
+        "Id_Role":  467,
+        "Id_child":  918,
+        "Id_parent":  0,
+        "Class":  "15422",
+        "Word":  "СИЛА"
+    },
+    {
+        "Id_Role":  467,
+        "Id_child":  919,
+        "Id_parent":  918,
+        "Class":  "12/007",
+        "Word":  "СВЕТ"
+    },
+    {
+        "Id_Role":  468,
+        "Id_child":  920,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  468,
+        "Id_child":  921,
+        "Id_parent":  920,
+        "Class":  "12/016",
+        "Word":  "ОБЪЕМНЫЙ"
+    },
+    {
+        "Id_Role":  468,
+        "Id_child":  922,
+        "Id_parent":  920,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  468,
+        "Id_child":  923,
+        "Id_parent":  922,
+        "Class":  "12/007",
+        "Word":  "ИЗЛУЧЕНИЕ"
+    },
+    {
+        "Id_Role":  469,
+        "Id_child":  924,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  469,
+        "Id_child":  925,
+        "Id_parent":  924,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  470,
+        "Id_child":  926,
+        "Id_parent":  0,
+        "Class":  "1100/11",
+        "Word":  "АМПЛИТУДА"
+    },
+    {
+        "Id_Role":  471,
+        "Id_child":  927,
+        "Id_parent":  0,
+        "Class":  "15422",
+        "Word":  "СИЛА"
+    },
+    {
+        "Id_Role":  471,
+        "Id_child":  938,
+        "Id_parent":  927,
+        "Class":  "14215/2",
+        "Word":  "ТОК"
+    },
+    {
+        "Id_Role":  471,
+        "Id_child":  939,
+        "Id_parent":  938,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  472,
+        "Id_child":  940,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "ЗНАЧЕНИЕ"
+    },
+    {
+        "Id_Role":  472,
+        "Id_child":  941,
+        "Id_parent":  940,
+        "Class":  "15",
+        "Word":  "ДЕЙСТВУЮЩИЙ"
+    },
+    {
+        "Id_Role":  472,
+        "Id_child":  942,
+        "Id_parent":  940,
+        "Class":  "15422",
+        "Word":  "СИЛА"
+    },
+    {
+        "Id_Role":  472,
+        "Id_child":  943,
+        "Id_parent":  942,
+        "Class":  "14215/2",
+        "Word":  "ТОК"
+    },
+    {
+        "Id_Role":  473,
+        "Id_child":  944,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "ЗНАЧЕНИЕ"
+    },
+    {
+        "Id_Role":  473,
+        "Id_child":  945,
+        "Id_parent":  944,
+        "Class":  "121",
+        "Word":  "СРЕДНИЙ"
+    },
+    {
+        "Id_Role":  473,
+        "Id_child":  946,
+        "Id_parent":  944,
+        "Class":  "15422",
+        "Word":  "СИЛА"
+    },
+    {
+        "Id_Role":  473,
+        "Id_child":  947,
+        "Id_parent":  946,
+        "Class":  "14215/2",
+        "Word":  "ТОК"
+    },
+    {
+        "Id_Role":  473,
+        "Id_child":  948,
+        "Id_parent":  947,
+        "Class":  "",
+        "Word":  "ЗА"
+    },
+    {
+        "Id_Role":  473,
+        "Id_child":  949,
+        "Id_parent":  948,
+        "Class":  "16132",
+        "Word":  "ПЕРИОД"
+    },
+    {
+        "Id_Role":  474,
+        "Id_child":  950,
+        "Id_parent":  0,
+        "Class":  "12/01904",
+        "Word":  "ПЛОТНОСТЬ"
+    },
+    {
+        "Id_Role":  474,
+        "Id_child":  951,
+        "Id_parent":  950,
+        "Class":  "14215/2",
+        "Word":  "ТОК"
+    },
+    {
+        "Id_Role":  474,
+        "Id_child":  952,
+        "Id_parent":  951,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  475,
+        "Id_child":  953,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  475,
+        "Id_child":  954,
+        "Id_parent":  953,
+        "Class":  "150",
+        "Word":  "ИЗМЕНЕНИЕ"
+    },
+    {
+        "Id_Role":  475,
+        "Id_child":  955,
+        "Id_parent":  954,
+        "Class":  "15422",
+        "Word":  "СИЛА"
+    },
+    {
+        "Id_Role":  475,
+        "Id_child":  956,
+        "Id_parent":  955,
+        "Class":  "14215/2",
+        "Word":  "ТОК"
+    },
+    {
+        "Id_Role":  476,
+        "Id_child":  957,
+        "Id_parent":  0,
+        "Class":  "153/01",
+        "Word":  "СКОРОСТЬ"
+    },
+    {
+        "Id_Role":  476,
+        "Id_child":  958,
+        "Id_parent":  957,
+        "Class":  "1201",
+        "Word":  "ГРУППОВОЙ"
+    },
+    {
+        "Id_Role":  620,
+        "Id_child":  1174,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  620,
+        "Id_child":  1175,
+        "Id_parent":  1174,
+        "Class":  "121112",
+        "Word":  "ЖИДКОСТЬ"
+    },
+    {
+        "Id_Role":  621,
+        "Id_child":  1176,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  621,
+        "Id_child":  1177,
+        "Id_parent":  1176,
+        "Class":  "12115",
+        "Word":  "ГАЗ"
+    },
+    {
+        "Id_Role":  622,
+        "Id_child":  1182,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  622,
+        "Id_child":  1183,
+        "Id_parent":  1182,
+        "Class":  "1226",
+        "Word":  "МОЛЕКУЛА"
+    },
+    {
+        "Id_Role":  623,
+        "Id_child":  1184,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  623,
+        "Id_child":  1185,
+        "Id_parent":  1184,
+        "Class":  "1226",
+        "Word":  "АТОМ"
+    },
+    {
+        "Id_Role":  624,
+        "Id_child":  1186,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  624,
+        "Id_child":  1187,
+        "Id_parent":  1186,
+        "Class":  "1226",
+        "Word":  "ЧАСТИЦА"
+    },
+    {
+        "Id_Role":  624,
+        "Id_child":  1188,
+        "Id_parent":  1187,
+        "Class":  "1100/14",
+        "Word":  "ЭЛЕМЕНТАРНЫЙ"
+    },
+    {
+        "Id_Role":  625,
+        "Id_child":  1189,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  625,
+        "Id_child":  1190,
+        "Id_parent":  1189,
+        "Class":  "1226",
+        "Word":  "ЭЛЕКТРОН"
+    },
+    {
+        "Id_Role":  626,
+        "Id_child":  1191,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  626,
+        "Id_child":  1192,
+        "Id_parent":  1191,
+        "Class":  "1226",
+        "Word":  "ИОН"
+    },
+    {
+        "Id_Role":  627,
+        "Id_child":  1193,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  627,
+        "Id_child":  1194,
+        "Id_parent":  1193,
+        "Class":  "1226",
+        "Word":  "ПРОТОН"
+    },
+    {
+        "Id_Role":  628,
+        "Id_child":  1195,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  628,
+        "Id_child":  1196,
+        "Id_parent":  1195,
+        "Class":  "1226",
+        "Word":  "НЕЙТРОН"
+    },
+    {
+        "Id_Role":  629,
+        "Id_child":  1197,
+        "Id_parent":  0,
+        "Class":  "157",
+        "Word":  "ПОТОК"
+    },
+    {
+        "Id_Role":  629,
+        "Id_child":  1198,
+        "Id_parent":  1197,
+        "Class":  "1226",
+        "Word":  "МЕЗОН"
+    },
+    {
+        "Id_Role":  630,
+        "Id_child":  1199,
+        "Id_parent":  0,
+        "Class":  "14215/2",
+        "Word":  "ВОЛНА"
+    },
+    {
+        "Id_Role":  630,
+        "Id_child":  1200,
+        "Id_parent":  1199,
+        "Class":  "12/006",
+        "Word":  "ЗВУКОВОЙ"
+    },
+    {
+        "Id_Role":  631,
+        "Id_child":  1201,
+        "Id_parent":  0,
+        "Class":  "14215/2",
+        "Word":  "ВОЛНА"
+    },
+    {
+        "Id_Role":  631,
+        "Id_child":  1202,
+        "Id_parent":  1201,
+        "Class":  "14215/2",
+        "Word":  "УЛЬТРАЗВУКОВОЙ"
+    },
+    {
+        "Id_Role":  632,
+        "Id_child":  1203,
+        "Id_parent":  0,
+        "Class":  "14215/2",
+        "Word":  "ВОЛНА"
+    },
+    {
+        "Id_Role":  632,
+        "Id_child":  1204,
+        "Id_parent":  1203,
+        "Class":  "14215/2",
+        "Word":  "ИНФРАЗВУКОВОЙ"
+    },
+    {
+        "Id_Role":  633,
+        "Id_child":  1205,
+        "Id_parent":  0,
+        "Class":  "14215/2",
+        "Word":  "ВОЛНА"
+    },
+    {
+        "Id_Role":  633,
+        "Id_child":  1206,
+        "Id_parent":  1205,
+        "Class":  "12/006",
+        "Word":  "ГИПЕРЗВУКОВОЙ"
+    },
+    {
+        "Id_Role":  634,
+        "Id_child":  1207,
+        "Id_parent":  0,
+        "Class":  "14215/2",
+        "Word":  "ВОЛНА"
+    },
+    {
+        "Id_Role":  634,
+        "Id_child":  1208,
+        "Id_parent":  1207,
+        "Class":  "12/012",
+        "Word":  "МОНОХРОМАТИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  635,
+        "Id_child":  1209,
+        "Id_parent":  0,
+        "Class":  "12/007",
+        "Word":  "СПЕКТР"
+    },
+    {
+        "Id_Role":  637,
+        "Id_child":  1213,
+        "Id_parent":  0,
+        "Class":  "12/007",
+        "Word":  "ИЗЛУЧЕНИЕ"
+    },
+    {
+        "Id_Role":  637,
+        "Id_child":  1214,
+        "Id_parent":  1213,
+        "Class":  "12/0121",
+        "Word":  "УЛЬТРАФИОЛЕТОВЫЙ"
+    },
+    {
+        "Id_Role":  638,
+        "Id_child":  1215,
+        "Id_parent":  0,
+        "Class":  "12/007",
+        "Word":  "ИЗЛУЧЕНИЕ"
+    },
+    {
+        "Id_Role":  638,
+        "Id_child":  1216,
+        "Id_parent":  1215,
+        "Class":  "12/0121",
+        "Word":  "ИНФРАКРАСНЫЙ"
+    },
+    {
+        "Id_Role":  639,
+        "Id_child":  1217,
+        "Id_parent":  0,
+        "Class":  "12/007",
+        "Word":  "ИЗЛУЧЕНИЕ"
+    },
+    {
+        "Id_Role":  639,
+        "Id_child":  1218,
+        "Id_parent":  1217,
+        "Class":  "14215/302",
+        "Word":  "РЕНТГЕНОВСКИЙ"
+    },
+    {
+        "Id_Role":  640,
+        "Id_child":  1220,
+        "Id_parent":  0,
+        "Class":  "14215/2",
+        "Word":  "РАДИОВОЛНА"
+    },
+    {
+        "Id_Role":  641,
+        "Id_child":  1221,
+        "Id_parent":  0,
+        "Class":  "12/007",
+        "Word":  "ИЗЛУЧЕНИЕ"
+    },
+    {
+        "Id_Role":  641,
+        "Id_child":  1222,
+        "Id_parent":  1221,
+        "Class":  "1213233",
+        "Word":  "ЛАЗЕРНЫЙ"
+    },
+    {
+        "Id_Role":  642,
+        "Id_child":  1223,
+        "Id_parent":  0,
+        "Class":  "12/007",
+        "Word":  "ИЗЛУЧЕНИЕ"
+    },
+    {
+        "Id_Role":  642,
+        "Id_child":  1224,
+        "Id_parent":  1223,
+        "Class":  "12/012",
+        "Word":  "МОНОХРОМАТИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  644,
+        "Id_child":  1227,
+        "Id_parent":  0,
+        "Class":  "12/007",
+        "Word":  "ИЗЛУЧЕНИЕ"
+    },
+    {
+        "Id_Role":  644,
+        "Id_child":  1228,
+        "Id_parent":  1227,
+        "Class":  "113",
+        "Word":  "ВИДИМЫЙ"
+    },
+    {
+        "Id_Role":  645,
+        "Id_child":  1230,
+        "Id_parent":  0,
+        "Class":  "12/007",
+        "Word":  "СВЕТ"
+    },
+    {
+        "Id_Role":  646,
+        "Id_child":  1231,
+        "Id_parent":  0,
+        "Class":  "12/007",
+        "Word":  "ГАММА-ИЗЛУЧЕНИЕ"
+    },
+    {
+        "Id_Role":  647,
+        "Id_child":  1232,
+        "Id_parent":  19,
+        "Class":  "11051",
+        "Word":  "ИМПУЛЬСНЫЙ"
+    },
+    {
+        "Id_Role":  648,
+        "Id_child":  1233,
+        "Id_parent":  10,
+        "Class":  "1100/11",
+        "Word":  "ОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  649,
+        "Id_child":  1234,
+        "Id_parent":  10,
+        "Class":  "1100/11",
+        "Word":  "НЕОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  650,
+        "Id_child":  1250,
+        "Id_parent":  1,
+        "Class":  "1100/11",
+        "Word":  "ОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  651,
+        "Id_child":  1251,
+        "Id_parent":  1,
+        "Class":  "1100/11",
+        "Word":  "НЕОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  652,
+        "Id_child":  1253,
+        "Id_parent":  1,
+        "Class":  "1100/13",
+        "Word":  "СЛАБЫЙ"
+    },
+    {
+        "Id_Role":  653,
+        "Id_child":  1254,
+        "Id_parent":  1,
+        "Class":  "1100/13",
+        "Word":  "СИЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  654,
+        "Id_child":  1255,
+        "Id_parent":  1,
+        "Class":  "1100/13",
+        "Word":  "СВЕРХСИЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  655,
+        "Id_child":  1256,
+        "Id_parent":  1,
+        "Class":  "16/011",
+        "Word":  "ПОСТОЯННЫЙ"
+    },
+    {
+        "Id_Role":  656,
+        "Id_child":  1257,
+        "Id_parent":  1,
+        "Class":  "16/011",
+        "Word":  "ПЕРЕМЕННЫЙ"
+    },
+    {
+        "Id_Role":  657,
+        "Id_child":  1258,
+        "Id_parent":  1,
+        "Class":  "11051",
+        "Word":  "ИМПУЛЬСНЫЙ"
+    },
+    {
+        "Id_Role":  658,
+        "Id_child":  1259,
+        "Id_parent":  1,
+        "Class":  "16/03",
+        "Word":  "ВЫСОКОЧАСТОТНЫЙ"
+    },
+    {
+        "Id_Role":  659,
+        "Id_child":  1260,
+        "Id_parent":  1,
+        "Class":  "16/03",
+        "Word":  "НИЗКОЧАСТОТНЫЙ"
+    },
+    {
+        "Id_Role":  660,
+        "Id_child":  1261,
+        "Id_parent":  1,
+        "Class":  "16132",
+        "Word":  "ПЕРИОДИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  661,
+        "Id_child":  1262,
+        "Id_parent":  3,
+        "Class":  "1100/11",
+        "Word":  "ОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  662,
+        "Id_child":  1263,
+        "Id_parent":  3,
+        "Class":  "1100/11",
+        "Word":  "НЕОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  663,
+        "Id_child":  1264,
+        "Id_parent":  3,
+        "Class":  "153/04",
+        "Word":  "ПРОДОЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  664,
+        "Id_child":  1265,
+        "Id_parent":  3,
+        "Class":  "1100/13",
+        "Word":  "СИЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  665,
+        "Id_child":  1266,
+        "Id_parent":  3,
+        "Class":  "16/011",
+        "Word":  "ПОСТОЯННЫЙ"
+    },
+    {
+        "Id_Role":  666,
+        "Id_child":  1267,
+        "Id_parent":  3,
+        "Class":  "16/011",
+        "Word":  "ПЕРЕМЕННЫЙ"
+    },
+    {
+        "Id_Role":  667,
+        "Id_child":  1268,
+        "Id_parent":  3,
+        "Class":  "16/03",
+        "Word":  "ВЫСОКОЧАСТОТНЫЙ"
+    },
+    {
+        "Id_Role":  668,
+        "Id_child":  1269,
+        "Id_parent":  5,
+        "Class":  "1100/11",
+        "Word":  "ОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  669,
+        "Id_child":  1270,
+        "Id_parent":  5,
+        "Class":  "1100/11",
+        "Word":  "НЕОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  670,
+        "Id_child":  1271,
+        "Id_parent":  5,
+        "Class":  "16/011",
+        "Word":  "ПОСТОЯННЫЙ"
+    },
+    {
+        "Id_Role":  671,
+        "Id_child":  1272,
+        "Id_parent":  5,
+        "Class":  "16/011",
+        "Word":  "ПЕРЕМЕННЫЙ"
+    },
+    {
+        "Id_Role":  672,
+        "Id_child":  1273,
+        "Id_parent":  7,
+        "Class":  "1100/11",
+        "Word":  "ОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  673,
+        "Id_child":  1274,
+        "Id_parent":  29,
+        "Class":  "1100/11",
+        "Word":  "ОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  674,
+        "Id_child":  1275,
+        "Id_parent":  7,
+        "Class":  "1100/11",
+        "Word":  "НЕОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  675,
+        "Id_child":  1276,
+        "Id_parent":  29,
+        "Class":  "1100/11",
+        "Word":  "НЕОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  676,
+        "Id_child":  1277,
+        "Id_parent":  7,
+        "Class":  "16/011",
+        "Word":  "ПОСТОЯННЫЙ"
+    },
+    {
+        "Id_Role":  677,
+        "Id_child":  1278,
+        "Id_parent":  29,
+        "Class":  "16/011",
+        "Word":  "ПОСТОЯННЫЙ"
+    },
+    {
+        "Id_Role":  678,
+        "Id_child":  1279,
+        "Id_parent":  7,
+        "Class":  "16/011",
+        "Word":  "ПЕРЕМЕННЫЙ"
+    },
+    {
+        "Id_Role":  679,
+        "Id_child":  1280,
+        "Id_parent":  29,
+        "Class":  "16/011",
+        "Word":  "ПЕРЕМЕННЫЙ"
+    },
+    {
+        "Id_Role":  680,
+        "Id_child":  1281,
+        "Id_parent":  7,
+        "Class":  "11051",
+        "Word":  "ИМПУЛЬСНЫЙ"
+    },
+    {
+        "Id_Role":  681,
+        "Id_child":  1282,
+        "Id_parent":  29,
+        "Class":  "11051",
+        "Word":  "ИМПУЛЬСНЫЙ"
+    },
+    {
+        "Id_Role":  682,
+        "Id_child":  1283,
+        "Id_parent":  10,
+        "Class":  "16/011",
+        "Word":  "ПОСТОЯННЫЙ"
+    },
+    {
+        "Id_Role":  683,
+        "Id_child":  1284,
+        "Id_parent":  10,
+        "Class":  "16/011",
+        "Word":  "ПЕРЕМЕННЫЙ"
+    },
+    {
+        "Id_Role":  684,
+        "Id_child":  1285,
+        "Id_parent":  12,
+        "Class":  "16/011",
+        "Word":  "ПОСТОЯННЫЙ"
+    },
+    {
+        "Id_Role":  685,
+        "Id_child":  1286,
+        "Id_parent":  12,
+        "Class":  "16/011",
+        "Word":  "ПЕРЕМЕННЫЙ"
+    },
+    {
+        "Id_Role":  686,
+        "Id_child":  1287,
+        "Id_parent":  12,
+        "Class":  "1100/11",
+        "Word":  "ОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  687,
+        "Id_child":  1288,
+        "Id_parent":  12,
+        "Class":  "1100/11",
+        "Word":  "НЕОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  688,
+        "Id_child":  1289,
+        "Id_parent":  14,
+        "Class":  "1100/11",
+        "Word":  "ОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  689,
+        "Id_child":  1290,
+        "Id_parent":  14,
+        "Class":  "1100/11",
+        "Word":  "НЕОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  690,
+        "Id_child":  1291,
+        "Id_parent":  14,
+        "Class":  "16/011",
+        "Word":  "ПОСТОЯННЫЙ"
+    },
+    {
+        "Id_Role":  691,
+        "Id_child":  1292,
+        "Id_parent":  14,
+        "Class":  "16/011",
+        "Word":  "ПЕРЕМЕННЫЙ"
+    },
+    {
+        "Id_Role":  692,
+        "Id_child":  1293,
+        "Id_parent":  16,
+        "Class":  "11031",
+        "Word":  "ГАРМОНИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  693,
+        "Id_child":  1294,
+        "Id_parent":  31,
+        "Class":  "11031",
+        "Word":  "ГАРМОНИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  694,
+        "Id_child":  1295,
+        "Id_parent":  16,
+        "Class":  "14214/1",
+        "Word":  "СИНУСОИДАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  695,
+        "Id_child":  1296,
+        "Id_parent":  31,
+        "Class":  "14214/1",
+        "Word":  "СИНУСОИДАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  696,
+        "Id_child":  1297,
+        "Id_parent":  16,
+        "Class":  "14214/1",
+        "Word":  "НЕСИНУСОИДАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  697,
+        "Id_child":  1298,
+        "Id_parent":  31,
+        "Class":  "14214/1",
+        "Word":  "НЕСИНУСОИДАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  698,
+        "Id_child":  1299,
+        "Id_parent":  16,
+        "Class":  "153011",
+        "Word":  "БЕГУЩИЙ"
+    },
+    {
+        "Id_Role":  699,
+        "Id_child":  1300,
+        "Id_parent":  16,
+        "Class":  "153/04",
+        "Word":  "ПРОДОЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  700,
+        "Id_child":  1301,
+        "Id_parent":  16,
+        "Class":  "153/04",
+        "Word":  "ПОПЕРЕЧНЫЙ"
+    },
+    {
+        "Id_Role":  701,
+        "Id_child":  1302,
+        "Id_parent":  16,
+        "Class":  "14214/2",
+        "Word":  "ПЛОСКИЙ"
+    },
+    {
+        "Id_Role":  702,
+        "Id_child":  1303,
+        "Id_parent":  16,
+        "Class":  "14214/2",
+        "Word":  "СФЕРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  703,
+        "Id_child":  1304,
+        "Id_parent":  16,
+        "Class":  "12/02211",
+        "Word":  "СТОЯЧИЙ"
+    },
+    {
+        "Id_Role":  704,
+        "Id_child":  1305,
+        "Id_parent":  16,
+        "Class":  "12/01403",
+        "Word":  "ПОВЕРХНОСТНЫЙ"
+    },
+    {
+        "Id_Role":  705,
+        "Id_child":  1306,
+        "Id_parent":  16,
+        "Class":  "1210/06",
+        "Word":  "ПОЛЯРИЗОВАТЬ"
+    },
+    {
+        "Id_Role":  705,
+        "Id_child":  1307,
+        "Id_parent":  1306,
+        "Class":  "14214/2",
+        "Word":  "ПЛОСКИЙ"
+    },
+    {
+        "Id_Role":  706,
+        "Id_child":  1308,
+        "Id_parent":  16,
+        "Class":  "1210/06",
+        "Word":  "ПОЛЯРИЗОВАТЬ"
+    },
+    {
+        "Id_Role":  706,
+        "Id_child":  1309,
+        "Id_parent":  1308,
+        "Class":  "14214/2",
+        "Word":  "ЭЛЛИПТИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  707,
+        "Id_child":  1310,
+        "Id_parent":  31,
+        "Class":  "153011",
+        "Word":  "БЕГУЩИЙ"
+    },
+    {
+        "Id_Role":  708,
+        "Id_child":  1311,
+        "Id_parent":  31,
+        "Class":  "153/04",
+        "Word":  "ПРОДОЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  709,
+        "Id_child":  1312,
+        "Id_parent":  31,
+        "Class":  "153/04",
+        "Word":  "ПОПЕРЕЧНЫЙ"
+    },
+    {
+        "Id_Role":  710,
+        "Id_child":  1313,
+        "Id_parent":  31,
+        "Class":  "14214/2",
+        "Word":  "ПЛОСКИЙ"
+    },
+    {
+        "Id_Role":  711,
+        "Id_child":  1314,
+        "Id_parent":  31,
+        "Class":  "14214/2",
+        "Word":  "СФЕРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  712,
+        "Id_child":  1315,
+        "Id_parent":  31,
+        "Class":  "12/02211",
+        "Word":  "СТОЯЧИЙ"
+    },
+    {
+        "Id_Role":  713,
+        "Id_child":  1316,
+        "Id_parent":  31,
+        "Class":  "12/01403",
+        "Word":  "ПОВЕРХНОСТНЫЙ"
+    },
+    {
+        "Id_Role":  714,
+        "Id_child":  1317,
+        "Id_parent":  31,
+        "Class":  "1210/06",
+        "Word":  "ПОЛЯРИЗОВАТЬ"
+    },
+    {
+        "Id_Role":  714,
+        "Id_child":  1318,
+        "Id_parent":  1317,
+        "Class":  "14214/2",
+        "Word":  "ПЛОСКИЙ"
+    },
+    {
+        "Id_Role":  715,
+        "Id_child":  1319,
+        "Id_parent":  31,
+        "Class":  "1210/06",
+        "Word":  "ПОЛЯРИЗОВАТЬ"
+    },
+    {
+        "Id_Role":  715,
+        "Id_child":  1320,
+        "Id_parent":  1319,
+        "Class":  "14214/2",
+        "Word":  "ЭЛЛИПТИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  716,
+        "Id_child":  1321,
+        "Id_parent":  0,
+        "Class":  "14215/2  ",
+        "Word":  "ВОЛНА"
+    },
+    {
+        "Id_Role":  716,
+        "Id_child":  1322,
+        "Id_parent":  1321,
+        "Class":  "14214/2",
+        "Word":  "ПЛОСКИЙ"
+    },
+    {
+        "Id_Role":  717,
+        "Id_child":  1323,
+        "Id_parent":  0,
+        "Class":  "14215/2  ",
+        "Word":  "ВОЛНА"
+    },
+    {
+        "Id_Role":  717,
+        "Id_child":  1324,
+        "Id_parent":  1323,
+        "Class":  "14214/2",
+        "Word":  "СФЕРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  718,
+        "Id_child":  1325,
+        "Id_parent":  19,
+        "Class":  "1210/06",
+        "Word":  "ПОЛЯРИЗОВАТЬ"
+    },
+    {
+        "Id_Role":  718,
+        "Id_child":  1326,
+        "Id_parent":  1325,
+        "Class":  "140031",
+        "Word":  "ЛИНЕЙНЫЙ"
+    },
+    {
+        "Id_Role":  719,
+        "Id_child":  1327,
+        "Id_parent":  19,
+        "Class":  "1210/06",
+        "Word":  "ПОЛЯРИЗОВАТЬ"
+    },
+    {
+        "Id_Role":  719,
+        "Id_child":  1328,
+        "Id_parent":  1327,
+        "Class":  "14214/2",
+        "Word":  "ЭЛЛИПТИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  720,
+        "Id_child":  1329,
+        "Id_parent":  19,
+        "Class":  "1210/06",
+        "Word":  "ПОЛЯРИЗОВАТЬ"
+    },
+    {
+        "Id_Role":  720,
+        "Id_child":  1330,
+        "Id_parent":  1329,
+        "Class":  "15406",
+        "Word":  "ЦИРКУЛЯЦИОННЫЙ"
+    },
+    {
+        "Id_Role":  721,
+        "Id_child":  1331,
+        "Id_parent":  19,
+        "Class":  "1210/06",
+        "Word":  "ПОЛЯРИЗОВАТЬ"
+    },
+    {
+        "Id_Role":  721,
+        "Id_child":  1332,
+        "Id_parent":  1331,
+        "Class":  "12/01907",
+        "Word":  "ЧАСТИЧНЫЙ"
+    },
+    {
+        "Id_Role":  722,
+        "Id_child":  1333,
+        "Id_parent":  0,
+        "Class":  "12/007",
+        "Word":  "СВЕТ"
+    },
+    {
+        "Id_Role":  722,
+        "Id_child":  1334,
+        "Id_parent":  1333,
+        "Class":  "1100/05082",
+        "Word":  "ЕСТЕСТВЕННЫЙ"
+    },
+    {
+        "Id_Role":  723,
+        "Id_child":  1335,
+        "Id_parent":  19,
+        "Class":  "1210/05",
+        "Word":  "СФОКУСИРОВАННЫЙ"
+    },
+    {
+        "Id_Role":  724,
+        "Id_child":  1336,
+        "Id_parent":  21,
+        "Class":  "1226",
+        "Word":  "ЭЛЕКТРОННЫЙ"
+    },
+    {
+        "Id_Role":  725,
+        "Id_child":  1337,
+        "Id_parent":  21,
+        "Class":  "1226",
+        "Word":  "ИОННЫЙ"
+    },
+    {
+        "Id_Role":  726,
+        "Id_child":  1338,
+        "Id_parent":  21,
+        "Class":  "1226",
+        "Word":  "ЭЛЕКТРОННО-ИОННЫЙ"
+    },
+    {
+        "Id_Role":  727,
+        "Id_child":  1339,
+        "Id_parent":  21,
+        "Class":  "16/011",
+        "Word":  "ПОСТОЯННЫЙ"
+    },
+    {
+        "Id_Role":  728,
+        "Id_child":  1340,
+        "Id_parent":  21,
+        "Class":  "16/011",
+        "Word":  "ПЕРЕМЕННЫЙ"
+    },
+    {
+        "Id_Role":  729,
+        "Id_child":  1341,
+        "Id_parent":  21,
+        "Class":  "14214/1",
+        "Word":  "СИНУСОИДАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  730,
+        "Id_child":  1342,
+        "Id_parent":  21,
+        "Class":  "14214/1",
+        "Word":  "НЕСИНУСОИДАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  731,
+        "Id_child":  1343,
+        "Id_parent":  21,
+        "Class":  "11051",
+        "Word":  "ИМПУЛЬСНЫЙ"
+    },
+    {
+        "Id_Role":  732,
+        "Id_child":  1344,
+        "Id_parent":  21,
+        "Class":  "122/11",
+        "Word":  "ВИХРЕВОЙ"
+    },
+    {
+        "Id_Role":  733,
+        "Id_child":  1345,
+        "Id_parent":  21,
+        "Class":  "16/03",
+        "Word":  "ВЫСОКОЧАСТОТНЫЙ"
+    },
+    {
+        "Id_Role":  734,
+        "Id_child":  1346,
+        "Id_parent":  21,
+        "Class":  "1100/11",
+        "Word":  "ОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  735,
+        "Id_child":  1347,
+        "Id_parent":  21,
+        "Class":  "1100/11",
+        "Word":  "НЕОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  736,
+        "Id_child":  1348,
+        "Id_parent":  23,
+        "Class":  "14214/2",
+        "Word":  "ПЛОСКИЙ"
+    },
+    {
+        "Id_Role":  737,
+        "Id_child":  1349,
+        "Id_parent":  23,
+        "Class":  "153/04",
+        "Word":  "ПРОДОЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  738,
+        "Id_child":  1350,
+        "Id_parent":  23,
+        "Class":  "12/012",
+        "Word":  "МОНОХРОМАТИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  739,
+        "Id_child":  1351,
+        "Id_parent":  26,
+        "Class":  "14214/2",
+        "Word":  "ПЛОСКИЙ"
+    },
+    {
+        "Id_Role":  740,
+        "Id_child":  1352,
+        "Id_parent":  26,
+        "Class":  "153/04",
+        "Word":  "ПРОДОЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  741,
+        "Id_child":  1353,
+        "Id_parent":  26,
+        "Class":  "12/012",
+        "Word":  "МОНОХРОМАТИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  742,
+        "Id_child":  1354,
+        "Id_parent":  0,
+        "Class":  "12/0051",
+        "Word":  "УВЕЛИЧЕНИЕ"
+    },
+    {
+        "Id_Role":  743,
+        "Id_child":  1355,
+        "Id_parent":  0,
+        "Class":  "12/0051",
+        "Word":  "УВЕЛИЧЕНИЕ"
+    },
+    {
+        "Id_Role":  743,
+        "Id_child":  1356,
+        "Id_parent":  1355,
+        "Class":  "15308",
+        "Word":  "СКАЧКООБРАЗНЫЙ"
+    },
+    {
+        "Id_Role":  744,
+        "Id_child":  1357,
+        "Id_parent":  0,
+        "Class":  "12/0051",
+        "Word":  "УВЕЛИЧЕНИЕ"
+    },
+    {
+        "Id_Role":  744,
+        "Id_child":  1358,
+        "Id_parent":  1357,
+        "Class":  "140031",
+        "Word":  "ЛИНЕЙНЫЙ"
+    },
+    {
+        "Id_Role":  745,
+        "Id_child":  1359,
+        "Id_parent":  0,
+        "Class":  "12/0051",
+        "Word":  "УВЕЛИЧЕНИЕ"
+    },
+    {
+        "Id_Role":  745,
+        "Id_child":  1360,
+        "Id_parent":  1359,
+        "Class":  "12/02004",
+        "Word":  "ВЫПУКЛЫЙ"
+    },
+    {
+        "Id_Role":  746,
+        "Id_child":  1361,
+        "Id_parent":  0,
+        "Class":  "12/0051",
+        "Word":  "УВЕЛИЧЕНИЕ"
+    },
+    {
+        "Id_Role":  746,
+        "Id_child":  1362,
+        "Id_parent":  1361,
+        "Class":  "12/02004",
+        "Word":  "ВОГНУТЫЙ"
+    },
+    {
+        "Id_Role":  747,
+        "Id_child":  1363,
+        "Id_parent":  0,
+        "Class":  "12/0051",
+        "Word":  "УМЕНЬШЕНИЕ"
+    },
+    {
+        "Id_Role":  748,
+        "Id_child":  1364,
+        "Id_parent":  0,
+        "Class":  "12/0051",
+        "Word":  "УМЕНЬШЕНИЕ"
+    },
+    {
+        "Id_Role":  748,
+        "Id_child":  1365,
+        "Id_parent":  1364,
+        "Class":  "15308",
+        "Word":  "СКАЧКООБРАЗНЫЙ"
+    },
+    {
+        "Id_Role":  749,
+        "Id_child":  1366,
+        "Id_parent":  0,
+        "Class":  "12/0051",
+        "Word":  "УМЕНЬШЕНИЕ"
+    },
+    {
+        "Id_Role":  749,
+        "Id_child":  1367,
+        "Id_parent":  1366,
+        "Class":  "140031",
+        "Word":  "ЛИНЕЙНЫЙ"
+    },
+    {
+        "Id_Role":  750,
+        "Id_child":  1368,
+        "Id_parent":  0,
+        "Class":  "12/0051",
+        "Word":  "УМЕНЬШЕНИЕ"
+    },
+    {
+        "Id_Role":  750,
+        "Id_child":  1369,
+        "Id_parent":  1368,
+        "Class":  "12/02004",
+        "Word":  "ВЫПУКЛЫЙ"
+    },
+    {
+        "Id_Role":  751,
+        "Id_child":  1370,
+        "Id_parent":  0,
+        "Class":  "12/0051",
+        "Word":  "УМЕНЬШЕНИЕ"
+    },
+    {
+        "Id_Role":  751,
+        "Id_child":  1371,
+        "Id_parent":  1370,
+        "Class":  "12/02004",
+        "Word":  "ВОГНУТЫЙ"
+    },
+    {
+        "Id_Role":  752,
+        "Id_child":  1372,
+        "Id_parent":  0,
+        "Class":  "1210/08",
+        "Word":  "ОДНОКОМПОНЕНТНЫЙ"
+    },
+    {
+        "Id_Role":  753,
+        "Id_child":  1373,
+        "Id_parent":  0,
+        "Class":  "1210/08",
+        "Word":  "МНОГОКОМПОНЕНТНЫЙ"
+    },
+    {
+        "Id_Role":  754,
+        "Id_child":  1374,
+        "Id_parent":  0,
+        "Class":  "",
+        "Word":  "С"
+    },
+    {
+        "Id_Role":  754,
+        "Id_child":  1375,
+        "Id_parent":  1374,
+        "Class":  "12/0052",
+        "Word":  "ПРИМЕСЬ"
+    },
+    {
+        "Id_Role":  755,
+        "Id_child":  1376,
+        "Id_parent":  0,
+        "Class":  "",
+        "Word":  "С"
+    },
+    {
+        "Id_Role":  755,
+        "Id_child":  1377,
+        "Id_parent":  1376,
+        "Class":  "12/0052",
+        "Word":  "ДОБАВКА"
+    },
+    {
+        "Id_Role":  755,
+        "Id_child":  1378,
+        "Id_parent":  1377,
+        "Class":  "121221",
+        "Word":  "ЛЕГИРОВАТЬ"
+    },
+    {
+        "Id_Role":  756,
+        "Id_child":  1379,
+        "Id_parent":  0,
+        "Class":  "121112/01",
+        "Word":  "ПРОЗРАЧНЫЙ"
+    },
+    {
+        "Id_Role":  757,
+        "Id_child":  1380,
+        "Id_parent":  0,
+        "Class":  "1100/11",
+        "Word":  "НЕОДНОРОДНЫЙ"
+    },
+    {
+        "Id_Role":  757,
+        "Id_child":  1381,
+        "Id_parent":  1380,
+        "Class":  "121323",
+        "Word":  "ОПТИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  758,
+        "Id_child":  1382,
+        "Id_parent":  0,
+        "Class":  "111031",
+        "Word":  "РАССЕИВАТЬ"
+    },
+    {
+        "Id_Role":  758,
+        "Id_child":  1383,
+        "Id_parent":  1382,
+        "Class":  "1100/13",
+        "Word":  "СИЛЬНО"
+    },
+    {
+        "Id_Role":  759,
+        "Id_child":  1384,
+        "Id_parent":  0,
+        "Class":  "15422",
+        "Word":  "АКТИВНЫЙ"
+    },
+    {
+        "Id_Role":  759,
+        "Id_child":  1385,
+        "Id_parent":  1384,
+        "Class":  "121323",
+        "Word":  "ОПТИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  760,
+        "Id_child":  1386,
+        "Id_parent":  0,
+        "Class":  "121272",
+        "Word":  "ЛЮМИНОФОР"
+    },
+    {
+        "Id_Role":  761,
+        "Id_child":  1387,
+        "Id_parent":  0,
+        "Class":  "154",
+        "Word":  "ДВИГАТЬСЯ"
+    },
+    {
+        "Id_Role":  761,
+        "Id_child":  1388,
+        "Id_parent":  1387,
+        "Class":  "1502",
+        "Word":  "ПОСТУПАТЕЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  762,
+        "Id_child":  1389,
+        "Id_parent":  0,
+        "Class":  "15406",
+        "Word":  "ВРАЩАТЬСЯ"
+    },
+    {
+        "Id_Role":  763,
+        "Id_child":  1390,
+        "Id_parent":  0,
+        "Class":  "15413",
+        "Word":  "КОЛЕБАТЬСЯ"
+    },
+    {
+        "Id_Role":  764,
+        "Id_child":  1391,
+        "Id_parent":  0,
+        "Class":  "154",
+        "Word":  "ДВИГАТЬСЯ"
+    },
+    {
+        "Id_Role":  765,
+        "Id_child":  1392,
+        "Id_parent":  0,
+        "Class":  "12112/03",
+        "Word":  "ВЯЗКИЙ"
+    },
+    {
+        "Id_Role":  766,
+        "Id_child":  1393,
+        "Id_parent":  0,
+        "Class":  "12/003",
+        "Word":  "ДЕФОРМИРОВАТЬ"
+    },
+    {
+        "Id_Role":  767,
+        "Id_child":  1394,
+        "Id_parent":  0,
+        "Class":  "12/003",
+        "Word":  "ДЕФОРМИРОВАТЬ"
+    },
+    {
+        "Id_Role":  767,
+        "Id_child":  1395,
+        "Id_parent":  1394,
+        "Class":  "12/01909",
+        "Word":  "УПРУГИЙ"
+    },
+    {
+        "Id_Role":  768,
+        "Id_child":  1396,
+        "Id_parent":  0,
+        "Class":  "12/003",
+        "Word":  "ДЕФОРМИРОВАТЬ"
+    },
+    {
+        "Id_Role":  768,
+        "Id_child":  1397,
+        "Id_parent":  1396,
+        "Class":  "150",
+        "Word":  "ПЛАСТИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  769,
+        "Id_child":  1398,
+        "Id_parent":  0,
+        "Class":  "14212",
+        "Word":  "НЕОРГАНИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  770,
+        "Id_child":  1399,
+        "Id_parent":  0,
+        "Class":  "140031",
+        "Word":  "ЛИНЕЙНЫЙ"
+    },
+    {
+        "Id_Role":  771,
+        "Id_child":  1400,
+        "Id_parent":  0,
+        "Class":  "11311",
+        "Word":  "ИДЕАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  772,
+        "Id_child":  1401,
+        "Id_parent":  0,
+        "Class":  "12/010",
+        "Word":  "ТОЧКА"
+    },
+    {
+        "Id_Role":  772,
+        "Id_child":  1402,
+        "Id_parent":  1401,
+        "Class":  "12",
+        "Word":  "МАТЕРИАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  773,
+        "Id_child":  1403,
+        "Id_parent":  0,
+        "Class":  "14212",
+        "Word":  "ОРГАНИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  774,
+        "Id_child":  1404,
+        "Id_parent":  0,
+        "Class":  "142/41",
+        "Word":  "МАГНИТО-АНИЗОТРОПНЫЙ"
+    },
+    {
+        "Id_Role":  775,
+        "Id_child":  1405,
+        "Id_parent":  0,
+        "Class":  "142/41",
+        "Word":  "МЕХАНИЧЕСКИ-АНИЗОТРОПНЫЙ"
+    },
+    {
+        "Id_Role":  776,
+        "Id_child":  1406,
+        "Id_parent":  0,
+        "Class":  "142/41",
+        "Word":  "ОПТИЧЕСКИ-АНИЗОТРОПНЫЙ"
+    },
+    {
+        "Id_Role":  777,
+        "Id_child":  1407,
+        "Id_parent":  0,
+        "Class":  "142/41",
+        "Word":  "ЭЛЕКТРИЧЕСКИ-АНИЗОТРОПНЫЙ"
+    },
+    {
+        "Id_Role":  778,
+        "Id_child":  1408,
+        "Id_parent":  0,
+        "Class":  "14211/1",
+        "Word":  "МАГНИТО-ИЗОТРОПНЫЙ"
+    },
+    {
+        "Id_Role":  779,
+        "Id_child":  1409,
+        "Id_parent":  0,
+        "Class":  "14211/1",
+        "Word":  "МЕХАНИЧЕСКИ-ИЗОТРОПНЫЙ "
+    },
+    {
+        "Id_Role":  780,
+        "Id_child":  1410,
+        "Id_parent":  0,
+        "Class":  "14211/1",
+        "Word":  "ОПТИЧЕСКИ-ИЗОТРОПНЫЙ"
+    },
+    {
+        "Id_Role":  781,
+        "Id_child":  1411,
+        "Id_parent":  0,
+        "Class":  "14211/1",
+        "Word":  "ЭЛЕКТРИЧЕСКИ-ИЗОТРОПНЫЙ "
+    },
+    {
+        "Id_Role":  782,
+        "Id_child":  1412,
+        "Id_parent":  0,
+        "Class":  "14214/2",
+        "Word":  "НЕЛИНЕЙНЫЙ"
+    },
+    {
+        "Id_Role":  783,
+        "Id_child":  1413,
+        "Id_parent":  0,
+        "Class":  "11311",
+        "Word":  "НЕИДЕАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  784,
+        "Id_child":  1414,
+        "Id_parent":  0,
+        "Class":  "12/01912",
+        "Word":  "МЕТАСТАБИЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  785,
+        "Id_child":  1415,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "ЖК"
+    },
+    {
+        "Id_Role":  786,
+        "Id_child":  1416,
+        "Id_parent":  0,
+        "Class":  "131542",
+        "Word":  "ОРИЕНТАЦИЯ"
+    },
+    {
+        "Id_Role":  787,
+        "Id_child":  1418,
+        "Id_parent":  0,
+        "Class":  "14214/2",
+        "Word":  "УГОЛ"
+    },
+    {
+        "Id_Role":  787,
+        "Id_child":  1419,
+        "Id_parent":  1418,
+        "Class":  "12/002",
+        "Word":  "АЗИМУТАЛЬНЫЙ"
+    },
+    {
+        "Id_Role":  788,
+        "Id_child":  1420,
+        "Id_parent":  0,
+        "Class":  "152011212",
+        "Word":  "ЗНАК"
+    },
+    {
+        "Id_Role":  788,
+        "Id_child":  1421,
+        "Id_parent":  1420,
+        "Class":  "14215/1",
+        "Word":  "ПОЛЕ"
+    },
+    {
+        "Id_Role":  788,
+        "Id_child":  1422,
+        "Id_parent":  1421,
+        "Class":  "14215/2",
+        "Word":  "ЭЛЕКТРИЧЕСКИЙ"
+    },
+    {
+        "Id_Role":  789,
+        "Id_child":  1423,
+        "Id_parent":  0,
+        "Class":  "14214/2",
+        "Word":  "УГОЛ"
+    },
+    {
+        "Id_Role":  789,
+        "Id_child":  1424,
+        "Id_parent":  1423,
+        "Class":  "12/0222",
+        "Word":  "НАКЛОН"
+    },
+    {
+        "Id_Role":  790,
+        "Id_child":  1425,
+        "Id_parent":  0,
+        "Class":  "1210/06",
+        "Word":  "ПОЛЯРИЗАЦИЯ"
+    },
+    {
+        "Id_Role":  791,
+        "Id_child":  1426,
+        "Id_parent":  0,
+        "Class":  "12111",
+        "Word":  "ФЕРРИТ"
+    },
+    {
+        "Id_Role":  791,
+        "Id_child":  1427,
+        "Id_parent":  1426,
+        "Class":  "121220",
+        "Word":  "ВИСМУТ"
+    },
+    {
+        "Id_Role":  792,
+        "Id_child":  1429,
+        "Id_parent":  0,
+        "Class":  "15406",
+        "Word":  "ВРАЩЕНИЕ"
+    },
+    {
+        "Id_Role":  792,
+        "Id_child":  1430,
+        "Id_parent":  1429,
+        "Class":  "13152",
+        "Word":  "ПЛОСКОСТЬ"
+    },
+    {
+        "Id_Role":  792,
+        "Id_child":  1431,
+        "Id_parent":  1430,
+        "Class":  "1210/06",
+        "Word":  "ПОЛЯРИЗАЦИЯ"
+    },
+    {
+        "Id_Role":  793,
+        "Id_child":  1432,
+        "Id_parent":  0,
+        "Class":  "14214/4",
+        "Word":  "ПМП"
+    },
+    {
+        "Id_Role":  794,
+        "Id_child":  1433,
+        "Id_parent":  0,
+        "Class":  "14215/1",
+        "Word":  "АМПЛИТУДА"
+    },
+    {
+        "Id_Role":  794,
+        "Id_child":  1434,
+        "Id_parent":  1433,
+        "Class":  "11051",
+        "Word":  "ИМПУЛЬС"
+    },
+    {
+        "Id_Role":  795,
+        "Id_child":  1435,
+        "Id_parent":  0,
+        "Class":  "1234000",
+        "Word":  "ГРАНАТ"
+    },
+    {
+        "Id_Role":  795,
+        "Id_child":  1436,
+        "Id_parent":  1435,
+        "Class":  "121220",
+        "Word":  "АЛЮМО-ИТТРИЕВЫЙ"
+    },
+    {
+        "Id_Role":  796,
+        "Id_child":  1437,
+        "Id_parent":  0,
+        "Class":  "152011201",
+        "Word":  "ОТКЛИК"
+    },
+    {
+        "Id_Role":  796,
+        "Id_child":  1438,
+        "Id_parent":  1437,
+        "Class":  "14215",
+        "Word":  "ЭЛЕКТРООПТИЧЕСКИЙ"
+    }
+]

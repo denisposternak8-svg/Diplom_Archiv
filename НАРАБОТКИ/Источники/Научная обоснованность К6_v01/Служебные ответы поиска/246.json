@@ -1,0 +1,160 @@
+{
+  "IDFE": "246",
+  "name": "Радиационное повреждение металлов и сплавов",
+  "query": "Радиационное повреждение металлов и сплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftp.2018.13.46882.8952",
+      "title": "Радиационное повреждение карбид-кремниевых диодов заряженными частицами высоких энергий",
+      "authors": [
+        "А.М. Стрельчук",
+        "В.В. Козловский",
+        "А.А. Лебедев"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2018.13.46882.8952",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поврежд",
+        "радиаци"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15421/471929",
+      "title": "ОСОБЕННОСТИ ОПРЕДЕЛЕНИЯ НАНОТВЕРДОСТИ МЕТАЛЛОВ И СПЛАВОВ",
+      "authors": [
+        "В.Е. Олишевская",
+        "Д.В. Гаркавенко",
+        "И.В. Сташевская",
+        "М.О. Черкашин"
+      ],
+      "journal": "System design and analysis of aerospace technique characteristics",
+      "published": [
+        [
+          2022,
+          5,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.15421/471929",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://rocketsdesign.dp.ua/index.php/journal/article/download/34/29",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "металло",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s020735281411016x",
+      "title": "Структура пленок ниобий-вольфрамовых сплавов, полученных напылением металлов",
+      "authors": [
+        "В. Н. Володин",
+        "Ю. Ж. Тулеушев",
+        "Е. А. Жаканбаев"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования.",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s020735281411016x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металло",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0032816214010017",
+      "title": "Прибор для измерения электропроводности щелочных металлов и сплавов",
+      "authors": [
+        "Б. Б. Алчагиров",
+        "Ф. Ф. Дышекова"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032816214010017",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металло",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323014100039",
+      "title": "Радиационное упрочнение сплавов Fe–Ni, легированных Al и Ti при электронном облучении",
+      "authors": [
+        "В. Л. Арбузов",
+        "С. Е. Данилов",
+        "В. А. Казанцев",
+        "В. В. Сагарадзе"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014100039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "радиаци",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

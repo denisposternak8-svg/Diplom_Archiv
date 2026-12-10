@@ -1,0 +1,178 @@
+[
+    {
+        "name":  "KOD_FE",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "TITLE",
+        "type":  "System.String"
+    },
+    {
+        "name":  "VXOD",
+        "type":  "System.String"
+    },
+    {
+        "name":  "EXIT",
+        "type":  "System.String"
+    },
+    {
+        "name":  "OBJ",
+        "type":  "System.String"
+    },
+    {
+        "name":  "ESSEN",
+        "type":  "System.String"
+    },
+    {
+        "name":  "APL",
+        "type":  "System.String"
+    },
+    {
+        "name":  "LIT1",
+        "type":  "System.String"
+    },
+    {
+        "name":  "LIT2",
+        "type":  "System.String"
+    },
+    {
+        "name":  "LIT3",
+        "type":  "System.String"
+    },
+    {
+        "name":  "LIT4",
+        "type":  "System.String"
+    },
+    {
+        "name":  "LIT5",
+        "type":  "System.String"
+    },
+    {
+        "name":  "LIT6",
+        "type":  "System.String"
+    },
+    {
+        "name":  "NUM_VHOD",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "NUM_EXIT",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "VX_OR_VIX",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VNUTR",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VNESH",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS1",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS2",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS3",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS4",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS5",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS6",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS7",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS8",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS9",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM1",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM2",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM3",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM4",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM5",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM6",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM7",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC1",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC2",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC3",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC4",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC5",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC6",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC7",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC8",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC9",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC10",
+        "type":  "System.Boolean"
+    }
+]

@@ -1,0 +1,182 @@
+{
+  "IDFE": "78",
+  "name": "Эффект Доплера в акустике",
+  "text": "Изменение частоты колебаний звуковой волны, воспринима емой наблюдателем при движении источника колебаний и наблю дателя относительно друг друга.Если источник движется в сторону наблюдателя, то частота волны, воспринимаемая наб людателем, будет больше частоты, испускаемой источником.При удалении источника от наблюдателя принимаемая частота умень шается.",
+  "textInp": "Вход 1.Упругая (акустическая) волна.Монохроматическая.Уль тразвуковая,звуковая,инфразвуковая.Круговая (цикли ческая) частота (с**-1).До 10**9 с**-1. Вход 2.Скорость равномерного движения (м/с).",
+  "textObj": "Приемник акустических волн.",
+  "textOut": "Упругая (акустическая) волна.Монохроматическая.Ультразвуко вая,звуковая,инфразвуковая.Круговая (циклическая) частота (с**-1).Изменение.",
+  "query": "acoustic Doppler effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/0031-9120/23/1/102",
+      "title": "Acoustic Doppler effect",
+      "authors": [
+        "R C Hanna"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1988,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/23/1/102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousti",
+        "doppler"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.12747",
+      "title": "Relativistic acoustic Doppler effect",
+      "authors": [
+        "R. A. Bachman"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1982,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.12747",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/50/9/816/11552290/816_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "acousti",
+        "doppler"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9120/22/4/313",
+      "title": "The acoustic Doppler effect",
+      "authors": [
+        "C Maughan",
+        "G Chadha"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1987,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/22/4/313",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousti",
+        "doppler"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.14205",
+      "title": "Relativistic acoustic Doppler effect revisited",
+      "authors": [
+        "V. J. Menon",
+        "D. C. Agrawal"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1985,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.14205",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/53/5/483/11792469/483_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousti",
+        "doppler"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1934120",
+      "title": "Acoustic Doppler Effect and Phase Invariance",
+      "authors": [
+        "A. H. Spees"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1956,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1934120",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/24/1/7/12112928/7_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "acousti",
+        "doppler"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T02"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

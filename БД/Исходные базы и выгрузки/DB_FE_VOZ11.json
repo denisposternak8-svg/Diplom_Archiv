@@ -1,0 +1,842 @@
+[
+    {
+        "num":  12,
+        "id":  "VOZ11_FIZVEL_R1_1",
+        "name":  "МАССА (КГ)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  13,
+        "id":  "VOZ11_FIZVEL_R1_10",
+        "name":  "ПЛОСКИЙ УГОЛ (РАД)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  14,
+        "id":  "VOZ11_FIZVEL_R1_11",
+        "name":  "УГЛОВАЯ СКОРОСТЬ (РАД/С)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  15,
+        "id":  "VOZ11_FIZVEL_R1_12",
+        "name":  "УГЛОВОЕ УСКОРЕНИЕ(РАД/С^2)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  16,
+        "id":  "VOZ11_FIZVEL_R1_13",
+        "name":  "ПЕРЕМЕЩЕНИЕ (М)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  17,
+        "id":  "VOZ11_FIZVEL_R1_14",
+        "name":  "ИМПУЛЬС (КГ*М/С)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  18,
+        "id":  "VOZ11_FIZVEL_R1_15",
+        "name":  "МОМЕНТ ИМПУЛЬСА (КГ*М^2/С)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  19,
+        "id":  "VOZ11_FIZVEL_R1_16",
+        "name":  "МОДУЛЬ ЮНГА (ПА)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  20,
+        "id":  "VOZ11_FIZVEL_R1_17",
+        "name":  "МОДУЛЬ СДВИГА (ПА)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  21,
+        "id":  "VOZ11_FIZVEL_R1_18",
+        "name":  "ОТНОСИТЕЛЬНАЯ ДЕФОРМАЦИЯ",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  22,
+        "id":  "VOZ11_FIZVEL_R1_19",
+        "name":  "ОТНОСИТЕЛЬНЫЙ ОБЪЕМ",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  23,
+        "id":  "VOZ11_FIZVEL_R1_2",
+        "name":  "МОМЕНТ ИНЕРЦИИ (КГ*М^2)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  24,
+        "id":  "VOZ11_FIZVEL_R1_20",
+        "name":  "СКОРОСТЬ ОТНОС.ДЕФОРМ. (С^-1)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  25,
+        "id":  "VOZ11_FIZVEL_R1_21",
+        "name":  "АБСОЛЮТНОЕ УДЛИНЕН.(СЖАТИЕ)(М)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  26,
+        "id":  "VOZ11_FIZVEL_R1_22",
+        "name":  "ПОВЕРХНОСТНОЕ НАТЯЖЕНИЕ (Н/М)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  27,
+        "id":  "VOZ11_FIZVEL_R1_23",
+        "name":  "ПРЕДЕЛ ПРОЧНОСТИ (ПА)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  28,
+        "id":  "VOZ11_FIZVEL_R1_24",
+        "name":  "ПРЕДЕЛ ТЕКУЧЕСТИ (ПА)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  29,
+        "id":  "VOZ11_FIZVEL_R1_25",
+        "name":  "ДИНАМИЧЕСКАЯ ВЯЗКОСТЬ (ПА*С)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  30,
+        "id":  "VOZ11_FIZVEL_R1_26",
+        "name":  "КИНЕМАТИЧ.ВЯЗКОСТЬ(ПА*c)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  31,
+        "id":  "VOZ11_FIZVEL_R1_27",
+        "name":  "ТВЕРДОСТЬ (Н/М^2)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  32,
+        "id":  "VOZ11_FIZVEL_R1_28",
+        "name":  "КОЭФ-Т ГИДРОДИН.СОПРОТИВЛЕНИЯ",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  33,
+        "id":  "VOZ11_FIZVEL_R1_29",
+        "name":  "КОЭФ-Т ПОГЛОЩ.АКУСТ.ВОЛН(М^-1)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  34,
+        "id":  "VOZ11_FIZVEL_R1_3",
+        "name":  "ЛИНЕЙНЫЙ РАЗМЕР (М)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  35,
+        "id":  "VOZ11_FIZVEL_R1_30",
+        "name":  "КРИВИЗНА ПОВЕРХНОСТИ (М^-1)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  36,
+        "id":  "VOZ11_FIZVEL_R1_31",
+        "name":  "ПЛОТНОСТЬ ДИСЛОКАЦИИ (М^-2)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  37,
+        "id":  "VOZ11_FIZVEL_R1_32",
+        "name":  "СКОРОСТЬ ДЕФОРМАЦИИ (M/C)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  38,
+        "id":  "VOZ11_FIZVEL_R1_33",
+        "name":  "СКОРОСТЬ ПОЛЗУЧЕСТИ (С^-1)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  39,
+        "id":  "VOZ11_FIZVEL_R1_34",
+        "name":  "УДАРНАЯ ВЯЗКОСТЬ (Дж/М^2)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  40,
+        "id":  "VOZ11_FIZVEL_R1_35",
+        "name":  "К-ВО ТРЕЩИН В ЕД.ОБЪЕМА (М^-3)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  41,
+        "id":  "VOZ11_FIZVEL_R1_36",
+        "name":  "ПОКАЗАТЕЛЬ ОБЩЕЙ ПОРИСТОСТИ",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  42,
+        "id":  "VOZ11_FIZVEL_R1_37",
+        "name":  "ЧАСТОТА ВРАЩЕНИЯ (С^-1)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  43,
+        "id":  "VOZ11_FIZVEL_R1_38",
+        "name":  "К.П.Д.",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  44,
+        "id":  "VOZ11_FIZVEL_R1_39",
+        "name":  "ПЬЕЗОМОДУЛЬ (м/В)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  45,
+        "id":  "VOZ11_FIZVEL_R1_4",
+        "name":  "ПЛОЩАДЬ (М^2)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  46,
+        "id":  "VOZ11_FIZVEL_R1_40",
+        "name":  "КОЭФ-Т ТРЕНИЯ",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  47,
+        "id":  "VOZ11_FIZVEL_R1_41",
+        "name":  "КОЭФ-Т ЖЕСТКОСТИ ИЗНОСА",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  48,
+        "id":  "VOZ11_FIZVEL_R1_42",
+        "name":  "ПОРИСТОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  49,
+        "id":  "VOZ11_FIZVEL_R1_43",
+        "name":  "КОЭФ-Т ПРОНИЦАЕМОСТИ (м^2)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  50,
+        "id":  "VOZ11_FIZVEL_R1_44",
+        "name":  "ОТНОСИТЕЛЬНАЯ ВЛАЖНОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  51,
+        "id":  "VOZ11_FIZVEL_R1_5",
+        "name":  "ОБЪЕМ (М^3)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  52,
+        "id":  "VOZ11_FIZVEL_R1_6",
+        "name":  "ПЛОТНОСТЬ (КГ/М^3)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  53,
+        "id":  "VOZ11_FIZVEL_R1_7",
+        "name":  "СКОРОСТЬ (М/С)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  54,
+        "id":  "VOZ11_FIZVEL_R1_8",
+        "name":  "УСКОРЕНИЕ (М/С^2)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  55,
+        "id":  "VOZ11_FIZVEL_R1_9",
+        "name":  "ГРАДИЕНТ СКОРОСТИ (C^-1)",
+        "parent":  "VOZ11_FIZVEL_R1"
+    },
+    {
+        "num":  56,
+        "id":  "VOZ11_FIZVEL_R2_1",
+        "name":  "ТЕМПЕРАТУРА (К)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  57,
+        "id":  "VOZ11_FIZVEL_R2_10",
+        "name":  "ТЕМПЕРАТУРА КЮРИ (К)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  58,
+        "id":  "VOZ11_FIZVEL_R2_11",
+        "name":  "ЭЛЕКТРОННАЯ ТЕМПЕРАТУРА (К)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  59,
+        "id":  "VOZ11_FIZVEL_R2_12",
+        "name":  "ШУМОВАЯ ТЕМПЕРАТУРА",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  60,
+        "id":  "VOZ11_FIZVEL_R2_13",
+        "name":  "ОБЪЕМ (М^3)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  61,
+        "id":  "VOZ11_FIZVEL_R2_14",
+        "name":  "МАССА (КГ)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  62,
+        "id":  "VOZ11_FIZVEL_R2_15",
+        "name":  "ПЛОТНОСТЬ(КГ/М^3)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  63,
+        "id":  "VOZ11_FIZVEL_R2_16",
+        "name":  "ДАВЛЕНИЕ (ПА)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  64,
+        "id":  "VOZ11_FIZVEL_R2_17",
+        "name":  "РАЗНОСТЬ ДАВЛЕНИЙ (ПА)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  65,
+        "id":  "VOZ11_FIZVEL_R2_18",
+        "name":  "ГРАДИЕНТ ДАВЛЕНИЯ (ПА/М)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  66,
+        "id":  "VOZ11_FIZVEL_R2_19",
+        "name":  "МОЛЯРНАЯ ТЕПЛОЕМК.(ДЖ/МОЛЬ*К)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  67,
+        "id":  "VOZ11_FIZVEL_R2_2",
+        "name":  "ГРАДИЕНТ ТЕМПЕРАТУРЫ (К/M)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  68,
+        "id":  "VOZ11_FIZVEL_R2_20",
+        "name":  "УДЕЛЬН.ТЕПЛОЕМКОСТЬ (ДЖ/КГ*К)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  69,
+        "id":  "VOZ11_FIZVEL_R2_21",
+        "name":  "КОЭФФИЦИЕНТ ТЕПЛОПРОВ.(ВТ/М*К)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  70,
+        "id":  "VOZ11_FIZVEL_R2_22",
+        "name":  "КОНЦЕНТРАЦИЯ (М^-3)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  71,
+        "id":  "VOZ11_FIZVEL_R2_23",
+        "name":  "МАССОВАЯ КОНЦЕНТРАЦИЯ (КГ/М^3)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  72,
+        "id":  "VOZ11_FIZVEL_R2_24",
+        "name":  "МОЛЯРНАЯ КОНЦЕНТРАЦ.(МОЛЬ/М^3)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  73,
+        "id":  "VOZ11_FIZVEL_R2_25",
+        "name":  "ОТНОСИТ.(ДОЛЕВАЯ) КОНЦЕНТРАЦИЯ",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  74,
+        "id":  "VOZ11_FIZVEL_R2_26",
+        "name":  "ГРАДИЕНТ КОНЦЕНТРАЦИИ (М^-4)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  75,
+        "id":  "VOZ11_FIZVEL_R2_27",
+        "name":  "РАЗНОСТЬ КОНЦЕНТРАЦИЙ (М^-3)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  76,
+        "id":  "VOZ11_FIZVEL_R2_28",
+        "name":  "СКОР.ИЗМ.МАСС.КОНЦ.(КГ/М^3*С)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  77,
+        "id":  "VOZ11_FIZVEL_R2_29",
+        "name":  "СКОР-ТЬ ИЗМ.КОНЦЕН.(М^-3*С^-1)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  78,
+        "id":  "VOZ11_FIZVEL_R2_3",
+        "name":  "РАЗНОСТЬ ТЕМПЕРАТУР (К)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  79,
+        "id":  "VOZ11_FIZVEL_R2_30",
+        "name":  "АДСОРБЦИОННАЯ СПОСОБН.(М^-2)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  80,
+        "id":  "VOZ11_FIZVEL_R2_31",
+        "name":  "МОЛЯР.ТЕПЛОТА АДСОРБ.(ДЖ/МОЛЬ)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  81,
+        "id":  "VOZ11_FIZVEL_R2_32",
+        "name":  "РАСТВОРИМОСТЬ (М^-3)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  82,
+        "id":  "VOZ11_FIZVEL_R2_33",
+        "name":  "КОЭФФИЦИЕНТ РАСПЫЛЕНИЯ(БЕЗРАЗ)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  83,
+        "id":  "VOZ11_FIZVEL_R2_34",
+        "name":  "СТЕПЕНЬ ДАЛЬНЕГО ПОРЯДКА",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  84,
+        "id":  "VOZ11_FIZVEL_R2_35",
+        "name":  "РАЗНОСТЬ МОЛЯРН.МАСС (КГ/МОЛЬ)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  85,
+        "id":  "VOZ11_FIZVEL_R2_36",
+        "name":  "КОЭФ-Т ТЕРМОСТОЙКОСТИ (Дж/м*c)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  86,
+        "id":  "VOZ11_FIZVEL_R2_37",
+        "name":  "АКТИВНОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  87,
+        "id":  "VOZ11_FIZVEL_R2_38",
+        "name":  "СТЕПЕНЬ НЕСТЕХИОМЕТРИЧНОСТИ",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  88,
+        "id":  "VOZ11_FIZVEL_R2_39",
+        "name":  "КОЭФФИЦИЕНТ ДИФФУЗИИ (М^2/С)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  89,
+        "id":  "VOZ11_FIZVEL_R2_4",
+        "name":  "НЕОДНОРОДНАЯ ТЕМПЕРАТУРА (К)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  90,
+        "id":  "VOZ11_FIZVEL_R2_40",
+        "name":  "ЭНТРОПИЯ (ДЖ/К)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  91,
+        "id":  "VOZ11_FIZVEL_R2_41",
+        "name":  "КАТАЛИТ.АКТИВНОСТЬ(М^-3*С^-1)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  92,
+        "id":  "VOZ11_FIZVEL_R2_42",
+        "name":  "ТЕМП.К-Т ЛИН.РАСШИРЕНИЯ (К^-1)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  93,
+        "id":  "VOZ11_FIZVEL_R2_43",
+        "name":  "КОНЦЕНТРАЦИЯ ДЕФЕКТОВ (М^-3)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  94,
+        "id":  "VOZ11_FIZVEL_R2_44",
+        "name":  "ОТНОСИТЕЛЬНАЯ РАСТВОРИМОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  95,
+        "id":  "VOZ11_FIZVEL_R2_45",
+        "name":  "СТЕПЕНЬ ПЕРЕСЫЩЕНИЯ РАСТВОРА",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  96,
+        "id":  "VOZ11_FIZVEL_R2_46",
+        "name":  "АТОМНЫЙ ОБЪЕМ (М^3)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  97,
+        "id":  "VOZ11_FIZVEL_R2_47",
+        "name":  "КРИТ.ДОЗА ОБР-Я ДЕФ-ТА ИОН/М^2",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  98,
+        "id":  "VOZ11_FIZVEL_R2_48",
+        "name":  "К-Т ТЕМПЕРАТУРОПРОВОДН.(М^2/С)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  99,
+        "id":  "VOZ11_FIZVEL_R2_5",
+        "name":  "СКОРОСТЬ ИЗМ.ТЕМПЕРАТУРЫ(К/С)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  100,
+        "id":  "VOZ11_FIZVEL_R2_6",
+        "name":  "ТЕМПЕРАТУРА ФАЗОВОГО ПЕРЕХ.(К)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  101,
+        "id":  "VOZ11_FIZVEL_R2_7",
+        "name":  "ТЕМПЕРАТУРА ПЛАВЛЕНИЯ (К)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  102,
+        "id":  "VOZ11_FIZVEL_R2_8",
+        "name":  "ТЕМПЕРАТУРА КИПЕНИЯ (К)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  103,
+        "id":  "VOZ11_FIZVEL_R2_9",
+        "name":  "ТЕМ-РА ПЕРЕХ.В СВЕРХПР.СОСТ(К)",
+        "parent":  "VOZ11_FIZVEL_R2"
+    },
+    {
+        "num":  104,
+        "id":  "VOZ11_FIZVEL_R3_1",
+        "name":  "ЭЛЕКТРИЧЕСКИЙ ЗАРЯД (КЛ)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  105,
+        "id":  "VOZ11_FIZVEL_R3_10",
+        "name":  "УДЕЛЬНОЕ ЭЛЕКТ.СОПРОТИВ.(ОМ*М)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  106,
+        "id":  "VOZ11_FIZVEL_R3_11",
+        "name":  "УДЕЛЬНАЯ ЭЛЕКТ.ПРОВОДИМ.(СМ/М)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  107,
+        "id":  "VOZ11_FIZVEL_R3_12",
+        "name":  "ПОТЕНЦИАЛ ИОНИЗАЦИИ (В)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  108,
+        "id":  "VOZ11_FIZVEL_R3_13",
+        "name":  "КОЭФФИЦИЕНТ ИОНИЗАЦИИ (С^-1)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  109,
+        "id":  "VOZ11_FIZVEL_R3_14",
+        "name":  "СТЕПЕНЬ ПОВЕРХНОСТН. ИОНИЗАЦИИ",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  110,
+        "id":  "VOZ11_FIZVEL_R3_15",
+        "name":  "ПОСТОЯННАЯ ХОЛЛА (М^3/КЛ)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  111,
+        "id":  "VOZ11_FIZVEL_R3_16",
+        "name":  "ХОЛЛОВСКОЕ СОПРОТИВЛЕНИЕ (ОМ)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  112,
+        "id":  "VOZ11_FIZVEL_R3_17",
+        "name":  "ТЕМПЕР.КОЭФФ.СОПРОТИВЛ. (К^-1)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  113,
+        "id":  "VOZ11_FIZVEL_R3_18",
+        "name":  "ВРЕМЯ ПЕРЕПОЛЯРИЗАЦИИ (С)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  114,
+        "id":  "VOZ11_FIZVEL_R3_19",
+        "name":  "ПЛОТНОСТЬ НОСИТЕЛЕЙ ТОКА(М^-3)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  115,
+        "id":  "VOZ11_FIZVEL_R3_2",
+        "name":  "ПОВЕРХ.ПЛОТН.ЭЛ.ЗАР. (КЛ/М^2)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  116,
+        "id":  "VOZ11_FIZVEL_R3_20",
+        "name":  "ТЕРМОЭЛЕКТРИЧ.ЭФ-СТЬ (К^-1)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  117,
+        "id":  "VOZ11_FIZVEL_R3_21",
+        "name":  "ДОЛЯ ИОННОЙ(ЭЛЕКТР.) ПРОВОД-ТИ",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  118,
+        "id":  "VOZ11_FIZVEL_R3_22",
+        "name":  "ЭФФЕКТИВНОЕ СЕЧЕНИЕ РАССЕЯНИЯ",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  119,
+        "id":  "VOZ11_FIZVEL_R3_23",
+        "name":  "ТАНГЕНС УГЛА ДИЭЛЕКТРИЧ.ПОТЕРЬ",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  120,
+        "id":  "VOZ11_FIZVEL_R3_24",
+        "name":  "КОНЦЕНТРАЦИЯ ЭКСИТОНОВ (М^-3)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  121,
+        "id":  "VOZ11_FIZVEL_R3_25",
+        "name":  "ЭЛЕКТРИЧЕСКАЯ ПРОЧНОСТЬ (В/М)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  122,
+        "id":  "VOZ11_FIZVEL_R3_26",
+        "name":  "ИНТЕГРАЛЬНЫЙ КОЭФФИЦИЕНТ ИОННО-ЭЛЕКТРОННОЙ ЭМИССИИ",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  123,
+        "id":  "VOZ11_FIZVEL_R3_27",
+        "name":  "ИНТЕГРАЛЬНЫЙ КОЭФФИЦИЕНТ ИОННО-ИОННОЙ ЭМИССИИ",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  124,
+        "id":  "VOZ11_FIZVEL_R3_28",
+        "name":  "ИНТЕГРАЛЬНЫЙ КОЭФФИЦИЕНТ ЭЛЕКТРОННО-ЭЛЕКТРОННОЙ ЭМИССИИ",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  125,
+        "id":  "VOZ11_FIZVEL_R3_3",
+        "name":  "ЭЛЕКТРИЧ.МОМЕНТ ДИПОЛЯ (КЛ*М)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  126,
+        "id":  "VOZ11_FIZVEL_R3_4",
+        "name":  "ПОЛЯРИЗОВАННОСТЬ (КЛ/М^2)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  127,
+        "id":  "VOZ11_FIZVEL_R3_5",
+        "name":  "ДИЭЛЕКТРИЧЕСКАЯ ПРОНИЦАЕМОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  128,
+        "id":  "VOZ11_FIZVEL_R3_6",
+        "name":  "ДИЭЛЕКТРИЧЕСК. ВОСПРИИМЧИВОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  129,
+        "id":  "VOZ11_FIZVEL_R3_7",
+        "name":  "ЭЛЕКТРИЧЕСКАЯ ЕМКОСТЬ(Ф)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  130,
+        "id":  "VOZ11_FIZVEL_R3_8",
+        "name":  "ЭЛЕКТРИЧ. СОПРОТИВЛЕНИЕ (ОМ)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  131,
+        "id":  "VOZ11_FIZVEL_R3_9",
+        "name":  "ЭЛЕКТРИЧЕСКАЯ ПРОВОДИМОСТЬ(СМ)",
+        "parent":  "VOZ11_FIZVEL_R3"
+    },
+    {
+        "num":  132,
+        "id":  "VOZ11_FIZVEL_R4_1",
+        "name":  "МАГНИТНАЯ ПРОНИЦАЕМОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R4"
+    },
+    {
+        "num":  133,
+        "id":  "VOZ11_FIZVEL_R4_2",
+        "name":  "МАГНИТНАЯ ВОСПРИИМЧИВОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R4"
+    },
+    {
+        "num":  134,
+        "id":  "VOZ11_FIZVEL_R4_3",
+        "name":  "ДИПОЛЬНЫЙ МАГНИТ.МОМЕНТ(А*М^2)",
+        "parent":  "VOZ11_FIZVEL_R4"
+    },
+    {
+        "num":  135,
+        "id":  "VOZ11_FIZVEL_R4_4",
+        "name":  "НАМАГНИЧЕННОСТЬ (А/М)",
+        "parent":  "VOZ11_FIZVEL_R4"
+    },
+    {
+        "num":  136,
+        "id":  "VOZ11_FIZVEL_R4_5",
+        "name":  "ИНДУКТИВНОСТЬ(ВЗАИМ.ИНДУК)(ГН)",
+        "parent":  "VOZ11_FIZVEL_R4"
+    },
+    {
+        "num":  137,
+        "id":  "VOZ11_FIZVEL_R4_6",
+        "name":  "УД.МАГН.ВОСПРИИМЧИВОСТЬ М^3/КГ",
+        "parent":  "VOZ11_FIZVEL_R4"
+    },
+    {
+        "num":  138,
+        "id":  "VOZ11_FIZVEL_R4_7",
+        "name":  "ТЕМ.К-Т УД.МАГН.ВОСПР.КГ/М^3*К",
+        "parent":  "VOZ11_FIZVEL_R4"
+    },
+    {
+        "num":  139,
+        "id":  "VOZ11_FIZVEL_R5_1",
+        "name":  "ПОКАЗАТЕЛЬ ПРЕЛОМЛЕНИЯ",
+        "parent":  "VOZ11_FIZVEL_R5"
+    },
+    {
+        "num":  140,
+        "id":  "VOZ11_FIZVEL_R5_10",
+        "name":  "КРАСНАЯ ГРАНИЦА ФОТОЭФФЕКТА Гц",
+        "parent":  "VOZ11_FIZVEL_R5"
+    },
+    {
+        "num":  141,
+        "id":  "VOZ11_FIZVEL_R5_11",
+        "name":  "КРАЙ СОБСТВ.ПОГЛОЩЕНИЯ (С^-1)",
+        "parent":  "VOZ11_FIZVEL_R5"
+    },
+    {
+        "num":  142,
+        "id":  "VOZ11_FIZVEL_R5_12",
+        "name":  "СКОР.РЕКОМБИНАЦИИ (М^-3*С-1)",
+        "parent":  "VOZ11_FIZVEL_R5"
+    },
+    {
+        "num":  143,
+        "id":  "VOZ11_FIZVEL_R5_13",
+        "name":  "ПОПЕР.СЕЧ.ПОГЛОЩ.Г-КВАНТОВ М^2",
+        "parent":  "VOZ11_FIZVEL_R5"
+    },
+    {
+        "num":  144,
+        "id":  "VOZ11_FIZVEL_R5_2",
+        "name":  "РАЗ-ТЬ ПОКАЗАТЕЛЕЙ ПРЕЛОМЛЕНИЯ",
+        "parent":  "VOZ11_FIZVEL_R5"
+    },
+    {
+        "num":  145,
+        "id":  "VOZ11_FIZVEL_R5_3",
+        "name":  "КОЭФФИЦИЕНТ ПОГЛОЩЕНИЯ",
+        "parent":  "VOZ11_FIZVEL_R5"
+    },
+    {
+        "num":  146,
+        "id":  "VOZ11_FIZVEL_R5_4",
+        "name":  "ЛИН.ПОКАЗАТ.ПОГЛОЩЕНИЯ(М^-1)",
+        "parent":  "VOZ11_FIZVEL_R5"
+    },
+    {
+        "num":  147,
+        "id":  "VOZ11_FIZVEL_R5_5",
+        "name":  "КОЭФФИЦИЕНТ ОТРАЖЕНИЯ",
+        "parent":  "VOZ11_FIZVEL_R5"
+    },
+    {
+        "num":  148,
+        "id":  "VOZ11_FIZVEL_R5_6",
+        "name":  "КОЭФФИЦИЕНТ ПРОПУСКАНИЯ",
+        "parent":  "VOZ11_FIZVEL_R5"
+    },
+    {
+        "num":  149,
+        "id":  "VOZ11_FIZVEL_R5_7",
+        "name":  "КОЭФФИЦИЕНТ РАССЕЯНИЯ",
+        "parent":  "VOZ11_FIZVEL_R5"
+    },
+    {
+        "num":  150,
+        "id":  "VOZ11_FIZVEL_R5_8",
+        "name":  "ИСПУСКАТЕЛЬН.СПОСОБН.(ВТ/М^3)",
+        "parent":  "VOZ11_FIZVEL_R5"
+    },
+    {
+        "num":  151,
+        "id":  "VOZ11_FIZVEL_R5_9",
+        "name":  "ПОСТОЯННАЯ ВРАЩЕНИЯ(ГРАДУС/М)",
+        "parent":  "VOZ11_FIZVEL_R5"
+    }
+]

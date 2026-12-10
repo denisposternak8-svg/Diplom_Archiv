@@ -1,0 +1,223 @@
+{
+  "IDFE": "65",
+  "name": "Сверхпроводимость",
+  "query": "superconductivity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.47344/ct4aer83",
+      "title": "SUPERCONDUCTIVITY",
+      "authors": [
+        "Ualikhan Sadyk"
+      ],
+      "journal": "Journal of Emerging Technologies and Computing",
+      "published": [
+        [
+          2020,
+          6,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.47344/ct4aer83",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://nts.sdu.edu.kz/index.php/nts/article/download/79/70",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9112/38/12/022",
+      "title": "Superconductivity and Hype-Superconductivity",
+      "authors": [
+        "David Caplin"
+      ],
+      "journal": "Physics Bulletin",
+      "published": [
+        [
+          1987,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9112/38/12/022",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.98.220510",
+      "title": "Transient superconductivity without superconductivity",
+      "authors": [
+        "Giuliano Chiriacò",
+        "Andrew J. Millis",
+        "Igor L. Aleiner"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2018,
+          12,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.98.220510",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.aps.org/accepted/10.1103/PhysRevB.98.220510",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "unspecified"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                12,
+                21
+              ]
+            ],
+            "date-time": "2018-12-21T00:00:00Z",
+            "timestamp": 1545350400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                21
+              ]
+            ],
+            "date-time": "2019-12-21T00:00:00Z",
+            "timestamp": 1576886400000
+          },
+          "content-version": "am",
+          "delay-in-days": 365,
+          "URL": "https://link.aps.org/licenses/aps-default-accepted-manuscript-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s1369-7021(08)70255-4",
+      "title": "Superconductivity",
+      "authors": [
+        "Annette Bussmann-Holder"
+      ],
+      "journal": "Materials Today",
+      "published": [
+        [
+          2008,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s1369-7021(08)70255-4",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2008-12-01T00:00:00Z",
+            "timestamp": 1228089600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                7,
+                16
+              ]
+            ],
+            "date-time": "2013-07-16T00:00:00Z",
+            "timestamp": 1373932800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 1688,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2493/jjspe.54.46",
+      "title": "Superconductivity.",
+      "authors": [
+        "Shoji TANAKA"
+      ],
+      "journal": "Journal of the Japan Society for Precision Engineering",
+      "published": [
+        [
+          1988
+        ]
+      ],
+      "url": "https://doi.org/10.2493/jjspe.54.46",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "IDFE": "16",
+  "name": "Магнитострикция",
+  "text": "Магнитострикция- изменение формы и размеров тела при его намагничивании. В сильномагнитных веществах относительная деформация, характеризующая магнитострикцию, достигает значи-Н\nтельной величины (10**-5 - 10**-2), в диа и парамагнетиках она мала (10**-7 и меньше). Исключение составляет Bi и редкоземельные парамагнетики, у которых относительная деформа-Н\nция составляет 10**-4. Магнитострикция относится к четным магнитным эффектам. Различают продольную (по направлению магнитного поля) и поперечную магнитострикцию. Большинство сплавов Fe-Ni, Fe-Co, Fe-Pt имеют положительную продольную (10**-5 - 10**-4) и отрицательную поперечную магнитострикцию. У редкоземельных металлов, их сплавов и соединений (U{3}P{4}, U{3}As{4}0 наблюдается гигантская магнитострикция. В переменных магнитных полях наблюдается магнитострикция динамическая.",
+  "textInp": "Магнитное поле. Постоянное. Переменное. Напряженность магнитного поля (А/м). Увеличение.",
+  "textObj": "Ферритовые, редкоземельные, актинидные магнитострикционные материалы, например Ni и его сплавы, Tb, Dy, TbFe{2}, U{3}As{4}, U{3}P{4} и др.",
+  "textOut": "Относительная деформация (величина безразмерная). Изменение.От 10**-5 до 10**-2.",
+  "query": "magnetostriction",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/s0016-0032(26)90695-9",
+      "title": "Magnetostriction",
+      "authors": [
+        "L.W. McKeehan"
+      ],
+      "journal": "Journal of the Franklin Institute",
+      "published": [
+        [
+          1926,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0016-0032(26)90695-9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1926,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1926-12-01T00:00:00Z",
+            "timestamp": -1359676800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1926,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1926-12-01T00:00:00Z",
+            "timestamp": -1359676800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1049/ep.1967.0044",
+      "title": "Magnetostriction",
+      "authors": [
+        "J.E. Head"
+      ],
+      "journal": "Electronics and Power",
+      "published": [
+        [
+          1967
+        ]
+      ],
+      "url": "https://doi.org/10.1049/ep.1967.0044",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.2163507",
+      "title": "Magnetostriction",
+      "authors": [
+        "Earl Callen"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1968,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.2163507",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/39/2/519/18344758/519_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/075102e0",
+      "title": "Magnetostriction",
+      "authors": [
+        "D. O. S. DAVIES"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1906,
+          11,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.1038/075102e0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/075102e0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/075102e0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1906,
+                11,
+                29
+              ]
+            ],
+            "date-time": "1906-11-29T00:00:00Z",
+            "timestamp": -1991001600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1906,
+                11,
+                29
+              ]
+            ],
+            "date-time": "1906-11-29T00:00:00Z",
+            "timestamp": -1991001600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1070/pu1983v026n06abeh004435",
+      "title": "Giant magnetostriction",
+      "authors": [
+        "Konstantin P Belov",
+        "G I Kataev",
+        "R Z Levitin",
+        "S A Nikitin",
+        "Viktor I Sokolov"
+      ],
+      "journal": "Soviet Physics Uspekhi",
+      "published": [
+        [
+          1983,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.1070/pu1983v026n06abeh004435",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "S04",
+    "S05"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

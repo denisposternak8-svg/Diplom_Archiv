@@ -1,0 +1,228 @@
+{
+  "IDFE": "296",
+  "name": "Суперпарамагнетизм",
+  "text": "При наложении магнитного поля на образец, состоящий из мелких ферро- и ферримагнитных однодоменных частиц в диама гнитной основе, система этих частиц ведет себя подобно мо лекулам парамагнитного газа.Для нее выполняется закон Кюри в слабых магнитных полях.Такую систему называют суперпара магнитной, а ее магнитное поведение в зависимости от маг нитного поля и температуры - супермагнетизмом. Hамагничен ность суперпарамагнетиков может быть во много раз больше намагниченности обычных парамагнетиков.",
+  "textInp": "Вход 1.Температура (К).Изменение. Вход 2.Магнитное поле.Однородное.Напряженность магнитного поля (А/м).",
+  "textObj": "Система, состоящая из мелких ферро- и ферримагнитных одно доменных частиц в диамагнитной основе.",
+  "textOut": "Намагниченность (А/м).Изменение.",
+  "query": "superparamagnetism",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1002/pssa.2210120113",
+      "title": "Critical superparamagnetism",
+      "authors": [
+        "N. Steigenberger",
+        "K. Stierstadt"
+      ],
+      "journal": "Physica Status Solidi (a)",
+      "published": [
+        [
+          1972,
+          7,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.1002/pssa.2210120113",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2015-09-01T00:00:00Z",
+            "timestamp": 1441065600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 15752,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "superpa"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.2185850",
+      "title": "Superparamagnetism",
+      "authors": [
+        "C. P. Bean",
+        "J. D. Livingston"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1959,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.2185850",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/30/4/S120/18319845/s120_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "superpa"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1166/jnn.2012.6298",
+      "title": "Superparamagnetism of Cu2Se Nanoparticles",
+      "authors": [
+        "Soo-Whan Kim",
+        "Kyu Joon Lee",
+        "Myung-Hwa Jung",
+        "Yan Li",
+        "Won Seok Seo"
+      ],
+      "journal": "Journal of Nanoscience and Nanotechnology",
+      "published": [
+        [
+          2012,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1166/jnn.2012.6298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "superpa"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0012-821x(67)90158-6",
+      "title": "Superparamagnetism in hematite",
+      "authors": [
+        "D.W. Strangway",
+        "B.E. McMahon",
+        "R.M. Honea",
+        "E.E. Larson"
+      ],
+      "journal": "Earth and Planetary Science Letters",
+      "published": [
+        [
+          1967,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0012-821x(67)90158-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1967,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1967-07-01T00:00:00Z",
+            "timestamp": -79056000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "superpa"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf02400518",
+      "title": "Superparamagnetism in primitive meteorites",
+      "authors": [
+        "M. B. Madsen",
+        "S. Mørup",
+        "T. V. V. Costa",
+        "J. M. Knudsen",
+        "M. Olsen"
+      ],
+      "journal": "Hyperfine Interactions",
+      "published": [
+        [
+          1988,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02400518",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02400518.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1988,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1988-12-01T00:00:00Z",
+            "timestamp": 596937600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "superpa"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

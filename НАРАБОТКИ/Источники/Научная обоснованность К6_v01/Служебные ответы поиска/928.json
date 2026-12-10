@@ -1,0 +1,141 @@
+{
+  "IDFE": "928",
+  "name": "Оптическое гашение магнитоплатического эффекта",
+  "query": "Оптическое гашение магнитоплатического эффекта",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0003.192302q.0294",
+      "title": "Новое оптическое свойство двуосных кристаллов",
+      "authors": [
+        "S.I. Vavilov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1923
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0003.192302q.0294",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "оптичес"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-12-2022-480",
+      "title": "Оптическое распознавание символов с помощью Tesseract",
+      "authors": [
+        "И.С. Елхимова",
+        "А.И. Канев"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-12-2022-480",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "оптичес"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0572329921060039",
+      "title": "ГАШЕНИЕ ПОПЕРЕЧНЫХ КОЛЕБАНИЙ БЫСТРО ВРАЩАЮЩЕГОСЯ ДИСКА",
+      "authors": [
+        "Н. В. Баничук",
+        "С. Ю. Иванова",
+        "В. С. Афанасьев"
+      ],
+      "journal": "Известия Российской академии наук. Механика твердого тела",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0572329921060039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "гашение"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/kvant20230904",
+      "title": "Физика гитарного эффекта",
+      "authors": [
+        "S Pylev",
+        "I Pylev",
+        "D Bogatova"
+      ],
+      "journal": "Квант; Kvant",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.4213/kvant20230904",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2025.17.052",
+      "title": "Оптическое осаждение наночастиц в плотных наносуспензиях",
+      "authors": [
+        "И.Н.  Егоршин",
+        "В.И.  Иванов"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2025,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2025.17.052",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "оптичес"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

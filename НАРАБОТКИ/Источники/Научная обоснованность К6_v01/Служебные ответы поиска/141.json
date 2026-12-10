@@ -1,0 +1,277 @@
+{
+  "IDFE": "141",
+  "name": "Электропроводность электролитов",
+  "query": "electrolyte electrical conductivity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.5796/electrochemistry.22-66111",
+      "title": "Electrical Conductivity Measurement of Electrolyte Solution",
+      "authors": [
+        "Minoru MIZUHATA"
+      ],
+      "journal": "Electrochemistry",
+      "published": [
+        [
+          2022,
+          10,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.5796/electrochemistry.22-66111",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "conduct",
+        "electri",
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0036023610090251",
+      "title": "Electrical conductivity of associated electrolyte-water systems",
+      "authors": [
+        "Yu. M. Artemkina",
+        "V. V. Shcherbakov"
+      ],
+      "journal": "Russian Journal of Inorganic Chemistry",
+      "published": [
+        [
+          2010,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0036023610090251",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/S0036023610090251.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/S0036023610090251.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2010-09-01T00:00:00Z",
+            "timestamp": 1283299200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2010-09-01T00:00:00Z",
+            "timestamp": 1283299200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "conduct",
+        "electri",
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.physb.2008.10.002",
+      "title": "Electrical conductivity in TlI–TiO2 composite solid electrolyte",
+      "authors": [
+        "Saima Sultana",
+        "Rafiuddin"
+      ],
+      "journal": "Physica B: Condensed Matter",
+      "published": [
+        [
+          2009,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.physb.2008.10.002",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2009,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2009-01-01T00:00:00Z",
+            "timestamp": 1230768000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "conduct",
+        "electri",
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.477458",
+      "title": "Alternating current conductivity and electrical conductivity relaxation in an intercalated polymer electrolyte",
+      "authors": [
+        "P. Jeevanandam",
+        "S. Vasudevan"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          1998,
+          11,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.477458",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/109/18/8102/10794114/8102_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "conduct",
+        "electri",
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s11581-019-03354-1",
+      "title": "Microstructure and electrical conductivity of Ce0.9Gd0.1O1.95-MgO composite electrolyte",
+      "authors": [
+        "Heng Zhang",
+        "Bin Meng",
+        "Zhidong Xia",
+        "Qian Zheng",
+        "Xinyu Ping",
+        "Wenke Liang"
+      ],
+      "journal": "Ionics",
+      "published": [
+        [
+          2019,
+          12,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s11581-019-03354-1",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s11581-019-03354-1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s11581-019-03354-1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                2
+              ]
+            ],
+            "date-time": "2019-12-02T00:00:00Z",
+            "timestamp": 1575244800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                2
+              ]
+            ],
+            "date-time": "2019-12-02T00:00:00Z",
+            "timestamp": 1575244800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "conduct",
+        "electri",
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

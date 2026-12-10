@@ -1,0 +1,438 @@
+{
+  "IDFE": "5",
+  "name": "Возникновение электрических зарядов при трении (трибоэлектричество)",
+  "query": "triboelectric effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/1757-899x/254/4/042021",
+      "title": "Triboelectric effect in energy harvesting",
+      "authors": [
+        "I Logothetis",
+        "S Vassiliadis",
+        "E Siores"
+      ],
+      "journal": "IOP Conference Series: Materials Science and Engineering",
+      "published": [
+        [
+          2017,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1757-899x/254/4/042021",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://stacks.iop.org/1757-899X/254/i=4/a=042021/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://stacks.iop.org/1757-899X/254/i=4/a=042021/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2017-10-01T00:00:00Z",
+            "timestamp": 1506816000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://iopscience.iop.org/info/page/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2017-10-01T00:00:00Z",
+            "timestamp": 1506816000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "triboel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.nanoen.2025.111263",
+      "title": "Fish schooling effect triboelectric nanogenerators array",
+      "authors": [
+        "Sheng Zhang",
+        "Zhaojuan Shi",
+        "Xiuci Yuan",
+        "Yifan Qiu",
+        "Changguo Xue",
+        "Yabo Zhu",
+        "Cheng Xu"
+      ],
+      "journal": "Nano Energy",
+      "published": [
+        [
+          2025,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.nanoen.2025.111263",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2025-09-01T00:00:00Z",
+            "timestamp": 1756684800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2025-09-01T00:00:00Z",
+            "timestamp": 1756684800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2025-09-01T00:00:00Z",
+            "timestamp": 1756684800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2025-09-01T00:00:00Z",
+            "timestamp": 1756684800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2025-09-01T00:00:00Z",
+            "timestamp": 1756684800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2025-09-01T00:00:00Z",
+            "timestamp": 1756684800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2025-09-01T00:00:00Z",
+            "timestamp": 1756684800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "triboel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1177/004051756803801216",
+      "title": "Measurement of Parameters of Triboelectric Effect",
+      "authors": [
+        "Pavel Zuffa"
+      ],
+      "journal": "Textile Research Journal",
+      "published": [
+        [
+          1968,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1177/004051756803801216",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.sagepub.com/doi/pdf/10.1177/004051756803801216",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1968-12-01T00:00:00Z",
+            "timestamp": -34214400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "triboel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/s41378-020-0174-y",
+      "title": "Triboelectric effect-modulated varifocal liquid lens",
+      "authors": [
+        "Chunlong Fang",
+        "Yuanzhi Cao",
+        "Dongdong Jiang",
+        "Jiarui Tian",
+        "Chi Zhang"
+      ],
+      "journal": "Microsystems &amp; Nanoengineering",
+      "published": [
+        [
+          2020,
+          8,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1038/s41378-020-0174-y",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/s41378-020-0174-y.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41378-020-0174-y.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                8,
+                10
+              ]
+            ],
+            "date-time": "2020-08-10T00:00:00Z",
+            "timestamp": 1597017600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                8,
+                10
+              ]
+            ],
+            "date-time": "2020-08-10T00:00:00Z",
+            "timestamp": 1597017600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "triboel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/s41467-025-59927-4",
+      "title": "Field emission effect in triboelectric nanogenerators",
+      "authors": [
+        "Di Liu",
+        "Yikui Gao",
+        "Wenyan Qiao",
+        "Linglin Zhou",
+        "Lixia He",
+        "Cuiying Ye",
+        "Bingzhe Jin",
+        "Baofeng Zhang",
+        "Zhong Lin Wang",
+        "Jie Wang"
+      ],
+      "journal": "Nature Communications",
+      "published": [
+        [
+          2025,
+          5,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.1038/s41467-025-59927-4",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/s41467-025-59927-4.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41467-025-59927-4.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                5,
+                20
+              ]
+            ],
+            "date-time": "2025-05-20T00:00:00Z",
+            "timestamp": 1747699200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                5,
+                20
+              ]
+            ],
+            "date-time": "2025-05-20T00:00:00Z",
+            "timestamp": 1747699200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "triboel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

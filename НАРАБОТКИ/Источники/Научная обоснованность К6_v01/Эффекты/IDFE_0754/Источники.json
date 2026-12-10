@@ -1,0 +1,189 @@
+{
+  "IDFE": "754",
+  "name": "Влияние вибрации на теплопередачу тел в вязкой застывшейжидкости",
+  "text": "При воздействии звуковых и ультразвуковых акустических волн на тело, помещенное в жидкость, увеличивается теплообмен через поверхность раздела между телом и жидкостью. Это связано с тем, что в пограничном слое возбуждаются акустические течения, которые приводят к увеличению скорости переноса тепла. Влияние вибрации на теплопередачу тел начинается с некоторого порогового значения звукового давления и возрастает с увеличением частоты вибрации (до 1 кГц), а затем с ростом частоты теплопередача тел уменьшается.",
+  "textInp": "Вход1: Упругие (акустические) волны. Звук, ультразвук. Час тота колебаний (Гц). Увеличение до 1000 кГц. Интен сивность звука (Вт/см**2). Более 0,01 Вт/см**2.Вход2: Температура (К). Разность температур от 0 до несколь ких сотен градусов.",
+  "textObj": "Твердое тело в тепловом контакте с жидкостью.",
+  "textOut": "Поток тепла. Тепловой поток (Вт). Увеличение до 30 раз.",
+  "query": "Влияние вибрации на теплопередачу тел в вязкой застывшейжидкости",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.56619/2078-7138-2022-151-3-17-20",
+      "title": "Влияние вибрации стойки на тяговое сопротивление глубокорыхлителя",
+      "authors": [
+        "",
+        "Валерий Петрович Чеботарев",
+        "Денис Александрович Яновский",
+        "",
+        "Александр Александрович Зенов",
+        "",
+        "Дмитрий Николаевич Бондаренко",
+        "",
+        "А. Н. Новик",
+        ""
+      ],
+      "journal": "Журнал «Агропанорама»",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.56619/2078-7138-2022-151-3-17-20",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вибраци"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15421/011104",
+      "title": "Влияние низкочастотной вибрации на кислотную резистентность эритроцитов",
+      "authors": [
+        "O. I. Dotsenko",
+        "A. M. Mischenko"
+      ],
+      "journal": "Biosystems Diversity",
+      "published": [
+        [
+          2011,
+          2,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.15421/011104",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ecology.dp.ua/index.php/ECO/article/download/58/58",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "вибраци"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33408/3135-4211.2026.59-1.88",
+      "title": "Влияние асимметричной вибрации на утомляемость на примере сотрудников деревообрабатывающих предприятий",
+      "authors": [
+        "Вероника Александровна Метельская"
+      ],
+      "journal": "Теория и практика безопасности жизнедеятельности",
+      "published": [
+        [
+          2026,
+          6,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.33408/3135-4211.2026.59-1.88",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.ucp.by/index.php/tpls/article/download/930/898",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                29
+              ]
+            ],
+            "date-time": "2026-06-29T00:00:00Z",
+            "timestamp": 1782691200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "вибраци"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2019.07.47846.402",
+      "title": "Влияние наночастиц на макроскопическую жесткость аморфных тел",
+      "authors": [
+        "Д.А. Конюх",
+        "Я.М. Бельтюков",
+        "Д.А. Паршин"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2019.07.47846.402",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "тел"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0320930x20020073",
+      "title": "Влияние рельефа местности на последствия ударов космических тел",
+      "authors": [
+        "В. В. Шувалов"
+      ],
+      "journal": "Астрономический вестник",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0320930x20020073",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "тел"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,167 @@
+{
+  "IDFE": "511",
+  "name": "Критическая опалесценция",
+  "query": "Критическая опалесценция",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.4213/tmf8739",
+      "title": "Критическая опалесценция и состояние истинного диэлектрика в кулоновской системе; Critical opalescence and the true dielectric state in a Coulomb system",
+      "authors": [
+        "Viktor Borisovich Bobrov",
+        "Sergei Aleksandrovich Triger"
+      ],
+      "journal": "Теоретическая и математическая физика; Teoreticheskaya i Matematicheskaya Fizika",
+      "published": [
+        [
+          2015,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.4213/tmf8739",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "критиче",
+        "опалесц"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0023.194001d.0067",
+      "title": "Критическая точка",
+      "authors": [
+        "A.Z. Golik"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1940
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0023.194001d.0067",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "критиче"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.24866/1998-6785/2021-4/137-145",
+      "title": "Критическая теория: этапы идейного развития",
+      "authors": [
+        "Д. А Тютченко"
+      ],
+      "journal": "Ойкумена. Регионоведческие исследования",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.24866/1998-6785/2021-4/137-145",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "критиче"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-8578.2020.13.4s.398.399",
+      "title": "ГЕТЕРОГЕННАЯ ИНТЕГРАЦИЯ - КРИТИЧЕСКАЯ ТЕХНОЛОГИЯ РАДИОЭЛЕКТРОНИКИ БУДУЩЕГО",
+      "authors": [
+        "А.А. Борисов",
+        "В.А. Буробин"
+      ],
+      "journal": "NANOINDUSTRY Russia",
+      "published": [
+        [
+          2020,
+          9,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-8578.2020.13.4s.398.399",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "критиче"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/oil.1986.3.04",
+      "title": "КРИТИЧЕСКАЯ И ДОПУСТИМАЯ ТЕМПЕРАТУРЫ САМОНАГРЕВАНИЯ ДИКТИОНЕМОВОГО СЛАНЦА",
+      "authors": [
+        "Arno Pihlak"
+      ],
+      "journal": "Oil Shale",
+      "published": [
+        [
+          1986,
+          9,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.3176/oil.1986.3.04",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/OS-3-1986-247-255_20230320182204.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1986,
+                9,
+                13
+              ]
+            ],
+            "date-time": "1986-09-13T00:00:00Z",
+            "timestamp": 526953600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "критиче"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

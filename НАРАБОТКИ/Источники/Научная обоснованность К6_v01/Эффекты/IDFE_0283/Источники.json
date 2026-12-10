@@ -1,0 +1,151 @@
+{
+  "IDFE": "283",
+  "name": "Зависимость показателя преломления от плотности газа",
+  "text": "Показатель преломления газа увеличивается с увеличением его плотности, зависимость носит сложный квадратичный ха рактер.",
+  "textInp": "Плотность (кг/м**3).Увеличение.",
+  "textObj": "Газ.",
+  "textOut": "Показатель преломления (величина безразмерная).Увеличение.",
+  "query": "Зависимость показателя преломления от плотности газа",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0023291220040102",
+      "title": "Зависимость краевого угла от давления газа",
+      "authors": [
+        "А. И. Русанов"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023291220040102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газа"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044461822100012",
+      "title": "РАСЧЕТ ПЛОТНОСТИ, ПОКАЗАТЕЛЯ ПРЕЛОМЛЕНИЯ И ДАВЛЕНИЯ ПАРОВ БИНАРНЫХ РАСТВОРОВ НЕЭЛЕКТРОЛИТОВ",
+      "authors": [],
+      "journal": "Журнал прикладной химии",
+      "published": [
+        [
+          2022,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044461822100012",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "плотнос",
+        "показат",
+        "преломл"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665122010024",
+      "title": "Зависимость нелинейного показателя преломления от оптических параметров лазерных и оптических стекол для мощных высокоэнергетических импульсных усилителей излучения",
+      "authors": [
+        "В. И. Арбузов"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665122010024",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "показат",
+        "преломл"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002333715060071",
+      "title": "Реальная продольная волна и ее зависимость от присутствия газа",
+      "authors": [
+        "В. Н. Николаевский"
+      ],
+      "journal": "Физика земли",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002333715060071",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газа"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2014.6.349",
+      "title": "Исследование эллипсометрическим методом зависимости показателя преломления от толщины наноразмерной пленки ацетона",
+      "authors": [
+        "Н.Ю. Сдобняков",
+        "Н.В. Новожилов",
+        "А.С. Антонов",
+        "Е.А. Воронова",
+        "О.В. Михайлова"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2014,
+          11,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2014.6.349",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "показат",
+        "преломл"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

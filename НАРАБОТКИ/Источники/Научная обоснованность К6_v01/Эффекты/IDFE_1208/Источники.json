@@ -1,0 +1,167 @@
+{
+  "IDFE": "1208",
+  "name": "Зависимость температуры Кюри аморфных сплавов типаР3М(100-x)Fe(x) от концентрации железа",
+  "text": "Температура Кюри аморфных сплавов типа редкоземельный металл - железо при увеличении концентрации железа может уменьшаться (сплавы Gd-Fe, Tb-Fe) и увеличиваться (Dy-Fe, Ho-Fe, Lu-Fe). Haибольшие изменения температуры Кюри наблюдаются у сплава Lu-Fe при увеличении концентрации железа (от 60 до 80 ат.%) когда температура Кюри сплава увеличивается на 200 К и Gd-Fe, у которого температура Кюри уменьшается на 100 К при таком же увеличении концентрации железа.",
+  "textInp": "Относительная (долевая) концентрация железа (безразмернаявеличина). Увеличение.",
+  "textObj": "Аморфный сплав типа Р3М(100-x)Fe(x) (РЗM=Gd, Tb, Dy, Ho, Lu).",
+  "textOut": "Температура Кюри (К). Уменьшение, увеличение.",
+  "query": "Зависимость температуры Кюри аморфных сплавов типаР3М(100-x)Fe(x) от концентрации железа",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0015323014020119",
+      "title": "О зависимости точки Кюри аморфных сплавов от температуры отжига",
+      "authors": [
+        "Б. А. Корниенков",
+        "М. А. Либман",
+        "Э. И. Эстрин"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014020119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кюри",
+        "сплавов",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676514020033",
+      "title": "Зависимость температуры Кюри от толщины ультратонкой пленки",
+      "authors": [
+        "Л. Л. Афремов",
+        "Ю. В. Кириенко",
+        "А. А. Петров"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514020033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кюри",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453716060030",
+      "title": "Зависимость механических свойств быстрозакаленных аморфных сплавов Zr–Cu–Al от состава",
+      "authors": [
+        "Н. А. Арутюнян",
+        "А. И. Зайцев",
+        "С. Ф. Дунаев",
+        "К. Б. Калмыков",
+        "А. И. Плохих",
+        "Н. Л. Федотова"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453716060030",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453717100417",
+      "title": "Зависимость коэффициентов активности электролитов от температуры и концентрации, \"Журнал физической химии\"",
+      "authors": [
+        "Н. А. Тихонов",
+        "Г. Б. Сидельников"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453717100417",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "концент",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665124010058",
+      "title": "Зависимость микротвердости стекол от температуры",
+      "authors": [
+        "Юрий Станиславович Тверьянович"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665124010058",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0132-6651/article/viewFile/261831/240593",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

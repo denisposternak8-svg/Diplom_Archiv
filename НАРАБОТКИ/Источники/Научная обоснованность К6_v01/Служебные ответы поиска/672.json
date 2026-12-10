@@ -1,0 +1,37 @@
+{
+  "IDFE": "672",
+  "name": "Cpыв выcoкoтeмпepaтypнoй cвepxпpoвoдимocти мaгнитным пoлeм",
+  "query": "Cpыв выcoкoтeмпepaтypнoй cвepxпpoвoдимocти мaгнитным пoлeм",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044466916080056",
+      "title": "Взаимодействие слабых разрывов и метод годографа для задачи о фракционировании двухкомпонентной смеси электрическим пoлeм",
+      "authors": [
+        "М. С. Елаева",
+        "М. Ю. Жуков",
+        "Е. В. Ширяева"
+      ],
+      "journal": "Журнал вычислительной математики и математической физики",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044466916080056",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "пoлeм"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

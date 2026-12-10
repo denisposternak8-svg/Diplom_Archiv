@@ -1,0 +1,175 @@
+{
+  "IDFE": "1030",
+  "name": "Пористость алмазной керамики",
+  "query": "Пористость алмазной керамики",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0061.195702c.0217",
+      "title": "Диффузионная пористость в металлах и сплавах",
+      "authors": [
+        "Ya.E. Geguzin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0061.195702c.0217",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "пористо"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2018.15.46446.17290",
+      "title": "Экспериментальное моделирование алмазной бета-вольтаической батареи",
+      "authors": [
+        "В.Н. Амосов",
+        "В.Н. Бабичев",
+        "Н.А. Дятко",
+        "С.А. Мещанинов",
+        "А.Ф. Паль",
+        "Н.Б. Родионов",
+        "А.Н. Рябинкин",
+        "А.Н. Старостин",
+        "А.В. Филиппов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.15.46446.17290",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "алмазно"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0040364421050045",
+      "title": "Закалка жидкого углерода на поверхности алмазной подложки",
+      "authors": [
+        "В. С. Дождиков",
+        "А. Ю. Башарин",
+        "П. Р. Левашов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364421050045",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "алмазно"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36074/grail-of-science.04.06.2021.086",
+      "title": "ЭСТЕТИКА ИСЛАМСКОЙ ПОЛИВНОЙ КЕРАМИКИ УЗБЕКИСТАНА",
+      "authors": [
+        "Сурайё Алиева"
+      ],
+      "journal": "ГРААЛЬ НАУКИ",
+      "published": [
+        [
+          2021,
+          6,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.36074/grail-of-science.04.06.2021.086",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ojs.ukrlogos.in.ua/index.php/grail-of-science/article/download/13281/12217",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                6,
+                14
+              ]
+            ],
+            "date-time": "2021-06-14T00:00:00Z",
+            "timestamp": 1623628800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "керамик"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2023.15.481",
+      "title": "МОДЕЛИРОВАНИЕ ДИЭЛЕКТРИЧЕСКОГО ОТКЛИКА ПЬЕЗОЭЛЕКТРИЧЕСКОЙ КЕРАМИКИ",
+      "authors": [
+        "Н.Е. Малышева",
+        "Е.В. Дьякова",
+        "О.В. Малышкина"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2023,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2023.15.481",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "керамик"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+    {
+        "name":  "IdUrl",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "TextHTML",
+        "type":  "System.String"
+    }
+]

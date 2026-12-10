@@ -1,0 +1,159 @@
+{
+  "IDFE": "755",
+  "name": "Выталкивание немагнитных тел из магнитной жидкости",
+  "text": "В неоднородном магнитном поле на погруженное в магнитную жидкость немагнитное тело действует дополнительная сила, направленная в сторону уменьшения напряженности поля. Величина силы пропорциональна квадрату градиента напряженности магнитного поля и зависит от конкретных размеров выталкиваемого тела.",
+  "textInp": "Магнитное поле. Неоднородное. Градиент напряженности магнитного поля (А/м**2). Порядка 10**5 А/м**2.",
+  "textObj": "Hемагнитное твердое тело, находящееся в магнитной жидкости.",
+  "textOut": "Силовое (механическое) воздействие. Сила (Н). Порядка10**4 Н.",
+  "query": "Выталкивание немагнитных тел из магнитной жидкости",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/jtf.2017.04.44307.1929",
+      "title": "Магнитные свойства магнитной жидкости на основе ундекана",
+      "authors": [
+        "И.М. Арефьев",
+        "А.Г. Испирян",
+        "С.А. Куникин",
+        "В.А. Сирунян"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2017.04.44307.1929",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791916030138",
+      "title": "Свободные колебания магнитной жидкости в сильном магнитном поле",
+      "authors": [
+        "В. М. Полунин",
+        "П. А. Ряполов",
+        "В. Б. Платонов",
+        "А. Е. Кузько"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791916030138",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25791/pfim.05.2024.1311",
+      "title": "РАСПРОСТРАНЕНИЕ ЗВУКА В МАГНИТНОЙ ЖИДКОСТИ, СОДЕРЖАЩЕЙ ЭЛЛИПСОИДАЛЬНЫЕ АГРЕГАТЫ",
+      "authors": [
+        "Д. КУРИЛОВ А"
+      ],
+      "journal": "Прикладная физика и математика",
+      "published": [
+        [
+          2024,
+          10,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.25791/pfim.05.2024.1311",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидкост",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2016.12.43918.1864",
+      "title": "Формула Ланжевена для описания кривой намагничивания магнитной жидкости",
+      "authors": [
+        "С.В. Дьяченко",
+        "А.И. Жерновой"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2016.12.43918.1864",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2021.11.51577.03s",
+      "title": "Первопринципные расчеты магнитной анизотропии пленок Fe и Co, разделенных прослойкой немагнитных металлов",
+      "authors": [
+        "М.В. Мамонова",
+        "М.Ю. Макеев",
+        "Д.С. Калинин",
+        "А.А. Зенова"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.11.51577.03s",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн",
+        "немагни"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

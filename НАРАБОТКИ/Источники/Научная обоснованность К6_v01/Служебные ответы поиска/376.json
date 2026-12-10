@@ -1,0 +1,141 @@
+{
+  "IDFE": "376",
+  "name": "Оптико-механический эффект в смектических жидкихкристаллах",
+  "query": "Оптико-механический эффект в смектических жидкихкристаллах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.17586/1023-5086-2023-90-10-03-12",
+      "title": "Оптико-геометрический эффект пересечения согласованных коникоидов на примере строчной развёртки луча",
+      "authors": [],
+      "journal": "Оптический журнал",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.17586/1023-5086-2023-90-10-03-12",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "оптико"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1234567822040061",
+      "title": "УТОНЬШЕНИЕ СМЕКТИЧЕСКИХ НАНОПЛЕНОК, ИНИЦИИРОВАННОЕ МЕНИСКОМ",
+      "authors": [
+        "П. В. ДОЛГАНОВ",
+        "В. К. ДОЛГАНОВ",
+        "Е. И. КАЦ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567822040061",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "смектич"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0023476115040189",
+      "title": "Механический износ алмаза уральского типа",
+      "authors": [
+        "В. И. Ракин"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023476115040189",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "механич"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34078/1814-0998-2020-2-3-9",
+      "title": "Механический импульс - важнейшая характеристика сейсмических процессов",
+      "authors": [
+        "",
+        "S. V. Mishin",
+        "A. A. Panfilov",
+        "",
+        "I. M. Khasanov",
+        ""
+      ],
+      "journal": "Bulletin of the North-East Science Center",
+      "published": [
+        [
+          2020,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.34078/1814-0998-2020-2-3-9",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "механич"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

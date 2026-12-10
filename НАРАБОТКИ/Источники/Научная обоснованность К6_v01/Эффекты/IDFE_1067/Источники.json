@@ -1,0 +1,159 @@
+{
+  "IDFE": "1067",
+  "name": "Упрочнение пород твердеющими составами с введением их энергией взрыва взрывчатых веществ",
+  "text": "Бурят скважины и подают в них твердеющий раствор и заряды ВВ Концентрацию раствора принимают менее оптимальной на величину потери растворителя под действием взрывных газов. Взрывают заряды ВВ и нагнетают твердеющий раствор в породу. Затем под давлением производят повторное нагнетание твердеющего раствора другой концентрации. Концентрацию растворов подбирают так, что время начала схватывания раствора первичного нагнетания не превышало времени начала схватывания повторно нагнетаемого раствора. При наличии в шпурах воды при бурении нисходящих скважин они учитываются при определении концентрации твердеющего раствора.",
+  "textInp": "Вход1. Поток вещества. Жидкость (твердеющий раствор). Пер вичный, вторичный. Объемный расход (м**3/с).Вход2. Силовое (механическое) воздействие. Взрыв. Давление взрывных газов (Па).",
+  "textObj": "Трещиноватая горная порода.",
+  "textOut": "Предел прочности (Па). Увеличение.",
+  "query": "Упрочнение пород твердеющими составами с введением их энергией взрыва взрывчатых веществ",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0207401x20090083",
+      "title": "Определение теплоты взрыва алюминизированных взрывчатых веществ",
+      "authors": [
+        "М. Н. Махов"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0207401x20090083",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "веществ",
+        "взрыва",
+        "взрывча"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207401x16020084",
+      "title": "Теплота взрыва и метательная способность смесей взрывчатых веществ с неорганическими окислителями",
+      "authors": [
+        "М. Н. Махов"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x16020084",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "веществ",
+        "взрыва",
+        "взрывча"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207401x15010082",
+      "title": "Влияние добавок алюминия и бора на теплоту взрыва и метательную способность взрывчатых веществ",
+      "authors": [
+        "М. Н. Махов"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x15010082",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "веществ",
+        "взрыва",
+        "взрывча"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30826/ce24170413",
+      "title": "ТРОТИЛОВЫЙ ЭКВИВАЛЕНТ ПОДВОДНОГО ВЗРЫВА КОМПОЗИЦИЙ НА ОСНОВЕ ВЗРЫВЧАТЫХ ВЕЩЕСТВ С ПОЛОЖИТЕЛЬНЫМ КИСЛОРОДНЫМ БАЛАНСОМ",
+      "authors": [
+        "",
+        "М.Н. МАХОВ"
+      ],
+      "journal": "Gorenie i vzryv (Moskva) - Combustion and Explosion",
+      "published": [
+        [
+          2024,
+          11,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.30826/ce24170413",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "веществ",
+        "взрыва",
+        "взрывча"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2079562917040212",
+      "title": "Фотоядерная технология обнаружения скрытых взрывчатых веществ",
+      "authors": [
+        "Е. Е. Журавлев",
+        "А. И. Карев",
+        "В. Б. Лопатко",
+        "В. В. Ханкин",
+        "С. Н. Черепня",
+        "В. И. Шведунов"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562917040212",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "веществ",
+        "взрывча"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

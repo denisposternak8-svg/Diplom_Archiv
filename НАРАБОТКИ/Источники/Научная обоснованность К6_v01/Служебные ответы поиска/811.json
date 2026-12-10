@@ -1,0 +1,145 @@
+{
+  "IDFE": "811",
+  "name": "Явление возникновения вращающего момента в пьезоэлементах",
+  "query": "Явление возникновения вращающего момента в пьезоэлементах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s036767651907041x",
+      "title": "Метод определения намагниченности тонких пленок из измерений вращающего момента",
+      "authors": [
+        "Х. О. Уринов",
+        "А. Н. Салахитдинов",
+        "Х. Б. Мирзокулов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s036767651907041x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вращающ",
+        "момента"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2021.11.51571.15s",
+      "title": "Магнитострикция в сплавах Fe-=SUB=-75-=/SUB=-Ga-=SUB=-25-x-=/SUB=-Z-=SUB=-x-=/SUB=- (Z=Al, Ge, Si): расчет методом магнитного вращающего момента",
+      "authors": [
+        "М.В. Матюнина",
+        "М.А. Загребин",
+        "В.В. Соколовский",
+        "В.Д. Бучельников"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.11.51571.15s",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "вращающ",
+        "момента"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-05-2023-205",
+      "title": "Афоризм как лингвистическое явление",
+      "authors": [
+        "Э.С Комикова .,",
+        "Ж.Н. Сарангаева"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-05-2023-205",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33876/2687-119x/2023-32/3-13",
+      "title": "Русский патриотизм как историческое явление",
+      "authors": [
+        "Олег Викторович Кириченко"
+      ],
+      "journal": "Традиции и современность",
+      "published": [
+        [
+          2023,
+          5,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.33876/2687-119x/2023-32/3-13",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

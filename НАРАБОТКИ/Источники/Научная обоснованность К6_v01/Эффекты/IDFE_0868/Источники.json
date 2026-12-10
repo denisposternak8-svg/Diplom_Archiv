@@ -1,0 +1,157 @@
+{
+  "IDFE": "868",
+  "name": "Явление квантовой диффузии в кристаллах (2)",
+  "text": "При достаточно низких температурах и концентрациях при-Н\nмесей диффузионный перенос в квантовых кристаллах осущест-Н\nвляется \"квазичастицами\" - делокализованными примесями, дви-Н\nжущимися внутри кристаллической решетки подобно газу слабо-Н\nвзаимодействующих частиц. Это приводит к необычному поведе-Н\nнию коэффициентов диффузии примесей. В области не очень ма-Н\nлых концентраций примеси (когда существенны столкновенияН\n\"квазичастиц\" друг с другом) зарегистрирована (для твердогоН\nHе^4 с примесью Hе^3) независимость коэффициента диффузии отН\nтемпературы (при Т<1 К) и обратная пропорциональность отН\nконцентрации примесей.Для исследования диффузии в гелии былаН\nспециально изготовлена уникальная экспериментальная установ-Н\nка, использующая метод импульсного ядерного магнитного резо-Н\nнанса.",
+  "textInp": "Концентрация примеси. Относительная концентрация (безразмерная величина). Уменьшение.",
+  "textObj": "Квантовые кристаллы, например,твердый Hе^4 с примесью Hе^3.Н",
+  "textOut": "Коэффициент диффузии примесей (м^2/с). Уменьшение.",
+  "query": "Явление квантовой диффузии в кристаллах (2)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0030403413070027",
+      "title": "Особенности диффузии света в нематических жидких кристаллах",
+      "authors": [
+        "Е. В. Аксенова",
+        "Д. И. Кокорин",
+        "В. П. Романов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413070027",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи",
+        "кристал"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2018.03.45556.290",
+      "title": "Исследование диффузии кислорода в восстановленных кристаллах LiNbO-=SUB=-3-=/SUB=-",
+      "authors": [
+        "А.В. Яценко",
+        "А.С. Притуленко",
+        "С.В. Ягупов",
+        "Д.Ю. Сугак",
+        "И.М. Сольский"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.03.45556.290",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "диффузи",
+        "кристал"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17586/1023-5086-2025-92-07-26-34",
+      "title": "Динамические фоторефрактивные голограммы в кристаллах LiNbO3:Cu, легированных методом термической диффузии",
+      "authors": [],
+      "journal": "Оптический журнал",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.17586/1023-5086-2025-92-07-26-34",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи",
+        "кристал"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/rm9514",
+      "title": "О квантовом усреднении, квантовой теории Колмогорова - Арнольда - Мозера и квантовой диффузии; On quantum averaging, quantum KAM, and quantum diffusion",
+      "authors": [
+        "Сергей Борисович Куксин",
+        "Sergei Borisovich Kuksin",
+        "Анатолий Исерович Нейштадт",
+        "Anatolii Iserovich Neishtadt"
+      ],
+      "journal": "Успехи математических наук; Uspekhi Matematicheskikh Nauk",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.4213/rm9514",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи",
+        "квантов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403416120266",
+      "title": "ИССЛЕДОВАНИЕ КВАНТОВОЙ ЭФФЕКТИВНОСТИ МНОГОКАНАЛЬНОЙ РЕЛАКСАЦИИ В КРИСТАЛЛАХ LiNbO\n            <sub>\n              3\n            </sub>\n            :Yb, Er",
+      "authors": [
+        "Е. В. Строганова",
+        "Н. Н. Налбантов",
+        "В. В. Галуцкий",
+        "Н. А. Яковенко"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403416120266",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "квантов",
+        "кристал"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

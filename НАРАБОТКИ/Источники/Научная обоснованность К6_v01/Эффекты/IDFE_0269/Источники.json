@@ -1,0 +1,275 @@
+{
+  "IDFE": "269",
+  "name": "Акустоэлектронная эмиссия (эффект Лучникова-Сигова)",
+  "text": "При возбуждении ультразвуком радиоэлектретов (диэлектриков, полученных облучением электронами с энергией от 50 до 110 кэВ) в вакууме происходит явление аномального увеличения потока экзоэлектронов из облученной поверхности.",
+  "textInp": "Упругие (акустические) волны. Ультразвук. Интенсивность звука (Вт/м**2).",
+  "textObj": "Радиоэлектрет.",
+  "textOut": "Поток электронов. Кинетическая энергия электрона (Дж).",
+  "query": "acousto electron emission",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1109/ee.1934.6541794",
+      "title": "Electron emission",
+      "authors": [
+        "Saul Dushman"
+      ],
+      "journal": "Electrical Engineering",
+      "published": [
+        [
+          1934,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1109/ee.1934.6541794",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1934,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1934-07-01T00:00:00Z",
+            "timestamp": -1120435200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1934,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1934-07-01T00:00:00Z",
+            "timestamp": -1120435200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1934,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1934-07-01T00:00:00Z",
+            "timestamp": -1120435200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1259/jrs.1920.0062",
+      "title": "Electron Emission",
+      "authors": [
+        "K. T. Campton",
+        "L. W. Ross"
+      ],
+      "journal": "Journal of the Röntgen Society",
+      "published": [
+        [
+          1920,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1259/jrs.1920.0062",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://academic.oup.com/bjrrss/article-pdf/16/64/118/57431477/jrs.1920.0062.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1920,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1920-07-01T00:00:00Z",
+            "timestamp": -1562198400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://academic.oup.com/pages/standard-publication-reuse-rights"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/t-aiee.1934.5056775",
+      "title": "Electron Emission",
+      "authors": [
+        "Saul Dushman"
+      ],
+      "journal": "Transactions of the American Institute of Electrical Engineers",
+      "published": [
+        [
+          1934,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1109/t-aiee.1934.5056775",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1934,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1934-07-01T00:00:00Z",
+            "timestamp": -1120435200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1259/jrs.1920.0061",
+      "title": "Electron Emission",
+      "authors": [],
+      "journal": "Journal of the Röntgen Society",
+      "published": [
+        [
+          1920,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1259/jrs.1920.0061",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://academic.oup.com/bjrrss/article-pdf/16/64/118/57431497/jrs.1920.0061.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1920,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1920-07-01T00:00:00Z",
+            "timestamp": -1562198400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://academic.oup.com/pages/standard-publication-reuse-rights"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3067499",
+      "title": "Electron Emission",
+      "authors": [
+        "R. L. Sproull"
+      ],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1952,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3067499",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/5/2/32/8310355/32_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "electro",
+        "emissio"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

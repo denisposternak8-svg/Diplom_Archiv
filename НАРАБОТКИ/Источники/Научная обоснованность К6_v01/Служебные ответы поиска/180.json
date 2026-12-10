@@ -1,0 +1,266 @@
+{
+  "IDFE": "180",
+  "name": "Частотная зависимость объемной вязкости",
+  "query": "frequency dependent bulk viscosity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1023/a:1022666217327",
+      "title": "Frequency-Dependent Bulk Viscosity in One- And Two-Component Near-Critical Fluids",
+      "authors": [
+        "A. Onuki"
+      ],
+      "journal": "International Journal of Thermophysics",
+      "published": [
+        [
+          1998,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1023/a:1022666217327",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1023/A:1022666217327.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1023/A:1022666217327.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1998,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1998-05-01T00:00:00Z",
+            "timestamp": 893980800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1998,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1998-05-01T00:00:00Z",
+            "timestamp": 893980800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bulk",
+        "depende",
+        "frequen",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/5.0347965",
+      "title": "Frequency-dependent shear and bulk viscosity of aqueous and non-aqueous lithium battery electrolytes",
+      "authors": [
+        "Marie-Louise Saboungi",
+        "Hiroshi Akiba",
+        "Oleg Borodin",
+        "Krzysztof Cwynar",
+        "Marzena Dzida",
+        "Bela Farago",
+        "Paweł Gancarz",
+        "Katarzyna Kaczmarek",
+        "Ivan Popov",
+        "David L. Price",
+        "Yuta Seike",
+        "Harmandeep Singh",
+        "Alexei Sokolov",
+        "Osamu Yamamuro",
+        "Keiji Yasuda",
+        "Tsuyoshi Yamaguchi"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          2026,
+          9,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.1063/5.0347965",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/doi/10.1063/5.0347965/21146244/124501_1_5.0347965.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "bulk",
+        "depende",
+        "frequen",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.468562",
+      "title": "Frequency-dependent viscosity of a ferrofluid",
+      "authors": [
+        "C. Salueña",
+        "J. M. Rubí"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          1995,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.468562",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/102/9/3812/19057356/3812_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "depende",
+        "frequen",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1209/0295-5075/8/6/015",
+      "title": "Frequency-Dependent Viscosity of Membrane Solutions",
+      "authors": [
+        "Y Marathe",
+        "S Ramaswamy"
+      ],
+      "journal": "Europhysics Letters (EPL)",
+      "published": [
+        [
+          1989,
+          3,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1209/0295-5075/8/6/015",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "depende",
+        "frequen",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0022-3093(02)01678-2",
+      "title": "Bulk viscosity in a density-dependent-potential system",
+      "authors": [
+        "Hisashi Okumura",
+        "Fumiko Yonezawa"
+      ],
+      "journal": "Journal of Non-Crystalline Solids",
+      "published": [
+        [
+          2002,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0022-3093(02)01678-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2002,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2002-10-01T00:00:00Z",
+            "timestamp": 1033430400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2002,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2002-10-01T00:00:00Z",
+            "timestamp": 1033430400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bulk",
+        "depende",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "IDFE": "295",
+  "name": "Взрывная электронная эмиссия (открытие N 176)",
+  "query": "explosive electron emission",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0042-207x(76)90327-4",
+      "title": "2163. Explosive electron emission",
+      "authors": [],
+      "journal": "Vacuum",
+      "published": [
+        [
+          1976,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0042-207x(76)90327-4",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1976,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1976-11-01T00:00:00Z",
+            "timestamp": 215654400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio",
+        "explosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/tei.1985.348885",
+      "title": "Theory of Explosive Electron Emission",
+      "authors": [
+        "E. A. Litvinov"
+      ],
+      "journal": "IEEE Transactions on Electrical Insulation",
+      "published": [
+        [
+          1985,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1109/tei.1985.348885",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1985-08-01T00:00:00Z",
+            "timestamp": 491702400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1985-08-01T00:00:00Z",
+            "timestamp": 491702400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1985-08-01T00:00:00Z",
+            "timestamp": 491702400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio",
+        "explosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/mei.2001.925305",
+      "title": "Explosive electron emission [Book Review]",
+      "authors": [
+        "J.J. Shea"
+      ],
+      "journal": "IEEE Electrical Insulation Magazine",
+      "published": [
+        [
+          2001,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1109/mei.2001.925305",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2001,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2001-05-01T00:00:00Z",
+            "timestamp": 988675200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio",
+        "explosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s1028335816100037",
+      "title": "Shunting effect in explosive electron emission",
+      "authors": [
+        "G. A. Mesyats",
+        "E. V. Parkevich",
+        "S. A. Pikuz",
+        "M. I. Yalandin"
+      ],
+      "journal": "Doklady Physics",
+      "published": [
+        [
+          2016,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s1028335816100037",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/S1028335816100037.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/S1028335816100037.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2016-10-01T00:00:00Z",
+            "timestamp": 1475280000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2016-10-01T00:00:00Z",
+            "timestamp": 1475280000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio",
+        "explosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/tps.2009.2014768",
+      "title": "Explosive Electron Emission From Liquid-Metal Cathodes",
+      "authors": [
+        "D.I. Proskurovsky"
+      ],
+      "journal": "IEEE Transactions on Plasma Science",
+      "published": [
+        [
+          2009,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1109/tps.2009.2014768",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2009,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2009-08-01T00:00:00Z",
+            "timestamp": 1249084800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio",
+        "explosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

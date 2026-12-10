@@ -1,0 +1,258 @@
+{
+  "IDFE": "124",
+  "name": "Зависимость теплоемкости твердого тела от температуры (закон Дебая)",
+  "text": "Теплоемкость твердого тела при низких температурах пропорциональна кубу температуры.",
+  "textInp": "Температура (К). От 0 до 20 К. Увеличение.",
+  "textObj": "Твердое тело. Н",
+  "textOut": "Молярная теплоемкость (Дж/(моль*К)). Увеличение.",
+  "query": "Debye heat capacity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1063/1.5110279",
+      "title": "An analytic expression approximating the Debye heat capacity function",
+      "authors": [
+        "William W. Anderson"
+      ],
+      "journal": "AIP Advances",
+      "published": [
+        [
+          2019,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.5110279",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/adv/article-pdf/doi/10.1063/1.5110279/12963975/075108_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://pubs.aip.org/aip/adv/article-pdf/doi/10.1063/1.5110279/12963975/075108_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                7,
+                12
+              ]
+            ],
+            "date-time": "2019-07-12T00:00:00Z",
+            "timestamp": 1562889600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 11,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                7,
+                12
+              ]
+            ],
+            "date-time": "2019-07-12T00:00:00Z",
+            "timestamp": 1562889600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 11,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "capacit",
+        "debye",
+        "heat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0011-2275(79)90010-9",
+      "title": "A simple method for calculating Debye heat capacity values using the Einstein heat capacity formula",
+      "authors": [
+        "T.W. Listerman",
+        "C.B. Ross"
+      ],
+      "journal": "Cryogenics",
+      "published": [
+        [
+          1979,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0011-2275(79)90010-9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1979,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1979-09-01T00:00:00Z",
+            "timestamp": 304992000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "debye",
+        "heat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1142/s0217979293003000",
+      "title": "LATTICE HEAT CAPACITY OF CRYSTALS: A q-OSCILLATOR DEBYE MODEL",
+      "authors": [
+        "K.K. LEELAMMA",
+        "V.C. KURIAKOSE",
+        "K. BABU JOSEPH"
+      ],
+      "journal": "International Journal of Modern Physics B",
+      "published": [
+        [
+          1993,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.1142/s0217979293003000",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "capacit",
+        "debye",
+        "heat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s11182-010-9485-z",
+      "title": "The Debye–Waller factors and the heat capacity in PbF2 crystals",
+      "authors": [
+        "A. S. Poplavnoi",
+        "T. P. Fedorova"
+      ],
+      "journal": "Russian Physics Journal",
+      "published": [
+        [
+          2010,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s11182-010-9485-z",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s11182-010-9485-z.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2010-12-01T00:00:00Z",
+            "timestamp": 1291161600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "debye",
+        "heat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3622668",
+      "title": "Characteristic non-Debye heat capacity formula applied to GaN and ZnO",
+      "authors": [
+        "R. Pässler"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          2011,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3622668",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/doi/10.1063/1.3622668/13583571/043530_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "capacit",
+        "debye",
+        "heat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

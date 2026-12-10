@@ -1,0 +1,235 @@
+{
+  "IDFE": "299",
+  "name": "Тензорезистивный эффект",
+  "query": "piezoresistive effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.24425/ijet.2024.152075",
+      "title": "False Piezoresistive Effect Detection",
+      "authors": [
+        "Jerzy Kalenik",
+        "Wojciech Stęplewski",
+        "Janusz Borecki",
+        "Aneta Chołaj",
+        "Mirosław Kozłowski",
+        "Tomasz Serzysko"
+      ],
+      "journal": "International Journal of Electronics and Telecommunications",
+      "published": [
+        [
+          2024,
+          11,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.24425/ijet.2024.152075",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "piezore"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/jsen.2010.2046405",
+      "title": "Torsional Piezoresistive Effect in Polysilicon",
+      "authors": [
+        "Gerrit Larsen",
+        "Larry L Howell",
+        "Brian D Jensen"
+      ],
+      "journal": "IEEE Sensors Journal",
+      "published": [
+        [
+          2010,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1109/jsen.2010.2046405",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2010-10-01T00:00:00Z",
+            "timestamp": 1285891200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "piezore"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/t-ed.1968.16213",
+      "title": "Piezoresistive effect in inversion layers",
+      "authors": [
+        "J.P. Mize",
+        "D. Colman"
+      ],
+      "journal": "IEEE Transactions on Electron Devices",
+      "published": [
+        [
+          1968,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1109/t-ed.1968.16213",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1968-06-01T00:00:00Z",
+            "timestamp": -50025600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1968-06-01T00:00:00Z",
+            "timestamp": -50025600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1968-06-01T00:00:00Z",
+            "timestamp": -50025600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "piezore"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrev.107.1281",
+      "title": "Piezoresistive Effect in Indium Antimonide",
+      "authors": [
+        "F. P. Burns",
+        "A. A. Fleischer"
+      ],
+      "journal": "Physical Review",
+      "published": [
+        [
+          1957,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrev.107.1281",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1957,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1957-09-01T00:00:00Z",
+            "timestamp": -389232000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "piezore"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1049/el:19930256",
+      "title": "Piezoresistive effect in vertical Hall cell",
+      "authors": [
+        "K. Maenaka"
+      ],
+      "journal": "Electronics Letters",
+      "published": [
+        [
+          1993,
+          2,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.1049/el:19930256",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "piezore"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

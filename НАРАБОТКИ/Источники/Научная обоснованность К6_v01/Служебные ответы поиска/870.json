@@ -1,0 +1,139 @@
+{
+  "IDFE": "870",
+  "name": "Дислокационно-динамическая диффузия (2)",
+  "query": "Дислокационно-динамическая диффузия (2)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0105.197110p.0384",
+      "title": "Диффузия в кристаллах",
+      "authors": [
+        "B.I. Boltaks"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1971
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0105.197110p.0384",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51217/npsyresearch_2024_04_03_04",
+      "title": "Опросник «Динамическая устойчивость личности»",
+      "authors": [
+        "Н.В. Гришина",
+        "C.Н. Костромина",
+        "М.М. Одинцова"
+      ],
+      "journal": "New Psychological Research",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.51217/npsyresearch_2024_04_03_04",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "динамич"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0019.193804c.0492",
+      "title": "Диффузия в твердых металлах",
+      "authors": [
+        "R.F. Mehl"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1938
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0019.193804c.0492",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/kvant20181204",
+      "title": "Диффузия: кого, куда и вообще",
+      "authors": [
+        "Leonid Aleksandrovich Ashkinazi"
+      ],
+      "journal": "Квант; Kvant",
+      "published": [
+        [
+          2018,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.4213/kvant20181204",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0043.195102l.0307",
+      "title": "Кольцевая диффузия в металлах",
+      "authors": [
+        "A.K."
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1951,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0043.195102l.0307",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

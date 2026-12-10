@@ -1,0 +1,153 @@
+{
+  "IDFE": "416",
+  "name": "Изменение температуры металлов под действием лазерногоизлучения",
+  "query": "Изменение температуры металлов под действием лазерногоизлучения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0109.197302g.0371",
+      "title": "Изменение ионосферы под действием мощных радиоволн",
+      "authors": [
+        "William F. Utlaut",
+        "Robert Cohen"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1973
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0109.197302g.0371",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "действи",
+        "изменен",
+        "под"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2023.05.55489.46",
+      "title": "Изменение температуры плавления металлов с ростом давления",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2023.05.55489.46",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "металло",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25802/sb.2020.52.38.001",
+      "title": "ИЗМЕНЕНИЕ МОРФОЛОГИЧЕСКИХ ПРИЗНАКОВ САХАРНОЙ СВЕКЛЫ ПОД ДЕЙСТВИЕМ ЭТИЛМЕТАНСУЛЬФОНАТА",
+      "authors": [
+        "Е.Н. Васильченко",
+        "Т.П. Жужжалова",
+        "О.В. Ткаченко"
+      ],
+      "journal": "Сахарная свекла",
+      "published": [
+        [
+          2020,
+          10,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.25802/sb.2020.52.38.001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "действи",
+        "изменен",
+        "под"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.11.45066.142",
+      "title": "Изменение структуры аморфных сплавов под действием высокого давления",
+      "authors": [
+        "Г.Е. Абросимова",
+        "А.С. Аронин"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.11.45066.142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "действи",
+        "изменен",
+        "под"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2017.10.45021.8447",
+      "title": "Деградация параметров транзисторных датчиков температуры под действием ионизирующего облучения",
+      "authors": [
+        "И.М. Викулин",
+        "В.Э. Горбачев",
+        "Ш.Д. Курмашев"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2017.10.45021.8447",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "действи",
+        "под",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

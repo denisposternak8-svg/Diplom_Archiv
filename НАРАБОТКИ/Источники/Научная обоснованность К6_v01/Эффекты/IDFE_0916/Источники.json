@@ -1,0 +1,167 @@
+{
+  "IDFE": "916",
+  "name": "Явление генерации токовых состояний в металлах (1)",
+  "text": "В металлах, облучаемых радиоволной, происходит генерацияН\nтоковых состояний. Возникают выпрямленный ток и индуцирован-Н\nный магнитный момент, которые обладают гистерезисной зависи-Н\nмостью от величины внешнего постоянного магнитного поля.При-Н\nчина возникновения токовых состояний определяется периоди-Н\nческим появлением в металле группы заряженных частиц сН\nбольшой подвижностью под действием сильного знакоперемен-Н\nного магнитного поля радиоволны. В металле возникает посто-Н\nянный замкнутый ток, который индуцирует постоянное магнитноеН\nполе H и,следовательно, магнитный момент образца M=H/(4*pi).Н\nЧистые металлы, облучаемые радиоволной большой амплитуды,Н\nмогут обладать макроскопическим моментом даже в отсутствиеН\nвнешнего магнитного поля. Величина и направление этого мо-Н\nмента изменяются при приложении небольшого постоянного маг-Н\nнитного поля, коллинеарного вектору магнитного поля радио-Н\nволны. Эффект носит пороговый характер - петли гистезезисаН\nмагнитного момента возникают после того, как значение маг-Н\nнитного поля падающей волны превысит критическое значениеН\nHкр.У многих образцов минимальное значение Hkp при темпе-Н\nратуре Т=1,3 К составляет примерно 4 эрстеда. При повышенииН\nтемпературы Hkp возрастает.",
+  "textInp": "Вход1. Электромагнитное излучение. Радиоволна. Круговая(циклическая) частота (с^-1 ).Вход2. Магнитное поле. Постоянное. Параллельно границеметалла и коллинеарное вектору магнитного поля радиоволны.Hапряженность магнитного поля (А/м). Изменение&",
+  "textObj": "Чистые металлы, например, висмут, олово, медь, вольфрам,кад-Н\nмий и др. при низких (гелиевых: 1,2-4,2 К) температурах.",
+  "textOut": "Hамагниченность (А/м). Изменение.",
+  "query": "Явление генерации токовых состояний в металлах (1)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0178.200802a.0113",
+      "title": "Интенсивные ионные пучки для генерации экстремальных состояний вещества",
+      "authors": [
+        "Владимир Е. Фортов",
+        "Д. Хоффманн",
+        "Б.Ю. Шарков"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          2008
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0178.200802a.0113",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "генерац",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044451019030076",
+      "title": "К ПРОБЛЕМЕ ГЕНЕРАЦИИ И РАСПОЗНАВАНИЯ СОЛИТОННЫХ СОСТОЯНИЙ ВОЛОКОННО-ОПТИЧЕСКИМИ МЕТОДАМИ",
+      "authors": [
+        "А.И. КОНЮХОВ",
+        "Е.В. ЩУРКИН",
+        "Л.А. МЕЛЬНИКОВ",
+        "А.А. СЫСОЛЯТИН",
+        "К.С. ГОЧЕЛАШВИЛИ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044451019030076",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "генерац",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034576625090057",
+      "title": "Метод прямой генерации многомерных бифотонных состояний с поляризационно-частотной квантовой запутанностью",
+      "authors": [
+        "M. A. Smirnov",
+        "A. M. Smirnova",
+        "O. A. Ermisev",
+        "K. S. Mel&apos;nik",
+        "S. A. Moiseev"
+      ],
+      "journal": "Письма в Журнал экспериментальной и теоретической физики / JETP Letters (Journal of Experimental and Theoretical Physics Letters)",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034576625090057",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "генерац",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023420624060066",
+      "title": "Роль ускоренных электронных потоков в генерации интенсивных токовых структур и неидеальных электрических полей во внешней области плазменного слоя",
+      "authors": [
+        "М. В. Леоненко",
+        "Е. Е. Григоренко",
+        "Л. М. Зелёный"
+      ],
+      "journal": "Kosmičeskie issledovaniâ",
+      "published": [
+        [
+          2024,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023420624060066",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0023-4206/article/viewFile/275967/254944",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "генерац",
+        "токовых"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

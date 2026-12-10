@@ -1,0 +1,198 @@
+{
+  "IDFE": "504",
+  "name": "Зависимость проводимости магнитных полупроводников от маг нитного поля",
+  "query": "Зависимость проводимости магнитных полупроводников от маг нитного поля",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/phys.math.1985.1.08",
+      "title": "АНИЗОТРОПИЯ И АНОМАЛЬНАЯ ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ ПРОВОДИМОСТИ СЕГНЕТОЭЛЕКТРИКОВ- ПОЛУПРОВОДНИКОВ AIV BVI",
+      "authors": [
+        "V. Altuhhov"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1985,
+          1,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1985.1.08",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-1-1985-53-61_20230425152629.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                1,
+                27
+              ]
+            ],
+            "date-time": "1985-01-27T00:00:00Z",
+            "timestamp": 475632000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "полупро",
+        "проводи"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0016794019010024",
+      "title": "Зависимость геомагнитной активности от структуры магнитных облаков",
+      "authors": [
+        "Н. А. Бархатов",
+        "Д. С. Долгова",
+        "Е. А. Ревунова"
+      ],
+      "journal": "Геомагнетизм и аэрономия",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0016794019010024",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25514/chs.2025.1.28009",
+      "title": "Зависимость оценок аэрозольного загрязнения мегаполиса на базе напряженности атмосферного электрического поля от невозмущенного профиля проводимости",
+      "authors": [
+        "А.В. Крашенинников",
+        "Д.Н. Локтев",
+        "С.П. Соловьев"
+      ],
+      "journal": "Химическая безопасность / Chemical Safety Science",
+      "published": [
+        [
+          2025,
+          6,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.25514/chs.2025.1.28009",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "проводи"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31435/rsglobal_ws/31052020/7073",
+      "title": "ЗАВИСИМОСТЬ СТРУКТУРЫ ЗОН ПОЛУПРОВОДНИКОВ ОТ СКОРОСТИ РЕКОМБИНАЦИИ МЕЖДУ ЗОНАМИ",
+      "authors": [
+        "М. Н. Аликулов"
+      ],
+      "journal": "World Science",
+      "published": [
+        [
+          2020,
+          5,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.31435/rsglobal_ws/31052020/7073",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://rsglobal.pl/index.php/ws/article/download/1323/1234",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                5,
+                31
+              ]
+            ],
+            "date-time": "2020-05-31T00:00:00Z",
+            "timestamp": 1590883200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "полупро"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48081/ialw5108",
+      "title": "ЗАВИСИМОСТЬ МАГНИТНЫХ ХАРАКТЕРИСТИК  ОТ ПРОЧНОСТНЫХ СВОЙСТВ СТАЛЬНЫХ ИЗДЕЛИЙ",
+      "authors": [
+        "А. Н. Жакупов",
+        "А. Т. Жакупова"
+      ],
+      "journal": "Science and Technology of Kazakhstan",
+      "published": [
+        [
+          2023,
+          6,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.48081/ialw5108",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

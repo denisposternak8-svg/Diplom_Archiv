@@ -1,0 +1,159 @@
+{
+  "IDFE": "1231",
+  "name": "Связь константы спин-волновой жесткости с температурой Кюриаморфных сплавов",
+  "text": "У аморфных ферромагнитных материалов константа спин-волновой жесткости является такой же характерной величиной, как намагниченность , точка Кюри и др. Для сплавов на основе Fe, Fe-Ni и Co при изменении температуры Кюри существует линейная зависимость константы спин-волновой жесткости от температуры Кюри. В аморфных сплавах константа спин-волновой жесткости существенно меньше, чем в кристаллических.",
+  "textInp": "Температура Кюри (К). Увеличение от 300 до 800 К.",
+  "textObj": "Аморфный сплав на основе Fe, Fe-Ni, Co, например, (Fe,Ni)(77)Si(10)B(13), Fe(x)Ni(80-x)B(18)Si(2) и др.",
+  "textOut": "Константа спин-волновой жесткости (Дж*м**2). Увеличение.",
+  "query": "Связь константы спин-волновой жесткости с температурой Кюриаморфных сплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2018.02.45383.242",
+      "title": "Спин-волновой резонанс в химически осажденных Fe-Ni пленках: измерения спин-волновой жесткости и константы поверхностной анизотропии",
+      "authors": [
+        "И.Г. Важенина",
+        "Р.С. Исхаков",
+        "Л.А. Чеканова"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.02.45383.242",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волново",
+        "жесткос",
+        "констан",
+        "спин"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352816100152",
+      "title": "Двухзеркальный спин-волновой интерферометр нейтронов",
+      "authors": [
+        "Ю. В. Никитенко",
+        "В. К. Игнатович",
+        "С. В. Кожевников",
+        "А. В. Петренко"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352816100152",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волново",
+        "спин"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2019.04.47314.63-18",
+      "title": "Связь ликвации с температурой Дебая",
+      "authors": [
+        "В.Я. Хентов",
+        "Е.Ю. Шачнева",
+        "В.В. Семченко"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2019.04.47314.63-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "связь",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7498/aps.14.469",
+      "title": "СПИН-ОРБИТАЛЬНАЯ СВЯЗЬ В ЯДРЕ",
+      "authors": [
+        ""
+      ],
+      "journal": "Acta Physica Sinica",
+      "published": [
+        [
+          1958
+        ]
+      ],
+      "url": "https://doi.org/10.7498/aps.14.469",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "связь",
+        "спин"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044451019110154",
+      "title": "СПИН-ВОЛНОВОЙ РЕЗОНАНС В НАНОСТРУКТУРЕ (FE0.82NI0.18)/V",
+      "authors": [
+        "А. Б. РИНКЕВИЧ",
+        "Д. В. ПЕРОВ",
+        "Е. А. КУЗНЕЦОВ",
+        "В. В. УСТИНОВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044451019110154",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волново",
+        "спин"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

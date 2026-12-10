@@ -1,0 +1,286 @@
+{
+  "IDFE": "66",
+  "name": "Закон Джоуля-Ленца",
+  "query": "Joule heating",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1360/ssc-2024-0143",
+      "title": "Joule heating catalysis",
+      "authors": [
+        "Guoqing Cui",
+        "Guiyuan Jiang",
+        "Chunming Xu",
+        "Xue Duan"
+      ],
+      "journal": "SCIENTIA SINICA Chimica",
+      "published": [
+        [
+          2024,
+          12,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.1360/ssc-2024-0143",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://engine.scichina.com/doi/pdf/80B2AB58E51A459AAC4EACE329CCB115",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "joule"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.84.054437",
+      "title": "Joule heating in nanowires",
+      "authors": [
+        "Hans Fangohr",
+        "Dmitri S. Chernyshenko",
+        "Matteo Franchin",
+        "Thomas Fischbacher",
+        "Guido Meier"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2011,
+          8,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.84.054437",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                8,
+                11
+              ]
+            ],
+            "date-time": "2011-08-11T00:00:00Z",
+            "timestamp": 1313020800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "joule"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/acsaem.5c00630",
+      "title": "Joule Heating Ultrafast Synthesis",
+      "authors": [
+        "Zhaoxin Guo",
+        "Zhedong Liu",
+        "Jingchao Zhang",
+        "Jiawei Luo",
+        "Xian-Sen Tao",
+        "Jia Ding",
+        "Xiaopeng Han",
+        "Wei-Di Liu",
+        "Rui Liu",
+        "Yanan Chen",
+        "Wenbin Hu"
+      ],
+      "journal": "ACS Applied Energy Materials",
+      "published": [
+        [
+          2025,
+          7,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.1021/acsaem.5c00630",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.acs.org/doi/pdf/10.1021/acsaem.5c00630",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "unspecified"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                17
+              ]
+            ],
+            "date-time": "2025-07-17T00:00:00Z",
+            "timestamp": 1752710400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                17
+              ]
+            ],
+            "date-time": "2025-07-17T00:00:00Z",
+            "timestamp": 1752710400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                17
+              ]
+            ],
+            "date-time": "2025-07-17T00:00:00Z",
+            "timestamp": 1752710400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-045"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "joule"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4236/jamp.2023.117134",
+      "title": "Nottingham Heating, Inversion Temperature and Joule Heating",
+      "authors": [
+        "Zahra Behboodi"
+      ],
+      "journal": "Journal of Applied Mathematics and Physics",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.4236/jamp.2023.117134",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.scirp.org/journal/paperinformation?paperid=126647",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2023-01-01T00:00:00Z",
+            "timestamp": 1672531200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2023-01-01T00:00:00Z",
+            "timestamp": 1672531200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "joule"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s1468-6996(01)00031-6",
+      "title": "Joule heating in electromagnetic casting",
+      "authors": [
+        "Hai Hao",
+        "Junze Jin",
+        "Xingguo Zhang"
+      ],
+      "journal": "Science and Technology of Advanced Materials",
+      "published": [
+        [
+          2001,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s1468-6996(01)00031-6",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "joule"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

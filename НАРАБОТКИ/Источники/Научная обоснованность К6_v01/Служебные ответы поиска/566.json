@@ -1,0 +1,159 @@
+{
+  "IDFE": "566",
+  "name": "Влияние облучения ионами на критическую температуру сверхпроводников",
+  "query": "Влияние облучения ионами на критическую температуру сверхпроводников",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0023119321060127",
+      "title": "Влияние облучения ионами гелия на поверхностные свойства поливинилиденфторида “Kynar”",
+      "authors": [
+        "И. Ф. Шаймухаметова",
+        "С. А. Богданова",
+        "С. Р. Аллаяров",
+        "Д. А. Диксон"
+      ],
+      "journal": "Химия высоких энергий",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023119321060127",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионами",
+        "облучен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2021.18.51467.18863",
+      "title": "Влияние облучения ионами аргона на фильтрационные свойства многостенных углеродных нанотрубок",
+      "authors": [
+        "E.M. Elsehly",
+        "А.П. Евсеев",
+        "Е.А. Воробьева",
+        "Ю.В. Балакшин",
+        "Н.Г. Чеченин",
+        "А.А. Шемухин"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2021.18.51467.18863",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "ионами",
+        "облучен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453714090027",
+      "title": "Влияние электролитов на критическую температуру расслоения и физико-химические свойства бинарных жидких систем",
+      "authors": [
+        "А. Д. Алехин",
+        "Ю. Л. Остапчук",
+        "Е. Г. Рудников",
+        "А. В. Войтешенко"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453714090027",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "критиче",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0015323021030074",
+      "title": "Влияние облучения ионами аргона средних энергий на структуру аустенитной хромоникелевой стали",
+      "authors": [
+        "Н. В. Гущина",
+        "Ф. Ф. Махинько",
+        "В. В. Овчинников",
+        "Н. В. Катаева",
+        "В. И. Воронин",
+        "В. И. Бобровский",
+        "В. В. Сагарадзе"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0015323021030074",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионами",
+        "облучен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2021.09.51216.37-21",
+      "title": "Влияние облучения низкоэнергетическими ионами гелия на спектральный коэффициент отражения монокристаллических молибденовых зеркал",
+      "authors": [
+        "А.В. Рогов",
+        "Ю.В. Капустин",
+        "Ю.В. Мартыненко"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2021.09.51216.37-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "ионами",
+        "облучен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

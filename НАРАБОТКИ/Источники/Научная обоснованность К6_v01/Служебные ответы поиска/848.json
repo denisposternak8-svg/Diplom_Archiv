@@ -1,0 +1,173 @@
+{
+  "IDFE": "848",
+  "name": "Зависимость интенсивности рассеянного излучения на границераздела сред от числа импульсов облучения",
+  "query": "Зависимость интенсивности рассеянного излучения на границераздела сред от числа импульсов облучения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0207401x17020054",
+      "title": "Пороговая зависимость колебательного возбуждения молекул от интенсивности лазерного излучения, \"Химическая физика\"",
+      "authors": [
+        "Г. Ю. Григорьев",
+        "Л. И. Меньшиков",
+        "П. Л. Меньшиков",
+        "Ш. Ш. Набиев"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x17020054",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "интенси"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403416120114",
+      "title": "Зависимость интенсивности лазерного излучения от упругой деформации вращающегося оптического диска с отражающим покрытием",
+      "authors": [
+        "В. О. Гладышев",
+        "Д. И. Портнов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403416120114",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "интенси"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0131164619030111",
+      "title": "Зависимость респираторной реакции от интенсивности локомоторного ответа на чрескожную электрическую стимуляцию спинного мозга",
+      "authors": [
+        "А. В. Миняева",
+        "С. А. Моисеев",
+        "А. М. Пухов",
+        "Н. А. Щербакова",
+        "Ю. П. Герасименко",
+        "Т. Р. Мошонкина"
+      ],
+      "journal": "Физиология человека",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0131164619030111",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "интенси"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/biol.1984.3.04",
+      "title": "ЗАВИСИМОСТЬ ИНТЕНСИВНОСТИ ТРАНСКАПИЛЛЯРНОГО ОБМЕНА ОТ УСЛОВИЙ ДЕПОНИРОВАНИЯ СЕРОТОНИНА",
+      "authors": [
+        "Heino Ainson",
+        "Eva Ainson"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Biology",
+      "published": [
+        [
+          1984,
+          3,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.3176/biol.1984.3.04",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/biol-3-1984-177-186_20230413181627.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1984,
+                3,
+                28
+              ]
+            ],
+            "date-time": "1984-03-28T00:00:00Z",
+            "timestamp": 449280000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s2686954321060096",
+      "title": "ЗАВИСИМОСТЬ ДИНАМИКИ МОДЕЛИ СВЯЗАННЫХ ОСЦИЛЛЯТОРОВ ОТ ЧИСЛА ОСЦИЛЛЯТОРОВ",
+      "authors": [
+        "А. А. Кащенко"
+      ],
+      "journal": "Доклады Российской академии наук. Математика, информатика, процессы управления",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2686954321060096",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "числа"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+    {
+        "name":  "Id",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "Class",
+        "type":  "System.String"
+    },
+    {
+        "name":  "Word",
+        "type":  "System.String"
+    }
+]

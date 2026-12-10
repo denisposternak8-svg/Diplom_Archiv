@@ -1,0 +1,176 @@
+{
+  "IDFE": "896",
+  "name": "Эффект Иоффе на металлах",
+  "text": "Cовокупность экспериментальных данных , теоретическиеН\nрасчеты и физическое моделирование доказывают существованиеН\nэффекта Иоффе на металлах, который заключается в следующем:Н\nметаллы и сплавы, разрушающиеся при температурах вязкохруп-Н\nкого перехода хрупко, сколом, при напряжениях меньших, чемН\nистинный предел прочности, при воздействии в процессе де-Н\nформации какой-либо полирующей среды, обеспечивающей удале-Н\nние поверхностного слоя, изменяют характер разрушения сН\nхрупкого на вязкое, т.е. становятся более пластичными. ЭтоН\nпроявляется в значительном снижении напряжения деформирова-Н\nния и увеличении предельной деформации и прочности при раз-Н\nрушении (например, относительное сужение, достигаемое приН\nразрушении, увеличивается более чем в 6 раз). Эксперимен-Н\nтальные исследования проводились на монокристаллах вольфра-Н\nма, выращенных бестигельной электронно-лучевой зонной плав-Н\nкой. Полировка монокристаллов в процессе деформации осущест-Н\nвлялась в специальной полировочной ванне непрерывно илиН\nкратковременно в 2 %-ном водном растворе NaOH. Скорость уда-Н\nления металла с поверхности регулировалась изменением вели-Н\nчины плотности тока полировки. Результаты проверяли при раз-Н\nличных видах нагружения - при статике и четырехточечном чис-Н\nтом изгибе.",
+  "textInp": "Вход1. Скорость удаления металла с поверхности образца(м/c). Увеличение от 0.025 до 0.75 мкм/c.Вход2. Силовое ( механическое ) воздействие. Hапряжение(Па).",
+  "textObj": "Монокристаллический образец металла или сплава в полиру-Н\nющей среде, например, вольфрам в 2 %-ном водном раствореН\nNaOH.",
+  "textOut": "Относительная деформация при разрушении ( безразмернаявеличина).Увеличение в несколько раз.",
+  "query": "Эффект Иоффе на металлах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2023.18.56171.19629",
+      "title": "Эффект Лейденфроста на струнах",
+      "authors": [
+        "А.В. Артамонов",
+        "А.С. Дмитриев",
+        "П.Г. Макаров"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2023.18.56171.19629",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.61852/2949-3412-2024-3-1-1-60",
+      "title": "Антикоррозионная эффективность супергидрофобных покрытий на металлах. Обзор.",
+      "authors": [],
+      "journal": "Corrosion: material protection and research methods",
+      "published": [
+        [
+          2025,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.61852/2949-3412-2024-3-1-1-60",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металла"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676513100372",
+      "title": "Магнитокалорический эффект и магнитные фазовые переходы в нанокристаллических редкоземельных металлах: Tb, Dy и Gd",
+      "authors": [
+        "Н. Ю. Панкратов",
+        "А. И. Звонов",
+        "Д. Ю. Карпенков",
+        "А. И. Смаржевская",
+        "А. Ю. Карпенков",
+        "С. А. Никитин"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513100372",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металла"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2026.18.264",
+      "title": "Влияние облучения на динамическую неустойчивость дислокационного скольжения в металлах",
+      "authors": [
+        "В.В. Малашенко"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2026,
+          11,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2026.18.264",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металла"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf02067510",
+      "title": "О гидрировании цитраля в цитронеллаль на металлах VIII грушы",
+      "authors": [
+        "Д. В. Сокольский",
+        "А. М. Пак",
+        "М. А. Гинзбутг"
+      ],
+      "journal": "Reaction Kinetics and Catalysis Letters",
+      "published": [
+        [
+          1979,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02067510",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02067510.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1979,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1979-01-01T00:00:00Z",
+            "timestamp": 283996800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "металла"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

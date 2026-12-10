@@ -1,0 +1,157 @@
+{
+  "IDFE": "479",
+  "name": "Дисперсия электронных плазменных волн",
+  "text": "Электронные плазменные волны - это колебания электрон ных слоев в плазме, которые распространяются в направлении колебаний.Из уравнений движения и уравнения непрерывности для электронов следует уравнение зависимости частоты от во лнового числа (дисперсная кривая), согласно этому уравнению квадрат частоты прямо пропорционален квадрату волнового ве ктора.",
+  "textInp": "Плазменные электронные волны.Плоские.Продольные.Волновое число (м**-1).Увеличение до предельного значения.",
+  "textObj": "Классическая идеальная газовая постоянная плазма.Однородная",
+  "textOut": "Плазменные электронные волны.Плоские.Продольные. Частота (с**-1).Увеличение до 10**12 с**-1.",
+  "query": "Дисперсия электронных плазменных волн",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0065.195808d.0665",
+      "title": "Интерференция электронных волн",
+      "authors": [
+        "V.I. Milyutin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1958
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0065.195808d.0665",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2021.06.50878.325-20",
+      "title": "Дисперсия плазменных колебаний в аморфных халькогенидных полупроводниках",
+      "authors": [
+        "В.М. Стожаров"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2021.06.50878.325-20",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "дисперс",
+        "плазмен"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2021.06.50920.9525",
+      "title": "Замедление терагерцовых плазменных волн в конической структуре с графеном, накачиваемым с помощью оптических плазменных волн",
+      "authors": [
+        "М.Ю. Морозов",
+        "И.М. Моисеенко",
+        "А.В. Коротченков",
+        "В.В. Попов"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2021.06.50920.9525",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волн",
+        "плазмен"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676521020253",
+      "title": "Релаксация плазменных возбуждений в двумерных электронных системах",
+      "authors": [
+        "Н. Д. Семенов",
+        "И. В. Андреев",
+        "В. М. Муравьев",
+        "С. И. Губарев",
+        "И. В. Кукушкин"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676521020253",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "плазмен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s004445101404003x",
+      "title": "РАССЕЯНИЕ ЭЛЕКТРОНОВ ВАКУУМНЫМИ ФЛУКТУАЦИЯМИ ПЛАЗМЕННЫХ ВОЛН",
+      "authors": [
+        "Б. А. Векленко",
+        "В. П. Афанасьев",
+        "А. В. Лубенченко"
+      ],
+      "journal": "Журнал Экспериментальной и Теоретической Физики",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s004445101404003x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "плазмен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

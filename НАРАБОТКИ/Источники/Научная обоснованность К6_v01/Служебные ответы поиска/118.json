@@ -1,0 +1,290 @@
+{
+  "IDFE": "118",
+  "name": "Второй закон Фика",
+  "query": "Fick second law diffusion",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/s10955-018-2187-6",
+      "title": "Fick and Fokker–Planck Diffusion Law in Inhomogeneous Media",
+      "authors": [
+        "D. Andreucci",
+        "E. N. M. Cirillo",
+        "M. Colangeli",
+        "D. Gabrielli"
+      ],
+      "journal": "Journal of Statistical Physics",
+      "published": [
+        [
+          2018,
+          10,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s10955-018-2187-6",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s10955-018-2187-6.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s10955-018-2187-6.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                10,
+                30
+              ]
+            ],
+            "date-time": "2018-10-30T00:00:00Z",
+            "timestamp": 1540857600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffusi",
+        "fick"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/pssb.2221560142",
+      "title": "Generalized Fick Law, Its Microscopic Derivation, and Dispersive Diffusion",
+      "authors": [
+        "Hui‐Fang Deng"
+      ],
+      "journal": "physica status solidi (b)",
+      "published": [
+        [
+          1989,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1002/pssb.2221560142",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                2,
+                19
+              ]
+            ],
+            "date-time": "2006-02-19T00:00:00Z",
+            "timestamp": 1140307200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 5954,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffusi",
+        "fick"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0021364007200039",
+      "title": "Generalized Fick law for anomalous diffusion in the multidimensional comb model",
+      "authors": [
+        "V. E. Arkhincheev"
+      ],
+      "journal": "JETP Letters",
+      "published": [
+        [
+          2007,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0021364007200039",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1134/S0021364007200039.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2007,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2007-12-01T00:00:00Z",
+            "timestamp": 1196467200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffusi",
+        "fick"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4028/www.scientific.net/ddf.249.1",
+      "title": "Adolf Fick and Diffusion Equations",
+      "authors": [
+        "Jean Philibert"
+      ],
+      "journal": "Defect and Diffusion Forum",
+      "published": [
+        [
+          2006,
+          1,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.4028/www.scientific.net/ddf.249.1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                1,
+                15
+              ]
+            ],
+            "date-time": "2006-01-15T00:00:00Z",
+            "timestamp": 1137283200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.scientific.net/PolicyAndEthics/PublishingPolicies"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                1,
+                15
+              ]
+            ],
+            "date-time": "2006-01-15T00:00:00Z",
+            "timestamp": 1137283200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.scientific.net/license/TDM_Licenser.pdf"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "diffusi",
+        "fick"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4028/www.scientific.net/amr.306-307.1038",
+      "title": "Application of Second Law of Fick in NaCl Attack of Sulphoaluminate Cement",
+      "authors": [
+        "Zheng Mao Ye",
+        "Lian Cong Zheng",
+        "Li Hua Wan",
+        "Xin Cheng"
+      ],
+      "journal": "Advanced Materials Research",
+      "published": [
+        [
+          2011,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.4028/www.scientific.net/amr.306-307.1038",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                8,
+                16
+              ]
+            ],
+            "date-time": "2011-08-16T00:00:00Z",
+            "timestamp": 1313452800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 15,
+          "URL": "https://www.scientific.net/PolicyAndEthics/PublishingPolicies"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                8,
+                16
+              ]
+            ],
+            "date-time": "2011-08-16T00:00:00Z",
+            "timestamp": 1313452800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 15,
+          "URL": "https://www.scientific.net/license/TDM_Licenser.pdf"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "fick",
+        "second"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

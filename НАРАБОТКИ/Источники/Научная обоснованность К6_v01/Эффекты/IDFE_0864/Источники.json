@@ -1,0 +1,149 @@
+{
+  "IDFE": "864",
+  "name": "Явление \"сверхтеплопроводности\" криокристаллов (1)",
+  "text": "Эффективная теплопроводность пористых криокристалловН\n(например, полученных методом \"самозамораживания\" жидкости вН\nусловиях вакуумирования ее паров), на 1-3 порядка превышаетН\nтеплопроводность образцов монолитной структуры и существенноН\nзависит от пористости твердой фазы. Явление обусловлено об-Н\nзованием системы сквозных капилляров вдоль межзеренных гра-Н\nниц криокристаллов в ходе их термического травления методомН\n\"самозамораживания\" и интенсификацией теплопереноса в порис-Н\nтой структуре за счет сублимации, фильтрации и десублимацииН\nпаров. Такой вид теплопереноса предложено назвать сублимаци-Н\nонно-фильтрационно-конденсационным (СФК). Условием проявле-Н\nния СФК механизма является не только наличие газопроницаемойН\nпористой структуры, но и высокой упругости паров твердогоН\nтела.",
+  "textInp": "Пористость (безразмерная величина). Увеличение.",
+  "textObj": "Криокристаллы (твердые водород, неон, азот и др.). Н",
+  "textOut": "Коэффициент эффективной теплопроводности (Вт/(м*К)).Увеличение.",
+  "query": "Явление \"сверхтеплопроводности\" криокристаллов (1)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-05-2023-205",
+      "title": "Афоризм как лингвистическое явление",
+      "authors": [
+        "Э.С Комикова .,",
+        "Ж.Н. Сарангаева"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-05-2023-205",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33876/2687-119x/2023-32/3-13",
+      "title": "Русский патриотизм как историческое явление",
+      "authors": [
+        "Олег Викторович Кириченко"
+      ],
+      "journal": "Традиции и современность",
+      "published": [
+        [
+          2023,
+          5,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.33876/2687-119x/2023-32/3-13",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7498/aps.18.670",
+      "title": "НЕИЗОХРОННОЕ ЯВЛЕНИЕ В ИЗОХРОННОМ ЦИКЛОТРОНЕ",
+      "authors": [
+        "方守贤,魏开煜"
+      ],
+      "journal": "Acta Physica Sinica",
+      "published": [
+        [
+          1962
+        ]
+      ],
+      "url": "https://doi.org/10.7498/aps.18.670",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31171/vlast.v27i1.6232",
+      "title": "Глобализация как литературное явление",
+      "authors": [
+        "Анатолий Николаевич Андреев",
+        "Татьяна Леонидовна Кащенко",
+        "Галина Николаевна Юлина"
+      ],
+      "journal": "Власть",
+      "published": [
+        [
+          2019,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31171/vlast.v27i1.6232",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

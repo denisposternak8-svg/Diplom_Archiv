@@ -1,0 +1,245 @@
+{
+  "IDFE": "139",
+  "name": "Адгезия",
+  "query": "adhesion",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.4011/shikizai1937.67.312",
+      "title": "Adhesion and Pressure Sensitive Adhesion",
+      "authors": [
+        "Hiroshi MIZUMACHI"
+      ],
+      "journal": "Journal of the Japan Society of Colour Material",
+      "published": [
+        [
+          1994
+        ]
+      ],
+      "url": "https://doi.org/10.4011/shikizai1937.67.312",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "adhesio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.eml.2020.100891",
+      "title": "Topological adhesion II. Stretchable adhesion",
+      "authors": [
+        "Jiawei Yang",
+        "Jason Steck",
+        "Ruobing Bai",
+        "Zhigang Suo"
+      ],
+      "journal": "Extreme Mechanics Letters",
+      "published": [
+        [
+          2020,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.eml.2020.100891",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2020-10-01T00:00:00Z",
+            "timestamp": 1601510400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2020-10-01T00:00:00Z",
+            "timestamp": 1601510400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                27
+              ]
+            ],
+            "date-time": "2021-07-27T00:00:00Z",
+            "timestamp": 1627344000000
+          },
+          "content-version": "am",
+          "delay-in-days": 299,
+          "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "adhesio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0043-1648(62)90187-4",
+      "title": "Adhesion",
+      "authors": [],
+      "journal": "Wear",
+      "published": [
+        [
+          1962,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0043-1648(62)90187-4",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1962,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1962-01-01T00:00:00Z",
+            "timestamp": -252460800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "adhesio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf02657214",
+      "title": "Adhesion",
+      "authors": [
+        "K. L. Wolf"
+      ],
+      "journal": "Kolloid-Zeitschrift &amp; Zeitschrift für Polymere",
+      "published": [
+        [
+          1962,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02657214",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02657214.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1962,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1962-06-01T00:00:00Z",
+            "timestamp": -239414400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "adhesio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0026-0576(07)80201-7",
+      "title": "Adhesion",
+      "authors": [],
+      "journal": "Metal Finishing",
+      "published": [
+        [
+          2007,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0026-0576(07)80201-7",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2007,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2007-07-01T00:00:00Z",
+            "timestamp": 1183248000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "adhesio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

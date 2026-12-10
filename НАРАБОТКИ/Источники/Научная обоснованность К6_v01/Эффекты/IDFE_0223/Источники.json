@@ -1,0 +1,196 @@
+{
+  "IDFE": "223",
+  "name": "Усиление ударных волн в пузырьковой жидкости с градиентомконцентрации газа",
+  "text": "При распространении ударной волны в газожидкостной системе пузырьковой структуры в случае, когда объемная концентрация газа быстро уменьшается в направлении распространения волны, наблюдается усиление волны (рост среднего давления) за счет торможения среды за ударной волной, во время которого кинетическая энергия поступательного движения системы переходит в потенциальную энергию упругого сжатия. Интенсивность ударной волны в процессе ее распространения может возрастать более чем в 4 раза по сравнению с начальной.",
+  "textInp": "Вход1. Упругие (акустические) волны. Продольные. Гармоничес кие. Интенсивность звука (Вт/м**2).Вход2. Градиент концентрации (м**-2).",
+  "textObj": "Гетерогенная система газ-жидкость пузырьковой структуры.",
+  "textOut": "Упругие (акустические) волны. Продольные. Нeгармонические.Интенсивность звука (Вт/м**2). Увеличение.",
+  "query": "Усиление ударных волн в пузырьковой жидкости с градиентомконцентрации газа",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0040364421020034",
+      "title": "Исследование постдетонационных волн после встречного столкновения детонационных волн в пузырьковой жидкости",
+      "authors": [
+        "И. К. Гималтдинов",
+        "С. А. Лепихин"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364421020034",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "жидкост",
+        "пузырьк"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52167/1609-1817-2022-123-4-301-306",
+      "title": "НЕКОТОРЫЕ ХАРАКТЕРИСТИКИ РАЗРЯДНО-ИМПУЛЬСНОЙ ОСОБЕННОСТЕЙ  РАСПРОСТРАНЕНИЯ УДАРНЫХ ВОЛН В ЖИДКОСТИ",
+      "authors": [
+        "Ерлан Уалиев",
+        "Балжан Бахтияр",
+        "Жадра Сеитова"
+      ],
+      "journal": "Вестник КазАТК",
+      "published": [
+        [
+          2022,
+          11,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.52167/1609-1817-2022-123-4-301-306",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://vestnik.alt.edu.kz/index.php/journal/article/download/771/740",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                11,
+                29
+              ]
+            ],
+            "date-time": "2022-11-29T00:00:00Z",
+            "timestamp": 1669680000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "волн",
+        "жидкост",
+        "ударных"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18799/24131830/2018/12/21",
+      "title": "ЗАВИСИМОСТЬ ХАРАКТЕРИСТИК ДЕТОНАЦИОННЫХ ВОЛН В МНОГОКОМПОНЕНТНОЙ ПУЗЫРЬКОВОЙ ЖИДКОСТИ ОТ НАЧАЛЬНОГО ДАВЛЕНИЯ",
+      "authors": [
+        "Ильяс Кадирович Гималтдинов (Ilias K. Gimaltdinov)",
+        "Левина Татьяна Михайловна (Tatyana M. Levina)",
+        "Кучер Анастасия Михайловна (Anastasia M. Kucher)"
+      ],
+      "journal": "Izvestiya Tomskogo Politekhnicheskogo Universiteta Inziniring Georesursov",
+      "published": [
+        [
+          2018,
+          12,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.18799/24131830/2018/12/21",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya.tpu.ru/archive/article/download/21/7",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волн",
+        "жидкост",
+        "пузырьк"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2304487x16040088",
+      "title": "О линеаризации уравнения для описания волн жидкости с пузырьками газа",
+      "authors": [
+        "Н. А. Кудряшов",
+        "Д. И. Синельщиков",
+        "Ю. С. Иванова"
+      ],
+      "journal": "Вестник НИЯУ МИФИ",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2304487x16040088",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "газа",
+        "жидкост",
+        "пузырьк"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s056852811701008x",
+      "title": "ПАДЕНИЕ АКУСТИЧЕСКОЙ ВОЛНЫ НА МНОГОСЛОЙНУЮ СРЕДУ, СОДЕРЖАЩУЮ СЛОЙ ПУЗЫРЬКОВОЙ ЖИДКОСТИ, \"Известия Российской академии наук. Механика жидкости и газа\"",
+      "authors": [
+        "Д. А. Губайдуллин",
+        "Ю. В. Федоров"
+      ],
+      "journal": "Известия Российской академии наук. Механика жидкости и газа",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s056852811701008x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газа",
+        "жидкост",
+        "пузырьк"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

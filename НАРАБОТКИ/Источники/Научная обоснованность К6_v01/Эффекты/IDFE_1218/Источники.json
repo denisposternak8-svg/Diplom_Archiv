@@ -1,0 +1,164 @@
+{
+  "IDFE": "1218",
+  "name": "Частичная кристаллизация ферромагнитных аморфных сплавов приотжиге",
+  "text": "Свойства аморфных сплавов могут существенно изменяться даже при появлении небольших количеств кристаллической фазы. Haпример, в сплаве Fe(75)Ni(4)Mo(3)B(16)Si(2) после отжига (в отсутствии магнитного поля) при температуре, лежащей в интервале 673-693 К, образуются первичные кристаллы альфа-Fe (мелкие дендриты кристаллической фазы О.Ц.К. железа) в объеме не более 1% (0,01). Такого количества достаточно, чтобы изменить доменную структуру сплава и его свойства. Объемная доля, размер и характер распределения кристаллов зависят от режима отжига.",
+  "textInp": "Температура (К). Немонотонное изменение (увеличение - постоянство - уменьшение).",
+  "textObj": "Сплав на основе железа типа Fе-Ni-Mo-B-Si, например Fе(75)Ni(4)Mo(3)B(16)Si(2), Fe(79-x)Ni(x)Mo(3)B(18-z)Si(z) и др., превращающийся в частично кристаллизованный.",
+  "textOut": "Объемная доля кристаллической фазы (безразмерная величина).Увеличение.",
+  "query": "Частичная кристаллизация ферромагнитных аморфных сплавов приотжиге",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0015323020070104",
+      "title": "Моно- и мультистадийная кристаллизация аморфных сплавов",
+      "authors": [
+        "С. В. Терехов"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0015323020070104",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676519100211",
+      "title": "Эффекты травления аморфных сплавов",
+      "authors": [
+        "И. Е. Пермякова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519100211",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.59251/2181-1296.v3.1271.1211",
+      "title": "ИЗУЧЕНИЕ ПРИРОДЫ СПИНОВЫХ ВОЛН В АМОРФНЫХ ФЕРРОМАГНИТНЫХ СПЛАВАХ",
+      "authors": [
+        "",
+        "О К Кувандиков",
+        "И С у б х а н к у л о в",
+        "Д Х Имамназаров",
+        "Ш А Хомитов",
+        "Г С Бакаев"
+      ],
+      "journal": "2022-yil, 3-son (133/1) ANIQ FANLAR SERIYASI",
+      "published": [
+        [
+          2021,
+          4,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.59251/2181-1296.v3.1271.1211",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аморфны",
+        "феррома"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453714080032",
+      "title": "Неравновесная кристаллизация сплавов в системе нафталин – дибензил",
+      "authors": [
+        "В. Д. Александров",
+        "Е. А. Покинтелица",
+        "Н. В. Щебетовская"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453714080032",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14498/vsgtu298",
+      "title": "Влияние микролегирования на механические свойства аморфных сплавов",
+      "authors": [
+        "А П Семин",
+        "A P Semin",
+        "Александр Маркович Глезер",
+        "Aleksandr Markovich Glezer",
+        "В Е Громов",
+        "V E Gromov",
+        "С В Коновалов",
+        "S V Konovalov"
+      ],
+      "journal": "Вестник Самарского государственного технического университета. Серия Физико-математические науки; Vestnik Samarskogo Gosudarstvennogo Tekhnicheskogo Universiteta. Seriya \"Fiziko-Matematicheskie Nauki\"",
+      "published": [
+        [
+          2004
+        ]
+      ],
+      "url": "https://doi.org/10.14498/vsgtu298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

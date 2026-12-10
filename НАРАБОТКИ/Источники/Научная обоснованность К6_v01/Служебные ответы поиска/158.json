@@ -1,0 +1,245 @@
+{
+  "IDFE": "158",
+  "name": "Дифракция электронов",
+  "query": "electron diffraction",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1063/1.3022936",
+      "title": "Electron Diffraction",
+      "authors": [
+        "Albert V. Crewe"
+      ],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1971,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3022936",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/24/9/55/8274049/55_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/216829c0",
+      "title": "Electron Diffraction",
+      "authors": [
+        "A. E. CURZON"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1967,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1038/216829c0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/216829c0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/216829c0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1967,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1967-11-01T00:00:00Z",
+            "timestamp": -68428800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/137600d0",
+      "title": "Electron Diffraction",
+      "authors": [
+        "A. F."
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1936,
+          4,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1038/137600d0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/137600d0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/137600d0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1936,
+                4,
+                11
+              ]
+            ],
+            "date-time": "1936-04-11T00:00:00Z",
+            "timestamp": -1064275200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1936,
+                4,
+                11
+              ]
+            ],
+            "date-time": "1936-04-11T00:00:00Z",
+            "timestamp": -1064275200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0042-207x(53)90472-2",
+      "title": "Electron diffraction",
+      "authors": [],
+      "journal": "Vacuum",
+      "published": [
+        [
+          1953,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0042-207x(53)90472-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1953,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1953-10-01T00:00:00Z",
+            "timestamp": -512870400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00337577108230469",
+      "title": "Electron diffraction",
+      "authors": [
+        "Leif Henriksen"
+      ],
+      "journal": "Radiation Effects",
+      "published": [
+        [
+          1971,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00337577108230469",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

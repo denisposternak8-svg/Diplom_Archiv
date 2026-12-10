@@ -1,0 +1,151 @@
+{
+  "IDFE": "324",
+  "name": "Зависимость степени поверхностной ионизации от электричес кого поля (открытие N 291)",
+  "text": "При увеличении напряженности ускоряющего ионы электрического поля экспоненциально увеличивается степень поверхностной ионизации адсорбирующих атомов с поверхности адсорбента и снижается температурный порог при значении степени поверхностной ионизации большем единицы.",
+  "textInp": "Электрическое поле. Напряженность электрического поля (В/м).Увеличение.",
+  "textObj": "Химические соединения (NaCl, LiCl) на поверхности вольфрама и др.",
+  "textOut": "Степень поверхностной ионизации (безразм.). Увеличение.",
+  "query": "Зависимость степени поверхностной ионизации от электричес кого поля (открытие N 291)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0028242116050105",
+      "title": "Зависимость состава асфальтосмолопарафиновых отложений от степени обводненности нефти",
+      "authors": [
+        "Е. В. Кирбижекова",
+        "И. В. Прозорова",
+        "Н. А. Небогина",
+        "А. А. Гринько",
+        "Н. В. Юдина"
+      ],
+      "journal": "Нефтехимия",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0028242116050105",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "степени"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.20.53692.19186",
+      "title": "Исследование диссоциативной поверхностной ионизации молекул тебаина нестационарными методами поверхностной ионизации",
+      "authors": [
+        "Г.Т. Рахманов",
+        "Д.Т. Усманов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.20.53692.19186",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "ионизац",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2017.04.44322.1817",
+      "title": "Характеристики поля поверхностной электромагнитной волны на большом расстоянии от излучателя",
+      "authors": [
+        "В.К. Балханов",
+        "Ю.Б. Башкуев"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2017.04.44322.1817",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поверхн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565215130095",
+      "title": "Зависимость степени усиления нанокомпозитов полимер/углеродные нанотрубки от размерности нанонаполнителя",
+      "authors": [
+        "А. К. Микитаев",
+        "Г. В. Козлов"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565215130095",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "степени"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2021.09.51279.080",
+      "title": "Зависимость поверхностной энергии от температуры и давления для макро- и нанокристалла",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.09.51279.080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

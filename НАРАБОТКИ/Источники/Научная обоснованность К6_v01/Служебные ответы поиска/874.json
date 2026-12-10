@@ -1,0 +1,206 @@
+{
+  "IDFE": "874",
+  "name": "Изменение прочности при структурном максимуме пластичности двухфазных поликристаллических материалов",
+  "query": "Изменение прочности при структурном максимуме пластичности двухфазных поликристаллических материалов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.52754/16948688_2023_1(2)_10",
+      "title": "ИЗМЕНЕНИЕ ПРОЧНОСТИ ЗАСОЛЕННЫХ ГРУНТОВ ПРИ ИХ ВЫЩЕЛАЧИВАНИИ",
+      "authors": [
+        "Б. Рахманов",
+        "Х . Журакулов"
+      ],
+      "journal": "Вестник Ошского государственного университета. Химия. Биология. География",
+      "published": [
+        [
+          2023,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.52754/16948688_2023_1(2)_10",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journal.oshsu.kg/index.php/chem-bio-geo/article/download/683/417",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                30
+              ]
+            ],
+            "date-time": "2023-06-30T00:00:00Z",
+            "timestamp": 1688083200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "прочнос"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33113/mkmk.ras.2021.27.01.073_088.06",
+      "title": "Определение сдвиговой прочности полимерных композиционных материалов при индентировании",
+      "authors": [
+        "",
+        "Е. И. Орешко",
+        "В. С. Ерасов",
+        "",
+        "Д. А. Уткин",
+        "",
+        "Н. О. Яковлев",
+        ""
+      ],
+      "journal": "Механика композиционных материалов и конструкций",
+      "published": [
+        [
+          2021,
+          3,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.33113/mkmk.ras.2021.27.01.073_088.06",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "прочнос"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034613425010044",
+      "title": "ИЗМЕНЕНИЕ ПЛАСТИЧНОСТИ AgS ПРИ ПЕРЕХОДЕ ИЗ МОНОКЛИННОЙ В СУПЕРИОННУЮ КУБИЧЕСКУЮ ФАЗУ",
+      "authors": [
+        "Ю. С. Тверьянович"
+      ],
+      "journal": "Физика и химия стекла / Glass Physics and Chemistry",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034613425010044",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "пластич"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18137/rnu.v9187.26.01.p.126",
+      "title": "МОДЕЛИРОВАНИЕ ПРОЧНОСТИ МАТЕРИАЛОВ ПРИ СЖАТИИ С ИСПОЛЬЗОВАНИЕМ СОВРЕМЕННЫХ ИНФОРМАЦИОННЫХ ТЕХНОЛОГИЙ",
+      "authors": [
+        "А.Р. Мухутдинов",
+        "А.А. Минибаев",
+        "Т.А. Мухутдинов"
+      ],
+      "journal": "Vestnik of Russian New University. Series «Complex systems: models, analysis, management»",
+      "published": [
+        [
+          2026,
+          3,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.18137/rnu.v9187.26.01.p.126",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "прочнос"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37816/2713-0789-2024-4-4(14)-54-64",
+      "title": "Изменение температуры внутренней поверхности массивных конструкций зданий при использовании фазопереходных материалов",
+      "authors": [
+        "Юлия Александровна Геллер"
+      ],
+      "journal": "Industrial processes and technologies",
+      "published": [
+        [
+          2024,
+          12,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.37816/2713-0789-2024-4-4(14)-54-64",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ojs.iptjournal.org/index.php/ipt/article/download/129/127",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                12,
+                25
+              ]
+            ],
+            "date-time": "2024-12-25T00:00:00Z",
+            "timestamp": 1735084800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "материа"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

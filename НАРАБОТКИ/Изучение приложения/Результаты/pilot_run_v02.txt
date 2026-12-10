@@ -1,0 +1,14 @@
+Pilot rows 12 of 11766
+Загрузка C:\Users\rpden\OneDrive\Desktop\Диплом\БД\Проверка приложения\pilot_12.csv...
+Загружено 12 строк, столбцы: ['patent_id', 'title', 'publications', 'url', 'abstract', 'classifications']
+Загрузка T5-модели...
+T5: device=llama.cpp CPU (configured externally), fp16=False, greedy=True, bs=1
+T5 завершён: обработано 12 абстрактов
+Распарсено DGH: 10 (пропущено патентов: 2)
+Уникальных DGH: 9, патентов: 12
+Кластеризация для 2 лет
+Загружено 2 новых патентов
+Загрузка T5...
+T5: device=llama.cpp CPU (configured externally), bs=1
+Извлечено 2 DGH из 2 патентов
+PILOT COMPLETE

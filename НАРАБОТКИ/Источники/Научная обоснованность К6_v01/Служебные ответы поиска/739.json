@@ -1,0 +1,213 @@
+{
+  "IDFE": "739",
+  "name": "Лазеры на свободных электронах",
+  "query": "Лазеры на свободных электронах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0207401x14070048",
+      "title": "Фемтосекундные рентгеновские лазеры на свободных электронах: новый метод изучения нанокристаллов и одиночных макромолекул",
+      "authors": [
+        "Ю. Ф. Крупянский",
+        "Н. К. Балабаев",
+        "Т. Е. Петрова",
+        "Д. О. Синицын",
+        "Е. В. Грызлова",
+        "К. Б. Терешкина",
+        "Э. Г. Абдулнасыров",
+        "А. С. Степанов",
+        "В. Ю. Лунин",
+        "А. Н. Грум-Гржимайло"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x14070048",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазеры",
+        "свободн",
+        "электро"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676519020273",
+      "title": "Новосибирский лазер на свободных электронах",
+      "authors": [
+        "О. А. Шевченко",
+        "Н. А. Винокуров",
+        "В. С. Арбузов",
+        "К. Н. Чернов",
+        "И. В. Давидюк",
+        "О. И. Дейчули",
+        "Е. Н. Дементьев",
+        "Б. А. Довженко",
+        "Я. В. Гетманов",
+        "Я. И. Горбачев",
+        "Б. А. Князев",
+        "Е. И. Колобанов",
+        "А. А. Кондаков",
+        "В. Р. Козак",
+        "Е. В. Козырев",
+        "С. А. Крутихин",
+        "В. В. Кубарев",
+        "Г. Н. Кулипанов",
+        "Е. А. Купер",
+        "И. В. Купцов",
+        "Г. Я. Куркин",
+        "Л. Э. Медведев",
+        "С. В. Мотыгин",
+        "В. К. Овчар",
+        "В. Н. Осипов",
+        "В. М. Петров",
+        "А. М. Пилан",
+        "В. М. Попик",
+        "В. В. Репков",
+        "Т. В. Саликова",
+        "М. А. Щеглов",
+        "И. К. Седляров",
+        "С. С. Середняков",
+        "А. Н. Скринский",
+        "С. В. Тарарышкин",
+        "А. Г. Трибендис",
+        "В. Г. Ческидов",
+        "П. Д. Воблый",
+        "В. Н. Волков"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519020273",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "свободн",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s002347612205006x",
+      "title": "ЕВРОПЕЙСКИЙ РЕНТГЕНОВСКИЙ ЛАЗЕР НА СВОБОДНЫХ ЭЛЕКТРОНАХ",
+      "authors": [],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2022,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s002347612205006x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "свободн",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18500/0869-6632-2012-20-6-124-135",
+      "title": "МОДЕЛИ ОБЪЕМНЫХ ЛАЗЕРОВ НА СВОБОДНЫХ ЭЛЕКТРОНАХ",
+      "authors": [],
+      "journal": "Applied nonlinear dynamics. Izvestiya VUZ",
+      "published": [
+        [
+          2012
+        ]
+      ],
+      "url": "https://doi.org/10.18500/0869-6632-2012-20-6-124-135",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "свободн",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20535/s0021347000040130",
+      "title": "Электронно-оптические модуляторы на свободных электронах",
+      "authors": [
+        "В. Л. Булгач",
+        "В. Н. Лазоренко",
+        "Г. Е. Чайка"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          2000,
+          4,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s0021347000040130",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://radio.kpi.ua/article/download/S0021347000040130/18206",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                4,
+                13
+              ]
+            ],
+            "date-time": "2000-04-13T00:00:00Z",
+            "timestamp": 955584000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://radio.kpi.ua/about/subscriptionsLicence"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "свободн",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

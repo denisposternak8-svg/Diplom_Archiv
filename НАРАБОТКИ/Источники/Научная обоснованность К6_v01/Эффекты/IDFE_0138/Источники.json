@@ -1,0 +1,215 @@
+{
+  "IDFE": "138",
+  "name": "Зависимость фокусного расстояния тонкой линзы от показателяпреломления",
+  "text": "Линза называется тонкой, если ее толщина мала по сравнению с радиусами кривизны ограничивающих поверхностей. Фокусное расстояние тонкой линзы зависит от показателей преломления ма-Н\nтериала линзы, окружающей среды и радиусов кривизны сферических поверхностей. При увеличении показателя преломления линзы (и разности показателей преломления линзы и окружающей среды) фокусное расстояние уменьшается. Фокусные расстояния тонкой линзы равны, если она находится в однородной среде. Hаименьшее фокусное расстояние линза имеет в вакууме.",
+  "textInp": "Показатель преломления материала линзы (безразм.). Увеличение.",
+  "textObj": "Линза из оптического или органического стекла, кварца, флюорита, сапфира в воздухе или прозрачной жидкости.",
+  "textOut": "Фокусное расстояние линзы (м). Уменьшение.",
+  "query": "Зависимость фокусного расстояния тонкой линзы от показателяпреломления",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.30906/1999-5636-2012-1-28-29",
+      "title": "Зависимость загрязненности водных биотопов от расстояния до автомагистрали",
+      "authors": [
+        "Е. К. Еськов",
+        "М. Д. Еськова",
+        "В. М. Кирьякулов"
+      ],
+      "journal": "Аграрная Россия",
+      "published": [
+        [
+          2010,
+          12,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.30906/1999-5636-2012-1-28-29",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://agros.folium.ru/index.php/agros/article/viewFile/320/242",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "расстоя"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1981.1.04",
+      "title": "ЗАВИСИМОСТЬ МЕЖМОДОВОГО РАССТОЯНИЯ GaAs–AlGaAs- ГЕТЕРОЛАЗЕРА ОТ ПАРАМЕТРОВ РЕЗОНАТОРА",
+      "authors": [
+        "Ilmar Rammo",
+        "Viktor Vabson",
+        "J. Haller"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1981,
+          1,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1981.1.04",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-4-1981-22-28_20230426144625.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1981,
+                1,
+                21
+              ]
+            ],
+            "date-time": "1981-01-21T00:00:00Z",
+            "timestamp": 348883200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "расстоя"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2019.05.47462.275-18",
+      "title": "Зависимость самоиндукции тонкой цилиндрической проволоки из металла от механизма поверхностного рассеяния электронов",
+      "authors": [
+        "Э.В. Завитаев",
+        "К.Е. Харитонов",
+        "А.А. Юшканов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2019.05.47462.275-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "тонкой"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002332913010074",
+      "title": "Колонии черных казарок возле белых сов: зависимость расстояния между гнездами от плотности размножающихся песцов",
+      "authors": [
+        "С. П. Харитонов",
+        "Б. С. Эббинге",
+        "Дж. де Фоу"
+      ],
+      "journal": "Известия Российской академии наук. Серия биологическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002332913010074",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "расстоя"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20535/s0021347021040051",
+      "title": "Зависимость сигнальных и шумовых характеристик автодинов с частотной модуляцией от расстояния до объекта локации",
+      "authors": [
+        "Владислав Яковлевич Носков",
+        "Геннадий Павлович Ермак",
+        "Александр Сергеевич Васильев",
+        "Кирилл Александрович Игнатков",
+        "Кирилл Дмитриевич Шайдуров"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          2021,
+          4,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s0021347021040051",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://radio.kpi.ua/article/download/s0021347021040051/234267",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                4,
+                30
+              ]
+            ],
+            "date-time": "2021-04-30T00:00:00Z",
+            "timestamp": 1619740800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://radio.kpi.ua/about/subscriptionsLicence"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "расстоя"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

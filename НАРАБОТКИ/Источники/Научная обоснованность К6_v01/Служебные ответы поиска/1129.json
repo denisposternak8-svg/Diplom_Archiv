@@ -1,0 +1,149 @@
+{
+  "IDFE": "1129",
+  "name": "Разрушение горных пород и углей при импульсном растяжении",
+  "query": "Разрушение горных пород и углей при импульсном растяжении",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.48498/minmag.2025.237.1.008",
+      "title": "ДИНАМИЧЕСКОЕ РАЗРУШЕНИЕ ГОРНЫХ ПОРОД: ЭКСПЕРИМЕНТАЛЬНЫЕ И ЧИСЛЕННЫЕ МЕТОДЫ",
+      "authors": [
+        "К.Т. Атагелдиев",
+        "Н.Б. Бахтыбаев",
+        "О.А. Абиль"
+      ],
+      "journal": "Горный журнал Казахстана",
+      "published": [
+        [
+          2025,
+          1,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.48498/minmag.2025.237.1.008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2018.1-2018.12476",
+      "title": "РАЗРУШЕНИЕ ГОРНЫХ ПОРОД ЭЛЕКТРОИМПУЛЬСНЫМ споСОБОМ в технологиях шахтного строительства",
+      "authors": [
+        "И.Л. Абрамов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2018,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2018.1-2018.12476",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21455/gpb2024.2-5",
+      "title": "ТРЕЩИНЫ И РАЗРУШЕНИЕ ГОРНЫХ ПОРОД В ПЛАСТОВЫХ УСЛОВИЯХ: СОСТОЯНИЕ ПРОБЛЕМЫ",
+      "authors": [],
+      "journal": "ГEOФИЗИЧЕСКИЕ ПРОЦЕССЫ И БИОСФЕРА",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.21455/gpb2024.2-5",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2021.4.7",
+      "title": "ЭКСПЕРИМЕНТАЛЬНОЕ ИЗУЧЕНИЕ ДЕФОРМАЦИИ ПОЛЗУЧЕСТИ СОЛЯНЫХ ПОРОД ПРИ РАСТЯЖЕНИИ",
+      "authors": [
+        "В.С. Кузьминых"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2021.4.7",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "пород",
+        "растяже"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s036767651506040x",
+      "title": "Развитие микротрещин при динамическом разрушении горных пород",
+      "authors": [
+        "С. Д. Викторов",
+        "А. Н. Кочанов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s036767651506040x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

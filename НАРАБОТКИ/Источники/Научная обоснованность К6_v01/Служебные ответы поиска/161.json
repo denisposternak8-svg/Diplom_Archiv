@@ -1,0 +1,277 @@
+{
+  "IDFE": "161",
+  "name": "Диамагнетизм",
+  "query": "diamagnetism",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/124412b0",
+      "title": "Anomalous Diamagnetism",
+      "authors": [
+        "C. V. RAMAN"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1929,
+          9,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.1038/124412b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/124412b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/124412b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1929,
+                9,
+                14
+              ]
+            ],
+            "date-time": "1929-09-14T00:00:00Z",
+            "timestamp": -1271721600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1929,
+                9,
+                14
+              ]
+            ],
+            "date-time": "1929-09-14T00:00:00Z",
+            "timestamp": -1271721600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diamagn"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.2344766",
+      "title": "Demonstrating diamagnetism",
+      "authors": [
+        "Paul L. Willems"
+      ],
+      "journal": "The Physics Teacher",
+      "published": [
+        [
+          1997,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.2344766",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/35/8/463/12034716/463_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "diamagn"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0370-2693(92)90771-u",
+      "title": "Gravitational diamagnetism",
+      "authors": [
+        "Y. Srivastava",
+        "A. Widom"
+      ],
+      "journal": "Physics Letters B",
+      "published": [
+        [
+          1992,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0370-2693(92)90771-u",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1992,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1992-04-01T00:00:00Z",
+            "timestamp": 702086400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diamagn"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf03172580",
+      "title": "Diamagnetism of phosphorus",
+      "authors": [
+        "S. Ramachandra Rao",
+        "S. Aravamudachari"
+      ],
+      "journal": "Proceedings of the Indian Academy of Sciences - Section A",
+      "published": [
+        [
+          1940,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf03172580",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF03172580.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF03172580.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1940,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1940-10-01T00:00:00Z",
+            "timestamp": -923097600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diamagn"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0016-0032(77)90586-5",
+      "title": "Diamagnetism of hydrogen",
+      "authors": [
+        "C."
+      ],
+      "journal": "Journal of the Franklin Institute",
+      "published": [
+        [
+          1877,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0016-0032(77)90586-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1877,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1877-12-01T00:00:00Z",
+            "timestamp": -2905891200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1877,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1877-12-01T00:00:00Z",
+            "timestamp": -2905891200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diamagn"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "IDFE": "845",
+  "name": "Зависимость ЭДС,возникающей при вибровоздействии на не- ислабоструктурированные системы от крупности материала",
+  "query": "Зависимость ЭДС,возникающей при вибровоздействии на не- ислабоструктурированные системы от крупности материала",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22184/1993-8578.2020.13.5s.880.882",
+      "title": "ЗАВИСИМОСТЬ УПРУГИХ НАПРЯЖЕНИЙ ОТ ЭФФЕКТИВНОЙ ТОЛЩИНЫ ОСАЖДЕННОГО МАТЕРИАЛА ПРИ РОСТЕ ГЕРМАНИЯ НА КРЕМНИИ",
+      "authors": [
+        "К.А. Лозовой",
+        "В.В. Дирко",
+        "А.П. Коханенко",
+        "Н.Ю. Акименко"
+      ],
+      "journal": "Nanoindustry Russia",
+      "published": [
+        [
+          2021,
+          3,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-8578.2020.13.5s.880.882",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36622/1682-6523.2025.24.2.011",
+      "title": "ЗАВИСИМОСТЬ ДОЛГОВЕЧНОСТИ ПРЯМОЙ РЕСТАВРАЦИИ ОТ ВЫБОРА ПЛОМБИРОВОЧНОГО МАТЕРИАЛА И АДГЕЗИВНОЙ СИСТЕМЫ",
+      "authors": [
+        "И.А. Беленова",
+        "А.И. Ермолова",
+        "А.Н. Морозов",
+        "О.А. Панина",
+        "О.Б. Попова"
+      ],
+      "journal": "СИСТЕМНЫЙ АНАЛИЗ И УПРАВЛЕНИЕ В БИОМЕДИЦИНСКИХ СИСТЕМАХ",
+      "published": [
+        [
+          2025,
+          7,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.36622/1682-6523.2025.24.2.011",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "системы"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15593/rzhbiomeh/2024.4.05",
+      "title": "Зависимость деформации роговицы от параметров системы при быстром нестационарном нагружении",
+      "authors": [
+        "",
+        "Ирина Моисеева",
+        "Александр Штейн"
+      ],
+      "journal": "Российский журнал биомеханики",
+      "published": [
+        [
+          2024,
+          12,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.15593/rzhbiomeh/2024.4.05",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "системы"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0424857020100102",
+      "title": "Теоретический анализ изменения состава системы при окислительном электролизе раствора бромида: зависимость от рН",
+      "authors": [
+        "М. М. Петров",
+        "Д. В. Конев",
+        "А. Е. Антипов",
+        "Н. В. Карташова",
+        "В. В. Кузнецов",
+        "М. А. Воротынцев"
+      ],
+      "journal": "Электрохимия",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0424857020100102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "системы"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.35546/kntu2078-4481.2021.1.17",
+      "title": "ЗАВИСИМОСТЬ СТРУКТУРЫ ФУНКЦИОНАЛЬНОГО НАНОВОЛОКНИСТОГО МАТЕРИАЛА ОТ СВОЙСТВ ПРЯДИЛЬНОГО РАСТВОРА",
+      "authors": [
+        "Н.Н. Ясинская",
+        "Д.Б. Рыклин",
+        "Н.В. Скобова",
+        "М.А. Демидова",
+        "В.М. Азарченко"
+      ],
+      "journal": "Вісник Херсонського національного технічного університету",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.35546/kntu2078-4481.2021.1.17",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "IDFE": "869",
+  "name": "Дислокационно-динамическая диффузия (1)",
+  "query": "Дислокационно-динамическая диффузия (1)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0105.197110p.0384",
+      "title": "Диффузия в кристаллах",
+      "authors": [
+        "B.I. Boltaks"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1971
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0105.197110p.0384",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51217/npsyresearch_2024_04_03_04",
+      "title": "Опросник «Динамическая устойчивость личности»",
+      "authors": [
+        "Н.В. Гришина",
+        "C.Н. Костромина",
+        "М.М. Одинцова"
+      ],
+      "journal": "New Psychological Research",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.51217/npsyresearch_2024_04_03_04",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "динамич"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0019.193804c.0492",
+      "title": "Диффузия в твердых металлах",
+      "authors": [
+        "R.F. Mehl"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1938
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0019.193804c.0492",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/kvant20181204",
+      "title": "Диффузия: кого, куда и вообще",
+      "authors": [
+        "Leonid Aleksandrovich Ashkinazi"
+      ],
+      "journal": "Квант; Kvant",
+      "published": [
+        [
+          2018,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.4213/kvant20181204",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34185/1991-7848.2018.01.05",
+      "title": "Динамическая модель вибропрессовой установки",
+      "authors": [
+        "Alexander Krivoruchko",
+        "Svyatoslav Kadilnikov"
+      ],
+      "journal": "Modern Problems of Metalurgy",
+      "published": [
+        [
+          2019,
+          11,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.34185/1991-7848.2018.01.05",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.nmetau.edu.ua/index.php/mpm/article/download/124/55",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "динамич"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

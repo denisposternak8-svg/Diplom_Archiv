@@ -1,0 +1,162 @@
+{
+  "IDFE": "971",
+  "name": "Влияние температуры отжига на величину модулей упругости исдвига субмикрокристаллической меди",
+  "query": "Влияние температуры отжига на величину модулей упругости исдвига субмикрокристаллической меди",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0015323015020096",
+      "title": "Влияние отжига на изменение свойств горячекатаной меди электротехнического назначения",
+      "authors": [
+        "Ю. Н. Логинов",
+        "С. Л. Демаков",
+        "М. А. Иванова",
+        "А. Г. Илларионов",
+        "М. С. Карабаналов",
+        "С. И. Степанов"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323015020096",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "меди",
+        "отжига"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676518110248",
+      "title": "Влияние температуры отжига на ФМР-характеристики никель-цинковых ферритов",
+      "authors": [
+        "С. А. Вызулин",
+        "В. Ю. Бузько",
+        "Д. А. Каликинцева",
+        "С. Н. Иванин",
+        "А. И. Горячко",
+        "Е. Л. Мирошниченко"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676518110248",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "отжига",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0002337x21120058",
+      "title": "Влияние температуры отжига на структуру и свойства поверхности пористого TiNi",
+      "authors": [
+        "К. М. Дубовиков",
+        "А. С. Гарин",
+        "Е. С. Марченко",
+        "Г. А. Байгонакова",
+        "А. А. Шишелова",
+        "М. А. Ковалёва"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002337x21120058",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "отжига",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323016030074",
+      "title": "Влияние температуры отжига на рекристаллизацию никеля с ультрадисперсной структурой различного типа",
+      "authors": [
+        "Ю. Г. Красноперова",
+        "М. В. Дегтярев",
+        "Л. М. Воронова",
+        "Т. И. Чащухина"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323016030074",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "отжига",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352814100102",
+      "title": "Влияние температуры отжига на структуру пиролизатов дифталоцианинов редкоземельных элементов: нейтронные исследования",
+      "authors": [
+        "В. М. Лебедев",
+        "В. Т. Лебедев",
+        "Д. Н. Орлова",
+        "А. Е. Совестнов",
+        "В. И. Тихонов"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования.",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352814100102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "отжига",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

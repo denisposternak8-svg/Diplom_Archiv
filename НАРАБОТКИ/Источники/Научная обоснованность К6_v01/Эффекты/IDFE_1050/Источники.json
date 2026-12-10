@@ -1,0 +1,197 @@
+{
+  "IDFE": "1050",
+  "name": "Упрочнение трещиноватых пород упрочняющим раствором с одновременным действием вибрации",
+  "text": "По контуру выработок бурят шпуры в боках и в кровле и нагнетают упрочняющий раствор сначала в боковые скважины до истечения раствора из скважин в кровле выработки,затем в скважины в кровле.Одновременно с этим создают вибрацию упрочняемых пород колебаниями в диапазоне УЗ волн.При воздействии УЗ скорость растекания,капиллярного поднятия,проникновения в зазоры растворов,суспензий и др. увеличивается в десятки раз по сравнению с обычным безвибрационным пропитыванием.Также устраняется эффект заклинивания твердых частиц раствора в трещинах.Это позволяет увеличить степень заполнения раствором пустот и повысить эффективность упрочнения.",
+  "textInp": "Вход1. Поток вещества. Жидкость (упрочняющий раствор). Дав ление (Па).Вход2. Упругие (акустические) волны. Ультразвук. Частота(Гц)",
+  "textObj": "Трещиноватая горная порода.",
+  "textOut": "Предел прочности (Па). Увеличение.",
+  "query": "Упрочнение трещиноватых пород упрочняющим раствором с одновременным действием вибрации",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.15372/ftprpi20240506",
+      "title": "ХАРАКТЕРИСТИКИ РАЗРУШЕНИЯ ПРИ СДВИГОВОЙ ПОЛЗУЧЕСТИ МЯГКИХ ТРЕЩИНОВАТЫХ ПОРОД",
+      "authors": [
+        "Х. ЧЖАО",
+        "Х. ВАН",
+        "Ш. ЛЮ",
+        "Х. ЧЕН",
+        "Ч. ЧЕН"
+      ],
+      "journal": "Физико-технические проблемы разработки полезных ископаемых",
+      "published": [
+        [
+          2024,
+          11,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.15372/ftprpi20240506",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "пород",
+        "трещино"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0002333720050099",
+      "title": "Механизм разрушения горных пород под действием ударных волн",
+      "authors": [
+        "И. П. Щербаков",
+        "В. И. Веттегрень",
+        "Р. И. Мамалимов"
+      ],
+      "journal": "Физика Земли",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002333720050099",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "действи",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0016752517030062",
+      "title": "Мобилизация фтора из горных пород под действием органических кислот, \"Геохимия\"",
+      "authors": [
+        "А. В. Савенко",
+        "В. С. Савенко"
+      ],
+      "journal": "Геохимия",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0016752517030062",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2017-01-01T00:00:00Z",
+            "timestamp": 1483228800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://www.libnauka.ru/biblioteka/polzovatelskoe-soglashenie/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "действи",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33101/s05-3958674",
+      "title": "Технологические способы ведения взрывных работ, позволяющие безопасно управлять действием взрыва\nв массиве горных пород",
+      "authors": [
+        "S.V. Tishchenko",
+        "G.I. Eremenko",
+        "D.Yu. Malykh"
+      ],
+      "journal": "Metallurgicheskaya i gornorudnaya promyshlennost",
+      "published": [
+        [
+          2018,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.33101/s05-3958674",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "действи",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0016752517030074",
+      "title": "К построению модели динамики сублимирования трещиноватых пород литосферы в мантийном клине под вулканами Авачинской группы (Камчатка), \"Геохимия\"",
+      "authors": [
+        "В. Н. Шарапов",
+        "Г. В. Кузнецов",
+        "В. П. Логачев",
+        "В. К. Черепанова",
+        "А. Н. Черепанов"
+      ],
+      "journal": "Геохимия",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0016752517030074",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2017-01-01T00:00:00Z",
+            "timestamp": 1483228800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://www.libnauka.ru/biblioteka/polzovatelskoe-soglashenie/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "пород",
+        "трещино"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

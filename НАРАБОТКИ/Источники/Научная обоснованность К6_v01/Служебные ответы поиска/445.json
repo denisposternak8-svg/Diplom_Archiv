@@ -1,0 +1,154 @@
+{
+  "IDFE": "445",
+  "name": "Эффект Вина (первый)",
+  "query": "first Wien effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1063/5.0226773",
+      "title": "Nonlinear conductivity of aqueous electrolytes: Beyond the first Wien effect",
+      "authors": [
+        "Hélène Berthoumieux",
+        "Vincent Démery",
+        "Anthony C. Maggs"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          2024,
+          11,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1063/5.0226773",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/doi/10.1063/5.0226773/20245046/184504_1_5.0226773.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "first",
+        "wien"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1152/ajplegacy.1975.229.6.1725",
+      "title": "Letter: Wien effect",
+      "authors": [
+        "DG Davies",
+        "GH Gurtner"
+      ],
+      "journal": "American Journal of Physiology-Legacy Content",
+      "published": [
+        [
+          1975,
+          12,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1152/ajplegacy.1975.229.6.1725",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "wien"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ja01127a502",
+      "title": "Wien Effect in Polyelectrolytes",
+      "authors": [
+        "Frederick E. Bailey",
+        "Andrew Patterson",
+        "Raymond M. Fuoss"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "published": [
+        [
+          1952,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ja01127a502",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "wien"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/cen-v044n043.p036a",
+      "title": "Wien effect in nervous system",
+      "authors": [],
+      "journal": "Chemical &amp; Engineering News Archive",
+      "published": [
+        [
+          1966,
+          10,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.1021/cen-v044n043.p036a",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "wien"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1149/1.2428129",
+      "title": "The Wien Effect and lonic Association",
+      "authors": [
+        "Andrew Patterson",
+        "Harlow Freitag"
+      ],
+      "journal": "Journal of The Electrochemical Society",
+      "published": [
+        [
+          1961
+        ]
+      ],
+      "url": "https://doi.org/10.1149/1.2428129",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "wien"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

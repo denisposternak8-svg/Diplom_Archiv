@@ -1,0 +1,261 @@
+{
+  "IDFE": "244",
+  "name": "Обратный пьезоэлектрический эффект",
+  "query": "inverse piezoelectric effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1002/app.1965.070091013",
+      "title": "Inverse piezoelectric effect in polymers",
+      "authors": [
+        "Sumner N. Levine"
+      ],
+      "journal": "Journal of Applied Polymer Science",
+      "published": [
+        [
+          1965,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1002/app.1965.070091013",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2015-09-01T00:00:00Z",
+            "timestamp": 1441065600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 18232,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "inverse",
+        "piezoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/5.0158111",
+      "title": "Reliability analysis of piezoelectric cantilever beam with inverse piezoelectric effect",
+      "authors": [
+        "Yongfeng Fang",
+        "Zizhe Fang",
+        "Kong Fah Tee"
+      ],
+      "journal": "AIP Advances",
+      "published": [
+        [
+          2023,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/5.0158111",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/adv/article-pdf/doi/10.1063/5.0158111/18067481/085001_1_5.0158111.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://pubs.aip.org/aip/adv/article-pdf/doi/10.1063/5.0158111/18067481/085001_1_5.0158111.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2023-08-01T00:00:00Z",
+            "timestamp": 1690848000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2023-08-01T00:00:00Z",
+            "timestamp": 1690848000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "inverse",
+        "piezoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s1063785010110040",
+      "title": "Inverse magnetoelectric effect in ferrite-piezoelectric structures",
+      "authors": [
+        "D. A. Filippov",
+        "T. A. Galkina",
+        "G. Srinivasan"
+      ],
+      "journal": "Technical Physics Letters",
+      "published": [
+        [
+          2010,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s1063785010110040",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/S1063785010110040.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/S1063785010110040.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2010-11-01T00:00:00Z",
+            "timestamp": 1288569600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2010-11-01T00:00:00Z",
+            "timestamp": 1288569600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "inverse",
+        "piezoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.29013/ejtns-26-5-81-85",
+      "title": "Automation Components Based on the Inverse Piezoelectric Effect",
+      "authors": [
+        "Viktor Kavinskyi"
+      ],
+      "journal": "European Journal of Technical and Natural Sciences",
+      "published": [
+        [
+          2026,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.29013/ejtns-26-5-81-85",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "inverse",
+        "piezoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.29013/ajt-26-5.6-107-114",
+      "title": "Inverse piezoelectric effect as a foundation for innovative applications.",
+      "authors": [
+        "Hryhorii Baranovskyi"
+      ],
+      "journal": "Austrian Journal of Technical and Natural Sciences",
+      "published": [
+        [
+          2026,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.29013/ajt-26-5.6-107-114",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "inverse",
+        "piezoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

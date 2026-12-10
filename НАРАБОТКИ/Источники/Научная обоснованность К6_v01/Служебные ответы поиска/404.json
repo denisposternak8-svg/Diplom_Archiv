@@ -1,0 +1,151 @@
+{
+  "IDFE": "404",
+  "name": "Зависимость энергии первой стоксовой компоненты вынужденногокомбинационного рассеяния света от энергии возбуж. излучения",
+  "query": "Зависимость энергии первой стоксовой компоненты вынужденногокомбинационного рассеяния света от энергии возбуж. излучения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.17308/kcmf.2017.19/239",
+      "title": "ЗАВИСИМОСТЬ ЭНЕРГИИ ГЕЛЬМГОЛЬЦА ОТ ТЕМПЕРАТУРЫ ВСПЫШКИ Н-АЛКИЛБЕНЗОЛОВ",
+      "authors": [
+        "Юлия Николаевна Сорокина",
+        "Юрий Константинович Сунцов"
+      ],
+      "journal": "Конденсированные среды и межфазные границы",
+      "published": [
+        [
+          2017,
+          12,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.17308/kcmf.2017.19/239",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.vsu.ru/kcmf/article/download/239/18",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "энергии"
+      ],
+      "title_overlap_ratio": 0.111,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2022.04.52194.9781",
+      "title": "Переход от экспоненциального к линейному возрастанию плотности энергии спектральной компоненты пикосекундного стимулированного излучения GaAs при насыщении усиления",
+      "authors": [
+        "Н.Н. Агеева",
+        "И.Л. Броневой",
+        "Д.Н. Забегаев",
+        "А.Н. Кривоносов"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2022.04.52194.9781",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "компоне",
+        "энергии"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2079562913090248",
+      "title": "Зависимость параметров зарядовой асимметрии от начальной энергии в столкновениях тяжелых ионов",
+      "authors": [
+        "В. A. Окороков"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562913090248",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "энергии"
+      ],
+      "title_overlap_ratio": 0.111,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2023.01.54055.19206",
+      "title": "Теоретическая зависимость пороговой энергии распыления мишени от угла падения первичных ионов",
+      "authors": [
+        "А.Н. Пустовит"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2023.01.54055.19206",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "энергии"
+      ],
+      "title_overlap_ratio": 0.111,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.09.44834.046",
+      "title": "Зависимость энергии связи кристаллической решетки металлов от среднего числа электронов проводимости",
+      "authors": [
+        "К.М. Ерохин",
+        "Н.П. Калашников"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.09.44834.046",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "энергии"
+      ],
+      "title_overlap_ratio": 0.111,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "IDFE": "245",
+  "name": "Болометрический эффект",
+  "query": "bolometric effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/j.newar.2003.09.024",
+      "title": "Bolometric interferometry: the millimeter-wave bolometric interferometer",
+      "authors": [
+        "G.S Tucker",
+        "J Kim",
+        "P Timbie",
+        "S Ali",
+        "L Piccirillo",
+        "C Calderon"
+      ],
+      "journal": "New Astronomy Reviews",
+      "published": [
+        [
+          2003,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.newar.2003.09.024",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2003-12-01T00:00:00Z",
+            "timestamp": 1070236800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bolomet"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/2053-1583/ab8048",
+      "title": "Thermal conductivity measurements in nanosheets via bolometric effect",
+      "authors": [
+        "Onur Çakıroğlu",
+        "Naveed Mehmood",
+        "Mert Miraç Çiçek",
+        "Azimet Akber Karluk",
+        "Hamid Reza Rasouli",
+        "Engin Durgun",
+        "T Serkan Kasırga"
+      ],
+      "journal": "2D Materials",
+      "published": [
+        [
+          2020,
+          4,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.1088/2053-1583/ab8048",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/2053-1583/ab8048/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/2053-1583/ab8048/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/2053-1583/ab8048/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/2053-1583/ab8048/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/2053-1583/ab8048/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/2053-1583/ab8048/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/2053-1583/ab8048/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/2053-1583/ab8048/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                4,
+                20
+              ]
+            ],
+            "date-time": "2020-04-20T00:00:00Z",
+            "timestamp": 1587340800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://publishingsupport.iopscience.iop.org/iop-standard/v1"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                4,
+                20
+              ]
+            ],
+            "date-time": "2020-04-20T00:00:00Z",
+            "timestamp": 1587340800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "bolomet"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/1674-1056/25/11/118103",
+      "title": "Bolometric effect in a waveguide-integrated graphene photodetector",
+      "authors": [
+        "Yubing Wang",
+        "Weihong Yin",
+        "Qin Han",
+        "Xiaohong Yang",
+        "Han Ye",
+        "Qianqian Lv",
+        "Dongdong Yin"
+      ],
+      "journal": "Chinese Physics B",
+      "published": [
+        [
+          2016,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1674-1056/25/11/118103",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1674-1056/25/11/118103/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                9,
+                30
+              ]
+            ],
+            "date-time": "2016-09-30T00:00:00Z",
+            "timestamp": 1475193600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://iopscience.iop.org/info/page/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                9,
+                30
+              ]
+            ],
+            "date-time": "2016-09-30T00:00:00Z",
+            "timestamp": 1475193600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://iopscience.iop.org/page/copyright"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bolomet"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.99.035419",
+      "title": "Microscopic origin of the bolometric effect in graphene",
+      "authors": [
+        "Roland Jago",
+        "Ermin Malic",
+        "Florian Wendler"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2019,
+          1,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.99.035419",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                1,
+                11
+              ]
+            ],
+            "date-time": "2019-01-11T00:00:00Z",
+            "timestamp": 1547164800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bolomet"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/mnras/133.4.339",
+      "title": "The Effect of Stellar Rotation on Apparent Bolometric Luminosity",
+      "authors": [
+        "R. Rubin",
+        "W. H. McCrea"
+      ],
+      "journal": "Monthly Notices of the Royal Astronomical Society",
+      "published": [
+        [
+          1966,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1093/mnras/133.4.339",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "bolomet"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

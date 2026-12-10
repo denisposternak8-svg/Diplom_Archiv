@@ -1,0 +1,205 @@
+{
+  "IDFE": "75",
+  "name": "Зависимость силы, действующей на электрический заряд от на пряженности электрического поля",
+  "query": "Зависимость силы, действующей на электрический заряд от на пряженности электрического поля",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25514/chs.2025.1.28009",
+      "title": "Зависимость оценок аэрозольного загрязнения мегаполиса на базе напряженности атмосферного электрического поля от невозмущенного профиля проводимости",
+      "authors": [
+        "А.В. Крашенинников",
+        "Д.Н. Локтев",
+        "С.П. Соловьев"
+      ],
+      "journal": "Химическая безопасность / Chemical Safety Science",
+      "published": [
+        [
+          2025,
+          6,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.25514/chs.2025.1.28009",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36107/spfp.2020.246",
+      "title": "Факторы, влияющие на электрический заряд дрожжевых клеток Saccharomyces cerevisiae",
+      "authors": [
+        "Татьяна Викторовна Меледина",
+        "Дмитрий Викторович Маньшин",
+        "Оксана Владимировна Головинская",
+        "Разан Харба",
+        "Вера Анатольевна Иванова",
+        "Артём Александрович Морозов"
+      ],
+      "journal": "Хранение и переработка сельхозсырья",
+      "published": [
+        [
+          2020,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.36107/spfp.2020.246",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.spfp-mgupp.ru/index.php/spfp/article/download/246/225",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                6,
+                30
+              ]
+            ],
+            "date-time": "2020-06-30T00:00:00Z",
+            "timestamp": 1593475200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "заряд",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207401x16020102",
+      "title": "О воздействии электрического поля на поверхностное горение",
+      "authors": [
+        "В. М. Шмелев"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x16020102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33408/2519-237x.2019.3-2.127",
+      "title": "О влиянии электрического поля на процесс горения",
+      "authors": [
+        "Александр Ильюшонок",
+        "Игорь Гончаренко",
+        "Николай Лешенюк",
+        "Владимир Кулешов",
+        "Владимир Терешенков"
+      ],
+      "journal": "Journal of Civil Protection",
+      "published": [
+        [
+          2019,
+          5,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.33408/2519-237x.2019.3-2.127",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://journals.ucp.by/index.php/jcp/article/download/176/133",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                5,
+                10
+              ]
+            ],
+            "date-time": "2019-05-10T00:00:00Z",
+            "timestamp": 1557446400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0016794013060126",
+      "title": "Влияние приземного слоя атмосферы на проникновение электрического поля от поверхности Земли в ионосферу",
+      "authors": [
+        "Е. В. Помозов"
+      ],
+      "journal": "Геомагнетизм и аэрономия",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0016794013060126",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

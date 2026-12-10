@@ -1,0 +1,201 @@
+{
+  "IDFE": "126",
+  "name": "Фотоионизация",
+  "query": "photoionization",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1238/physica.topical.110a00068",
+      "title": "Photoionization Microscopy",
+      "authors": [
+        "C. Bordas",
+        "F. L�pine",
+        "C. Nicole",
+        "M. J. J. Vrakking"
+      ],
+      "journal": "Physica Scripta",
+      "published": [
+        [
+          2004
+        ]
+      ],
+      "url": "https://doi.org/10.1238/physica.topical.110a00068",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1017/s0074180900137738",
+      "title": "Photoionization Models",
+      "authors": [
+        "J. Patrick Harrington"
+      ],
+      "journal": "Symposium - International Astronomical Union",
+      "published": [
+        [
+          1989
+        ]
+      ],
+      "url": "https://doi.org/10.1017/s0074180900137738",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                7,
+                19
+              ]
+            ],
+            "date-time": "2016-07-19T00:00:00Z",
+            "timestamp": 1468886400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 10061,
+          "URL": "https://www.cambridge.org/core/terms"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "photoio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.88.133001",
+      "title": "Photoionization Microscopy",
+      "authors": [
+        "C. Nicole",
+        "H. L. Offerhaus",
+        "M. J. J. Vrakking",
+        "F. Lépine",
+        "Ch. Bordas"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          2002,
+          3,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.88.133001",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2002,
+                3,
+                15
+              ]
+            ],
+            "date-time": "2002-03-15T00:00:00Z",
+            "timestamp": 1016150400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1139/v57-115",
+      "title": "SENSITIZED PHOTOIONIZATION",
+      "authors": [
+        "Ikuzo Tanaka",
+        "E. W. R. Steacie"
+      ],
+      "journal": "Canadian Journal of Chemistry",
+      "published": [
+        [
+          1957,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1139/v57-115",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1957,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1957-08-01T00:00:00Z",
+            "timestamp": -391910400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.nrcresearchpress.com/page/about/CorporateTextAndDataMining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "photoio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1051/jphyslet:019800041016037300",
+      "title": "Photoionization of helium above the n = 2 photoionization threshold",
+      "authors": [
+        "F. Wuilleumier",
+        "M.Y. Adam",
+        "N. Sandner",
+        "V. Schmidt"
+      ],
+      "journal": "Journal de Physique Lettres",
+      "published": [
+        [
+          1980
+        ]
+      ],
+      "url": "https://doi.org/10.1051/jphyslet:019800041016037300",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

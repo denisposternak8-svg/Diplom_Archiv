@@ -1,0 +1,159 @@
+{
+  "IDFE": "391",
+  "name": "Угловая зависимость коэффициента отражения отражающей поверхности",
+  "text": "При падении на отражающую поверхность электромагнитных волн имеет место отражение, которое происходит неодинаково для различных направлений поляризации электромагнитного излучения и зависит от угла падения луча. Коэффициент отражения луча,поляризованного нормально к плоскости падения возрастает с увеличением угла падения от некоторого минимального зна чения до единицы, для луча, поляризованного в плоскости паде ния коэффициент отражения сначала уменьшается до нулевого значения при угле Брюстера, затем увеличивается.",
+  "textInp": "Электромагнитное излучение. Монохроматическое. Линейнополяризованное. Угол падения (градус).",
+  "textObj": "Плоская поверхность диэлектрика, например, плоская стеклянная пластинка, в воздухе или в вакууме.",
+  "textOut": "Коэффициент отражения (величина безразмерная).",
+  "query": "Угловая зависимость коэффициента отражения отражающей поверхности",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0002337x15110020",
+      "title": "Угловая зависимость спектров люминесценции и отражения света искусственных опалов",
+      "authors": [
+        "А. Н. Грузинцев"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x15110020",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "отражен",
+        "угловая"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2020.02.48975.219-19",
+      "title": "Инварианты коэффициента отражения",
+      "authors": [
+        "Л.А. Федюхин",
+        "А.В. Горчаков",
+        "Е.А. Колосовский"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2020.02.48975.219-19",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "коэффиц",
+        "отражен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0032816216010225",
+      "title": "Радиометрический измеритель модуля коэффициента отражения",
+      "authors": [
+        "А. В. Филатов",
+        "А. В. Убайчин"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032816216010225",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэффиц",
+        "отражен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2021.09.51349.246-21",
+      "title": "Прецизионные методы измерения коэффициента отражения зеркальных покрытий",
+      "authors": [
+        "С.А. Бельков",
+        "В.Н. Деркач",
+        "С.Ю. Головкин",
+        "А.С. Губкин",
+        "В.Ю. Добикова",
+        "В.О. Лащук",
+        "Д.В. Сизмин",
+        "В.А. Щеников"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2021.09.51349.246-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "коэффиц",
+        "отражен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403414020251",
+      "title": "Температурный гистерезис коэффициента отражения лейкосапфира в вакууме",
+      "authors": [
+        "Б. П. Цапенко",
+        "А. Б. Цапенко",
+        "В. Г. Бондарь"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403414020251",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэффиц",
+        "отражен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

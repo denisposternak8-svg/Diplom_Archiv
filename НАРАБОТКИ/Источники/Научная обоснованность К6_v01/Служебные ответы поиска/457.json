@@ -1,0 +1,263 @@
+{
+  "IDFE": "457",
+  "name": "Капиллярное смещение жидкости",
+  "query": "capillary flow",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1159/000179022",
+      "title": "Capillary Network Morphology and Capillary Flow",
+      "authors": [
+        "A.C. Groom",
+        "C.G. Ellis",
+        "S.J. Wrigley",
+        "R.F. Potter"
+      ],
+      "journal": "International Journal of Microcirculation",
+      "published": [
+        [
+          2008,
+          11,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.1159/000179022",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.karger.com/Article/Pdf/179022",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                11,
+                25
+              ]
+            ],
+            "date-time": "2008-11-25T00:00:00Z",
+            "timestamp": 1227571200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://karger.com/pages/terms-and-conditions"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                11,
+                25
+              ]
+            ],
+            "date-time": "2008-11-25T00:00:00Z",
+            "timestamp": 1227571200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://karger.com/pages/terms-and-conditions"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "capilla",
+        "flow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0140-6736(00)94391-5",
+      "title": "CAPILLARY BLOOD FLOW",
+      "authors": [],
+      "journal": "The Lancet",
+      "published": [
+        [
+          1938,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0140-6736(00)94391-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1938,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1938-04-01T00:00:00Z",
+            "timestamp": -1002067200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "capilla",
+        "flow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0026-2862(70)90034-8",
+      "title": "Capillary blood flow",
+      "authors": [
+        "R.M. Hochmuth",
+        "R.N. Marple",
+        "S.P. Sutera"
+      ],
+      "journal": "Microvascular Research",
+      "published": [
+        [
+          1970,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0026-2862(70)90034-8",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1970,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1970-10-01T00:00:00Z",
+            "timestamp": 23587200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "capilla",
+        "flow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0026-2862(70)90035-x",
+      "title": "Capillary blood flow",
+      "authors": [
+        "S.P. Sutera",
+        "V. Seshadri",
+        "P.A. Croce",
+        "R.M. Hochmuth"
+      ],
+      "journal": "Microvascular Research",
+      "published": [
+        [
+          1970,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0026-2862(70)90035-x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1970,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1970-10-01T00:00:00Z",
+            "timestamp": 23587200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "capilla",
+        "flow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0026-2862(70)90036-1",
+      "title": "Capillary blood flow",
+      "authors": [
+        "V. Seshadri",
+        "R.M. Hochmuth",
+        "P.A. Croce",
+        "S.P. Sutera"
+      ],
+      "journal": "Microvascular Research",
+      "published": [
+        [
+          1970,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0026-2862(70)90036-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1970,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1970-10-01T00:00:00Z",
+            "timestamp": 23587200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "capilla",
+        "flow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

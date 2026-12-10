@@ -1,0 +1,166 @@
+{
+  "IDFE": "957",
+  "name": "Температурная зависимость удельного электрического сопротивления нанокристаллических материалов",
+  "query": "Температурная зависимость удельного электрического сопротивления нанокристаллических материалов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0040364419020017",
+      "title": "Температурная зависимость электрического сопротивления оксида графена",
+      "authors": [
+        "А. А. Бабаев",
+        "М. Е. Зобов",
+        "Д. Ю. Корнилов",
+        "С. В. Ткачев",
+        "Е. И. Теруков",
+        "В. С. Левицкий"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040364419020017",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти",
+        "темпера",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676520050099",
+      "title": "Температурная зависимость сопротивления тонких пленок полидифениленфталида",
+      "authors": [
+        "А. Ф. Галиев",
+        "А. Н. Лачинов",
+        "В. М. Корнилов",
+        "Р. М. Гадиев"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676520050099",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21455/vis2018.3-6",
+      "title": "Сезонные вариации удельного электрического сопротивления в верхних слоях земной коры",
+      "authors": [],
+      "journal": "ВОПРОСЫ ИНЖЕНЕРНОЙ СЕЙСМОЛОГИИ",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21455/vis2018.3-6",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти",
+        "удельно",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0032816223050300",
+      "title": "Установка для определения контактного электрического сопротивления высокотемпературных материалов",
+      "authors": [
+        "А. В. Костановский",
+        "М. Г. Зеодинов",
+        "А. А. Пронкин",
+        "М. Е. Костановская"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2023,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0032816223050300",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0032-8162/article/viewFile/233278/211340",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48081/hbcd6361",
+      "title": "ПРОГНОЗИРОВАНИЕ УДЕЛЬНОГО ЭЛЕКТРИЧЕСКОГО СОПРОТИВЛЕНИЯ ПРОКАЛЕННОГО НЕФТЯНОГО КОКСА  С ИСПОЛЬЗОВАНИЕМ ИСКУССТВЕННОГО ИНТЕЛЛЕКТА",
+      "authors": [
+        "А. Е. Карманов",
+        "Н. Ә. Уахит",
+        "А. М. Парамонов"
+      ],
+      "journal": "Bulletin of Toraighyrov University. Energetics  series",
+      "published": [
+        [
+          2025,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.48081/hbcd6361",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "удельно",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

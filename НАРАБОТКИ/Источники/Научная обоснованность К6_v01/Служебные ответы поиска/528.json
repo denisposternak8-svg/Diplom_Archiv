@@ -1,0 +1,174 @@
+{
+  "IDFE": "528",
+  "name": "Зависимость коэффициента отражения у металлов от длины вол ны",
+  "query": "Зависимость коэффициента отражения у металлов от длины вол ны",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/phys.math.1981.3.15",
+      "title": "ТОЧНОЕ ИЗМЕРЕНИЕ КОЭФФИЦИЕНТА ОТРАЖЕНИЯ В ИК-ОБЛАСТИ ОТ МИКРОПОВЕРХНОСТЕЙ",
+      "authors": [
+        "A. Vainrub"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1981,
+          1,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1981.3.15",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1981-284-286_20230426145508.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1981,
+                1,
+                21
+              ]
+            ],
+            "date-time": "1981-01-21T00:00:00Z",
+            "timestamp": 348883200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "коэффиц",
+        "отражен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2019.08.47999.9130",
+      "title": "Зависимость интенсивности спонтанной люминесценции наностержней ZnO от их длины",
+      "authors": [
+        "А.Н. Грузинцев",
+        "А.Н. Редькин",
+        "Е.Е. Якимов"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2019.08.47999.9130",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "длины"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18664/1994-7852.155.2015.91926",
+      "title": "ЗАВИСИМОСТЬ УГЛОВ ОТРАЖЕНИЯ РЕНТГЕНОВСКОГО ИЗЛУЧЕНИЯ ОТ ЭЛЕКТРОПОВЕРХНОСТНОГО ПОТЕНЦИАЛА КРИСТАЛЛОВ",
+      "authors": [
+        "Аркадий Николаевич Плугин",
+        "Андрей Аркадьевич Плугин",
+        "Ольга Сергеевна Борзяк"
+      ],
+      "journal": "Collection of scientific works of the Ukrainian State University of Railway Transport",
+      "published": [
+        [
+          2015,
+          7,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.18664/1994-7852.155.2015.91926",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "отражен"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292115050042",
+      "title": "Определение коэффициента отражения метастабильных атомов аргона от стенки разрядной трубки",
+      "authors": [
+        "Г. М. Григорьян",
+        "Н. А. Дятко",
+        "И. В. Кочетов"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292115050042",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэффиц",
+        "отражен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2020.02.48975.219-19",
+      "title": "Инварианты коэффициента отражения",
+      "authors": [
+        "Л.А. Федюхин",
+        "А.В. Горчаков",
+        "Е.А. Колосовский"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2020.02.48975.219-19",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "коэффиц",
+        "отражен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

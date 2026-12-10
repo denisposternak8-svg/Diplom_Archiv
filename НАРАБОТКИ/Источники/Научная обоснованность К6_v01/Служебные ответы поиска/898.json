@@ -1,0 +1,141 @@
+{
+  "IDFE": "898",
+  "name": "Возникновение медленных поверхностных магнитоплазменныхволн в полупроводниках",
+  "query": "Возникновение медленных поверхностных магнитоплазменныхволн в полупроводниках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.34077/rcsp2019-157",
+      "title": "Диагностика МДП-структур на основе МЛЭ HgCdTe при высокой плотности\nмедленных поверхностных состояний",
+      "authors": [],
+      "journal": "Тезисы докладов Российской конференции и школы молодых ученых по актуальным проблемам полупроводниковой фотоэлектроники «ФОТОНИКА-2019»",
+      "published": [
+        [
+          2019,
+          5,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.34077/rcsp2019-157",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "медленн",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0033849418050017",
+      "title": "О МЕДЛЕННЫХ И БЫСТРЫХ ПОВЕРХНОСТНЫХ ВОЛНАХ  НА ПЛОСКИХ ГРАНИЦАХ ЭЛЕКТРОПРОВОДЯЩИХ СРЕД  С ВЫСОКОЙ ПРОВОДИМОСТЬЮ, ВОЛНА ЦЕННЕКА, \"Радиотехника и электроника\"",
+      "authors": [
+        "В.В. Шевченко"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0033849418050017",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "медленн",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18372/0370-2197.56.3519",
+      "title": "ИССЛЕДОВАНИЕ ВЛИЯНИЯ ПОВЕРХНОСТНЫХ ОКСИДНЫХ ПЛЁНОК, СКОРОСТИ СКОЛЬЖЕНИЯ И ГЕОМЕТРИИ КОНТАКТА НА ВОЗНИКНОВЕНИЕ СХВАТЫАНИЯ В МЕДНОЙ ПАРЕ ТРЕНИЯ",
+      "authors": [
+        "А. М. Ковальченко"
+      ],
+      "journal": "Problems of Friction and Wear",
+      "published": [
+        [
+          2011,
+          1,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.18372/0370-2197.56.3519",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возникн",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0016.193601g.0132",
+      "title": "Скорости медленных нейтронов",
+      "authors": [
+        "L. Groshev"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193601g.0132",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "медленн"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.5840/eps200921330",
+      "title": "Возникновение механики",
+      "authors": [
+        "Гидеон Фройденталь",
+        ""
+      ],
+      "journal": "Epistemology &amp; Philosophy of Science",
+      "published": [
+        [
+          2009
+        ]
+      ],
+      "url": "https://doi.org/10.5840/eps200921330",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возникн"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

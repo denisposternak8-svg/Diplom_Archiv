@@ -1,0 +1,167 @@
+{
+  "IDFE": "747",
+  "name": "Поглощение ультразвука сверхпроводником",
+  "query": "Поглощение ультразвука сверхпроводником",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676513080322",
+      "title": "Поглощение ультразвука в древесине",
+      "authors": [
+        "В. В. Постников",
+        "Н. С. Камалова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513080322",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поглоще",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf02737674",
+      "title": "Excess ultrasonic absorption in water and heavy-water mixture; Избыточное поглощение ультразвука в смеси воды и тяжелой воды",
+      "authors": [
+        "K. Lakshmi Narayana",
+        "K. Mallikharjuna Swamy",
+        "J. Sreerama Murty",
+        "P. Sitarama Swamy"
+      ],
+      "journal": "Il Nuovo Cimento B Series 11",
+      "published": [
+        [
+          1975,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02737674",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02737674.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1975-01-01T00:00:00Z",
+            "timestamp": 157766400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "поглоще",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0014.193403c.0298",
+      "title": "Поглощение звука",
+      "authors": [
+        "V.O. Knudsen"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1934
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0014.193403c.0298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0002.192102r.0296",
+      "title": "Поглощение силы тяжести",
+      "authors": [
+        "V.K. Frederiks"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1921
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0002.192102r.0296",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0126.197809i.0154",
+      "title": "Отрицательное поглощение излучения",
+      "authors": [
+        "C.V. Raman",
+        "K.S. Krishnan"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1978
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0126.197809i.0154",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

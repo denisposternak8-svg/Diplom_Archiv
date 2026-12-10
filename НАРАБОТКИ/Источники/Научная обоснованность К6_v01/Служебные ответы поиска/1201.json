@@ -1,0 +1,179 @@
+{
+  "IDFE": "1201",
+  "name": "Увеличение коэффициента поглощения звука при кристаллизацииаморфных сплавов",
+  "query": "Увеличение коэффициента поглощения звука при кристаллизацииаморфных сплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2021.09.50899.18559",
+      "title": "Увеличение коэффициента эллиптичности электромагнитной волны при помощи поляризатора на основе меандровой линии",
+      "authors": [
+        "Е.Р. Гафаров",
+        "А.А. Ерохин",
+        "Е.А. Литинская"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2021.09.50899.18559",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "коэффиц",
+        "увеличе"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26583/vestnik.2024.5.5",
+      "title": "ОБ ОБРАТНОЙ ЗАДАЧЕ ОПРЕДЕЛЕНИЯ КОЭФФИЦИЕНТА ПОГЛОЩЕНИЯ  В ПАРАБОЛИЧЕСКОМ УРАВНЕНИИ  ПРИ УСЛОВИИ ФИНАЛЬНОГО НАБЛЮДЕНИЯ",
+      "authors": [
+        "В. Л. Камынин"
+      ],
+      "journal": "Вестник НИЯУ МИФИ",
+      "published": [
+        [
+          2024,
+          11,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.26583/vestnik.2024.5.5",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://vestnikmephi.elpub.ru/jour/article/viewFile/364/320",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                11,
+                5
+              ]
+            ],
+            "date-time": "2024-11-05T00:00:00Z",
+            "timestamp": 1730764800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://vestnikmephi.elpub.ru/jour/about/editorialPolicies#openAccessPolicy"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "коэффиц",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0370274x19140042",
+      "title": "ЗАВИСИМОСТЬ КОЭФФИЦИЕНТА ДВУХФОТОННОГО ПОГЛОЩЕНИЯ СТАЛИ ОТ ДЛИТЕЛЬНОСТИ ИМПУЛЬСА ПРИ АБЛЯЦИИ ФЕМТО- И ПИКОСЕКУНДНЫМИ ЛАЗЕРНЫМИ ИМПУЛЬСАМИ",
+      "authors": [
+        "С. И. КУДРЯШОВ",
+        "Н. А. СМИРНОВ",
+        "Б. ГАКОВИЧ",
+        "Д. МИЛОВАНОВИЧ",
+        "С. Г. БЕЖАНОВ",
+        "С. А. УРЮПИН",
+        "А. А. ИОНИН"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x19140042",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэффиц",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413030045",
+      "title": "Увеличение чувствительности метода насыщенного поглощения в многомодовом режиме",
+      "authors": [
+        "Е. В. Бакланов",
+        "А. А. Курбатов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413030045",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поглоще",
+        "увеличе"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2019.06.47645.331-18",
+      "title": "Частотная зависимость коэффициента поглощения электромагнитного излучения в магнитной жидкости",
+      "authors": [
+        "К.Г. Гареев",
+        "В.В. Лучинин",
+        "Е.Н. Севостьянов",
+        "И.О. Тестов",
+        "О.А. Тестов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2019.06.47645.331-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "коэффиц",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

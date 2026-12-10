@@ -1,0 +1,169 @@
+{
+  "IDFE": "805",
+  "name": "Явление гигантской магнитострикции в редкоземельных иурановых соединениях",
+  "query": "Явление гигантской магнитострикции в редкоземельных иурановых соединениях",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0015323013120073",
+      "title": "Упорядочение водорода в редкоземельных интерметаллических соединениях (Er, Tb)Fe<sub>2</sub>с гигантской спонтанной магнитострикцией",
+      "authors": [
+        "Л. А. Сташкова",
+        "В. С. Гавико",
+        "Н. В. Мушников",
+        "П. Б. Терентьев"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323013120073",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "гигантс",
+        "магнито",
+        "редкозе",
+        "соедине"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2021.12.51667.148",
+      "title": "Влияние гигантской магнитострикции на динамический предел текучести в условиях высокоскоростной деформации",
+      "authors": [
+        "В.В. Малашенко"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.12.51667.148",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "гигантс",
+        "магнито"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-05-2023-205",
+      "title": "Афоризм как лингвистическое явление",
+      "authors": [
+        "Э.С Комикова .,",
+        "Ж.Н. Сарангаева"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-05-2023-205",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/chem.1983.1.07",
+      "title": "ПОЛУЧЕНИЕ ТРИХЛОРИДОВ РЕДКОЗЕМЕЛЬНЫХ ЭЛЕМЕНТОВ",
+      "authors": [
+        "A. Polonski"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Chemistry",
+      "published": [
+        [
+          1983,
+          2,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.3176/chem.1983.1.07",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/chem-1-1983-40-46_20230410181934.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1983,
+                2,
+                23
+              ]
+            ],
+            "date-time": "1983-02-23T00:00:00Z",
+            "timestamp": 414806400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "редкозе"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

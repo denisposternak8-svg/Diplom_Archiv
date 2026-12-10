@@ -1,0 +1,224 @@
+{
+  "IDFE": "32",
+  "name": "Явление самоиндукции",
+  "text": "Возникновение ЭДС индукции в проводящем контуре при изменении в нем силы тока; частный случай электромагнитной индукции. ЭДС самоиндукции пропорциональна скорости изменения силы тока и индуктивности контура. Hаправление ЭДС самоин-Н\nдукции определяется правилом Ленца, т.е. при увеличении силы тока ЭДС самоиндукции препятствует его возрастанию, а приН\nуменьшении тока - его убыванию.",
+  "textInp": "Электрический ток. Сила электрического тока (А). Изменение.",
+  "textObj": "Замкнутый проводящий контур.",
+  "textOut": "Электродвижущая сила самоиндукции (В).",
+  "query": "self inductance",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.2475/ajs.s4-19.110.149",
+      "title": "Measurement of self-inductance",
+      "authors": [
+        "J. B. Whitehead",
+        "H. D. Hill"
+      ],
+      "journal": "American Journal of Science",
+      "published": [
+        [
+          1905,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.2475/ajs.s4-19.110.149",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "inducta",
+        "self"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.2342550",
+      "title": "Measurement of self-inductance",
+      "authors": [
+        "S. Y. Mak",
+        "P. K. Tao"
+      ],
+      "journal": "The Physics Teacher",
+      "published": [
+        [
+          1988,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.2342550",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/26/6/378/12006110/378_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "inducta",
+        "self"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/jaiee.1925.6534595",
+      "title": "Self-inductance an ambiguous term",
+      "authors": [
+        "Carl Hering"
+      ],
+      "journal": "Journal of the A.I.E.E.",
+      "published": [
+        [
+          1925,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1109/jaiee.1925.6534595",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1925,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1925-12-01T00:00:00Z",
+            "timestamp": -1391212800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1925,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1925-12-01T00:00:00Z",
+            "timestamp": -1391212800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1925,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1925-12-01T00:00:00Z",
+            "timestamp": -1391212800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "inducta",
+        "self"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/5.0098417",
+      "title": "Self-inductance and magnetic flux",
+      "authors": [
+        "Diego J. Castaño",
+        "Teresa M. Castaño"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          2023,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/5.0098417",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/91/8/622/20105338/622_1_5.0098417.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "inducta",
+        "self"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.6028/bulletin.083",
+      "title": "On the self-inductance of circles",
+      "authors": [
+        "E. B. Rosa",
+        "L. Cohen"
+      ],
+      "journal": "Bulletin of the Bureau of Standards",
+      "published": [
+        [
+          1907,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.6028/bulletin.083",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "inducta",
+        "self"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

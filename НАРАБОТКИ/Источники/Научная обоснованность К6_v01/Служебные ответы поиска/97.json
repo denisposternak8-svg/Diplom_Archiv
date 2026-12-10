@@ -1,0 +1,224 @@
+{
+  "IDFE": "97",
+  "name": "Терморезистивный эффект в проводниках",
+  "query": "metal temperature resistivity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0038-1098(88)90300-6",
+      "title": "Low-temperature electrical resistivity of transition-metal carbides",
+      "authors": [
+        "C.Y. Allison",
+        "C.B. Finch",
+        "M.D. Foegelle",
+        "F.A. Modine"
+      ],
+      "journal": "Solid State Communications",
+      "published": [
+        [
+          1988,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0038-1098(88)90300-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1988,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1988-10-01T00:00:00Z",
+            "timestamp": 591667200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "metal",
+        "resisti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/5.0015048",
+      "title": "Temperature-dependent resistivity of alternative metal thin films",
+      "authors": [
+        "Marco Siniscalchi",
+        "Davide Tierno",
+        "Kristof Moors",
+        "Zsolt Tőkei",
+        "Christoph Adelmann"
+      ],
+      "journal": "Applied Physics Letters",
+      "published": [
+        [
+          2020,
+          7,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.1063/5.0015048",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/apl/article-pdf/doi/10.1063/5.0015048/13188265/043104_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "metal",
+        "resisti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1784552",
+      "title": "The temperature dependence of resistivity in thin metal films",
+      "authors": [
+        "H. Marom",
+        "M. Eizenberg"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          2004,
+          9,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1784552",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/96/6/3319/18714613/3319_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "metal",
+        "resisti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/pen.760180410",
+      "title": "Temperature effect on the electrical resistivity of metal/polymer composites",
+      "authors": [
+        "L. Nicodemo",
+        "L. Nicolais",
+        "G. Romeo",
+        "E. Scafora"
+      ],
+      "journal": "Polymer Engineering &amp; Science",
+      "published": [
+        [
+          1978,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1002/pen.760180410",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2004,
+                8,
+                25
+              ]
+            ],
+            "date-time": "2004-08-25T00:00:00Z",
+            "timestamp": 1093392000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 9674,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "metal",
+        "resisti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/pssb.2220960129",
+      "title": "On the low‐temperature resistivity of ferromagnetic transition metal alloys",
+      "authors": [
+        "F. Goedsche",
+        "A. Richter"
+      ],
+      "journal": "physica status solidi (b)",
+      "published": [
+        [
+          1979,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1002/pssb.2220960129",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                2,
+                8
+              ]
+            ],
+            "date-time": "2006-02-08T00:00:00Z",
+            "timestamp": 1139356800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 9596,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "metal",
+        "resisti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

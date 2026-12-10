@@ -1,0 +1,155 @@
+{
+  "IDFE": "959",
+  "name": "Увеличение прочности аморфных алюминиевых сплавов при переходе в нанокристаллическое состояние",
+  "query": "Увеличение прочности аморфных алюминиевых сплавов при переходе в нанокристаллическое состояние",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22184/1993-8578.2021.14.2.150.158",
+      "title": "Оценка прочности методом конечных элементов перспективного двухкомпонентного проводника из наноструктурных алюминиевых сплавов",
+      "authors": [
+        "Е.А. Климов",
+        "М.Ю. Мурашкин"
+      ],
+      "journal": "Nanoindustry Russia",
+      "published": [
+        [
+          2021,
+          5,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-8578.2021.14.2.150.158",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "алюмини",
+        "прочнос",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52351/00260827_2024_6_71",
+      "title": "ФОРМИРОВАНИЕ ИНТЕРМЕТАЛЛИДНЫХ СОЕДИНЕНИЙ ПРИ ЛАЗЕРНОМ ЛЕГИРОВАНИИ АЛЮМИНИЕВЫХ СПЛАВОВ МЕТАЛЛАМИ",
+      "authors": [
+        "Л.Г. Петрова",
+        "В.Д. Александров",
+        "М.В. Морщилов"
+      ],
+      "journal": "Metallurg",
+      "published": [
+        [
+          2024,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.52351/00260827_2024_6_71",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "алюмини",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18101/2304-5728-2016-3-15-22",
+      "title": "Математическое моделирование процесса охлаждения заготовок из алюминиевых сплавов при термообработке",
+      "authors": [
+        "",
+        "Александров А. А."
+      ],
+      "journal": "Bulletin of the Buryat State University Mathematics Informatics",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.18101/2304-5728-2016-3-15-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "алюмини",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676519100211",
+      "title": "Эффекты травления аморфных сплавов",
+      "authors": [
+        "И. Е. Пермякова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519100211",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676521110351",
+      "title": "Влияние магнитоимпульсной обработки на состояние поверхности, эмиссионные и магнитные свойства аморфных магнитных сплавов",
+      "authors": [
+        "М. Н. Шипко",
+        "М. А. Степович",
+        "А. Л. Сибирев",
+        "А. И. Тихонов",
+        "Е. С. Савченко",
+        "Т. П. Каминская"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676521110351",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "состоян",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "IDFE": "90",
+  "name": "Тепловое излучение (температурное излучение)",
+  "query": "thermal radiation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1063/1.3058122",
+      "title": "Thermal Radiation",
+      "authors": [],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1962,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3058122",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/15/4/112/8258407/112_3_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3051129",
+      "title": "Thermal Radiation",
+      "authors": [],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1963,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3051129",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/16/9/110/7479413/110_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2150/jieij1917.61.10_620",
+      "title": "Thermal Radiation",
+      "authors": [
+        "Taro Ishikawa"
+      ],
+      "journal": "JOURNAL OF THE ILLUMINATING ENGINEERING INSTITUTE OF JAPAN",
+      "published": [
+        [
+          1977
+        ]
+      ],
+      "url": "https://doi.org/10.2150/jieij1917.61.10_620",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3938/phit.33.007",
+      "title": "Steering Thermal Radiation",
+      "authors": [
+        "Sun-Kyung KIM",
+        "Jin-Woo CHO"
+      ],
+      "journal": "Physics and High Technology",
+      "published": [
+        [
+          2024,
+          3,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.3938/phit.33.007",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/ptep/ptae042",
+      "title": "Thermal Larmor Radiation",
+      "authors": [
+        "Evgenii Ievlev",
+        "Michael R R Good"
+      ],
+      "journal": "Progress of Theoretical and Experimental Physics",
+      "published": [
+        [
+          2024,
+          3,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.1093/ptep/ptae042",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://academic.oup.com/ptep/advance-article-pdf/doi/10.1093/ptep/ptae042/57067833/ptae042.pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://academic.oup.com/ptep/article-pdf/2024/4/043A01/57234311/ptae042.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                23
+              ]
+            ],
+            "date-time": "2024-03-23T00:00:00Z",
+            "timestamp": 1711152000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 1,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "IDFE": "448",
+  "name": "Эффект Фарадея-Сумото",
+  "text": "При включении постоянного напряжения между погруженными в жидкий диэлектрик обкладками конденсатора происходит под нятие мениска жидкости вдоль обкладок.Высота подъема про порциональна квадрату напряжения на конденсаторе.",
+  "textInp": "Электрическое поле.Постоянное.Разность потенциалов (В).",
+  "textObj": "Жидкий диэлектрик в конденсаторе.",
+  "textOut": "Высота поднятия мениска жидкости (м).",
+  "query": "Эффект Фарадея-Сумото",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0044451019030027",
+      "title": "ЭФФЕКТ ФАРАДЕЯ В АТОМАРНЫХ СЛОЯХ РУБИДИЯ С ТОЛЩИНОЙ МЕНЕЕ 100 НМ",
+      "authors": [
+        "А. САРГСЯН",
+        "А. АМИРЯН",
+        "Д. САРКИСЯН"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044451019030027",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фарадея"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0370274x19180024",
+      "title": "К ПОИСКУ ЭЛЕКТРИЧЕСКОГО ДИПОЛЬНОГО МОМЕНТА ЭЛЕКТРОНА:P, T -НЕЧЕТНЫЙ ЭФФЕКТ ФАРАДЕЯ НА МОЛЕКУЛЯРНОМ ПУЧКЕ PBF",
+      "authors": [
+        "Д. В. ЧУБУКОВ",
+        "Л. В. СКРИПНИКОВ",
+        "Л. Н. ЛАБЗОВСКИЙ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x19180024",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фарадея"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2019.12.47912.17768",
+      "title": "Эффект Фарадея в феррит-шпинели CoFe-=SUB=-2-=/SUB=-O-=SUB=-4-=/SUB=- в ИК-диапазоне",
+      "authors": [
+        "А.В. Телегин",
+        "Ю.П. Сухоруков",
+        "В.Д. Бессонов",
+        "С.В. Наумов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.12.47912.17768",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "фарадея"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0005.192501e.0080",
+      "title": "Эффект Зеемана",
+      "authors": [
+        "S.E. Frish"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1925
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0005.192501e.0080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

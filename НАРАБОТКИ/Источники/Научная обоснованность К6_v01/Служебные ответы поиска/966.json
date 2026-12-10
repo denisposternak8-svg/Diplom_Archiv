@@ -1,0 +1,189 @@
+{
+  "IDFE": "966",
+  "name": "Зависимость коэрцитивной силы нанокристаллических ферромагнитных сплавов от размера зерна",
+  "query": "Зависимость коэрцитивной силы нанокристаллических ферромагнитных сплавов от размера зерна",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676513100219",
+      "title": "Зависимость коэрцитивной силы от размера зерна в лентах нанокристаллических сплавов Fe<sub>64</sub>Co<sub>21</sub>B<sub>15</sub>",
+      "authors": [
+        "С. В. Комогорцев",
+        "Р. С. Исхаков",
+        "А. Д. Балаев",
+        "А. А. Гаврилюк"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513100219",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зерна",
+        "коэрцит",
+        "нанокри",
+        "размера",
+        "силы",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.857,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676519060115",
+      "title": "Аномальная температурная зависимость коэрцитивной силы ансамбля ферромагнитных наночастиц CrO\n            <sub>\n              2\n            </sub>\n            в условиях перколяционной проводимости",
+      "authors": [
+        "Н. В. Далакова",
+        "Е. Ю. Беляев",
+        "В. А. Горелый",
+        "О. М. Осмоловская",
+        "М. Г. Осмоловский"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519060115",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэрцит",
+        "силы",
+        "феррома"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.08.44751.24",
+      "title": "Зависимость коэрцитивной силы от скорости развертки магнитного поля в сплавах (PrDy)(FeCo)B",
+      "authors": [
+        "Е.И. Куницына",
+        "О.В. Коплак",
+        "В.В. Кучеряев",
+        "Д.В. Королев",
+        "В.П. Пискорский",
+        "А. Безверхний",
+        "Р.Б. Моргунов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.08.44751.24",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "коэрцит",
+        "силы"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0130308220070039",
+      "title": "О преимуществах локального измерения коэрцитивной силы ферромагнитных объектов по внутреннему полю",
+      "authors": [
+        "В.Н. Костин",
+        "О.Н. Василенко",
+        "А.В. Михайлов",
+        "Н.П. Лукиных",
+        "Д.Г. Ксенофонтов"
+      ],
+      "journal": "Дефектоскопия",
+      "published": [
+        [
+          2020,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0130308220070039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэрцит",
+        "силы",
+        "феррома"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01697590",
+      "title": "ЗАВИСИМОСТЬ КОЭРЦИТ ИВНОЙ СИЛЫ ОТ ПЛАСТИЧ ЕСКОЙ ДЕФОРМАЦИИ",
+      "authors": [
+        "Zdeněk Málek"
+      ],
+      "journal": "Czechoslovak Journal of Physics",
+      "published": [
+        [
+          1957,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01697590",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01697590.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1957,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1957-03-01T00:00:00Z",
+            "timestamp": -405129600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэрцит",
+        "силы"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

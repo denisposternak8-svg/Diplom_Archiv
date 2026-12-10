@@ -1,0 +1,176 @@
+{
+  "IDFE": "1167",
+  "name": "Разрушение горных пород инфракрасным излучением",
+  "query": "Разрушение горных пород инфракрасным излучением",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.48498/minmag.2025.237.1.008",
+      "title": "ДИНАМИЧЕСКОЕ РАЗРУШЕНИЕ ГОРНЫХ ПОРОД: ЭКСПЕРИМЕНТАЛЬНЫЕ И ЧИСЛЕННЫЕ МЕТОДЫ",
+      "authors": [
+        "К.Т. Атагелдиев",
+        "Н.Б. Бахтыбаев",
+        "О.А. Абиль"
+      ],
+      "journal": "Горный журнал Казахстана",
+      "published": [
+        [
+          2025,
+          1,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.48498/minmag.2025.237.1.008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2018.1-2018.12476",
+      "title": "РАЗРУШЕНИЕ ГОРНЫХ ПОРОД ЭЛЕКТРОИМПУЛЬСНЫМ споСОБОМ в технологиях шахтного строительства",
+      "authors": [
+        "И.Л. Абрамов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2018,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2018.1-2018.12476",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21455/gpb2024.2-5",
+      "title": "ТРЕЩИНЫ И РАЗРУШЕНИЕ ГОРНЫХ ПОРОД В ПЛАСТОВЫХ УСЛОВИЯХ: СОСТОЯНИЕ ПРОБЛЕМЫ",
+      "authors": [],
+      "journal": "ГEOФИЗИЧЕСКИЕ ПРОЦЕССЫ И БИОСФЕРА",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.21455/gpb2024.2-5",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36107/hfb.2019.i2.s209",
+      "title": "Повышение посевных качеств семян маша инфракрасным излучением",
+      "authors": [
+        "Владимир Васильевич Кирдяшкин",
+        "Алеся Адольфовна Андреева",
+        "Юлия Евгеньевна Елисеева"
+      ],
+      "journal": "Health, Food &amp; Biotechnology",
+      "published": [
+        [
+          2019,
+          6,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.36107/hfb.2019.i2.s209",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://hfb-mgupp.com/index.php/hfb/article/download/209/212",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                6,
+                28
+              ]
+            ],
+            "date-time": "2019-06-28T00:00:00Z",
+            "timestamp": 1561680000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "инфракр"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214070202",
+      "title": "Электрические свойства влажных горных пород",
+      "authors": [
+        "В. К. Сидоров",
+        "М. В. Тарантин"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214070202",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

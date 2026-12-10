@@ -1,0 +1,234 @@
+{
+  "IDFE": "202",
+  "name": "Резонанс",
+  "text": "При приближении частоты w периодической вынуждающей силы F к частоте собственных колебаний колебательной системы w(0) возникает относительно большой селективный отклик этой системы, выражающийся в резком возрастании амплитуды колебаний на резонансной частоте w(рез).",
+  "textInp": "Силовое (механическое) воздействие. Периодическое. Сила (Н).",
+  "textObj": "Механическая колебательная система (осциллятор).",
+  "textOut": "Амплитуда колебаний (м). Резкое возрастание на резонанснойчастоте.",
+  "query": "resonance",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.5325/philrhet.57.1.0081",
+      "title": "The Resonance of Resonance",
+      "authors": [
+        "Mari Lee Mifsud"
+      ],
+      "journal": "Philosophy &amp; Rhetoric",
+      "published": [
+        [
+          2024,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.5325/philrhet.57.1.0081",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://scholarlypublishingcollective.org/psup/p-n-r/article-pdf/57/1/81/2114012/philrhet_57_1_81.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "resonan"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17587/mau.20.362-366",
+      "title": "Anti-Resonance — Velocity Resonance",
+      "authors": [
+        "I. P. Popov"
+      ],
+      "journal": "Mekhatronika, Avtomatizatsiya, Upravlenie",
+      "published": [
+        [
+          2019,
+          6,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.17587/mau.20.362-366",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://mech.novtex.ru/jour/article/viewFile/647/510",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "resonan"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.55092/pcs2023020023",
+      "title": "Resonance mechanism analysis and resonance",
+      "authors": [
+        "Pan Zhou",
+        "Yi-Bo Niu",
+        "Yun Xi",
+        "Kai-Qing Zhou"
+      ],
+      "journal": "Proceedings: Computer Science",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.55092/pcs2023020023",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "resonan"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/jaiee.1928.6536660",
+      "title": "Parallel resonance and anti-resonance",
+      "authors": [
+        "W. J. Seeley"
+      ],
+      "journal": "Journal of the A.I.E.E.",
+      "published": [
+        [
+          1928,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1109/jaiee.1928.6536660",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1928,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1928-09-01T00:00:00Z",
+            "timestamp": -1304380800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1928,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1928-09-01T00:00:00Z",
+            "timestamp": -1304380800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1928,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1928-09-01T00:00:00Z",
+            "timestamp": -1304380800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "resonan"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/poc.1291",
+      "title": "Topological resonance energy, bond resonance energy, and circuit resonance energy",
+      "authors": [
+        "Jun‐ichi Aihara"
+      ],
+      "journal": "Journal of Physical Organic Chemistry",
+      "published": [
+        [
+          2007,
+          12,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1002/poc.1291",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2007,
+                12,
+                5
+              ]
+            ],
+            "date-time": "2007-12-05T00:00:00Z",
+            "timestamp": 1196812800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "resonan"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01",
+    "T02"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

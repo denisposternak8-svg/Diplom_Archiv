@@ -1,0 +1,226 @@
+{
+  "IDFE": "275",
+  "name": "Закон Пуазейля",
+  "text": "Закон течения жидкости в тонкой цилиндрической трубке: объем жидкости, протекающей за секунду через поперечное се чение трубки (объемный расход), прямо пропорционален раз ности давлений у входа в трубку и на выходе из нее, четвер той степени диаметра трубки и обратно пропорционален длине трубки и коэффициенту вязкости жидкости.Закон применим только при ламинарном течении жидкости.",
+  "textInp": "Силовое (механическое) воздействие.Разность давлений (Па). Увеличение.",
+  "textObj": "Тонкая цилиндрическая трубка.",
+  "textOut": "Поток жидкости.Объемный расход (м**3/с).Увеличение.",
+  "query": "Poiseuille law",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1111/j.1365-2044.1976.tb11804.x",
+      "title": "Poiseuille and his law",
+      "authors": [
+        "J. PFITZNER"
+      ],
+      "journal": "Anaesthesia",
+      "published": [
+        [
+          1976,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1111/j.1365-2044.1976.tb11804.x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2007,
+                2,
+                22
+              ]
+            ],
+            "date-time": "2007-02-22T00:00:00Z",
+            "timestamp": 1172102400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 11315,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "poiseui"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1097/00000441-193302000-00067",
+      "title": "Poiseuille??s Law and the Capillary Circulation",
+      "authors": [
+        "EUGENE M. LANDIS"
+      ],
+      "journal": "The American Journal of the Medical Sciences",
+      "published": [
+        [
+          1933,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1097/00000441-193302000-00067",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "poiseui"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1990936",
+      "title": "On a Generalization of the Poiseuille Law",
+      "authors": [
+        "Allen L. King"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1947,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1990936",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/15/3/240/12016629/240_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "poiseui"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0009-2509(71)86068-2",
+      "title": "Poiseuille flow of a power-law fluid with viscous heating",
+      "authors": [
+        "Peter C. Sukanek"
+      ],
+      "journal": "Chemical Engineering Science",
+      "published": [
+        [
+          1971,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0009-2509(71)86068-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1971,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1971-10-01T00:00:00Z",
+            "timestamp": 55123200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1971,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1971-10-01T00:00:00Z",
+            "timestamp": 55123200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "poiseui"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/app.1992.070460708",
+      "title": "Poiseuille flow of a power–law fluid between coaxial cylinders",
+      "authors": [
+        "N. Prasanth",
+        "Uday V. Shenoy"
+      ],
+      "journal": "Journal of Applied Polymer Science",
+      "published": [
+        [
+          1992,
+          11,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1002/app.1992.070460708",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                3,
+                10
+              ]
+            ],
+            "date-time": "2003-03-10T00:00:00Z",
+            "timestamp": 1047254400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 3777,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "poiseui"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T02"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

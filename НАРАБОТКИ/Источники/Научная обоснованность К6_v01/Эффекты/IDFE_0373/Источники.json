@@ -1,0 +1,234 @@
+{
+  "IDFE": "373",
+  "name": "Зависимость плотности теплового потока через плоскую стенкуот разности температур теплоносителей",
+  "text": "Величина плотности теплового потока при теплопередаче через плоскую стенку пропорциональна разности температур теплоносителей, омывающих эту стенку с разных сторон.",
+  "textInp": "Разность температур теплоносителей (К). Увеличение.",
+  "textObj": "Плоская стенка.",
+  "textOut": "Плотность теплового потока (Вт/м**2). Увеличение.",
+  "query": "Зависимость плотности теплового потока через плоскую стенкуот разности температур теплоносителей",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31472/ihe.1.2017.12",
+      "title": "СПОСОБЫ РЕАЛИЗАЦИИ ЕДИНИЦЫ ИЗМЕРЕНИЯ ПОВЕРХНОСТНОЙ ПЛОТНОСТИ ТЕПЛОВОГО ПОТОКА",
+      "authors": [
+        "S.I. Kovtun",
+        "L.V. Dekusha"
+      ],
+      "journal": "Industrial Heat Engineering",
+      "published": [
+        [
+          2017,
+          8,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.31472/ihe.1.2017.12",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://ihe.nas.gov.ua/index.php/journal/article/download/15/11",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "плотнос",
+        "потока",
+        "теплово"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31472/ihe.1.2016.09",
+      "title": "ПОВЫШЕНИЕ ТОЧНОСТИ ИЗМЕРЕНИЯ ПЛОТНОСТИ ТЕПЛОВОГО ПОТОКА ПРИ КОНТРОЛЕ ТЕПЛОПОТЕРЬ",
+      "authors": [
+        "S.I. Kovtun"
+      ],
+      "journal": "Industrial Heat Engineering",
+      "published": [
+        [
+          2016,
+          2,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.31472/ihe.1.2016.09",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://ihe.nas.gov.ua/index.php/journal/article/download/237/183",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                2,
+                20
+              ]
+            ],
+            "date-time": "2016-02-20T00:00:00Z",
+            "timestamp": 1455926400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "плотнос",
+        "потока",
+        "теплово"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1985.1.11",
+      "title": "О ВЫЧИСЛЕНИИ ПЛОТНОСТИ ТЕПЛОВОГО ПОТОКА НА ГРАНИЦЕ ОБЛАСТИ МЕТОДОМ ИНТЕГРАЛЬНЫХ УРАВНЕНИЙ",
+      "authors": [
+        "Valentina Temkina"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1985,
+          1,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1985.1.11",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-1-1985-77-85_20230425152710.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                1,
+                27
+              ]
+            ],
+            "date-time": "1985-01-27T00:00:00Z",
+            "timestamp": 475632000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "плотнос",
+        "потока",
+        "теплово"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18799/24131830/2022/4/3653",
+      "title": "КАРТА РАСПРЕДЕЛЕНИЯ ПЛОТНОСТИ ТЕПЛОВОГО ПОТОКА КРОВЛИ ФУНДАМЕНТА ВОСТОЧНОЙ ЧАСТИ ТОМСКОЙ ОБЛАСТИ",
+      "authors": [
+        "Валерий Иванович Исаев",
+        "Галина Лобова",
+        "Анна Сергеевна Меренкова",
+        "Елизавета Николаевна Осипова",
+        "Станислав Григорьевич Кузьменков",
+        "Александр Николаевич Фомин"
+      ],
+      "journal": "Bulletin of the Tomsk Polytechnic University Geo Assets Engineering",
+      "published": [
+        [
+          2022,
+          4,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.18799/24131830/2022/4/3653",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.izvestiya.tpu.ru/archive/article/download/3653/2682",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "плотнос",
+        "потока",
+        "теплово"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25699/sssb.2026.65.1.025",
+      "title": "ПРОГРАММНО-АЛГОРИТМИЧЕСКИЙ МЕТОД РАСЧЕТА ПАРАМЕТРОВ ТЕПЛОВОЙ ИЗОЛЯЦИИ ТРУБОПРОВОДОВ ПО НОРМИРОВАННОЙ ПЛОТНОСТИ ТЕПЛОВОГО ПОТОКА",
+      "authors": [
+        "М.В. Павлов",
+        "Д.Ф. Карпов",
+        "Х.М. Вафаева",
+        "Р.В. Агафонов",
+        "В.П. Жукова"
+      ],
+      "journal": "Южно-Сибирский научный вестник",
+      "published": [
+        [
+          2026,
+          3,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.25699/sssb.2026.65.1.025",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "плотнос",
+        "потока",
+        "теплово"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

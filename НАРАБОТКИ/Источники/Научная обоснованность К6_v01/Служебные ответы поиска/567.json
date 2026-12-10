@@ -1,0 +1,193 @@
+{
+  "IDFE": "567",
+  "name": "Влияние примесей на величину критической температурысверхпроводника",
+  "query": "Влияние примесей на величину критической температурысверхпроводника",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.20535/2519-450x.6.2015.63234",
+      "title": "Влияние титана на величину зерна алюминия",
+      "authors": [
+        "К.В. Михайленков",
+        "С.Н. Котляр",
+        "И.А. Демчук"
+      ],
+      "journal": "Нові матеріали і технології в машинобудуванні (Праці Міжнародної науково-технічної конференції)",
+      "published": [
+        [
+          2016,
+          3,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.20535/2519-450x.6.2015.63234",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://metalcasting-proc.kpi.ua/article/download/63234/pdf_72",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                3,
+                16
+              ]
+            ],
+            "date-time": "2016-03-16T00:00:00Z",
+            "timestamp": 1458086400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "величин"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044450214030116",
+      "title": "Влияние сопутствующих органических соединений на величину фенольного индекса",
+      "authors": [
+        "А. Т. Магасумова",
+        "Р. М. Хатмуллина",
+        "В. И. Сафарова",
+        "И. М. Китаева",
+        "Ф. Х. Кудашева"
+      ],
+      "journal": "Журнал аналитической химии",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044450214030116",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "величин"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/chem.geol.1973.1.14",
+      "title": "ВЛИЯНИЕ НЕОРГАНИЧЕСКИХ ПРИМЕСЕЙ НА СКОРОСТЬ БИООКИСЛЕНИЯ ФЕНОЛОВ",
+      "authors": [
+        "Maila Hannus",
+        "Uuve Kirso",
+        "Liidia Leesment"
+      ],
+      "journal": "Eesti NSV Teaduste Akadeemia Toimetised. Keemia. Geoloogia",
+      "published": [
+        [
+          1973,
+          11,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.3176/chem.geol.1973.1.14",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/chem.geol-1-1973-82-84_20230329163805.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "примесе"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30888/2415-7538.2019-12-01-024",
+      "title": "ВЛИЯНИЕ ПЕРЕХОДНЫХ ПРОЦЕССОВ НА ВЕЛИЧИНУ КОЭФФИЦИЕНТА ДЫМНОСТИ ДИЗЕЛЯ",
+      "authors": [
+        "Vladimir Aleksandrovich Leshev",
+        "Andrej Igorevich Najdenov"
+      ],
+      "journal": "Научный взгляд в будущее",
+      "published": [
+        [
+          2018,
+          1,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.30888/2415-7538.2019-12-01-024",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.scilook.eu/index.php/slif/article/download/slif12-01-024/pdf12-01-024",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "величин"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36773/1818-1212-2021-125-2-24-26",
+      "title": "ВЛИЯНИЕ ОТДЕЛЬНЫХ ФАКТОРОВ НА ВЕЛИЧИНУ ОСАДКИ ПРОЕКТИРУЕМЫХ ФУНДАМЕНТОВ",
+      "authors": [
+        "П. С. Пойта",
+        "П. В. Шведовский",
+        "Д. Н. Клебанюк",
+        "А. А. Четырбок"
+      ],
+      "journal": "Vestnik of Brest State Technical University. Civil Engineering and Architecture",
+      "published": [
+        [
+          2021,
+          6,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.36773/1818-1212-2021-125-2-24-26",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "величин"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

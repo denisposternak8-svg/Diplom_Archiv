@@ -1,0 +1,196 @@
+{
+  "IDFE": "211",
+  "name": "Магнитная вязкость",
+  "query": "magnetic viscosity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1098/rspl.1893.0023",
+      "title": "I. Magnetic viscosity",
+      "authors": [
+        "John Hopkinson",
+        "E. Wilson",
+        "Francis Lydall"
+      ],
+      "journal": "Proceedings of the Royal Society of London",
+      "published": [
+        [
+          1893,
+          12,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.1098/rspl.1893.0023",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspl.1893.0023",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://royalsocietypublishing.org/rspl/article-pdf/53/321-325/352/263120/rspl.1893.0023.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1893,
+                12,
+                31
+              ]
+            ],
+            "date-time": "1893-12-31T00:00:00Z",
+            "timestamp": -2398377600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://royalsociety.org/journals/ethics-policies/data-sharing-mining/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0022-3727/23/4/008",
+      "title": "Magnetic viscosity of magnetic recording media",
+      "authors": [
+        "Sun Ke",
+        "Liu Jin-Fang",
+        "Luo He-Lie"
+      ],
+      "journal": "Journal of Physics D: Applied Physics",
+      "published": [
+        [
+          1990,
+          4,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0022-3727/23/4/008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.330860",
+      "title": "Magnetic viscosity in MnAlC",
+      "authors": [
+        "P. Gaunt",
+        "G. Kenning",
+        "U. S. Ram"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1982,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.330860",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/53/3/2368/18396282/2368_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1671698",
+      "title": "Viscosity of Magnetic Suspensions",
+      "authors": [
+        "W. F. Hall",
+        "S. N. Busenberg"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          1969,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1671698",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/51/1/137/18862349/137_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/14786437608222050",
+      "title": "Magnetic viscosity in ferromagnets",
+      "authors": [
+        "P. Gaunt",
+        "G. J. Roy"
+      ],
+      "journal": "Philosophical Magazine",
+      "published": [
+        [
+          1976,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1080/14786437608222050",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

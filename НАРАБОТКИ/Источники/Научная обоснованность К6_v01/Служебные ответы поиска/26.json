@@ -1,0 +1,230 @@
+{
+  "IDFE": "26",
+  "name": "Пьезоэлектрический эффект",
+  "query": "direct piezoelectric effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1063/1.4923094",
+      "title": "Note: Direct piezoelectric effect microscopy",
+      "authors": [
+        "T. J. A. Mori",
+        "P. Stamenov",
+        "L. S. Dorneles"
+      ],
+      "journal": "Review of Scientific Instruments",
+      "published": [
+        [
+          2015,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.4923094",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/rsi/article-pdf/doi/10.1063/1.4923094/15952070/076102_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "direct",
+        "piezoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.matdes.2016.05.108",
+      "title": "Direct piezoelectric effect in geopolymeric mortars",
+      "authors": [
+        "Caterina Lamuta",
+        "Sebastiano Candamano",
+        "Fortunato Crea",
+        "Leonardo Pagnotta"
+      ],
+      "journal": "Materials &amp; Design",
+      "published": [
+        [
+          2016,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.matdes.2016.05.108",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2016-10-01T00:00:00Z",
+            "timestamp": 1475280000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "direct",
+        "piezoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1660126",
+      "title": "Direct Piezoelectric Effect in Polyvinylchloride Films",
+      "authors": [
+        "Julius Cohen",
+        "Seymour Edelman"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1971,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1660126",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/42/2/893/18356546/893_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "direct",
+        "piezoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.55977/etsjournal.v01i01.e023001",
+      "title": "Whirl-flutter control through direct piezoelectric effect",
+      "authors": [
+        "Sérvio Túlio Suenai Haramura Bastos",
+        "Rui Marcos Grombone de Vasconcellos"
+      ],
+      "journal": "Engineering &amp; Technology Scientific Journal",
+      "published": [
+        [
+          2023,
+          3,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.55977/etsjournal.v01i01.e023001",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                3,
+                23
+              ]
+            ],
+            "date-time": "2023-03-23T00:00:00Z",
+            "timestamp": 1679529600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "direct",
+        "piezoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf00540758",
+      "title": "The direct piezoelectric effect in extruded polyethylene",
+      "authors": [
+        "R. W. Greaves",
+        "E. P. Fowler",
+        "A. Goodings",
+        "D. R. Lamb"
+      ],
+      "journal": "Journal of Materials Science",
+      "published": [
+        [
+          1974,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00540758",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00540758.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1974,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1974-10-01T00:00:00Z",
+            "timestamp": 149817600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "direct",
+        "piezoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

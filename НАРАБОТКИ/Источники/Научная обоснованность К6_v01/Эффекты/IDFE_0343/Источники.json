@@ -1,0 +1,180 @@
+{
+  "IDFE": "343",
+  "name": "Генерация третьей гармоники",
+  "text": "При прохождении через холестерический жидкий кристалл лазерного излучения частоты W(0) оно преобразуется в излу чение сложного спектрального состава, в котором наряду с частотой W(0) присутствует также частота W(1)=3*W(0) (тре тья гармоника).",
+  "textInp": "Электромагнитное излучение.Монохроматическое.Видимое (свет) Лазерное.Круговая (циклическая) частота (с**-1).",
+  "textObj": "Холестерический жидкий кристалл.",
+  "textOut": "Электромагнитное излучение.Видимое (свет).Круговая (цикли ческая) частота (с**-1).Увеличение в три раза.",
+  "query": "Генерация третьей гармоники",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/os.2021.01.50444.173-20",
+      "title": "Генерация третьей гармоники терагерцовых волн нелинейной графеновой многослойной метаповерхностью",
+      "authors": [
+        "А.М. Лерер",
+        "Г.С. Макеева",
+        "В.В. Черепанов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2021.01.50444.173-20",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "гармони",
+        "генерац",
+        "третьей"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20535/s0021347003080119",
+      "title": "Диодный коаксиально-волноводный генератор третьей гармоники колебаний",
+      "authors": [
+        "В. А. Двинских",
+        "A. И. Михайлов",
+        "К. А. Разумихин"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          2003,
+          8,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s0021347003080119",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                8,
+                11
+              ]
+            ],
+            "date-time": "2003-08-11T00:00:00Z",
+            "timestamp": 1060560000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://radio.kpi.ua/about/subscriptionsLicence"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "гармони",
+        "третьей"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2021.08.51201.1946-21",
+      "title": "Генерация второй гармоники монослоем сферических двухслойных наночастиц",
+      "authors": [
+        "Т.М. Чмерева",
+        "М.Г. Кучеренко",
+        "Ф.Ю. Мушин",
+        "В.М. Налбандян"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2021.08.51201.1946-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "гармони",
+        "генерац"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32362/2500-316x-2017-5-2-22-31",
+      "title": "Генерация второй оптической гармоники в центросимметричном антиферромагнетике LaFeO3",
+      "authors": [
+        "",
+        "А.М. Буряков"
+      ],
+      "journal": "Российский технологический журнал",
+      "published": [
+        [
+          2017,
+          3,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.32362/2500-316x-2017-5-2-22-31",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "гармони",
+        "генерац"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676513010171",
+      "title": "Генерация второй оптической гармоники в планарных киральных наноструктурах",
+      "authors": [
+        "Е. А. Мамонов",
+        "И. А. Колмычек",
+        "А. И. Майдыковский",
+        "Т. В. Мурзина"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513010171",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "гармони",
+        "генерац"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

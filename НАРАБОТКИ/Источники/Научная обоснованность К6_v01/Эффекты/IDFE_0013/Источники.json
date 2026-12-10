@@ -1,0 +1,149 @@
+{
+  "IDFE": "13",
+  "name": "Высокочастотный (индукционный) нагрев",
+  "text": "Hагрев проводников за счет возбуждения в них высокочастот-Н\nных токов переменным электромагнитным полем (создаваемого Н\nиндуктором обмотки с переменным током). Меняя частоту поля, можно менять глубину проникновения циркулирующих в нагреваемом объекте токов.",
+  "textInp": "Электрический ток. Высокочастотный. Частота колебаний (Гц).Выше 10**4 Гц.",
+  "textObj": "Проводник.",
+  "textOut": "Температура (К). Увеличение.",
+  "query": "induction heating",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1049/ep.1979.0391",
+      "title": "Induction heating",
+      "authors": [
+        "J.E. Moore"
+      ],
+      "journal": "Electronics and Power",
+      "published": [
+        [
+          1979
+        ]
+      ],
+      "url": "https://doi.org/10.1049/ep.1979.0391",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1049/ep.1967.0244",
+      "title": "Induction heating",
+      "authors": [
+        "D.J. Rees"
+      ],
+      "journal": "Electronics and Power",
+      "published": [
+        [
+          1967
+        ]
+      ],
+      "url": "https://doi.org/10.1049/ep.1967.0244",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3131/jvsj.8.31",
+      "title": "Induction Heating",
+      "authors": [
+        "Ryoji HIRABAYASHI"
+      ],
+      "journal": "SHINKU",
+      "published": [
+        [
+          1965
+        ]
+      ],
+      "url": "https://doi.org/10.3131/jvsj.8.31",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1049/sqj.1947.0039",
+      "title": "Induction Heating",
+      "authors": [],
+      "journal": "Students Quarterly Journal",
+      "published": [
+        [
+          1947
+        ]
+      ],
+      "url": "https://doi.org/10.1049/sqj.1947.0039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1049/ep.1980.0047",
+      "title": "Induction heating",
+      "authors": [
+        "A. Jakoubovitch",
+        "J. Wigg"
+      ],
+      "journal": "Electronics and Power",
+      "published": [
+        [
+          1980
+        ]
+      ],
+      "url": "https://doi.org/10.1049/ep.1980.0047",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "S09",
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

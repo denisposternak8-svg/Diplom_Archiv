@@ -1,0 +1,241 @@
+{
+  "IDFE": "440",
+  "name": "Эффект Зенфтлебена",
+  "text": "Увеличение напряженности электрического поля на поверхности проводника, погруженного в электроизоляционную жидкость, приводит к увеличению его коэффициента теплопроводности (а значит, к увеличению его теплоотдачи).",
+  "textInp": "Электрическое поле. Напряженность электрического поля (В/м).Увеличение.",
+  "textObj": "Проводник в электроизоляционной жидкости (например, маслонаполненный трансформатор).",
+  "textOut": "Коэффициент теплопроводности (Вт/(м*К)). Увеличение.",
+  "query": "Senftleben effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s1063783408100089",
+      "title": "Thermal Hall-Senftleben effect",
+      "authors": [
+        "L. A. Maksimov",
+        "T. V. Khabarova"
+      ],
+      "journal": "Physics of the Solid State",
+      "published": [
+        [
+          2008,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s1063783408100089",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/S1063783408100089.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/S1063783408100089.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2008-10-01T00:00:00Z",
+            "timestamp": 1222819200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2008-10-01T00:00:00Z",
+            "timestamp": 1222819200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "senftle"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0031-8914(39)90097-2",
+      "title": "Theory of the Senftleben effect",
+      "authors": [
+        "F. Zernike",
+        "C. van Lier"
+      ],
+      "journal": "Physica",
+      "published": [
+        [
+          1939,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0031-8914(39)90097-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1939,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1939-07-01T00:00:00Z",
+            "timestamp": -962668800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "senftle"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1135531",
+      "title": "Senftleben–Beenakker thermal conductivity effect apparatus",
+      "authors": [
+        "J. E. Vevai",
+        "D. G. Elliot",
+        "W. I. Honeywell"
+      ],
+      "journal": "Review of Scientific Instruments",
+      "published": [
+        [
+          1978,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1135531",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/rsi/article-pdf/49/8/1116/19104823/1116_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "senftle"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0031-8914(66)90134-0",
+      "title": "Thermal diffusion and the Senftleben effect",
+      "authors": [
+        "A. Tip",
+        "A.E. de Vries",
+        "J. Los"
+      ],
+      "journal": "Physica",
+      "published": [
+        [
+          1966,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0031-8914(66)90134-0",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1966-08-01T00:00:00Z",
+            "timestamp": -107913600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "senftle"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1049/ep.1984.0428",
+      "title": "The Senftleben effect — chance or chimera?",
+      "authors": [
+        "P. Cooper",
+        "P.H.G. Allen"
+      ],
+      "journal": "Electronics and Power",
+      "published": [
+        [
+          1984
+        ]
+      ],
+      "url": "https://doi.org/10.1049/ep.1984.0428",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "senftle"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

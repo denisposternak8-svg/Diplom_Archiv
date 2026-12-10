@@ -1,0 +1,152 @@
+{
+  "IDFE": "1024",
+  "name": "Зависимость удельного электросопротивления алмазоподобныхпленок от энергии бомбардирующих ионов при осаждении",
+  "query": "Зависимость удельного электросопротивления алмазоподобныхпленок от энергии бомбардирующих ионов при осаждении",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s2079562913090248",
+      "title": "Зависимость параметров зарядовой асимметрии от начальной энергии в столкновениях тяжелых ионов",
+      "authors": [
+        "В. A. Окороков"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562913090248",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионов",
+        "энергии"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2023.01.54055.19206",
+      "title": "Теоретическая зависимость пороговой энергии распыления мишени от угла падения первичных ионов",
+      "authors": [
+        "А.Н. Пустовит"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2023.01.54055.19206",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "ионов",
+        "энергии"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2022.10.53254.51-22",
+      "title": "Зависимость энергии отдачи от кристаллографических направлений при бомбардировке монокристалла медленными ионами",
+      "authors": [
+        "В.В. Евстифеев",
+        "Н.В. Костина"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2022.10.53254.51-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "бомбард",
+        "энергии"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17308/kcmf.2017.19/239",
+      "title": "ЗАВИСИМОСТЬ ЭНЕРГИИ ГЕЛЬМГОЛЬЦА ОТ ТЕМПЕРАТУРЫ ВСПЫШКИ Н-АЛКИЛБЕНЗОЛОВ",
+      "authors": [
+        "Юлия Николаевна Сорокина",
+        "Юрий Константинович Сунцов"
+      ],
+      "journal": "Конденсированные среды и межфазные границы",
+      "published": [
+        [
+          2017,
+          12,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.17308/kcmf.2017.19/239",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.vsu.ru/kcmf/article/download/239/18",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "энергии"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.56304/s2079562920060044",
+      "title": "Зависимость начальных условий столкновения релятивистских тяжелых ионов от энергии и типа ядер в модели Монте–Карло Глаубера",
+      "authors": [
+        "А. Андомина",
+        "И. Сегаль",
+        "И. Селюженков"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s2079562920060044",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионов",
+        "энергии"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

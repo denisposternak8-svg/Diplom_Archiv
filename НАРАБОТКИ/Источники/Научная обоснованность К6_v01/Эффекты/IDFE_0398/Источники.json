@@ -1,0 +1,156 @@
+{
+  "IDFE": "398",
+  "name": "Зависимость длины волны света, пропущенного жидким кристаллом, от деформации растяжения",
+  "text": "При нормальном падении белого света на жидкий кристалл, находящийся на полимерной прозрачной подложке, система \"жидкий кристалл-полимер\" пропускает свет только определенной длины волны. Деформация растяжения, приложенная к полимерной подложке, сдвигает длину волны пропущенного света в сторону более коротких длин волн.",
+  "textInp": "Вход1: Электромагнитное излучение. Видимое. Длина волны (м).Вход2: Абсолютная деформация (м). Увеличение.",
+  "textObj": "Тонкий слой монохромного холестерического жидкого кристалла, находящийся в контакте с прозрачной полимерной подложкой.",
+  "textOut": "Электромагнитное излучение. Видимое. Длина волны (м). Уменьшение.",
+  "query": "Зависимость длины волны света, пропущенного жидким кристаллом, от деформации растяжения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0126.197809g.0152",
+      "title": "Изменение длины волны света при рассеянии",
+      "authors": [
+        "C.V. Raman"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1978
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0126.197809g.0152",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "длины",
+        "света"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320010814030048",
+      "title": "Зависимость поляризации излучения аккреционного диска от длины волны: тестирование моделей аккреционного диска",
+      "authors": [
+        "С. Д. Булига",
+        "Ю. Н. Гнедин",
+        "Т. М. Нацвлишвили",
+        "М. Ю. Пиотрович",
+        "Н. А. Силантьев"
+      ],
+      "journal": "Письма в астрономический журнал: Астрономия и космическая астрофизика",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320010814030048",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "длины"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0093.196710f.0315",
+      "title": "Выход флуоресценции растворов красителей в зависимости от длины волны возбуждающего света. II",
+      "authors": [
+        "Sergei I. Vavilov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1967,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0093.196710f.0315",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "длины",
+        "света"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2079562919050257",
+      "title": "Зависимость деформации экзотических ядер от периода полураспада",
+      "authors": [
+        "Ю. А. Зарипова",
+        "В. В. Дьячков",
+        "А. В. Юшков"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562919050257",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2019.08.47999.9130",
+      "title": "Зависимость интенсивности спонтанной люминесценции наностержней ZnO от их длины",
+      "authors": [
+        "А.Н. Грузинцев",
+        "А.Н. Редькин",
+        "Е.Е. Якимов"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2019.08.47999.9130",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "длины"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

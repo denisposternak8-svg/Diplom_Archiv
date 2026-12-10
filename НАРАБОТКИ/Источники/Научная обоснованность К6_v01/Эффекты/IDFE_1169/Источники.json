@@ -1,0 +1,169 @@
+{
+  "IDFE": "1169",
+  "name": "Разрушение горных пород с помощью ферромагнитных жидкостей",
+  "text": "В горную породу через пробуренные скважины нагнетается под давлением ферромагнитная жидкость (смесь машинного масла, воды, силикатов, ферромагнитных частиц и др.), которая заполняет поры и трещины в породе. При воздействии на нее магнитным полем соленоида (переменным или постоянным) возникают растягивающие усилия, обусловленные взаимодействием магнитного поля и ферромагнитных частиц, которые при критических значениях приводят к разрушению массива. При данном способе разрушения практически вся подводимая энергия расходуется на создание растягивающих усилий.",
+  "textInp": "Вход 1. Hамагниченность ферромагнитной жидкости (А/м).Вход 2. Магнитное поле. Постоянное, переменное.Hеоднородное.Градиент напряженности магнитногополя (А/м^2).",
+  "textObj": "Массив горной породы (например, угля и др.).",
+  "textOut": "Предел прочности (Па). Уменьшение до нуля.",
+  "query": "Разрушение горных пород с помощью ферромагнитных жидкостей",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.48498/minmag.2025.237.1.008",
+      "title": "ДИНАМИЧЕСКОЕ РАЗРУШЕНИЕ ГОРНЫХ ПОРОД: ЭКСПЕРИМЕНТАЛЬНЫЕ И ЧИСЛЕННЫЕ МЕТОДЫ",
+      "authors": [
+        "К.Т. Атагелдиев",
+        "Н.Б. Бахтыбаев",
+        "О.А. Абиль"
+      ],
+      "journal": "Горный журнал Казахстана",
+      "published": [
+        [
+          2025,
+          1,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.48498/minmag.2025.237.1.008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2018.1-2018.12476",
+      "title": "РАЗРУШЕНИЕ ГОРНЫХ ПОРОД ЭЛЕКТРОИМПУЛЬСНЫМ споСОБОМ в технологиях шахтного строительства",
+      "authors": [
+        "И.Л. Абрамов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2018,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2018.1-2018.12476",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21455/gpb2024.2-5",
+      "title": "ТРЕЩИНЫ И РАЗРУШЕНИЕ ГОРНЫХ ПОРОД В ПЛАСТОВЫХ УСЛОВИЯХ: СОСТОЯНИЕ ПРОБЛЕМЫ",
+      "authors": [],
+      "journal": "ГEOФИЗИЧЕСКИЕ ПРОЦЕССЫ И БИОСФЕРА",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.21455/gpb2024.2-5",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/ftprpi20250204",
+      "title": "МЕТОД ЭКСПРЕСС-ОЦЕНКИ ДРОБИМОСТИ ГОРНЫХ ПОРОД С ПОМОЩЬЮ СКЛЕРОМЕТРА",
+      "authors": [
+        "А.Н. АВДЕЕВ",
+        "Н.Н. БОЧКАРЕВ",
+        "Д.А. КОПТЯКОВ",
+        "Н.А. МАСАЛЬСКИЙ",
+        "Т.Ф. ХАРИСОВ"
+      ],
+      "journal": "Физико-технические проблемы разработки полезных ископаемых",
+      "published": [
+        [
+          2025,
+          5,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.15372/ftprpi20250204",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "помощью",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33764/2618-981x-2023-2-1-265-272",
+      "title": "Учет блочного строения массива горных пород и его пористости с помощью периодических функций",
+      "authors": [
+        "А. И. Чанышев",
+        "О. Е. Белоусова",
+        "М. Ю. Загорских",
+        "Л. Л. Ефименко",
+        "И. В. Фролова",
+        "Л. И. Торгашова"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2023,
+          5,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2023-2-1-265-272",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "помощью",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

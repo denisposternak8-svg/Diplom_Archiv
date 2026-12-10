@@ -1,0 +1,161 @@
+{
+  "IDFE": "644",
+  "name": "Ионная термоэдс в твердых электролитах со структурным разупорядочением по анионам",
+  "query": "Ионная термоэдс в твердых электролитах со структурным разупорядочением по анионам",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0018.193708g.0542",
+      "title": "Ионная проводимость в твердых солях",
+      "authors": [
+        "W. Seitz"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1937
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0018.193708g.0542",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионная",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0008.192803e.0361",
+      "title": "Ионная и смешанная проводимость твердых тел",
+      "authors": [
+        "P. Kobeko",
+        "P. Kurchatov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1928
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0008.192803e.0361",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионная",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0424857015050114",
+      "title": "Метод изотопных релаксаций для оценки коэффициентов диффузии кислорода в твердых электролитах и материалах со смешанной ионно-электронной проводимостью",
+      "authors": [
+        "В. А. Садыков",
+        "Е. М. Садовская",
+        "Н. Ф. Уваров"
+      ],
+      "journal": "Электрохимия",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0424857015050114",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2018.07.46121.001",
+      "title": "Резонансы пространственного распределения дислокаций при взаимодействии со структурным параметром порядка",
+      "authors": [
+        "Ю.Д. Заворотнев",
+        "А.Ю. Захаров",
+        "Л.С. Метлов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.07.46121.001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "структу"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002337x17090123",
+      "title": "ФТОРИРОВАНИЕ ТВЕРДЫХ РАСТВОРОВ СО СТРУКТУРОЙ\nПИРОХЛОРА BI1.8FE1.2SBO7",
+      "authors": [
+        "А. Егорышева",
+        "О. Эллерт",
+        "О. Гайтко",
+        "М. Бреховских",
+        "И. Жидкова",
+        "Ю. Максимов",
+        "А. Егорышева",
+        "О. Эллерт",
+        "О. Гайтко",
+        "М. Бреховских",
+        "И. Жидкова",
+        "Ю. Максимов",
+        "А. Егорышева",
+        "О. Эллерт",
+        "О. Гайтко",
+        "М. Бреховских",
+        "И. Жидкова",
+        "Ю. Максимов"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x17090123",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "структу",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

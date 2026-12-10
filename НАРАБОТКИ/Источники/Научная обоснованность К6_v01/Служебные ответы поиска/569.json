@@ -1,0 +1,153 @@
+{
+  "IDFE": "569",
+  "name": "Влияние толщины нормального металла на критическую температуру нанесенного на него сверхпроводника",
+  "query": "Влияние толщины нормального металла на критическую температуру нанесенного на него сверхпроводника",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044453714090027",
+      "title": "Влияние электролитов на критическую температуру расслоения и физико-химические свойства бинарных жидких систем",
+      "authors": [
+        "А. Д. Алехин",
+        "Ю. Л. Остапчук",
+        "Е. Г. Рудников",
+        "А. В. Войтешенко"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453714090027",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "критиче",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676521030091",
+      "title": "Влияние микроклимата на температуру искусственных поверхностей",
+      "authors": [
+        "В. И. Демин",
+        "Б. В. Козелов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676521030091",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676521090210",
+      "title": "Влияние размера на температуру плавления наночастиц",
+      "authors": [
+        "А. Г. Кузамишев",
+        "М. А. Шебзухова",
+        "А. А. Шебзухов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676521090210",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0207401x23100023",
+      "title": "Влияние природных факторов на температуру нижней термосферы",
+      "authors": [
+        "Н. В. Бахметьева",
+        "И. Н. Жемяков",
+        "Г. И. Григорьев",
+        "Е. Е. Калинина"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2023,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0207401x23100023",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0207-401X/article/viewFile/139947/117888",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676522090204",
+      "title": "ВЛИЯНИЕ ВАКАНСИЙ НА ТЕМПЕРАТУРУ КОМПЕНСАЦИИ НАМАГНИЧЕННОСТИ CУЛЬФИДОВ ЖЕЛЕЗА",
+      "authors": [],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2022,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676522090204",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

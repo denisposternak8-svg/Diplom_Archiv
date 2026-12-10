@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Патент 2031423 · цепочка анализа</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4ef;color:#183032;font:16px/1.55 "Segoe UI",sans-serif}
+header{padding:32px 5vw;background:#173b3e;color:white}h1{font-size:30px;margin:8px 0}header p{max-width:900px;color:#cedfdb}
+.bar{display:flex;gap:16px;align-items:center;flex-wrap:wrap}button,select{font:inherit;border:1px solid #b5c5c1;border-radius:6px;padding:10px 15px;background:white;color:#183032;cursor:pointer}
+button.primary{background:#e4f1b3;border:0;font-weight:600}button:disabled{opacity:.55;cursor:wait}
+main{max-width:1500px;margin:auto;padding:28px 4vw}.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:24px}
+nav{position:sticky;top:18px;align-self:start}nav button{display:block;width:100%;margin:0 0 8px;text-align:left;background:transparent;border-color:transparent}
+nav button.active{background:#173b3e;color:#fff}.panel{background:#fff;border:1px solid #d9e1dd;border-radius:10px;padding:24px;margin-bottom:22px}
+h2{font-size:23px;margin-top:0}h3{font-size:17px}pre{font:13px/1.6 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f5f3;padding:18px;max-height:680px;overflow:auto;border-radius:6px}
+.muted{color:#57716c;font-size:14px}.pill{background:#e7eddf;padding:4px 9px;border-radius:5px;font-size:13px}.card{border-top:1px solid #dce3df;padding:14px 0}
+.sentence{padding:13px 0;border-bottom:1px solid #e5ebe7}.sentence b{display:inline-block;width:36px;color:#54796f}.warn{background:#fff3d9;padding:14px;border-radius:6px}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin:20px 0}.stats strong{font-size:23px;display:block}
+[hidden]{display:none!important}details{margin:12px 0}summary{cursor:pointer}a{color:#177169}#alert{color:#953522}
+@media(max-width:800px){.layout{display:block}nav{position:static;display:flex;flex-wrap:wrap;margin-bottom:15px}nav button{width:auto}header{padding:22px}main{padding:16px}.panel{padding:18px}}
+</style>
+<header><div class="bar"><span class="pill" id="mode">Загрузка</span><span id="status"></span></div>
+<h1>Патент 2031423. Весь путь анализа</h1>
+<p>Описание → выбранные предложения → карточки справочника → запрос Bonsai → ответ → проверка цитат и IDFE.</p>
+<div class="bar"><button class="primary" id="start">Запустить новый прогон v16</button><span id="clock"></span></div>
+</header>
+<main><p id="alert" role="alert"></p>
+<div class="layout"><nav id="nav"></nav><div>
+<section class="panel" id="overview"><h2>Что сейчас показано</h2>
+<p id="explanation"></p><div class="stats"><div><strong id="size">—</strong>символов описания</div><div><strong id="selected">—</strong>символов на входе</div><div><strong id="time">—</strong>обработка</div></div>
+<p class="warn">Выбранные фрагменты взяты из сравнительного теста v09. Полное описание доступно рядом для проверки охвата. Переключение разделов сохраняет текущий прогон.</p>
+<h3>Журнал этапов</h3><div id="events"></div><h3>Сохранение</h3><p id="path" class="muted"></p></section>
+<section class="panel" id="input" hidden><h2>Текст, который читает модель</h2><p class="muted">Номера предложений используются в ответе Bonsai и при проверке цитат. Группы показывают связные фрагменты.</p>
+<div id="sentences"></div><h3>Группы предложений</h3><pre id="groups"></pre><details><summary>Полное сохранённое описание патента</summary><pre id="full"></pre></details></section>
+<section class="panel" id="retrieval" hidden><h2>Карточки, переданные модели</h2><p>v16 объединяет поиск названий с учётом падежей и поиск по смыслу E5/LanceDB. Это возможные соответствия. Их присутствие в списке само по себе не подтверждает находку.</p><div id="cards"></div></section>
+<section class="panel" id="prompt" hidden><h2>Точный запрос к Bonsai</h2><h3>Инструкция system</h3><pre id="system"></pre><h3>Содержимое user</h3><pre id="user"></pre><details><summary>Весь HTTP-запрос, включая схему и настройки</summary><pre id="request"></pre></details></section>
+<section class="panel" id="response" hidden><h2>Ответ модели</h2><p>Здесь появляется фактический ответ Bonsai после завершения генерации. В текущем режиме enable_thinking=false. Отдельный текст внутренних рассуждений сервер не возвращает.</p><pre id="answer"></pre><details><summary>Полный ответ сервера и техническое время</summary><pre id="raw"></pre></details><h3>Журнал сервера во время выполнения</h3><pre id="log"></pre></section>
+<section class="panel" id="validation" hidden><h2>Что прошло проверку</h2><p>Для каждой находки видны исходные цитаты, предложенный ID и причина отклонения. Дословное совпадение помогает проверить опору на текст. Причинный смысл и правильность ID требуют содержательной оценки.</p><div id="results"></div></section>
+<section class="panel" id="expert" hidden><h2>Экспертная разметка</h2><p class="muted">Разметка используется для сравнения результата. Она не включается в запрос модели или поиск кандидатов.</p><pre id="gold"></pre></section>
+<section class="panel" id="code" hidden><h2>Код нового прогона v16</h2><p class="muted">run.py формирует запрос и вызывает модель. validation.py проверяет цитаты и названия. retriever.py выполняет поиск E5. server.py связывает прогон с этой страницей.</p><select id="file"></select><pre id="codeview"></pre></section>
+</div></div></main>
+<script>
+const tabs={overview:'Ход выполнения',input:'Входной текст',retrieval:'Поиск карточек',prompt:'Запрос модели',response:'Ответ и журнал',validation:'Проверка результата',expert:'Ответ экспертов',code:'Код'};
+const names={saved:'Сохранённый результат',load:'Загрузка моделей',retrieval:'Поиск карточек',model:'Генерация ответа',validation:'Проверка ответа',done:'Прогон завершён',error:'Ошибка'};
+const $=id=>document.getElementById(id), pretty=o=>JSON.stringify(o,null,2), put=(id,s)=>$(id).textContent=s??'';
+const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let current='overview', codes={}, state;
+for(const [key,label] of Object.entries(tabs)){let b=document.createElement('button');b.textContent=label;b.onclick=()=>select(key);b.dataset.key=key;$('nav').append(b)}
+function select(key){current=key;for(const k of Object.keys(tabs))$(k).hidden=k!==key;for(const b of $('nav').children)b.classList.toggle('active',b.dataset.key===key)}
+function render(s){
+ state=s;put('mode',s.mode);put('status',names[s.stage]||s.stage);$('start').disabled=s.running;
+ put('clock',s.running?Math.round(s.elapsed)+' с с начала запуска':'');put('alert',s.error||'');
+ put('explanation',s.mode.includes('Сохранённый')?'Открыт фактический протокол прошлого прогона v15. Кнопка сверху запускает этот патент заново по правилам v16. Раздел кода показывает v16.':'Выполняется или завершён новый прогон v16. Данные разделов обновляются каждые две секунды.');
+ put('size',s.full_text.length.toLocaleString('ru-RU'));put('selected',Object.values(s.source.sentences).join('').length.toLocaleString('ru-RU'));
+ put('time',s.seconds?Math.round(s.seconds)+' с':'—');put('path',s.protocol);
+ $('events').innerHTML=s.events.length?s.events.map(e=>'<p><span class="muted">'+escape(e.time.slice(11,19))+'</span> '+escape(e.message)+'</p>').join(''):'<p class="muted">Сохранённый протокол доступен в разделах слева. Новый запуск добавит журнал этапов.</p>';
+ $('sentences').innerHTML=Object.entries(s.source.sentences).map(([i,t])=>'<div class="sentence"><b>'+escape(i)+'</b>'+escape(t)+'</div>').join('');
+ put('groups',pretty(s.source.paragraphs));put('full',s.full_text);
+ const req=s.request, user=req?JSON.parse(req.messages[1].content):null;
+ $('cards').innerHTML=user?Object.entries(user.cards).map(([i,c])=>'<div class="card"><h3>IDFE '+escape(i)+' · '+escape(c.name)+'</h3><p>'+escape(c.definition)+'</p></div>').join(''):'Карточки появятся после поиска.';
+ put('system',req?.messages[0].content||'Запрос формируется после загрузки и поиска.');put('user',user?pretty(user):'Ожидание');put('request',req?pretty(req):'Ожидание');
+ put('answer',s.raw?.choices?.[0]?.message?.content||'Ожидание ответа модели');put('raw',s.raw?pretty(s.raw):'Ожидание');put('log',s.log||'Для сохранённого протокола журнал находится в папке полного прогона v15.');
+ $('results').innerHTML=s.results.length?s.results.map((r,i)=>'<div class="card"><h3>Находка '+(i+1)+' · '+escape(r.status)+'</h3><pre>'+escape(pretty(r))+'</pre></div>').join(''):'Проверенных находок пока нет.';
+ put('gold',pretty(s.expert));
+}
+async function poll(){try{const r=await fetch('/api/state');if(!r.ok)throw Error('Сервер вернул '+r.status);render(await r.json())}catch(e){put('alert','Не удалось обновить страницу. '+e.message)}}
+$('start').onclick=async()=>{try{$('start').disabled=true;const r=await fetch('/api/start',{method:'POST'});const d=await r.json();if(!r.ok)throw Error(d.error);await poll()}catch(e){put('alert',e.message);$('start').disabled=false}};
+fetch('/api/code').then(r=>r.json()).then(d=>{codes=d;for(const key of Object.keys(d)){$('file').add(new Option(key,key))}put('codeview',d[$('file').value])}).catch(e=>put('alert',e.message));
+$('file').onchange=()=>put('codeview',codes[$('file').value]);
+select('overview');poll();setInterval(poll,2000);
+</script></html>

@@ -1,0 +1,242 @@
+{
+  "IDFE": "38",
+  "name": "Срыв сверхпроводимости электрическим током",
+  "query": "critical current superconductivity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1063/1.1656606",
+      "title": "Superconductivity Critical Current Densities in Ti–V Alloys",
+      "authors": [
+        "J. B. Vetrano",
+        "G. L. Guthrie",
+        "H. E. Kissinger",
+        "J. L. Brimhall",
+        "B. Mastel"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1968,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1656606",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/39/6/2524/18346262/2524_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "critica",
+        "current",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2978/jsas.6.35",
+      "title": "Superconductivity critical current density of liquid quenched YBa2Cu3O7-y.",
+      "authors": [
+        "Tatsuya Ozaki",
+        "Shigehiro Fujino",
+        "Keisuke Itoh",
+        "Kazuya Oguri",
+        "Yoshitake Nishi"
+      ],
+      "journal": "Journal of Advanced Science",
+      "published": [
+        [
+          1994
+        ]
+      ],
+      "url": "https://doi.org/10.2978/jsas.6.35",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "critica",
+        "current",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.tsf.2010.03.129",
+      "title": "Superconductivity and critical current density in LaFeAsO1−xFx compounds",
+      "authors": [
+        "M. Shahbazi",
+        "C. Shekhar",
+        "O.N. Srivastava",
+        "D. Attard",
+        "G. Peleckis",
+        "Y. Du",
+        "Z.X. Cheng",
+        "S.X. Dou",
+        "X.L. Wang"
+      ],
+      "journal": "Thin Solid Films",
+      "published": [
+        [
+          2010,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.tsf.2010.03.129",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2010-10-01T00:00:00Z",
+            "timestamp": 1285891200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "critica",
+        "current",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.39.6652",
+      "title": "Superconductivity, intergrain, and intragrain critical current densities of materials",
+      "authors": [
+        "J. R. Thompson",
+        "J. Brynestad",
+        "D. M. Kroeger",
+        "Y. C. Kim",
+        "S. T. Sekula",
+        "D. K. Christen",
+        "E. D. Specht"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          1989,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.39.6652",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1989,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1989-04-01T00:00:00Z",
+            "timestamp": 607392000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "critica",
+        "current",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf00682663",
+      "title": "Enhancement of superconductivity by quasiparticle injection. II. Critical current experiments",
+      "authors": [
+        "P. van den Hamer",
+        "E. A. Montie",
+        "P. B. L. Meijer",
+        "J. E. Mooij",
+        "T. M. Klapwijk"
+      ],
+      "journal": "Journal of Low Temperature Physics",
+      "published": [
+        [
+          1987,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00682663",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00682663.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1987,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1987-11-01T00:00:00Z",
+            "timestamp": 562723200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "critica",
+        "current",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "IDFE": "148",
+  "name": "Образование ультразвука",
+  "text": "Звук (ультразвук) - колебательное движение частиц упругой среды, распространяющееся в виде волн под влиянием внешних воэдействий, в частности, под действием периодической упругой силы. Распространение акустических волн высокой частоты (ультразвука) состоит в воэбуждении частиц среды все более и более удаленных от периодически колеблющегося источника. Плотность энергии ультразвука (интенсивность) равна I = 0.5*(2*п*f)**2*r*x**2, где f - частота колебаний, r - плотность среды, х - амплитуда колебаний.",
+  "textInp": "Силовое (механическое) воздействие. Импульсное. Сила (H).Частота импульсов (с**-1). Увеличение от (1,5-2,0)*10**4 до10**9 Гц.",
+  "textObj": "Материальная упругая среда.",
+  "textOut": "Упругие (акустические) волны. Ультразвук. 1.Интенсивностьзвука (Вт/м**2). 2.Частота колебаний (Гц). Увеличение в диапазоне (1,5-2,0)*10**4 - 10**9 Гц.",
+  "query": "ultrasound generation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1021/ie0491950",
+      "title": "Ultrasound-Assisted Generation of Foam",
+      "authors": [
+        "Khai Sin Lim",
+        "Mostafa Barigou"
+      ],
+      "journal": "Industrial &amp; Engineering Chemistry Research",
+      "published": [
+        [
+          2005,
+          3,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ie0491950",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "generat",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.ultras.2004.04.002",
+      "title": "Heat generation by impulse ultrasound",
+      "authors": [
+        "Anna Perelomova"
+      ],
+      "journal": "Ultrasonics",
+      "published": [
+        [
+          2004,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.ultras.2004.04.002",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2004,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2004-12-01T00:00:00Z",
+            "timestamp": 1101859200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "generat",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1121/10.0045706",
+      "title": "Piezoelectric micromachined ultrasound transducers for next-generation wearable ultrasound",
+      "authors": [
+        "Yao Yu",
+        "Yande Peng",
+        "bichoy Bahr",
+        "Yogesh Ramadass"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          2026,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/10.0045706",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/jasa/article/159/4_Supplement/A279/3401568/Piezoelectric-micromachined-ultrasound-transducers",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "generat",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s00216-007-1197-z",
+      "title": "Ultrasound-assisted vapor generation of mercury",
+      "authors": [
+        "Anderson S. Ribeiro",
+        "Mariana A. Vieira",
+        "Scott Willie",
+        "Ralph E. Sturgeon"
+      ],
+      "journal": "Analytical and Bioanalytical Chemistry",
+      "published": [
+        [
+          2007,
+          3,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s00216-007-1197-z",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s00216-007-1197-z.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2007,
+                3,
+                13
+              ]
+            ],
+            "date-time": "2007-03-13T00:00:00Z",
+            "timestamp": 1173744000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "generat",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0162.199203b.0089",
+      "title": "Electromagnetic generation of ultrasound in ferromagnets",
+      "authors": [
+        "Vasilii D. Buchel'nikov",
+        "A.N. Vasil'ev"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1992
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0162.199203b.0089",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "generat",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,183 @@
+{
+  "IDFE": "1161",
+  "name": "Зависимость напряжений от расстояния между соседними выработками",
+  "query": "Зависимость напряжений от расстояния между соседними выработками",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0002332913010074",
+      "title": "Колонии черных казарок возле белых сов: зависимость расстояния между гнездами от плотности размножающихся песцов",
+      "authors": [
+        "С. П. Харитонов",
+        "Б. С. Эббинге",
+        "Дж. де Фоу"
+      ],
+      "journal": "Известия Российской академии наук. Серия биологическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002332913010074",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "между",
+        "расстоя"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30906/1999-5636-2012-1-28-29",
+      "title": "Зависимость загрязненности водных биотопов от расстояния до автомагистрали",
+      "authors": [
+        "Е. К. Еськов",
+        "М. Д. Еськова",
+        "В. М. Кирьякулов"
+      ],
+      "journal": "Аграрная Россия",
+      "published": [
+        [
+          2010,
+          12,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.30906/1999-5636-2012-1-28-29",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://agros.folium.ru/index.php/agros/article/viewFile/320/242",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "расстоя"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1981.1.04",
+      "title": "ЗАВИСИМОСТЬ МЕЖМОДОВОГО РАССТОЯНИЯ GaAs–AlGaAs- ГЕТЕРОЛАЗЕРА ОТ ПАРАМЕТРОВ РЕЗОНАТОРА",
+      "authors": [
+        "Ilmar Rammo",
+        "Viktor Vabson",
+        "J. Haller"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1981,
+          1,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1981.1.04",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-4-1981-22-28_20230426144625.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1981,
+                1,
+                21
+              ]
+            ],
+            "date-time": "1981-01-21T00:00:00Z",
+            "timestamp": 348883200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "расстоя"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676514020045",
+      "title": "Зависимость степени метастабильности магнитных состояний двухфазных наночастиц от механических напряжений",
+      "authors": [
+        "Л. Л. Афремов",
+        "Ю. В. Кириенко",
+        "И. Г. Ильюшин"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514020045",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044453721110078",
+      "title": "Концентрационная зависимость расстояния между различными положениями разделяющей поверхности Гиббса в двухкомпонентных растворах",
+      "authors": [
+        "Р. Х. Дадашев",
+        "Д. З. Элимханов",
+        "Р. А. Кутуев",
+        "Х. С. Умархаджиев"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044453721110078",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "между",
+        "расстоя"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

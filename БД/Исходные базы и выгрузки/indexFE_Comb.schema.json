@@ -1,0 +1,10 @@
+[
+    {
+        "name":  "IdComb",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "NameComb",
+        "type":  "System.String"
+    }
+]

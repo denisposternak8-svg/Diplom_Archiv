@@ -1,0 +1,147 @@
+{
+  "IDFE": "1171",
+  "name": "Химическое разрушение твердых тел в жидкости под действиемультразвука",
+  "query": "Химическое разрушение твердых тел в жидкости под действиемультразвука",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2018.07.46119.189",
+      "title": "Динамическая неустойчивость поверхности твердых тел под нагрузкой",
+      "authors": [
+        "Ю.А. Хон",
+        "H. Zapolsky",
+        "П.П. Каминский",
+        "А.Н. Пономарев"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.07.46119.189",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "под",
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0063.195712m.0861",
+      "title": "Квантовая теория твердых тел",
+      "authors": [
+        "A.G. Samoilovich"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0063.195712m.0861",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0023.194002a.0089",
+      "title": "Современная теория твердых тел",
+      "authors": [
+        "F. Seitz",
+        "R.P. Jones"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1940
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0023.194002a.0089",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0023.194003c.0293",
+      "title": "Современная теория твердых тел",
+      "authors": [
+        "F. Seitz",
+        "R.P. Jones"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1940
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0023.194003c.0293",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0112.197404i.0731",
+      "title": "Механика твердых деформируемых тел",
+      "authors": [
+        "I.A. Zhilin",
+        "A.I. Lur'e"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1974
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0112.197404i.0731",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

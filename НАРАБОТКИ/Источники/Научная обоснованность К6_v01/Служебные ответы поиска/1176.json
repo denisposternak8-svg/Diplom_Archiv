@@ -1,0 +1,160 @@
+{
+  "IDFE": "1176",
+  "name": "Зависимость коэффициента теплопроводности горных пород отдавления",
+  "query": "Зависимость коэффициента теплопроводности горных пород отдавления",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0203030614050046",
+      "title": "Измерения теплопроводности и удельной теплоемкости на примере вулканогенных горных пород",
+      "authors": [
+        "А. В. Кирюхин",
+        "А. Ю. Поляков",
+        "А. В. Мушинский"
+      ],
+      "journal": "Вулканология и сейсмология",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0203030614050046",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "теплопр"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/ftprpi20240110",
+      "title": "ЗАВИСИМОСТЬ ПАРАМЕТРОВ БУРИМОСТИ ОТ ФИЗИКО-МЕХАНИЧЕСКИХ СВОЙСТВ ГОРНЫХ ПОРОД ПАКИСТАНА",
+      "authors": [
+        "Б.М.З. АБУ",
+        "Я. МАЖИД"
+      ],
+      "journal": "Физико-технические проблемы разработки полезных ископаемых",
+      "published": [
+        [
+          2024,
+          3,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.15372/ftprpi20240110",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/lj-04-2021-66",
+      "title": "Определение коэффициента фильтрации горных пород методом пневмоиспытаний на подземном руднике «Айхал»",
+      "authors": [
+        "Л.А. Еланцева",
+        "С.В. Фоменко",
+        "А.Ю. Афанасьев"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2021,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.18411/lj-04-2021-66",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "коэффиц",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33764/2618-981x-2024-2-4-233-241",
+      "title": "Вычисление эффективного коэффициента теплопроводности образцов осадочных пород при использовании их дискретных геометрических моделей",
+      "authors": [
+        "Е. И. Штанько",
+        "М. И. Фокин,",
+        "С. И. Марков",
+        "Д. В. Добролюбова"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2024,
+          5,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2024-2-4-233-241",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэффиц",
+        "пород",
+        "теплопр"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002333714050056",
+      "title": "Определение коэффициента температуропроводности осадочных пород на основе нелокального уравнения теплопроводности в дробном исчислении",
+      "authors": [
+        "М. Р. Шабанова",
+        "Р. П. Мейланов",
+        "Р. Р. Мейланов",
+        "Э. Н. Ахмедов"
+      ],
+      "journal": "Физика земли",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002333714050056",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэффиц",
+        "пород",
+        "теплопр"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

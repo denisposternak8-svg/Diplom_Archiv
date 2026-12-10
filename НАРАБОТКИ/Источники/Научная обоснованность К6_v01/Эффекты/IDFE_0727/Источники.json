@@ -1,0 +1,155 @@
+{
+  "IDFE": "727",
+  "name": "Лазеры на центрах окраски",
+  "text": "Лазеры на центрах окраски (ЛЦО) - лазеры, в которых активной средой служат ионные кристаллы с центрами окраски. Под действием излучения (гамма, рентгеновского, электронов большой энергии, нейтронов), либо при нагреве в парах щелочных или щелочно-земельных металлов в оптически прозрачных бесцветных кристаллах возникают электронные центры окраски, обусловливающие поглощение и генерацию в оптическом диапазоне. ЛЦО эффективно работают практически во всех режимах генерации (от непрерывного до субпикосекундных импульсов) и широком диапазоне длин волн.",
+  "textInp": "Поток микрочастиц. Электроны, нейтроны, гамма и рентгеновские кванты. 1. Плотность потока частиц (c**-1*м**-2).2. Энергия частицы (Дж).",
+  "textObj": "Рабочее вещество лазера - кристаллы, например, LiF, NaF, NaCl, KF, KCl, KBr, RbCl, CaF(2), SrF(2), MgF(2), KMgF(3), LiYF(4), Al(2)O(3) и др.",
+  "textOut": "Электромагнитное излучение. Непрерывное, импульсное. Лазерное, видимое (свет), инфракрасное. 1. Поток (мощность) генерации (Вт). 2. Круговая (циклическая) частота (с**-1).",
+  "query": "Лазеры на центрах окраски",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s1234567820240052",
+      "title": "ВЫСОКОТЕМПЕРАТУРНЫЕ СПИНОВЫЕ МАНИПУЛЯЦИИ НА ЦЕНТРАХ ОКРАСКИ В РОМБИЧЕСКОМ ПОЛИТИПЕ КАРБИДА КРЕМНИЯ 21R-SIC",
+      "authors": [
+        "А. Н. АНИСИМОВ",
+        "Р. А. БАБУНЦ",
+        "И. Д. БРЕЕВ",
+        "В. А. СОЛТАМОВ",
+        "Е. Н. МОХОВ",
+        "П. Г. БАРАНОВ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567820240052",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "окраски",
+        "центрах"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0105.197111e.0521",
+      "title": "Лазеры на красителях",
+      "authors": [
+        "M. Bass",
+        "T.F. Deutsch",
+        "M.J. Weber"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1971
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0105.197111e.0521",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазеры"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2022.04.52269.60-21",
+      "title": "Измерение коэффициента двухфотонного поглощения ультракоротких лазерных импульсов с длиной волны 1030 nm на центрах окраски природного алмаза",
+      "authors": [
+        "Ю.С. Гулина"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2022.04.52269.60-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "окраски",
+        "центрах"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0097.196904e.0697",
+      "title": "Мощные лазеры на двуокиси углерода",
+      "authors": [
+        "K. Patel"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1969
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0097.196904e.0697",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазеры"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33622/0869-7019.2022.06.58-62",
+      "title": "Влияние окраски отопительного прибора на его теплоотдачу",
+      "authors": [
+        "Самвел Володяевич САРГСЯН",
+        "Елена Валерьевна ВОЙТОВИЧ",
+        "Валерий Юрьевич КРАВЧУК"
+      ],
+      "journal": "Promyshlennoe i Grazhdanskoe Stroitel'stvo",
+      "published": [
+        [
+          2022,
+          6,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.33622/0869-7019.2022.06.58-62",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "окраски"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

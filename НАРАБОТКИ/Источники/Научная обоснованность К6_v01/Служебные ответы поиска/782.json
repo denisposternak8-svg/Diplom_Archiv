@@ -1,0 +1,157 @@
+{
+  "IDFE": "782",
+  "name": "Взаимодействие вращающегося магнита с проводящим неферромагнитным слоем",
+  "query": "Взаимодействие вращающегося магнита с проводящим неферромагнитным слоем",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367292116110044",
+      "title": "Взаимодействие ионного сгустка с плазменным слоем",
+      "authors": [
+        "В. Б. Красовицкий",
+        "В. А. Туриков"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292116110044",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "взаимод",
+        "слоем"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s056852811605008x",
+      "title": "ВЗАИМОДЕЙСТВИЕ УДАРНОЙ ВОЛНЫ С ПРОДОЛЬНЫМ СЛОЕМ ГАЗА ПОНИЖЕННОЙ ПЛОТНОСТИ",
+      "authors": [
+        "П. Ю. Георгиевский",
+        "В. А. Левин",
+        "О. Г. Сутырин"
+      ],
+      "journal": "Известия Российской академии наук. Механика жидкости и газа",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s056852811605008x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "взаимод",
+        "слоем"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s102470842260066x",
+      "title": "ВЗАИМОДЕЙСТВИЕ АКУСТИЧЕСКИХ ВОЗМУЩЕНИЙ СО СВЕРХЗВУКОВЫМ ПОГРАНИЧНЫМ СЛОЕМ НА ПЛОСКОЙ ПЛАСТИНЕ",
+      "authors": [
+        "К. В. Шубин",
+        "П. В. Чувахов"
+      ],
+      "journal": "Известия Российской академии наук. Механика жидкости и газа",
+      "published": [
+        [
+          2023,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s102470842260066x",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/1024-7084/article/viewFile/231712/209687",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "взаимод",
+        "слоем"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040364413060112",
+      "title": "Взаимодействие скачка уплотнения с турбулентным пограничным слоем на нагретой поверхности",
+      "authors": [
+        "А. В. Глушнева",
+        "А. С. Савельев",
+        "Э. Е. Сон"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364413060112",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "взаимод",
+        "слоем"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040364416020010",
+      "title": "Взаимодействие ударных волн с пограничным слоем на острой и затупленной пластинах",
+      "authors": [
+        "В. А. Башкин",
+        "И. В. Егоров",
+        "Н. В. Пальчековская"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364416020010",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "взаимод",
+        "слоем"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

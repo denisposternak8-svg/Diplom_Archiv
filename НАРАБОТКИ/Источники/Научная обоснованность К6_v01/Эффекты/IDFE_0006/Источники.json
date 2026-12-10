@@ -1,0 +1,301 @@
+{
+  "IDFE": "6",
+  "name": "Электрическое поле электрета",
+  "text": "Электреты, т.е. диэлектрики, длительное время (от нескольких дней до нескольких лет) сохраняющие поляризованное состояние после снятия внешнего воздействия, вызвавшего поляризацию, создают в окружающем пространстве электрическое поле напряженности Е.",
+  "textInp": "Поляризованность (Кл/м**2).",
+  "textObj": "Диэлектрик с полярными молекулами, например, аморфный воск, парафин, смола, полимеры, титанаты щелочноземельных металлов, стеатит, ультрафарфор, щелочногалоидные монокристаллы.",
+  "textOut": "Электрическое поле. Постоянное. Напряженность электрическогополя (В/м).",
+  "query": "electret electric field",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/bf00981503",
+      "title": "Electric field-strength meter with a ceramic electret transducer",
+      "authors": [
+        "V. Yu. Lazauskas"
+      ],
+      "journal": "Measurement Techniques",
+      "published": [
+        [
+          1967,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00981503",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00981503.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1967,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1967-10-01T00:00:00Z",
+            "timestamp": -71107200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electre"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.elstat.2018.10.013",
+      "title": "Operation of the electret filter in an external electric field",
+      "authors": [
+        "Yao Qian",
+        "Xiaoming Qian",
+        "Baobao Zhao",
+        "Hui Deng",
+        "He Bai",
+        "Zhiwei Zou"
+      ],
+      "journal": "Journal of Electrostatics",
+      "published": [
+        [
+          2019,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.elstat.2018.10.013",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2019-01-01T00:00:00Z",
+            "timestamp": 1546300800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electre"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/adsr.202400187",
+      "title": "Compact Device for Monitoring Electret Filter Performance via Electric Field Strength",
+      "authors": [
+        "Johanna Zikulnig",
+        "Martin Lenzhofer",
+        "Christoph Mayer",
+        "Günter Grabher",
+        "Tobias Berchtold",
+        "Jürgen Kosel"
+      ],
+      "journal": "Advanced Sensor Research",
+      "published": [
+        [
+          2025,
+          2,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.1002/adsr.202400187",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                2,
+                22
+              ]
+            ],
+            "date-time": "2025-02-22T00:00:00Z",
+            "timestamp": 1740182400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "electre"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4236/jemaa.2021.1312012",
+      "title": "A New Electrostatic Generator Driven by Only an Electric Field of an Electret",
+      "authors": [
+        "Katsuo Sakai"
+      ],
+      "journal": "Journal of Electromagnetic Analysis and Applications",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.4236/jemaa.2021.1312012",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.scirp.org/journal/paperinformation?paperid=113627",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2021-01-01T00:00:00Z",
+            "timestamp": 1609459200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2021-01-01T00:00:00Z",
+            "timestamp": 1609459200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electre"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s1061933x15020052",
+      "title": "Fluctuating electric fields in electret gas filters",
+      "authors": [
+        "A. L. Chernyakov"
+      ],
+      "journal": "Colloid Journal",
+      "published": [
+        [
+          2015,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s1061933x15020052",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/S1061933X15020052.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/S1061933X15020052.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2015-03-01T00:00:00Z",
+            "timestamp": 1425168000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2015-03-01T00:00:00Z",
+            "timestamp": 1425168000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electre"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

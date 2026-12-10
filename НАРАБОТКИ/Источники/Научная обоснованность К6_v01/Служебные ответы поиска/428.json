@@ -1,0 +1,159 @@
+{
+  "IDFE": "428",
+  "name": "Зависимость объемного расхода вязкой жидкости, текущей поплоскому трубопроводу, от разности давлений",
+  "query": "Зависимость объемного расхода вязкой жидкости, текущей поплоскому трубопроводу, от разности давлений",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.33622/0869-7019.2024.04.75-82",
+      "title": "Зависимость гидравлического сопротивления трубопроводной арматуры от физических свойств жидкости",
+      "authors": [
+        "Сергей Михайлович УСИКОВ",
+        "Дмитрий Юрьевич ЖЕЛДАКОВ"
+      ],
+      "journal": "Promyshlennoe i Grazhdanskoe Stroitel'stvo",
+      "published": [
+        [
+          2024,
+          4,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.33622/0869-7019.2024.04.75-82",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидкост",
+        "трубопр"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.28999/2541-9595-2026-16-3-263-268",
+      "title": "Аналитическое описание и результаты экспериментального измерения объемного расхода турбулентного течения ньютоновской жидкости в цилиндрическом канале",
+      "authors": [
+        "Владимир Николаевич Манжай"
+      ],
+      "journal": "SCIENCE &amp; TECHNOLOGIES OIL AND OIL PRODUCTS PIPELINE TRANSPORTATION",
+      "published": [
+        [
+          2026,
+          6,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.28999/2541-9595-2026-16-3-263-268",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидкост",
+        "объемно",
+        "расхода"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18799/24131830/2018/12/21",
+      "title": "ЗАВИСИМОСТЬ ХАРАКТЕРИСТИК ДЕТОНАЦИОННЫХ ВОЛН В МНОГОКОМПОНЕНТНОЙ ПУЗЫРЬКОВОЙ ЖИДКОСТИ ОТ НАЧАЛЬНОГО ДАВЛЕНИЯ",
+      "authors": [
+        "Ильяс Кадирович Гималтдинов (Ilias K. Gimaltdinov)",
+        "Левина Татьяна Михайловна (Tatyana M. Levina)",
+        "Кучер Анастасия Михайловна (Anastasia M. Kucher)"
+      ],
+      "journal": "Izvestiya Tomskogo Politekhnicheskogo Universiteta Inziniring Georesursov",
+      "published": [
+        [
+          2018,
+          12,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.18799/24131830/2018/12/21",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya.tpu.ru/archive/article/download/21/7",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "давлени",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26907/0021-3446-2019-2-49-56",
+      "title": "Осесимметричные винтовые течения вязкой жидкости",
+      "authors": [
+        "",
+        "Grigory Borisovich Sizykh"
+      ],
+      "journal": "Izvestiya Vysshikh Uchebnykh Zavedenii. Matematika",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.26907/0021-3446-2019-2-49-56",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вязкой",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s2686954320020277",
+      "title": "АТТРАКТОРЫ АВТОНОМНОЙ МОДЕЛИ НЕЛИНЕЙНО-ВЯЗКОЙ ЖИДКОСТИ",
+      "authors": [
+        "В. Г. Звягин",
+        "М. В. Казначеев"
+      ],
+      "journal": "Доклады Российской академии наук. Математика, информатика, процессы управления",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2686954320020277",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вязкой",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "IDFE": "1072",
+  "name": "Защита от горных ударов локальным способом возведения бутовых полос",
+  "text": "Способ бутовых полос является способом борьбы с проявлением горного давления и широко применяется при проведении выработок в условиях опасных по горным ударам. Проходка при этом способе ведется широким ходом с раскоской, которую заполняют породой (бутом). Ширина раскоски в каждую сторону равна 3-6 кратной толщине отрабатываемого пласта или слоя. Способ возведения бутовых полос предусматривает не предотвращение горных ударов, а защиту на случай удара, т.к. создаваемая породная подушка гасит силу удара и предохраняет выработку от разрушения.",
+  "textInp": "Ширина раскоски проходки в одну сторону (м). Увеличение от0 до 3-6 толщин пласта.",
+  "textObj": "Пласт или слой горной породы, например, угля и др.",
+  "textOut": "Силовое (механическое) воздействие. Сила горного удара, приходящегося на выработку (Н). Уменьшение.",
+  "query": "Защита от горных ударов локальным способом возведения бутовых полос",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25635/2313-1586.2022.01.025",
+      "title": "КОМПЬЮТЕРНОЕ МОДЕЛИРОВАНИЕ НАЧАЛЬНОГО ПОЛЯ НАПРЯЖЕНИЙ ДЛЯ ПРОГНОЗИРОВАНИЯ ГОРНЫХ УДАРОВ",
+      "authors": [
+        "Александр Сергеевич Пугач"
+      ],
+      "journal": "Проблемы недропользования",
+      "published": [
+        [
+          2022,
+          6,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.25635/2313-1586.2022.01.025",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "ударов"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36535/0235-5000-2021-02-2",
+      "title": "ЗАЩИТА ЛЕТАТЕЛЬНЫХ АППАРАТОВ ОТ ОБЛЕДЕНЕНИЯ",
+      "authors": [
+        "Г.С. Дугин",
+        "G.S. Dugin",
+        "С.А. Мануйлов",
+        "S.A. Manuilov"
+      ],
+      "journal": "Проблемы безопасности полетов",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.36535/0235-5000-2021-02-2",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "защита"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36535/0869-4176-2019-06-9",
+      "title": "ЗАЩИТА ЧЕЛОВЕКА ОТ ВИБРАЦИОННЫХ ВОЗДЕЙСТВИЙ",
+      "authors": [
+        "Э.Г. Гудушаури",
+        "E.G. Gudushauri"
+      ],
+      "journal": "Проблемы безопасности и чрезвычайных ситуаций",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.36535/0869-4176-2019-06-9",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "защита"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.63241/agro-4636",
+      "title": "Защита органической малины от вредителей",
+      "authors": [
+        "Артем Батыевич Учаров",
+        "Мунисахон Аброр кизи Махмудова"
+      ],
+      "journal": "Agro kimyo himoya va o`simliklar karantini",
+      "published": [
+        [
+          2026,
+          11,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.63241/agro-4636",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "защита"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30906/1999-5636-2011-4-67-68",
+      "title": "Защита сахарной свеклы от вредителей",
+      "authors": [
+        "Б. Б. Халилов",
+        "Д. Э. Ибрагимов"
+      ],
+      "journal": "Аграрная Россия",
+      "published": [
+        [
+          2010,
+          5,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.30906/1999-5636-2011-4-67-68",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://agros.folium.ru/index.php/agros/article/viewFile/510/432",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "защита"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

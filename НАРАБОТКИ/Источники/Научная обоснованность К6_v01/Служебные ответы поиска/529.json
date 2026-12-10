@@ -1,0 +1,177 @@
+{
+  "IDFE": "529",
+  "name": "Зависимость показателя преломления диэлектриков от темпера туры",
+  "query": "Зависимость показателя преломления диэлектриков от темпера туры",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/bf01689638",
+      "title": "ЗАВИСИМОСТЬ ТЕМПЕРА ТУРЫ ОТ РАДИУСА ПОЛОЖИТЕЛЬНОГО СТОЛ БА НИЗКОГО ДАВЛЕНИЯ",
+      "authors": [
+        "Jiří Kracík"
+      ],
+      "journal": "Czechoslovak Journal of Physics",
+      "published": [
+        [
+          1957,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01689638",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01689638.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1957,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1957-07-01T00:00:00Z",
+            "timestamp": -394588800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера",
+        "туры"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.08.52365.19076",
+      "title": "Зависимость скорости удаления диэлектриков от формы катода",
+      "authors": [
+        "А.А. Зарипов",
+        "Х.Б. Ашуров"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.08.52365.19076",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "диэлект"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665122010024",
+      "title": "Зависимость нелинейного показателя преломления от оптических параметров лазерных и оптических стекол для мощных высокоэнергетических импульсных усилителей излучения",
+      "authors": [
+        "В. И. Арбузов"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665122010024",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "показат",
+        "преломл"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2014.6.349",
+      "title": "Исследование эллипсометрическим методом зависимости показателя преломления от толщины наноразмерной пленки ацетона",
+      "authors": [
+        "Н.Ю. Сдобняков",
+        "Н.В. Новожилов",
+        "А.С. Антонов",
+        "Е.А. Воронова",
+        "О.В. Михайлова"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2014,
+          11,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2014.6.349",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "показат",
+        "преломл"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2015.7.444",
+      "title": "О методике оценки зависимости показателя преломления от толщины наноразмерной пленки эллипсометрическим методом",
+      "authors": [
+        "Н.Ю. Сдобняков",
+        "Н.В. Новожилов",
+        "А.С. Антонов",
+        "Е.А. Воронова",
+        "О.В.М. (Зонова)"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2015,
+          11,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2015.7.444",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "показат",
+        "преломл"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

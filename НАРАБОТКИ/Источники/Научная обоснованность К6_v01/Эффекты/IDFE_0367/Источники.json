@@ -1,0 +1,188 @@
+{
+  "IDFE": "367",
+  "name": "Hелинейная оптическая активность",
+  "text": "Hелинейная оптическая активность (HОА) - поляризационное самовоздействие света большой интенсивности на среду, состоящее (в простейшем случае) в повороте плоскости поляризации линейно поляризованного света. Угол поворота зависит от интенсивности света, длины пути света в нелинейной среде и удельной константы, характерной для данного вещества. Интенсивное световое поле может как изменять оптическую активность среды, так и индуцировать ее в негиротропных средах. HОА зависит также от длины волны.",
+  "textInp": "Электромагнитное излучение. Линейно-поляризованное. Лазерное. Видимое (свет). Интенсивность излучения (Вт/м**2).Выше пороговой. Увеличение.",
+  "textObj": "Кристаллическое твердое тело, например GaAs, LiIO(3); холестерический жидкий кристалл.",
+  "textOut": "Электромагнитное излучение. Линейно-поляризованное. Лазерное. Видимое (свет). Угол поворота плоскости поляризации(град). Увеличение.",
+  "query": "Hелинейная оптическая активность",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0207401x23090091",
+      "title": "Индуцированная оптическая активность профлавина в комплексах с ДНК",
+      "authors": [
+        "А. И. Полетаев"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2023,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0207401x23090091",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0207-401X/article/viewFile/139955/117897",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "активно",
+        "оптичес"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044453720090058",
+      "title": "Оптическая активность мицелл тритона Х-100 в водных растворах",
+      "authors": [
+        "О. А. Федяева",
+        "Е. Г. Пошелюжная"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044453720090058",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "активно",
+        "оптичес"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403417010305",
+      "title": "ОПТИЧЕСКАЯ АКТИВНОСТЬ ПОЛУПРОВОДНИКОВЫХ НАНОКРИСТАЛЛОВ С ИОННЫМИ ПРИМЕСЯМИ, \"Оптика и спектроскопия\"",
+      "authors": [
+        "Н. В. Тепляков",
+        "А. С. Баймуратов",
+        "Ю.К. Гунько",
+        "А.В. Баранов",
+        "А. В. Федоров",
+        "И. Д. Рухленко"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403417010305",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "активно",
+        "оптичес"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403417010032",
+      "title": "ОПТИЧЕСКАЯ АКТИВНОСТЬ ВИНТОВЫХ СУПЕРКРИСТАЛЛОВ ИЗ КВАНТОВЫХ ТОЧЕК, \"Оптика и спектроскопия\"",
+      "authors": [
+        "А. С. Баймуратов",
+        "Н. В. Тепляков",
+        "Ю.К. Гунько",
+        "А.В. Баранов",
+        "А. В. Федоров",
+        "И. Д. Рухленко"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403417010032",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "активно",
+        "оптичес"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s2308112017030154",
+      "title": "ОПТИЧЕСКАЯ АКТИВНОСТЬ ПЛЕНОК ХИТОЗАНА РАЗНОЙ МОЛЕКУЛЯРНОЙ МАССЫ И МОДИФИКАЦИИ, \"Высокомолекулярные соединения. Серия А\"",
+      "authors": [
+        "А. Б. Шиповская",
+        "В. И. Фомина",
+        "О. Ф. Казмичева",
+        "Д. А. Руденко",
+        "О. Н. Малинкина"
+      ],
+      "journal": "Высокомолекулярные соединения А",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s2308112017030154",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2017-01-01T00:00:00Z",
+            "timestamp": 1483228800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://www.libnauka.ru/biblioteka/polzovatelskoe-soglashenie/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "активно",
+        "оптичес"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,198 @@
+{
+  "IDFE": "89",
+  "name": "Магниторезистивный эффект",
+  "text": "Под действием внешнего магнитного поля электрическое сопротивление твердых проводников и полупроводников увели чивается. Различают поперечный эффект, при котором электри ческий ток течет перпендикулярно магнитному полю и продоль ный, при котором электрический ток течет параллельно маг нитному полю. Относительное изменение сопротивления при ко мнатных температурах и магнитном поле 10**4 Э составляет для металлов 10**-4, для полупроводников 10**-2.",
+  "textInp": "Магнитное поле.Постоянное.Магнитная индукция (Тл).",
+  "textObj": "Металлический проводник, полупроводник.",
+  "textOut": "Удельное электрическое сопротивление (Ом*м). Относительное уменьшение сопротивления 10**-4 -- 10**-2.",
+  "query": "magnetoresistance",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1098/rspa.1964.0246",
+      "title": "Longitudinal magnetoresistance",
+      "authors": [
+        "Alfred Brian Pippard"
+      ],
+      "journal": "Proceedings of the Royal Society of London. Series A. Mathematical and Physical Sciences",
+      "published": [
+        [
+          1964,
+          12,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1098/rspa.1964.0246",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1964.0246",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://royalsocietypublishing.org/rspa/article-pdf/282/1391/464/55158/rspa.1964.0246.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1964,
+                12,
+                8
+              ]
+            ],
+            "date-time": "1964-12-08T00:00:00Z",
+            "timestamp": -159840000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://royalsociety.org/journals/ethics-policies/data-sharing-mining/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1126/science.341.6143.214-a",
+      "title": "More Magnetoresistance",
+      "authors": [],
+      "journal": "Science",
+      "published": [
+        [
+          2013,
+          7,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.1126/science.341.6143.214-a",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physics.18.s14",
+      "title": "Oscillating Magnetoresistance",
+      "authors": [
+        "Charles Day"
+      ],
+      "journal": "Physics",
+      "published": [
+        [
+          2025,
+          1,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physics.18.s14",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                1,
+                30
+              ]
+            ],
+            "date-time": "2025-01-30T00:00:00Z",
+            "timestamp": 1738195200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0953-8984/9/39/005",
+      "title": "Colossal magnetoresistance",
+      "authors": [
+        "A P Ramirez"
+      ],
+      "journal": "Journal of Physics: Condensed Matter",
+      "published": [
+        [
+          1997,
+          9,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0953-8984/9/39/005",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0953-8984/20/8/083201",
+      "title": "Ballistic magnetoresistance?",
+      "authors": [
+        "B Doudin",
+        "M Viret"
+      ],
+      "journal": "Journal of Physics: Condensed Matter",
+      "published": [
+        [
+          2008,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0953-8984/20/8/083201",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

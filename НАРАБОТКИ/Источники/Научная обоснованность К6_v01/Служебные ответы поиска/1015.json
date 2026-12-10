@@ -1,0 +1,145 @@
+{
+  "IDFE": "1015",
+  "name": "Фотолюминесценция алмаза",
+  "query": "Фотолюминесценция алмаза",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.34077/rcsp2019-75",
+      "title": "Фотолюминесценция SiSnGe гетероструктур",
+      "authors": [],
+      "journal": "Тезисы докладов Российской конференции и школы молодых ученых по актуальным проблемам полупроводниковой фотоэлектроники «ФОТОНИКА-2019»",
+      "published": [
+        [
+          2019,
+          5,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.34077/rcsp2019-75",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "фотолюм"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34077/rcsp2019-170",
+      "title": "Фотолюминесценция эрбия в In2O3",
+      "authors": [],
+      "journal": "Тезисы докладов Российской конференции и школы молодых ученых по актуальным проблемам полупроводниковой фотоэлектроники «ФОТОНИКА-2019»",
+      "published": [
+        [
+          2019,
+          5,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.34077/rcsp2019-170",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "фотолюм"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0132344x16090073",
+      "title": "Фотолюминесценция ароматических карбоксилатов лантанидов",
+      "authors": [
+        "В. В. Уточникова",
+        "Н. П. Кузьмина"
+      ],
+      "journal": "Координационная химия",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0132344x16090073",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фотолюм"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1992-4178.2022.216.5.50.61",
+      "title": "ПОТЕНЦИАЛ ОТЕЧЕСТВЕННОГО АЛМАЗА. ТЕПЛООТВОДЫ",
+      "authors": [
+        "А. Колядин",
+        "В. Лучинин",
+        "Ю. Ягудаев",
+        "О. Бохов",
+        "С. Ильин",
+        "И. Клепиков",
+        "А. Ножкина"
+      ],
+      "journal": "ELECTRONICS: SCIENCE, TECHNOLOGY, BUSINESS",
+      "published": [
+        [
+          2022,
+          6,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1992-4178.2022.216.5.50.61",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "алмаза"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0016752521110030",
+      "title": "Современные представления о генезисе алмаза",
+      "authors": [
+        "Ф. В. Каминский",
+        "С. А. Воропаев"
+      ],
+      "journal": "Геохимия",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0016752521110030",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "алмаза"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

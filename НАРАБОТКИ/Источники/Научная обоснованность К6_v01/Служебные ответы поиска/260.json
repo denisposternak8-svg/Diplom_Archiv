@@ -1,0 +1,171 @@
+{
+  "IDFE": "260",
+  "name": "Зависимость постоянной Холла полупроводников от высокогодавления",
+  "query": "Зависимость постоянной Холла полупроводников от высокогодавления",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31435/rsglobal_ws/31052020/7073",
+      "title": "ЗАВИСИМОСТЬ СТРУКТУРЫ ЗОН ПОЛУПРОВОДНИКОВ ОТ СКОРОСТИ РЕКОМБИНАЦИИ МЕЖДУ ЗОНАМИ",
+      "authors": [
+        "М. Н. Аликулов"
+      ],
+      "journal": "World Science",
+      "published": [
+        [
+          2020,
+          5,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.31435/rsglobal_ws/31052020/7073",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://rsglobal.pl/index.php/ws/article/download/1323/1234",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                5,
+                31
+              ]
+            ],
+            "date-time": "2020-05-31T00:00:00Z",
+            "timestamp": 1590883200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "полупро"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0002.192001aa.0120",
+      "title": "Зависимость диэлектрической постоянной от давления (для воды, этилового алкоголя, метилового алкоголя и ацетона)",
+      "authors": [
+        "Vas Shuleikin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1920
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0002.192001aa.0120",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "постоян"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0002.192001z.0118",
+      "title": "Зависимость между диэлектрической постоянной и минимальным ионизирующим потенциалом газа",
+      "authors": [
+        "S.I. Vavilov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1920
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0002.192001z.0118",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "постоян"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665124010058",
+      "title": "Зависимость микротвердости стекол от температуры",
+      "authors": [
+        "Юрий Станиславович Тверьянович"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665124010058",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0132-6651/article/viewFile/261831/240593",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v25i2.418",
+      "title": "Зависимость характеристик фотоэлемента от температуры",
+      "authors": [
+        "Г. Гулямов",
+        "Г.Н. Мажидова",
+        "Ф.Р. Мухитдинова",
+        "Б.Т. Абдулазизов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2023,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v25i2.418",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

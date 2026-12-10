@@ -1,0 +1,235 @@
+{
+  "IDFE": "193",
+  "name": "Рассеяние Мандельштама-Бриллюэна",
+  "text": "Рассеяние Мандельштама-Бриллюэна - рассеяние оптического излучения конденсированными средами в результате его взаимодействия с собственными упругими колебаниями этих сред, сопровождающееся изменением частот (длин волн),характеризующих излучение. Физическая причина - возникновение и движение областей оптических неоднородностей в идеально чистых средах, обусловленных адиабатическими флуктуациями плотности или давления. Рассеяние монохроматического света в кристаллах приводит к появлению шести частотных компонент, в жидкостях трех (одна из них неизменной частоты). Смещение частот света относительно невелико.",
+  "textInp": "Электромагнитное излучение. Видимое (свет). Монохроматическое. Круговая (циклическая) частота падающего излучения(c**-1). Напряженность электрического поля падающей световойволны менее 10**6 В/м.",
+  "textObj": "Прозрачные твердые и жидкие среды, например, кварц, бензол и др.",
+  "textOut": "Электромагнитное излучение. Видимое (свет). Спектр. Круговая(циклическая) частота рассеянного излучения (c**-1). Увеличение. Уменьшение.",
+  "query": "Brillouin scattering",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1364/ao.8.001559",
+      "title": "Stimulated Brillouin Scattering",
+      "authors": [
+        "Norman Goldblatt"
+      ],
+      "journal": "Applied Optics",
+      "published": [
+        [
+          1969,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1364/ao.8.001559",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1969-08-01T00:00:00Z",
+            "timestamp": -13219200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1969-08-01T00:00:00Z",
+            "timestamp": -13219200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "brillou",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1364/oe.19.024046",
+      "title": "Coherent Brillouin scattering",
+      "authors": [
+        "A. Gerakis",
+        "M. N. Shneider",
+        "P. F. Barker"
+      ],
+      "journal": "Optics Express",
+      "published": [
+        [
+          2011,
+          11,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.1364/oe.19.024046",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                11,
+                10
+              ]
+            ],
+            "date-time": "2011-11-10T00:00:00Z",
+            "timestamp": 1320883200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR-OA"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                11,
+                10
+              ]
+            ],
+            "date-time": "2011-11-10T00:00:00Z",
+            "timestamp": 1320883200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "brillou",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/10448639008210194",
+      "title": "Neutron brillouin scattering",
+      "authors": [
+        "Peter Verkerk"
+      ],
+      "journal": "Neutron News",
+      "published": [
+        [
+          1990,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1080/10448639008210194",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "brillou",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0957-0233/15/8/004",
+      "title": "Guided-acoustic-wave Brillouin scattering observed backward by stimulated Brillouin scattering",
+      "authors": [
+        "Yosuke Tanaka",
+        "Hironobu Yoshida",
+        "Takashi Kurokawa"
+      ],
+      "journal": "Measurement Science and Technology",
+      "published": [
+        [
+          2004,
+          7,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0957-0233/15/8/004",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "brillou",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.443292",
+      "title": "Brillouin scattering in oligobutene",
+      "authors": [
+        "Ryusuke Kono",
+        "Haruyo Yoshizaki",
+        "Toshihiko Yamaoka"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          1982,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.443292",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/76/5/2197/18935584/2197_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "brillou",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,150 @@
+{
+  "IDFE": "688",
+  "name": "Комбинированный резонанс",
+  "text": "Комбинированный резонанс(КР)-возбуждение квантовых переходов между магнитными подуровнями электрона переменным электрическим полем.КР отличается от ЭПР,который возбуждается перемен ным магнитным полем.КР возбуждается на частоте ЭПР и комбинационных частотах ЭПР и ЦР(циклотронного резонанса).Сильное воздействие поля обеспечивает высокую интенсивность КР даже при относительно слабой спин-орбитальной связи.Интенсивность КР меньше интенсивности ЦР,но для зонных носителей заряда в кристаллах может превышать интенсивность ЭПР на 7-8 порядков.Чем ниже симметрия кристаллов,тем интенсивнее комбинированный резонанс;резонанс на примесных центрах слабее.",
+  "textInp": "Электрическое поле. Переменное. Частота колебаний (Гц).Увеличение.",
+  "textObj": "Полупроводник, например, Ge, Si, n-InSb и др.",
+  "textOut": "Коэффициент поглощения (безразмерная величина). Скачкообразное изменение на резонансной частоте.",
+  "query": "Комбинированный резонанс",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0370274x1919010x",
+      "title": "КОМБИНИРОВАННЫЙ РЕЗОНАНС МЕЖСЛОЕВОЙ ПРОВОДИМОСТИ В Q2D ПРОВОДНИКАХ",
+      "authors": [
+        "Д.И. СТЕПАНЕНКО"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x1919010x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "комбини",
+        "резонан"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0059.195607e.0553",
+      "title": "Циклотронный резонанс",
+      "authors": [
+        "V.N. Lazukin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1956
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0059.195607e.0553",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0032816213020092",
+      "title": "Комбинированный векторный приемник",
+      "authors": [
+        "С. Н. Ковалев"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032816213020092",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "комбини"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.62994/2072-4799.2025.92.91.010",
+      "title": "Комбинированный формат обучения",
+      "authors": [
+        "И.Л. Цесарж",
+        "А.В. Дякина",
+        "О.В. Косолапова",
+        "В.Р. Сахарова"
+      ],
+      "journal": "Бурение и нефть",
+      "published": [
+        [
+          2025,
+          4,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.62994/2072-4799.2025.92.91.010",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "комбини"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25691/gsh.2022.2.002",
+      "title": "ГОРНЫЙ КОМБИНИРОВАННЫЙ ПЛУГ",
+      "authors": [
+        "Г.Н. Курбанов"
+      ],
+      "journal": "Горное сельское хозяйство",
+      "published": [
+        [
+          2021,
+          4,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.25691/gsh.2022.2.002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "комбини"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

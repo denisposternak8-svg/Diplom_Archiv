@@ -1,0 +1,346 @@
+{
+  "IDFE": "55",
+  "name": "Зависимость давления от температуры в изохорном процессе",
+  "text": "В процессе, происходящем при постоянном объеме (изохорный процесс), давление данной массы газа прямо пропорционально температуре этого газа. Для идеального газа зависимость выражается законом Шарля: p=p(0)*(1+t/273), где p - давление газа в Па, p(0) - давление газа при темпе ратуре 0 градусов по Цельсию, t - температура в градусах Цельсия. Для реальных газов линейная зависимость давления от температуры описывается уравнением Ван-дер-Ваальса.",
+  "textInp": "Температура (К).Увеличение от температуры конденсации до температуры ионизации.",
+  "textObj": "Газ, имеющий постоянную массу и объем.",
+  "textOut": "Давление (Па).Увеличение.",
+  "query": "isochoric pressure temperature",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1021/je60078a004",
+      "title": "Isochoric pressure-volume-temperature measurements for compressed liquid propane",
+      "authors": [
+        "James F. Ely",
+        "Riki Kobayashi"
+      ],
+      "journal": "Journal of Chemical &amp; Engineering Data",
+      "published": [
+        [
+          1978,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1021/je60078a004",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "isochor",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0921-4526(94)90632-7",
+      "title": "Isochoric pressure of3He-4He mixture",
+      "authors": [
+        "Shinichi Yorozu",
+        "Hiroshi Fukuyama",
+        "Hidehiko Ishimoto"
+      ],
+      "journal": "Physica B: Condensed Matter",
+      "published": [
+        [
+          1994,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0921-4526(94)90632-7",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1994,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1994-02-01T00:00:00Z",
+            "timestamp": 760060800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "isochor",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.cryobiol.2025.105370",
+      "title": "Isochoric freezing: Optimizing food preservation through controlled temperature and pressure conditions",
+      "authors": [
+        "Alan L. Maida",
+        "Anthony N. Consiglio",
+        "Cristina Bilbao-Sainz",
+        "Andrew Karman",
+        "Gary Takeoka",
+        "Matthew J. Powell-Palm",
+        "Boris Rubinsky"
+      ],
+      "journal": "Cryobiology",
+      "published": [
+        [
+          2025,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.cryobiol.2025.105370",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2025-12-01T00:00:00Z",
+            "timestamp": 1764547200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2025-12-01T00:00:00Z",
+            "timestamp": 1764547200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "isochor",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.ifset.2024.103585",
+      "title": "Isochoric pressure-temperature behavior of lactalbumin+water reactive mixtures under subcritical conditions",
+      "authors": [
+        "A.C. Rodríguez-Ruiz",
+        "J.R. Mufari",
+        "D. Labuckas",
+        "R. Bodoira",
+        "D. Maestri",
+        "A.R. Velez"
+      ],
+      "journal": "Innovative Food Science &amp; Emerging Technologies",
+      "published": [
+        [
+          2024,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.ifset.2024.103585",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2024-03-01T00:00:00Z",
+            "timestamp": 1709251200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2024-03-01T00:00:00Z",
+            "timestamp": 1709251200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2024-03-01T00:00:00Z",
+            "timestamp": 1709251200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2024-03-01T00:00:00Z",
+            "timestamp": 1709251200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2024-03-01T00:00:00Z",
+            "timestamp": 1709251200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2024-03-01T00:00:00Z",
+            "timestamp": 1709251200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2024-03-01T00:00:00Z",
+            "timestamp": 1709251200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "isochor",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/tns.1971.4326356",
+      "title": "Temperature Measurement of an Isolated, Isochoric Dewar",
+      "authors": [
+        "A. W. Weissenburger"
+      ],
+      "journal": "IEEE Transactions on Nuclear Science",
+      "published": [
+        [
+          1971
+        ]
+      ],
+      "url": "https://doi.org/10.1109/tns.1971.4326356",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1971,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1971-01-01T00:00:00Z",
+            "timestamp": 31536000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "isochor"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

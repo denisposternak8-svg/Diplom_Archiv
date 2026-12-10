@@ -1,0 +1,163 @@
+{
+  "IDFE": "182",
+  "name": "Скользящий искровой разряд",
+  "text": "Искровой разряд, возникающий вдоль поверхности раздела газа и твердого диэлектрика, помещенного между электродами, называется скользящим искровым разрядом. Его образование происходит из-за индуцирования на поверхности диэлектрика зарядов, вследствие чего искровые каналы стелются по поверхности, оставляя следы из-за деформации материала под действием температуры и давления в искровых каналах.",
+  "textInp": "Электрическое поле. Напряженность электрического поля (В/м).Изменение в диапазоне 3*10**6 - 10**9 В/м.",
+  "textObj": "Поверхность твердого диэлектрика в газовой среде.",
+  "textOut": "Поток микрочастиц. Электроны, ионы. Разряд в газе. Степеньионизации.",
+  "query": "Скользящий искровой разряд",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0367292123600401",
+      "title": "Скользящий по поверхности воды разряд, как источник УФ-излучения и гидроксильных радикалов в жидкости",
+      "authors": [
+        "А. М. Анпилов",
+        "Э. М. Бархударов",
+        "Ю. Н. Козлов",
+        "И. В. Моряков",
+        "С. М. Темчин",
+        "И. М. Тактакишвили"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2023,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367292123600401",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0367-2921/article/viewFile/139579/117513",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "разряд",
+        "скользя"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/dm349",
+      "title": "Скользящий хи-квадрат",
+      "authors": [
+        "Маргарита Игоревна Тихомирова",
+        "Margarita Igorevna Tikhomirova",
+        "Владимир Павлович Чистяков",
+        "Vladimir Pavlovich Chistyakov"
+      ],
+      "journal": "Дискретная математика; Diskretnaya Matematika",
+      "published": [
+        [
+          2000
+        ]
+      ],
+      "url": "https://doi.org/10.4213/dm349",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "скользя"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7498/aps.19.116",
+      "title": "ИССЛЕДОВАНИЕ ОДНОЙ ИСКРОВОЙ КАМЕРЫ",
+      "authors": [
+        "邹珠连"
+      ],
+      "journal": "Acta Physica Sinica",
+      "published": [
+        [
+          1963
+        ]
+      ],
+      "url": "https://doi.org/10.7498/aps.19.116",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "искрово"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0065.195805b.0039",
+      "title": "Газовый разряд на сверхвысоких частотах",
+      "authors": [
+        "V.E. Golant"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1958
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0065.195805b.0039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "разряд"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367292122010061",
+      "title": "Высокочастотный разряд со струйным электролитическим электродом",
+      "authors": [
+        "Ал. Ф. Гайсин",
+        "Ф. М. Гайсин",
+        "В. С. Желтухин",
+        "Э. Е. Сон"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367292122010061",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "разряд"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

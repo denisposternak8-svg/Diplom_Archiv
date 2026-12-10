@@ -1,0 +1,171 @@
+{
+  "IDFE": "99",
+  "name": "Электрокалорический эффект",
+  "text": "Изменение температуры пироэлектрического кристалла под влиянием электрического поля.Изменение температуры пропор ционально изменению напряженности поля. Электрокалорический эффект может привести как к нагреву, так и к охлаждению кристалла. Результат зависит от знака коэффициента электро калорического эффекта и от направления электрического поля.",
+  "textInp": "Электрическое поле.Постоянное.Напряженность электрического поля (В/м).До 10**6 В/м.",
+  "textObj": "Пироэлектрик.",
+  "textOut": "Температура (К).Изменение на единицы градусов.",
+  "query": "electrocaloric effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1126/science.311.5765.1209d",
+      "title": "Giant Electrocaloric Effect",
+      "authors": [],
+      "journal": "Science",
+      "published": [
+        [
+          2006,
+          3,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1126/science.311.5765.1209d",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.4795863",
+      "title": "Electrocaloric effect on graphenes",
+      "authors": [
+        "M. S. Reis",
+        "S. Soriano"
+      ],
+      "journal": "Applied Physics Letters",
+      "published": [
+        [
+          2013,
+          3,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.4795863",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/apl/article-pdf/doi/10.1063/1.4795863/14266962/112903_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00150198908014269",
+      "title": "High electrocaloric effect ferroelectric ceramics",
+      "authors": [
+        "L. A. Shebanov",
+        "E. H. Birks",
+        "K. J. Borman",
+        "A. R. Sternberg"
+      ],
+      "journal": "Ferroelectrics",
+      "published": [
+        [
+          1989,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00150198908014269",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00150198608008134",
+      "title": "Electrocaloric effect in PLZT ceramics",
+      "authors": [
+        "E. Birks",
+        "L. Shebanov",
+        "A. Sternberg"
+      ],
+      "journal": "Ferroelectrics",
+      "published": [
+        [
+          1986,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00150198608008134",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3650906",
+      "title": "Electrocaloric effect in relaxor ferroelectrics",
+      "authors": [
+        "R. Pirc",
+        "Z. Kutnjak",
+        "R. Blinc",
+        "Q. M. Zhang"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          2011,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3650906",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/doi/10.1063/1.3650906/13233310/074113_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

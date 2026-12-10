@@ -1,0 +1,270 @@
+{
+  "IDFE": "459",
+  "name": "Термокапиллярное движение",
+  "text": "Haличие в жидкости, помещенной в сосуд, градиента темпе ратуры приводит к движению ее поверхностного слоя с некото рой скоростью.",
+  "textInp": "Градиент температуры (К/м).Увеличение.",
+  "textObj": "Жидкость в капилляре.",
+  "textOut": "Скорость (м/с).Увеличение.",
+  "query": "thermocapillary flow",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/bf01051705",
+      "title": "Thermocapillary couette flow",
+      "authors": [
+        "Yu. V. Sanochkin"
+      ],
+      "journal": "Fluid Dynamics",
+      "published": [
+        [
+          1987,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01051705",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/BF01051705.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/BF01051705.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1987,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1987-09-01T00:00:00Z",
+            "timestamp": 557452800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1987,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1987-09-01T00:00:00Z",
+            "timestamp": 557452800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "flow",
+        "thermoc"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.868062",
+      "title": "Oscillatory buoyant thermocapillary flow",
+      "authors": [
+        "M. Mundrane",
+        "A. Zebib"
+      ],
+      "journal": "Physics of Fluids",
+      "published": [
+        [
+          1994,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.868062",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/pof/article-pdf/6/10/3294/19193277/3294_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "flow",
+        "thermoc"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s00348-003-0777-8",
+      "title": "Thermocapillary flow without return flow?linear flow",
+      "authors": [
+        "N. A. Ospennikov",
+        "D. Schwabe"
+      ],
+      "journal": "Experiments in Fluids",
+      "published": [
+        [
+          2004,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s00348-003-0777-8",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s00348-003-0777-8.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2004,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2004-06-01T00:00:00Z",
+            "timestamp": 1086048000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "flow",
+        "thermoc"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/aic.690160120",
+      "title": "Thermocapillary flow around hemispherical bubble",
+      "authors": [
+        "Bert K. Larkin"
+      ],
+      "journal": "AIChE Journal",
+      "published": [
+        [
+          1970,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1002/aic.690160120",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2004,
+                6,
+                17
+              ]
+            ],
+            "date-time": "2004-06-17T00:00:00Z",
+            "timestamp": 1087430400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 12586,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "flow",
+        "thermoc"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physreve.82.037301",
+      "title": "Thermocapillary flow on superhydrophobic surfaces",
+      "authors": [
+        "Tobias Baier",
+        "Clarissa Steffes",
+        "Steffen Hardt"
+      ],
+      "journal": "Physical Review E",
+      "published": [
+        [
+          2010,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physreve.82.037301",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2010-09-01T00:00:00Z",
+            "timestamp": 1283299200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "flow",
+        "thermoc"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

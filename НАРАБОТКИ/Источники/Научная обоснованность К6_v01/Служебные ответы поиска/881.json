@@ -1,0 +1,163 @@
+{
+  "IDFE": "881",
+  "name": "Явление поляризационного тормозного излучения (2)",
+  "query": "Явление поляризационного тормозного излучения (2)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0207352813030037",
+      "title": "Экспериментальное исследование поляризационного тормозного излучения в мелкозернистых поликристаллах",
+      "authors": [
+        "В. И. Алексеев",
+        "Э. Ф. Иррибарра",
+        "А. С. Кубанкин",
+        "Р. М. Нажмудинов",
+        "Н. Н. Насонов",
+        "В. В. Полянский",
+        "В. И. Сергиенко"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования.",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352813030037",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "поляриз",
+        "тормозн"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352814040076",
+      "title": "Диагностика нанодисперсных поликристаллов на основе поляризационного тормозного излучения релятивистских электронов",
+      "authors": [
+        "В. И. Алексеев",
+        "А. Н. Елисеев",
+        "Э. Ф. Иррибарра",
+        "Р. М. Нажмудинов",
+        "Н. Н. Насонов",
+        "А. С. Кубанкин",
+        "В. В. Полянский",
+        "В. И. Сергиенко"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования.",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352814040076",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "поляриз",
+        "тормозн"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0050.195306h.0318",
+      "title": "Поляризация тормозного излучения",
+      "authors": [
+        "B.R. B.R."
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1953
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0050.195306h.0318",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "поляриз",
+        "тормозн"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0041.195008e.0548",
+      "title": "Экспериментальное исследование спектра тормозного излучения",
+      "authors": [
+        "R.G."
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1950,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0041.195008e.0548",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "тормозн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.54503/0002-3035-2023-58.2-180",
+      "title": "Исследование электро-индуцированного тормозного излучения в воде",
+      "authors": [
+        "В. С. Аракелян",
+        "Р. Н. Баласанян",
+        "И. Г. Григорьян",
+        "П. Г. Мужикян",
+        "Р. Б. Костанян"
+      ],
+      "journal": "Proceedings of NAS RA. Physics",
+      "published": [
+        [
+          2023,
+          5,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.54503/0002-3035-2023-58.2-180",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "тормозн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

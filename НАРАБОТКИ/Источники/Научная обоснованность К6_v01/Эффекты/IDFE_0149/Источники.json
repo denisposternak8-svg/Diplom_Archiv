@@ -1,0 +1,198 @@
+{
+  "IDFE": "149",
+  "name": "Явление объемной (второй) вязкости",
+  "text": "Объемной вязкостью является свойство плотных газов и жидкостей перераспределять энергию между поступательными и внутренними степенями свободы молекул. Hапример, после быстрого сжатия газа быстро увеличившееся давление в газе в течение некоторого времени будет уменьшаться, так как кинетическая энергия поступательных степеней свободы молекул будет переходить в энергию колебательных, вращательных и др. внутренних степеней свободы.",
+  "textInp": "Абсолютная деформация (м). Быстрое сжатие или расширение.",
+  "textObj": "Вязкие жидкости или газы.",
+  "textOut": "Давление (Па). Быстрое увеличение с дальнейшим уменьшениемили, соответственно, наоборот.",
+  "query": "bulk viscosity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1615/atoz.b.bulvis",
+      "title": "BULK VISCOSITY",
+      "authors": [],
+      "journal": "A-to-Z Guide to Thermodynamics, Heat and Mass Transfer, and Fluids Engineering",
+      "published": [
+        [
+          2006
+        ]
+      ],
+      "url": "https://doi.org/10.1615/atoz.b.bulvis",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "bulk",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1046/j.1365-8711.2001.04261.x",
+      "title": "Radiative bulk viscosity",
+      "authors": [
+        "X. Chen",
+        "E. A. Spiegel"
+      ],
+      "journal": "Monthly Notices of the Royal Astronomical Society",
+      "published": [
+        [
+          2001,
+          5,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.1046/j.1365-8711.2001.04261.x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "bulk",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.euromechflu.2020.07.004",
+      "title": "Turbulent bulk viscosity",
+      "authors": [
+        "C. Di Nucci",
+        "D. Pasquali",
+        "D. Celli",
+        "A. Pasculli",
+        "P. Fischione",
+        "M. Di Risio"
+      ],
+      "journal": "European Journal of Mechanics - B/Fluids",
+      "published": [
+        [
+          2020,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.euromechflu.2020.07.004",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2020-11-01T00:00:00Z",
+            "timestamp": 1604188800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2020-11-01T00:00:00Z",
+            "timestamp": 1604188800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bulk",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1723290",
+      "title": "Bulk Viscosity of Liquids",
+      "authors": [
+        "Nishio Hirai",
+        "Henry Eyring"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1958,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1723290",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/29/5/810/18317950/810_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "bulk",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/mnras/280.4.1239",
+      "title": "‘Understanding’ cosmological bulk viscosity",
+      "authors": [
+        "Winfried Zimdahl"
+      ],
+      "journal": "Monthly Notices of the Royal Astronomical Society",
+      "published": [
+        [
+          1996,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1093/mnras/280.4.1239",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "bulk",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

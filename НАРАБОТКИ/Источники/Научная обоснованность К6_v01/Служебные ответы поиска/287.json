@@ -1,0 +1,228 @@
+{
+  "IDFE": "287",
+  "name": "Пьезомагнитный эффект",
+  "query": "piezomagnetic effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1080/00150197608236711",
+      "title": "Piezoelectric-piezomagnetic composites with magnetoelectric effect",
+      "authors": [
+        "J. van den Boomgaard",
+        "A. M. J. G. van Run",
+        "J. Van Suchtelen"
+      ],
+      "journal": "Ferroelectrics",
+      "published": [
+        [
+          1976,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00150197608236711",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "piezoma"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1177/138354169400500309",
+      "title": "Effect of Thermal Treatment on Piezomagnetic Properties",
+      "authors": [
+        "Zbigniew Kaczkowski"
+      ],
+      "journal": "International Journal of Applied Electromagnetics and Mechanics",
+      "published": [
+        [
+          1994,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1177/138354169400500309",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.sagepub.com/doi/pdf/10.1177/138354169400500309",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1994,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1994-10-01T00:00:00Z",
+            "timestamp": 780969600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "piezoma"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.84.134420",
+      "title": "Large magnetoelectric effect in ferroelectric/piezomagnetic heterostructures",
+      "authors": [
+        "Pavel Lukashev",
+        "Kirill D. Belashchenko",
+        "Renat F. Sabirianov"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2011,
+          10,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.84.134420",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.aps.org/accepted/10.1103/PhysRevB.84.134420",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "unspecified"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                10,
+                17
+              ]
+            ],
+            "date-time": "2011-10-17T00:00:00Z",
+            "timestamp": 1318809600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                10,
+                16
+              ]
+            ],
+            "date-time": "2012-10-16T00:00:00Z",
+            "timestamp": 1350345600000
+          },
+          "content-version": "am",
+          "delay-in-days": 365,
+          "URL": "http://link.aps.org/licenses/aps-default-accepted-manuscript-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "piezoma"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7566/jpsj.94.083702",
+      "title": "Nonrelativistic Piezomagnetic Effect in an Organic Altermagnet",
+      "authors": [
+        "Makoto Naka",
+        "Yukitoshi Motome",
+        "Tsuyoshi Miyazaki",
+        "Hitoshi Seo"
+      ],
+      "journal": "Journal of the Physical Society of Japan",
+      "published": [
+        [
+          2025,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.7566/jpsj.94.083702",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "piezoma"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0148-9062(78)90060-8",
+      "title": "Depth calculation of piezomagnetic effect for earthquake prediction",
+      "authors": [],
+      "journal": "International Journal of Rock Mechanics and Mining Sciences &amp; Geomechanics Abstracts",
+      "published": [
+        [
+          1978,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0148-9062(78)90060-8",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1978,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1978-06-01T00:00:00Z",
+            "timestamp": 265507200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "piezoma"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

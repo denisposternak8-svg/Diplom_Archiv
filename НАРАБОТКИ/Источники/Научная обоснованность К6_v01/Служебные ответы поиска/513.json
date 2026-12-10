@@ -1,0 +1,146 @@
+{
+  "IDFE": "513",
+  "name": "Отрицательный магнитный эффект",
+  "query": "Отрицательный магнитный эффект",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14498/vsgtu515",
+      "title": "Магнитный эффект Ааронова - Бома: рассмотрение без векторного потенциала",
+      "authors": [
+        "Владимир Андреевич Яценко",
+        "Vladimir Andreevich Yatsenko",
+        "К В Яценко",
+        "K V Yatsenko"
+      ],
+      "journal": "Вестник Самарского государственного технического университета. Серия Физико-математические науки; Vestnik Samarskogo Gosudarstvennogo Tekhnicheskogo Universiteta. Seriya \"Fiziko-Matematicheskie Nauki\"",
+      "published": [
+        [
+          2007
+        ]
+      ],
+      "url": "https://doi.org/10.14498/vsgtu515",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0041.195007i.0401",
+      "title": "Широтный эффект космического излучения и магнитный момент Солнца",
+      "authors": [
+        "A.V."
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1950,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0041.195007i.0401",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565215140157",
+      "title": "Времяразрешенный магнитный эффект как метод изучения ион-радикальных пар с быстрой эволюцией спинового состояния",
+      "authors": [
+        "В. И. Боровков",
+        "И. В. Береговая",
+        "Л. Н. Щеголева",
+        "С. В. Блинкова",
+        "Г. А. Летягин",
+        "В. А. Багрянский",
+        "Ю. Н. Молин"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565215140157",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0111.197311r.0563",
+      "title": "Магнитный резонанс в металлах",
+      "authors": [
+        "G.V. Skrotskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1973
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0111.197311r.0563",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

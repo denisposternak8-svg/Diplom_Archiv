@@ -1,0 +1,165 @@
+{
+  "IDFE": "210",
+  "name": "Закон Торричелли",
+  "text": "Скорость истечения жидкости из отверстия, расположенного на глубине h под открытой поверхностью жидкости, одинакова для всех жидкостей и зависит лишь от величины h, т.е. равна скорости свободного падения тела с той же высоты.",
+  "textInp": "Гравитационное поле. Однородное. Напряженность гравитационного поля (Н/кг).",
+  "textObj": "Жидкость в сосуде с отверстием.",
+  "textOut": "Скорость потока жидкости (м/с).",
+  "query": "Torricelli law",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.24927/rce2014.067",
+      "title": "Evangelista Torricelli",
+      "authors": [
+        "Daniel Ribeiro",
+        ""
+      ],
+      "journal": "Revista de Ciência Elementar",
+      "published": [
+        [
+          2014,
+          12,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.24927/rce2014.067",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "torrice"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2307/3619429",
+      "title": "Evangelista Torricelli",
+      "authors": [
+        "Philip J. Robinson"
+      ],
+      "journal": "The Mathematical Gazette",
+      "published": [
+        [
+          1994,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.2307/3619429",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2016-08-01T00:00:00Z",
+            "timestamp": 1470009600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 8189,
+          "URL": "https://www.cambridge.org/core/terms"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "torrice"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21136/cpmf.1909.123776",
+      "title": "Evangelista Torricelli",
+      "authors": [
+        "František Michl"
+      ],
+      "journal": "Časopis pro pěstování matematiky a fysiky",
+      "published": [
+        [
+          1909
+        ]
+      ],
+      "url": "https://doi.org/10.21136/cpmf.1909.123776",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "torrice"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/teamat/12.3.124",
+      "title": "Torricelli Revisited",
+      "authors": [
+        "BRYAN A. ORMAN"
+      ],
+      "journal": "Teaching Mathematics and its Applications",
+      "published": [
+        [
+          1993
+        ]
+      ],
+      "url": "https://doi.org/10.1093/teamat/12.3.124",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "torrice"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4000/philosophiascientiae.174",
+      "title": "De Torricelli à Pascal",
+      "authors": [
+        "Louis Rougier"
+      ],
+      "journal": "Philosophia Scientiae",
+      "published": [
+        [
+          2010
+        ]
+      ],
+      "url": "https://doi.org/10.4000/philosophiascientiae.174",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "torrice"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T02"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

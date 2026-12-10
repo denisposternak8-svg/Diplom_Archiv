@@ -1,0 +1,152 @@
+{
+  "IDFE": "1216",
+  "name": "Концентрационная зависимость удельного электрического сопротивления некоторых аморфных сплавов",
+  "query": "Концентрационная зависимость удельного электрического сопротивления некоторых аморфных сплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0040364419020017",
+      "title": "Температурная зависимость электрического сопротивления оксида графена",
+      "authors": [
+        "А. А. Бабаев",
+        "М. Е. Зобов",
+        "Д. Ю. Корнилов",
+        "С. В. Ткачев",
+        "Е. И. Теруков",
+        "В. С. Левицкий"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040364419020017",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21455/vis2018.3-6",
+      "title": "Сезонные вариации удельного электрического сопротивления в верхних слоях земной коры",
+      "authors": [],
+      "journal": "ВОПРОСЫ ИНЖЕНЕРНОЙ СЕЙСМОЛОГИИ",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21455/vis2018.3-6",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти",
+        "удельно",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48081/hbcd6361",
+      "title": "ПРОГНОЗИРОВАНИЕ УДЕЛЬНОГО ЭЛЕКТРИЧЕСКОГО СОПРОТИВЛЕНИЯ ПРОКАЛЕННОГО НЕФТЯНОГО КОКСА  С ИСПОЛЬЗОВАНИЕМ ИСКУССТВЕННОГО ИНТЕЛЛЕКТА",
+      "authors": [
+        "А. Е. Карманов",
+        "Н. Ә. Уахит",
+        "А. М. Парамонов"
+      ],
+      "journal": "Bulletin of Toraighyrov University. Energetics  series",
+      "published": [
+        [
+          2025,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.48081/hbcd6361",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "удельно",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2020.10.49802.348-19",
+      "title": "Измерение бесконтактным методом удельного электрического сопротивления листового металла в области высоких температур",
+      "authors": [
+        "А.В. Румянцев",
+        "М.А. Никишин",
+        "А.П. Синицин"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2020.10.49802.348-19",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "удельно",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2018.18.46611.17410",
+      "title": "Концентрационная зависимость динамического предела текучести состаренных алюминиево-медных сплавов при высокоскоростном деформировании",
+      "authors": [
+        "В.В. Малашенко"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.18.46611.17410",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "концент",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "IDFE": "1120",
+  "name": "Направленное разрушение твердых материалов за счет покрытиягидрофобизирующим веществом",
+  "query": "Направленное разрушение твердых материалов за счет покрытиягидрофобизирующим веществом",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/jtf.2020.04.49079.249-18",
+      "title": "Разрушение стационарного вихря в упругой среде за счет внешнего энергетического воздействия",
+      "authors": [
+        "В.С. Сухомлинов",
+        "А.С. Мустафаев",
+        "А.А. Страхова",
+        "Н.А. Тимофеев"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2020.04.49079.249-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "разруше",
+        "счет"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22227/1997-0935.2012.6.88-91",
+      "title": "РАЗРУШЕНИЕ ВЛАЖНЫХ МАТЕРИАЛОВ УДАРОМ",
+      "authors": [
+        "N. M. Ladaev",
+        "P. P. Guyumdzhyan",
+        "E. V. Zhbanova"
+      ],
+      "journal": "Vestnik MGSU",
+      "published": [
+        [
+          2012,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.22227/1997-0935.2012.6.88-91",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48076/2413-9890.2018-98-09",
+      "title": "ПОВЫШЕНИЕ ПОТРЕБИТЕЛЬСКИХ СВОЙСТВ СТЕНОВЫХ МАТЕРИАЛОВ ЗА СЧЕТ МОДИФИКАЦИИ ИХ ПОВЕРХНОСТИ С ЦЕЛЬЮ РАСШИРЕНИЯ СБЫТА",
+      "authors": [
+        "Ирина Огородник",
+        "Петр Захарченко",
+        "Петр Варшавец",
+        "Дарья Присяжная",
+        "Татьяна Оксамит"
+      ],
+      "journal": "Будівельні матеріали та вироби",
+      "published": [
+        [
+          2018,
+          7,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.48076/2413-9890.2018-98-09",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.building-journal.com.ua/index.php/bmap/article/download/bmap-98-09/101",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                7,
+                31
+              ]
+            ],
+            "date-time": "2018-07-31T00:00:00Z",
+            "timestamp": 1532995200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "счет"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31241/fns.2019.16.072",
+      "title": "Снижение нагрузки на окружающую среду за счет вовлечения техногенных отходов в получение теплоизоляционных материалов",
+      "authors": [
+        "",
+        "Н.К. Манакова",
+        "О.В. Суворова"
+      ],
+      "journal": "Труды Ферсмановской научной сессии ГИ КНЦ РАН",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.31241/fns.2019.16.072",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "счет"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37972/chgpu.2020.16.40.008",
+      "title": "Большие необратимые деформации материалов в условиях их последовательного производства за счет ползучести и пластического течения",
+      "authors": [
+        "А.А. Буренин"
+      ],
+      "journal": "Вестник Чувашского государственного педагогического университета им. И.Я. Яковлева. Серия: Механика предельного состояния",
+      "published": [
+        [
+          2020,
+          3,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.37972/chgpu.2020.16.40.008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "счет"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

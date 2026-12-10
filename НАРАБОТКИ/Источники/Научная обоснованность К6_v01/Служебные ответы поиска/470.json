@@ -1,0 +1,163 @@
+{
+  "IDFE": "470",
+  "name": "Зависимость плотности потока тормозного излучения плазмы от электронной температуры",
+  "query": "Зависимость плотности потока тормозного излучения плазмы от электронной температуры",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0002351521050060",
+      "title": "Зависимость антропогенного потока тепла от температуры воздуха (на примере Санкт-Петербурга)",
+      "authors": [
+        "А. С. Гинзбург",
+        "И. А. Евсиков",
+        "В. А. Фролькис"
+      ],
+      "journal": "Известия Российской академии наук. Физика атмосферы и океана",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002351521050060",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "потока",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665124010058",
+      "title": "Зависимость микротвердости стекол от температуры",
+      "authors": [
+        "Юрий Станиславович Тверьянович"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665124010058",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0132-6651/article/viewFile/261831/240593",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v25i2.418",
+      "title": "Зависимость характеристик фотоэлемента от температуры",
+      "authors": [
+        "Г. Гулямов",
+        "Г.Н. Мажидова",
+        "Ф.Р. Мухитдинова",
+        "Б.Т. Абдулазизов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2023,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v25i2.418",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0370274x19180061",
+      "title": "ОЦЕНКИ ЗАВИСИМОСТИ ВЫХОДА “ТЕРМОЯДЕРНЫХ” НЕЙТРОНОВ ОТ НАЧАЛЬНЫХ ПЛОТНОСТИ И ТЕМПЕРАТУРЫ ПЛАЗМЫ В БЫСТРЫХ ПИНЧАХ",
+      "authors": [
+        "А. Н. СТАРОСТИН",
+        "А. М. ЖИТЛУХИН",
+        "Ю. В. ПЕТРУШЕВИЧ",
+        "М. Д. ТАРАН",
+        "А. В. ФИЛИППОВ",
+        "В. Е. ФОРТОВ",
+        "В. Е. ЧЕРКОВЕЦ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x19180061",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "плазмы",
+        "плотнос",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25791/infizik.3.2023.1319",
+      "title": "ЗАВИСИМОСТЬ ПОВЕРХНОСТНОГО НАТЯЖЕНИЯ И ПЛОТНОСТИ РАСПЛАВОВ ИНДИЙ-ТАЛЛИЙ И ОЛОВО-ТАЛЛИЙ ОТ СОСТАВА И ТЕМПЕРАТУРЫ",
+      "authors": [
+        "Р.А. КУТУЕВ"
+      ],
+      "journal": "Инженерная физика",
+      "published": [
+        [
+          2023,
+          4,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.25791/infizik.3.2023.1319",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "плотнос",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "IDFE": "57",
+  "name": "Зависимость давления от объема в изотермическом процессе",
+  "query": "isothermal pressure volume",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1021/ma00150a014",
+      "title": "Isothermal relaxation of volume and density fluctuation of polystyrene glass prepared under pressure",
+      "authors": [
+        "Ryong Joon Roe",
+        "Hyun Hoon Song"
+      ],
+      "journal": "Macromolecules",
+      "published": [
+        [
+          1985,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ma00150a014",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "isother",
+        "pressur",
+        "volume"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1134723",
+      "title": "Isothermal high pressure flow calorimeter",
+      "authors": [
+        "J. J. Christensen",
+        "L. D. Hansen",
+        "D. J. Eatough",
+        "R. M. Izatt",
+        "R. M. Hart"
+      ],
+      "journal": "Review of Scientific Instruments",
+      "published": [
+        [
+          1976,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1134723",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/rsi/article-pdf/47/6/730/19299964/730_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "isother",
+        "pressur"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/mnras/165.1.11",
+      "title": "The Pressure-Volume Relation of Isothermal Gas Spheres within the Framework of General Relativity",
+      "authors": [
+        "S. Yabushita"
+      ],
+      "journal": "Monthly Notices of the Royal Astronomical Society",
+      "published": [
+        [
+          1973,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1093/mnras/165.1.11",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "isother",
+        "pressur",
+        "volume"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.jnoncrysol.2010.07.055",
+      "title": "Isobaric and isothermal glass transition of PMMA: pressure-volume-temperature experiments and modelling predictions",
+      "authors": [
+        "Luigi Grassia",
+        "Alberto D'Amore"
+      ],
+      "journal": "Journal of Non-Crystalline Solids",
+      "published": [
+        [
+          2011,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.jnoncrysol.2010.07.055",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2011-01-01T00:00:00Z",
+            "timestamp": 1293840000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2011-01-01T00:00:00Z",
+            "timestamp": 1293840000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "isother",
+        "pressur",
+        "volume"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.ab.2004.05.061",
+      "title": "Volume errors in isothermal titration calorimetry",
+      "authors": [
+        "Joel Tellinghuisen"
+      ],
+      "journal": "Analytical Biochemistry",
+      "published": [
+        [
+          2004,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.ab.2004.05.061",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2004,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2004-10-01T00:00:00Z",
+            "timestamp": 1096588800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2004,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2004-10-01T00:00:00Z",
+            "timestamp": 1096588800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "isother",
+        "volume"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

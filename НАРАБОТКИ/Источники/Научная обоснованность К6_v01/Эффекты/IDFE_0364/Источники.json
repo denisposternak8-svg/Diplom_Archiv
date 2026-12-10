@@ -1,0 +1,183 @@
+{
+  "IDFE": "364",
+  "name": "Связь расхода с частотой колебаний, возникающих в потокев процессе вихреобразования",
+  "text": "При обтекании потоком жидкости какого-либо тела, например, цилиндра, возникает ускорение струй, вызывающее увеличение скорости и одновременно падение давления. Струи начинают уклоняться в область мертвой зоны, свертываются в вихрь, который отрывается от тела и стремится двигаться в обратном направлении. Существует прямая пропорциональная зависимость между объемным расходом и частотой пульсаций давления, равной частоте срыва вихрей.",
+  "textInp": "Поток жидкости. Объемный расход (м**3/с). Изменение.",
+  "textObj": "Жидкость в трубопроводе, обтекающая неподвижный предмет (например, цилиндр).",
+  "textOut": "Силовое (механическое) воздействие. Давление (Па). Пульсирующее. Частота пульсаций давления (Гц).",
+  "query": "Связь расхода с частотой колебаний, возникающих в потокев процессе вихреобразования",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.36684/36-2021-25-29",
+      "title": "СВЯЗЬ МЕЖДУ КОЭФФИЦИЕНТОМ ПОВЕРХНОСТНОГО НАТЯЖЕНИЯ И ЧАСТОТОЙ КОЛЕБАНИЙ КАПЛИ ЖИДКОСТИ",
+      "authors": [
+        "Ш.М. Яндарбиев"
+      ],
+      "journal": "Итоговая научно-практическая конференция профессорско-преподавательского состава, посвященная году науки и технологии",
+      "published": [
+        [
+          2020,
+          3,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.36684/36-2021-25-29",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "колебан",
+        "связь",
+        "частото"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.70728/c.series.jis.v08.i05.019",
+      "title": "СВЯЗЬ РАЗЛИЧНЫХ ВИДОВ ВОСПИТАНИЯ В ПРОЦЕССЕ ФИЗИЧЕСКОГО ВОСПИТАНИЯ",
+      "authors": [
+        "Мухаммаджон Азамович Азизов"
+      ],
+      "journal": "Qo‘qon DPI. Ilmiy xabarlar jurnali",
+      "published": [
+        [
+          2026,
+          7,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.70728/c.series.jis.v08.i05.019",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals-kokandsu.uz/index.php/kspi/article/download/3121/3063",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                7,
+                13
+              ]
+            ],
+            "date-time": "2026-07-13T00:00:00Z",
+            "timestamp": 1783900800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "процесс",
+        "связь"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.68367/34282",
+      "title": "СВЯЗЬ АНОМАЛИЙ РЕФРАКЦИИ У ДЕТЕЙ С ЧАСТОТОЙ ВОЗНИКНОВЕНИЯ РЕЦИДИВИРУЮЩИХ ЯЧМЕНЕЙ И ХАЛЯЗИОНОВ",
+      "authors": [
+        "А.А. Лашкарёва"
+      ],
+      "journal": "Вестник науки; Vestnik nauki",
+      "published": [
+        [
+          2026,
+          11,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.68367/34282",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "связь",
+        "частото"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s2686740020030116",
+      "title": "ОПРЕДЕЛЕНИЕ МАССОВОГО РАСХОДА КРОВИ В КРОВЕНОСНОМ СОСУДЕ ПО СОБСТВЕННЫМ ЧАСТОТАМ ИЗГИБНЫХ КОЛЕБАНИЙ",
+      "authors": [
+        "В. М. Тимербулатов",
+        "Ш. В. Тимербулатов",
+        "А. Г. Хакимов"
+      ],
+      "journal": "Доклады Российской академии наук. Физика, технические науки",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2686740020030116",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "колебан",
+        "расхода"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25799/ni.2020.41.69.003",
+      "title": "Видеоконферец-связь в цивилистическом процессе: проблемы и перспективы использования",
+      "authors": [
+        "Е.В. Бегичева",
+        "В.Г. Примак"
+      ],
+      "journal": "СОВРЕМЕННОЕ ПРАВО",
+      "published": [
+        [
+          2020,
+          5,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.25799/ni.2020.41.69.003",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "процесс",
+        "связь"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,151 @@
+{
+  "IDFE": "575",
+  "name": "Термокапиллярный эффект при движении капли в химически активной среде",
+  "text": "Ha каплю вязкой жидкости или пузырек газа, находящийся в однородной вязкой среде, в которой имеется градиент температур, действует сила, которая приводит их в движение (если они первоначально покоились), либо изменяет его характер. Причиной этого является существующая зависимость коэффициента поверхностного натяжения от температуры. Возникающая сила может быть как силой сопротивления, так и силой тяги (в случае химической реакции) и всегда пропорциональна скорости капли и ее радиусу. Эффект проявляется независимо от того, как создан градиент температуры: внешними условиями или вследствие собственного движения капли.",
+  "textInp": "Градиент температуры (К/м).",
+  "textObj": "Система: капля жидкости или пузырек газа в однородной вязкой среде.",
+  "textOut": "Силовое (механическое) воздействие. Сила (Н).",
+  "query": "Термокапиллярный эффект при движении капли в химически активной среде",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2020.12.49527.18300",
+      "title": "Испарение кластера капель при движении в высокотемпературной газовой среде",
+      "authors": [
+        "В.А. Архипов",
+        "С.А. Басалаев",
+        "А.И. Коноваленко",
+        "К.Г. Перфильева"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2020.12.49527.18300",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "движени",
+        "среде"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565215170223",
+      "title": "Диэлектрический фрикционный эффект при переносе электролита в водной среде",
+      "authors": [
+        "О. М. Розенталь",
+        "Ю. Г. Подкин"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565215170223",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "среде"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s056852811903006x",
+      "title": "ЦИРКУЛЯЦИОННЫЕ ЭФФЕКТЫ ПРИ ДВИЖЕНИИ ОБЪЕКТОВ В МОРСКОЙ СРЕДЕ И АТМОСФЕРЕ",
+      "authors": [
+        "И. Ю. Владимиров",
+        "Н. Н. Корчагин"
+      ],
+      "journal": "Известия Российской академии наук. Механика жидкости и газа",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s056852811903006x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "движени",
+        "среде"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52957/27821900_2023_01_51",
+      "title": "ФИЗИЧЕСКИЕ АСПЕКТЫ ФОРМИРОВАНИЯ ХИМИЧЕСКИ АКТИВНОЙ СРЕДЫ В ПЛАЗМЕ ХЛОРА ПРИ ИМПУЛЬСНОМ ПИТАНИИ РАЗРЯДА",
+      "authors": [
+        "Д. В. Ситанов"
+      ],
+      "journal": "From Chemistry Towards Technology Step-By-Step",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.52957/27821900_2023_01_51",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "активно",
+        "химичес"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791913060063",
+      "title": "Торможение излучением и “акустический релятивизм” при движении тела в сжимаемой среде",
+      "authors": [
+        "Ю. А. Фридман"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791913060063",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "движени",
+        "среде"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

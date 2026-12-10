@@ -1,0 +1,194 @@
+{
+  "IDFE": "128",
+  "name": "Сила Кориолиса",
+  "text": "Сила Кориолиса вводится для учета влияния вращения не инерциальной системы отсчета на относительное движение ма териальной точки, она равна произведению массы точки на ее ускорение Кориолиса.Эффект состоит в том, что во вращающей ся системе отсчета материальная точка, движущаяся непарал лельно оси этого вращения, отклоняется по направлению, пер пендикулярному к ее относительной скорости.",
+  "textInp": "Ускорение Кориолиса (м/с**2).",
+  "textObj": "Материальная точка.",
+  "textOut": "Сила Кориолиса (Н).",
+  "query": "Coriolis force",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/0031-9120/4/3/001",
+      "title": "Coriolis force",
+      "authors": [
+        "J L B Cooper"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1969,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/4/3/001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "corioli",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.12847",
+      "title": "Coriolis force simulation",
+      "authors": [
+        "Thomas T. Arny"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1982,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.12847",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/50/4/381/11467269/381_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "corioli",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1972143",
+      "title": "Coriolis Force Apparatus",
+      "authors": [],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1965,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1972143",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/33/8/iii/11615828/iii_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "corioli",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.12412",
+      "title": "Coriolis force revisited",
+      "authors": [
+        "Jacob Neuberger"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1981,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.12412",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/49/8/782/11427730/782_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "corioli",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/j.1477-8696.2001.tb06571.x",
+      "title": "The obstructive Coriolis force (Coriolis Part 4)",
+      "authors": [
+        "Anders Persson"
+      ],
+      "journal": "Weather",
+      "published": [
+        [
+          2001,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1002/j.1477-8696.2001.tb06571.x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                4,
+                30
+              ]
+            ],
+            "date-time": "2012-04-30T00:00:00Z",
+            "timestamp": 1335744000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 3986,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "corioli",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T02"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

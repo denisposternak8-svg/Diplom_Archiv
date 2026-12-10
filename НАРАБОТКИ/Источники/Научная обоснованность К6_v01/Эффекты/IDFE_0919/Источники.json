@@ -1,0 +1,136 @@
+{
+  "IDFE": "919",
+  "name": "Фотодеформационный эффект",
+  "text": "При облучении твердого тела светом с различной длинойН\nволны, в твердом теле возникают деформации удлинения, ано-Н\nмально отличающиеся при одной и той же температуре ( фотоде-Н\nформационный эффект ). При этом меньшей длине волны излу-Н\nчения ( область ультрафиолетового излучения ) соответствуетН\nудлинение, значительно меньшее, чем удлинение, возникающее вН\nтвердом теле при облучении его длинноволновой частью свето-Н\nвого спектра ( область инфракрасного излучения ). ВеличинаН\nнесоответствия удлинений при ультрафиолетовом и инфракрасномН\nоблучениях не зависит от механических напряжений, вызывае-Н\nмых внешними нагрузками, обратимо изменяется при периодичес-Н\nком воздействии света и является для данного материала пос-Н\nтоянной. Величина такого несоответствия, например, для ме-Н\nталлов составляет: (для свинца - 0,01; для серебра, меди,Н\nцинка - 0,03; для платины - 0,05; для алюминия - 0,09) мкмН\nна 1град С; для пленок из различных полимерных материалов:Н\n(поликарбонат - 0,07; пентапласт - 0,29;полиметилметакрилатН\n- 0,52; полиэтилен высокой плотности - 0,75) мкм на 1 градН\nС.",
+  "textInp": "Электромагнитное излучение. Ультрафиолетовое, инфракрасноеДлина волны (м).",
+  "textObj": "Материалы различных классов (металлы, например, платина,Н\nсеребро, медь, цинк, свинец, алюминий; твердые органическиеН\nполимеры; биополимеры; ткани растений).",
+  "textOut": "Разность абсолютных удлинений (м) при инфракрасном иультрафиолетовом облучении.",
+  "query": "Фотодеформационный эффект",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0005.192501e.0080",
+      "title": "Эффект Зеемана",
+      "authors": [
+        "S.E. Frish"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1925
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0005.192501e.0080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26006/29490995_2024_16_3_7",
+      "title": "ЭФФЕКТ САДОВСКОГО",
+      "authors": [
+        "Адушкин В. В."
+      ],
+      "journal": "ДИНАМИЧЕСКИЕ ПРОЦЕССЫ В ГЕОСФЕРАХ",
+      "published": [
+        [
+          2024,
+          11,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.26006/29490995_2024_16_3_7",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0089.196605e.0147",
+      "title": "Эффект Ганна",
+      "authors": [
+        "Dzh Gann"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1966,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0089.196605e.0147",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0178.200803e.0309",
+      "title": "Эффект Сена",
+      "authors": [
+        "Борис М. Смирнов"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          2008
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0178.200803e.0309",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

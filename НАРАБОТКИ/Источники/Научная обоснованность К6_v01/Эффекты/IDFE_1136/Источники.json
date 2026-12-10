@@ -1,0 +1,168 @@
+{
+  "IDFE": "1136",
+  "name": "Разрушение монолитных объектов одновременным воздействиемувеличивающегося давления и нагнетанием жидкости",
+  "text": "Разрушение монолитных объектов за счет механического воздействия на монолит давлением породоразрушающего инструмента с одновременным нагнетанием жидкости в зону механического воздействия. С целью повышения эффективности и снижения энергоемкости разрушения, в процессе механического воздействия давление породоразрушающего инструмента на монолит увеличивают со скоростью (0,1-3,0) мПа*с**-1.",
+  "textInp": "Вход1. Силовое (механическое) воздействие. Давление (Па). Увеличение со скоростью (0,1-3,0) мПа*с**-1.Вход2. Поток вещества. Жидкость. Объемный расход (м**3/с).",
+  "textObj": "Твердое тело - монолит.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение. Увеличениевыше предела прочности монолита.",
+  "query": "Разрушение монолитных объектов одновременным воздействиемувеличивающегося давления и нагнетанием жидкости",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044453713110137",
+      "title": "Эффективность монолитных капиллярных колонок в газовой хроматографии высокого давления",
+      "authors": [
+        "А. Ю. Канатьева",
+        "А. А. Королев",
+        "М. Е. Дианов",
+        "А. А. Курганов"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453713110137",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени",
+        "монолит"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0040364423050101",
+      "title": "Динамика пузырьков в сферическом кластере при повышении давления жидкости",
+      "authors": [
+        "Р. И. Нигматулин",
+        "А. А. Аганин",
+        "И. А. Аганин",
+        "А. И. Давлетшин"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2023,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364423050101",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0040-3644/article/viewFile/252368/230528",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2020.03.48989.17970",
+      "title": "Влияние поверхностного натяжения на разрушение макрообъема жидкости при его свободном падении",
+      "authors": [
+        "В.А. Архипов",
+        "С.А. Басалаев",
+        "Н.Н. Золоторёв",
+        "К.Г. Перфильева",
+        "А.С. Усанина"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2020.03.48989.17970",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидкост",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.54708/siit-2026-no2-p59",
+      "title": "Определение гидравлического трения жидкости по фактическим данным давления гидроудара",
+      "authors": [
+        "Григорий Анатольевич МАКЕЕВ"
+      ],
+      "journal": "Systems Engineering and Information Technologies",
+      "published": [
+        [
+          2026
+        ]
+      ],
+      "url": "https://doi.org/10.54708/siit-2026-no2-p59",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "давлени",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352815090218",
+      "title": "Препарирование объектов для РЭМ-исследований с помощью ионной жидкости",
+      "authors": [
+        "О. E. Журавлев",
+        "А. И. Иванова",
+        "Р. М. Гречишкин"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352815090218",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "объекто"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

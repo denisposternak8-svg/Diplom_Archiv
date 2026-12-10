@@ -1,0 +1,14 @@
+[
+    {
+        "name":  "IdAlt",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "IdRole",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "RoleType",
+        "type":  "System.Int16"
+    }
+]

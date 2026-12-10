@@ -1,0 +1,166 @@
+{
+  "IDFE": "1144",
+  "name": "Обработка поверхности и резка твердого тела с одновременнымее упрочнением",
+  "text": "Природный камень разогревают до плавления в районе обработки контактирующим рабочим элементом, нагретым выше температуры плавления камня, прикладывая к нему рабочее усилие. Одновременно на обрабатываемую поверхность воздействуют ультразвуковыми колебаниями в трех взаимно перпендикулярных направлениях, одно из которых совпадает с направлением рабочего усилия. При совместном воздействии на поверхность камня рабочего усилия и ультразвуковых колебаний она упрочняется и не требует дополнительной обработки.",
+  "textInp": "Вход1. Силовое (механическое) воздействие. Давление рабочего элемента, нагретого выше температуры плавления обра батываемого твердого тела (Па).Вход2. Упругие (акустические) волны. Ультразвуковые вибра ционные колебания в трех взаимно перпендикулярных направлениях. Частота (Гц).",
+  "textObj": "Твердое тело - природный камень.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Вышепредела прочности твердого тела.",
+  "query": "Обработка поверхности и резка твердого тела с одновременнымее упрочнением",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676514080079",
+      "title": "Смачиваемость поверхности твердого тела наноразмерной каплей и линейное натяжение",
+      "authors": [
+        "З. О. Бесланеева",
+        "Т. М. Таова",
+        "Х. Б. Хоконов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514080079",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поверхн",
+        "твердог",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0090.196609g.0179",
+      "title": "Плазма твердого тела",
+      "authors": [
+        "A.G. Chynoweth",
+        "S.J. Buchsbaum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1966,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0090.196609g.0179",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердог",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/chem.geol.1973.3.03",
+      "title": "МЕТОД ОПРЕДЕЛЕНИЯ ДВИЖУЩЕЙ СИЛЫ ПРОЦЕССА РАСТЕКАНИЯ ЖИДКОСТИ ПО ПОВЕРХНОСТИ ТВЕРДОГО ТЕЛА",
+      "authors": [
+        "E. Raud"
+      ],
+      "journal": "Eesti NSV Teaduste Akadeemia Toimetised. Keemia. Geoloogia",
+      "published": [
+        [
+          1973,
+          11,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.3176/chem.geol.1973.3.03",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/chem.geol-3-1973-202-205_20230329184839.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поверхн",
+        "твердог",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2016.11.43750.155",
+      "title": "Наносекундная динамика разрушения гетерогенного твердого тела (гранита) при ударе по его поверхности",
+      "authors": [
+        "В.И. Веттегрень",
+        "И.П. Щербаков",
+        "Р.И. Мамалимов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2016.11.43750.155",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поверхн",
+        "твердог",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34077/semicond2019-92",
+      "title": "Тепловизионное исследование сорбционных и каталитических\nпроцессов на поверхности твердого тела / Вайнер Б.Г.",
+      "authors": [],
+      "journal": "Тезисы докладов XIV РОССИЙСКОЙ КОНФЕРЕНЦИИ ПО ФИЗИКЕ ПОЛУПРОВОДНИКОВ «ПОЛУПРОВОДНИКИ-2019»",
+      "published": [
+        [
+          2019,
+          8,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.34077/semicond2019-92",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поверхн",
+        "твердог",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

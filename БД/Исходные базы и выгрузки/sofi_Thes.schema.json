@@ -1,0 +1,22 @@
+[
+    {
+        "name":  "id",
+        "type":  "System.String"
+    },
+    {
+        "name":  "name",
+        "type":  "System.String"
+    },
+    {
+        "name":  "parent",
+        "type":  "System.String"
+    },
+    {
+        "name":  "compatible",
+        "type":  "System.String"
+    },
+    {
+        "name":  "path",
+        "type":  "System.String"
+    }
+]

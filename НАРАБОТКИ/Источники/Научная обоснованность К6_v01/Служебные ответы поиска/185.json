@@ -1,0 +1,140 @@
+{
+  "IDFE": "185",
+  "name": "Дифракция медленных электронов",
+  "query": "Дифракция медленных электронов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0025.194104g.0511",
+      "title": "Френелевская дифракция электронов",
+      "authors": [
+        "A.I. Kitaigorodskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1941
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0025.194104g.0511",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "дифракц",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0017.193702b.0175",
+      "title": "Дифракция электронов газовыми молекулами",
+      "authors": [
+        "L.O. Brockway"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1937
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0017.193702b.0175",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "дифракц",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0017.193703c.0280",
+      "title": "Дифракция электронов газовыми молекулами",
+      "authors": [
+        "L.O. Brockway"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1937
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0017.193703c.0280",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "дифракц",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0064.195803g.0589",
+      "title": "Теория рассеяния медленных электронов",
+      "authors": [
+        "H.S.W. Massey"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1958
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0064.195803g.0589",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "медленн",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0003.192304q.0490",
+      "title": "Синтез аммиака толчками медленных электронов",
+      "authors": [
+        "A. Predvoditelev"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1923
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0003.192304q.0490",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "медленн",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

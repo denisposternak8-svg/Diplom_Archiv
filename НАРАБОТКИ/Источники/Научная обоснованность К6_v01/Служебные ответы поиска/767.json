@@ -1,0 +1,174 @@
+{
+  "IDFE": "767",
+  "name": "Акустическое излучение кавитации",
+  "query": "Акустическое излучение кавитации",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s123456782021003x",
+      "title": "УДАРНОЕ АКУСТИЧЕСКОЕ ИЗЛУЧЕНИЕ ПРИ СТОЛКНОВЕНИИ КАПЛИ ИЗМЕНЯЮЩЕЙСЯ ФОРМЫ С ПОВЕРХНОСТЬЮ ВОДЫ",
+      "authors": [
+        "В. Е. ПРОХОРОВ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s123456782021003x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич",
+        "излучен"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0058.195602d.0231",
+      "title": "Излучение Черенкова",
+      "authors": [
+        "J.V. Jelley"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1956
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0058.195602d.0231",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1972.1.01",
+      "title": "ГРАВИТАЦИОННОЕ КВАДРУПОЛЬНОЕ ИЗЛУЧЕНИЕ",
+      "authors": [
+        "Piret Keres",
+        "Väino Unt"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1972,
+          1,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1972.1.01",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-1-1972-3-16_20230503180542.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                1,
+                7
+              ]
+            ],
+            "date-time": "1972-01-07T00:00:00Z",
+            "timestamp": 63590400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25791/esip.3.2023.1356",
+      "title": "АКУСТИЧЕСКОЕ ИССЛЕДОВАНИЕ ТЕРРИТОРИИ ВЫСОКОВОЛЬТНЫХ ПОДСТАНЦИЙ",
+      "authors": [
+        "Е.Н. Соснина",
+        "О.В. Маслеева",
+        "Р.Ш. Бедретдинов",
+        "Е.В. Крюков",
+        "Д.А. Гусев"
+      ],
+      "journal": "Экологические системы и приборы",
+      "published": [
+        [
+          2023,
+          4,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.25791/esip.3.2023.1356",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0033849415090053",
+      "title": "Стимулированное терагерцевое излучение",
+      "authors": [
+        "Ю. В. Гуляев",
+        "Е. А. Вилков",
+        "П. Е. Зильберман",
+        "Г. М. Михайлов",
+        "А. В. Черных",
+        "С. Г. Чигарев"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0033849415090053",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

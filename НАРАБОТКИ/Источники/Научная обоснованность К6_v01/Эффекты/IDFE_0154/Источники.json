@@ -1,0 +1,189 @@
+{
+  "IDFE": "154",
+  "name": "Действие магнитного поля на намагниченное тело",
+  "text": "Hа всякое намагниченное тело, помещенное в магнитное поле, действует сила со стороны поля. Если намагниченное тело взять в виде бесконечного длинного стержня и поместить в однородное магнитное поле, паралельное оси стержня, то на него будет действовать втягивающая (или выталкивающая) сила, пропорциональная квадрату магнитной индукции внешнего поля, площади сечения магнитного стержня и обратно пропорциональная магнитной проницаемости материала.",
+  "textInp": "Магнитное поле. Однородное. Магнитная индукция (Тл).",
+  "textObj": "Hамагниченное твердое тело. Магнитный стержень.",
+  "textOut": "Силовое (механическое) воздействие. Сила (Н).",
+  "query": "Действие магнитного поля на намагниченное тело",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/phys.math.1973.4.12",
+      "title": "ДЕЙСТВИЕ ПРОДОЛЬНОГО ВНЕШНЕГО МАГНИТНОГО ПОЛЯ НА ПОЛЯРИЗАЦИЮ МЮОНА В МЕЗОАТОМЕ",
+      "authors": [
+        "Eve Tammet"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1973,
+          1,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1973.4.12",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-4-1973-425-430_20230503184451.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                1,
+                10
+              ]
+            ],
+            "date-time": "1973-01-10T00:00:00Z",
+            "timestamp": 95472000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "действи",
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015330315030148",
+      "title": "Действие слабого постоянного магнитного поля на перекисное окисление липидов проростков редиса",
+      "authors": [
+        "Ю. И. Новицкий",
+        "Г. В. Новицкая",
+        "Ю. А. Сердюков",
+        "Т. К. Кочешкова",
+        "Д. Р. Молоканов",
+        "М. В. Добровольский"
+      ],
+      "journal": "Физиология растений",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015330315030148",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "действи",
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015330313010065",
+      "title": "Действие слабого постоянного магнитного поля на активность антиоксидантных ферментов у проростков редиса",
+      "authors": [
+        "Ю. А. Сердюков",
+        "Ю. И. Новицкий"
+      ],
+      "journal": "Физиология растений",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015330313010065",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "действи",
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869803116020107",
+      "title": "Противоопухолевое и радиомодифицирующее действие слабого низкочастотного вихревого магнитного поля",
+      "authors": [
+        "Ю. Л. Рыбаков"
+      ],
+      "journal": "Радиационная биология. Радиоэкология",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869803116020107",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "действи",
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37539/2782-3075.2023.17.5.003",
+      "title": "ЗАВИСИМОСТЬ ВЛИЯНИЯ МАГНИТНОГО ПОЛЯ НА ВЯЗКОСТЬ КРОВИ ПРИ РАЗЛИЧНЫХ ПАРАМЕТРАХ МАГНИТНОГО ПОЛЯ",
+      "authors": [
+        "Ю.Б. Захаров",
+        "Ю.М. Перов",
+        "Б.Л. Минасян",
+        "М.М. Скугарь",
+        "Э.А. Рефатов"
+      ],
+      "journal": "Нацразвитие. Наука и образование",
+      "published": [
+        [
+          2023,
+          7,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.37539/2782-3075.2023.17.5.003",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

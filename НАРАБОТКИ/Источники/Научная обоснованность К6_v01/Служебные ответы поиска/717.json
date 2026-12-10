@@ -1,0 +1,149 @@
+{
+  "IDFE": "717",
+  "name": "Уменьшение сверхтеплопроводности HeII при уменьшении температуры",
+  "query": "Уменьшение сверхтеплопроводности HeII при уменьшении температуры",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/phys.math.tech.1964.4.15",
+      "title": "УМЕНЬШЕНИЕ СОПРОТИВЛЕНИЯ ЗАЗЕМЛЕНИЯ ПРИ ПОМОЩИ СУСПЕНЗИЙ ГЛИНЫ",
+      "authors": [
+        "H. Raba"
+      ],
+      "journal": "Eesti NSV Teaduste Akadeemia Toimetised. Füüsika-, Matemaatika- ja Tehnikateaduste Seeria",
+      "published": [
+        [
+          1964,
+          12,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.tech.1964.4.15",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math.tech-4-1964-414-420_20230324184840.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "уменьше"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21662/mfs2023.3.026",
+      "title": "Уменьшение турбулентных пульсаций скорости при модуляции скорости вращения",
+      "authors": [
+        "",
+        "Д.Ю. Жиленко",
+        "О.Э. Кривоносова",
+        "Д.Е. Сороковых",
+        ""
+      ],
+      "journal": "Multiphase Systems",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21662/mfs2023.3.026",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "уменьше"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034580425060055",
+      "title": "МОДЕЛИРОВАНИЕ ТЕМПЕРАТУРЫ ПРИ ПРОКАТКЕ ПОЛОСЫ",
+      "authors": [
+        "U.H. Ugurciev",
+        "N.N. Novikova"
+      ],
+      "journal": "Проблемы машиностроения и надежности машин / Journal of Machinery Manufacture and Reliability",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034580425060055",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s057232991903005x",
+      "title": "ДЕФОРМАЦИЯ ПОЛЗУЧЕСТИ ПРИ ИЗМЕНЕНИИ ТЕМПЕРАТУРЫ",
+      "authors": [
+        "М. Я. Бровман"
+      ],
+      "journal": "Известия Российской академии наук. Механика твердого тела",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s057232991903005x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0032823522010040",
+      "title": "Моделирование температуры пресноводного ледового покрова при вариации температуры атмосферного воздуха",
+      "authors": [
+        "В. К. Гончаров"
+      ],
+      "journal": "Прикладная математика и механика",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0032823522010040",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

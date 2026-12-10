@@ -1,0 +1,192 @@
+{
+  "IDFE": "341",
+  "name": "Температурная зависимость диэлектрической проницаемости сегнетополупроводников вблизи точки Кюри",
+  "text": "Вблизи температуры фазового перехода сегнетоэлектричес кой (полярной) и параэлектрической (неполярной) модификации сегнетополупроводника (точка Кюри) имеет место перестройка его структуры, в связи с чем диэлектрическая проницаемость испытывает скачкообразное изменение: с увеличением темпера туры резко возрастает около точки Кюри до значений порядка 10**4 - 10**5, а затем уменьшается.При температуре выше точки Кюри диэлектрическая проницаемость подчиняется закону Кюри-Вейса.",
+  "textInp": "Температура (К).Изменение.В окрестности точки Кюри.",
+  "textObj": "Сегнетополупроводник.",
+  "textOut": "Диэлектрическая проницаемость (величина безразмерная).Изме нение.",
+  "query": "Температурная зависимость диэлектрической проницаемости сегнетополупроводников вблизи точки Кюри",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/phys.math.1973.2.05",
+      "title": "ПОГЛОЩЕНИЕ СВЕТА ВБЛИЗИ ТОЧКИ КЮРИ ФЕРРОМАГНЕТИКОВ",
+      "authors": [
+        "V. Kamenski",
+        "Anu Tigane"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1973,
+          1,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1973.2.05",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-2-1973-159-163_20230503183345.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                1,
+                10
+              ]
+            ],
+            "date-time": "1973-01-10T00:00:00Z",
+            "timestamp": 95472000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "вблизи",
+        "кюри",
+        "точки"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0065.195806i.0207",
+      "title": "Ферромагнетики и антиферромагнетики вблизи точки кюри",
+      "authors": [
+        "Konstantin P. Belov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1958
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0065.195806i.0207",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вблизи",
+        "кюри",
+        "точки"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17308/kcmf.2017.19/175",
+      "title": "СПОНТАННАЯ КИНЕТИКА ДОМЕННОЙ СТРУКТУРЫ ТРИГЛИЦИНСУЛЬФАТА ВБЛИЗИ ТОЧКИ КЮРИ",
+      "authors": [
+        "Ольга Михайловна Голицына",
+        "Сергей Николаевич Дрождин",
+        "Алла Дмитриевна Коробова",
+        "Валерия Олеговна Чулакова"
+      ],
+      "journal": "Конденсированные среды и межфазные границы",
+      "published": [
+        [
+          2017,
+          11,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.17308/kcmf.2017.19/175",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.vsu.ru/kcmf/article/download/175/64",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "вблизи",
+        "кюри",
+        "точки"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292117110087",
+      "title": "НЕЛОКАЛЬНЫЙ СЛАБОРЕЛЯТИВИСТСКИИ ТЕНЗОР ДИЭЛЕКТРИЧЕСКОЙ ПРОНИЦАЕМОСТИ ЗАМАГНИЧЕННОЙ ПЛАЗМЫ ВБЛИЗИ ЭЛЕКТРОННО-ЦИКЛОТРОННЫХ РЕЗОНАНСОВ, \"Физика плазмы\"",
+      "authors": [
+        "А.С. Сахаров"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292117110087",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вблизи",
+        "диэлект",
+        "проница"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034613425040119",
+      "title": "РАЗМЕРНАЯ ЗАВИСИМОСТЬ ТОЧКИ КЮРИ СИСТЕМЫ НАНОЧАСТИЦ СЕГНЕТОВОЙ СОЛИ В ПОРИСТЫХ ДИЭЛЕКТРИЧЕСКИХ МАТРИЦАХ",
+      "authors": [
+        "N. I. Puckov"
+      ],
+      "journal": "Физика и химия стекла / Glass Physics and Chemistry",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034613425040119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "диэлект",
+        "кюри",
+        "сегнето",
+        "точки"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

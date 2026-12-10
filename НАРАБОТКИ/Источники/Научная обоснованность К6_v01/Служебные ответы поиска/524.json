@@ -1,0 +1,171 @@
+{
+  "IDFE": "524",
+  "name": "Дисперсия скорости звука",
+  "query": "Дисперсия скорости звука",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0320791924010047",
+      "title": "О скорости звука в многофазных системах",
+      "authors": [
+        "С. О. Гладков"
+      ],
+      "journal": "Akustičeskij žurnal",
+      "published": [
+        [
+          2024,
+          7,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0320791924010047",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0320-7919/article/viewFile/260044/238769",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791917030030",
+      "title": "О МЕТРОЛОГИИ СКОРОСТИ ЗВУКА В ЖИДКОСТИ, \"Акустический журнал\"",
+      "authors": [
+        "В.И. Бабий"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791917030030",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2017-01-01T00:00:00Z",
+            "timestamp": 1483228800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://www.libnauka.ru/biblioteka/polzovatelskoe-soglashenie/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676521010294",
+      "title": "Измерение скорости звука в тканях эмбрионов костистых рыб",
+      "authors": [
+        "С. А. Титов",
+        "А. Б. Бурлаков",
+        "П. В. Зинин",
+        "А. Н. Богаченков"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676521010294",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791915060088",
+      "title": "Оценка эффективной скорости звука в дне в мелководных акваториях",
+      "authors": [
+        "А. А. Луньков",
+        "В. Г. Петников",
+        "А. Д. Черноусов"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791915060088",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044466916080081",
+      "title": "Исследование метода вычисления скорости звука в среде с включениями",
+      "authors": [
+        "В. П. Иванов"
+      ],
+      "journal": "Журнал вычислительной математики и математической физики",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044466916080081",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+    {
+        "name":  "Id",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "FizVel1",
+        "type":  "System.String"
+    },
+    {
+        "name":  "FizVel2",
+        "type":  "System.String"
+    }
+]

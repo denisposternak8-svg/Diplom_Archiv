@@ -1,0 +1,259 @@
+{
+  "IDFE": "286",
+  "name": "Зависимость вязкости жидкости от температуры",
+  "text": "Вязкость - свойство текучих тел (жидкостей и газов) оказывать сопротивление перемещению одной их части относи тельно другой.Вязкость жидкостей резко снижается с повыше нием температуры.Строгой теории вязкости жидкости нет, на практике широко применяют ряд эмпирических и полуэмпиричес ких формул, достаточно хорошо отражающих зависимость вязко сти отдельных классов жидкостей и растворов от температуры.",
+  "textInp": "Температура (К).Увеличение.",
+  "textObj": "Жидкость.",
+  "textOut": "Динамическая вязкость (Па*с).Уменьшение.",
+  "query": "temperature dependence liquid viscosity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1080/00222347408215165",
+      "title": "Temperature dependence of liquid viscosity",
+      "authors": [
+        "L. A. Utracki†"
+      ],
+      "journal": "Journal of Macromolecular Science, Part B",
+      "published": [
+        [
+          1974,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00222347408215165",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "liquid",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s10751-025-02284-x",
+      "title": "Temperature dependence of viscosity for liquid potassium",
+      "authors": [
+        "Priyanka Lodha"
+      ],
+      "journal": "Interactions",
+      "published": [
+        [
+          2025,
+          4,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s10751-025-02284-x",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s10751-025-02284-x.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s10751-025-02284-x.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                4,
+                11
+              ]
+            ],
+            "date-time": "2025-04-11T00:00:00Z",
+            "timestamp": 1744329600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                4,
+                11
+              ]
+            ],
+            "date-time": "2025-04-11T00:00:00Z",
+            "timestamp": 1744329600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "liquid",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/cjce.5450610518",
+      "title": "Temperature and pressure dependence of liquid viscosity",
+      "authors": [
+        "L. A. Utracki"
+      ],
+      "journal": "The Canadian Journal of Chemical Engineering",
+      "published": [
+        [
+          1983,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1002/cjce.5450610518",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2009,
+                1,
+                10
+              ]
+            ],
+            "date-time": "2009-01-10T00:00:00Z",
+            "timestamp": 1231545600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 9233,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "liquid",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1139/p72-254",
+      "title": "Temperature Dependence of Bulk Viscosity in Liquid Argon",
+      "authors": [
+        "J. A. Cowan",
+        "R. N. Ball"
+      ],
+      "journal": "Canadian Journal of Physics",
+      "published": [
+        [
+          1972,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1139/p72-254",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                8,
+                15
+              ]
+            ],
+            "date-time": "1972-08-15T00:00:00Z",
+            "timestamp": 82684800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.nrcresearchpress.com/page/about/CorporateTextAndDataMining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "liquid",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf00724888",
+      "title": "Temperature dependence of viscosity of liquid petroleum products",
+      "authors": [
+        "A. N. Zhitomirskii"
+      ],
+      "journal": "Chemistry and Technology of Fuels and Oils",
+      "published": [
+        [
+          1981,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00724888",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00724888.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1981,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1981-09-01T00:00:00Z",
+            "timestamp": 368150400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "liquid",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

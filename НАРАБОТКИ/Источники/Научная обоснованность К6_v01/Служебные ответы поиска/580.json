@@ -1,0 +1,168 @@
+{
+  "IDFE": "580",
+  "name": "Температурная зависимость термостойкости керамики на основеокислов металлов",
+  "query": "Температурная зависимость термостойкости керамики на основеокислов металлов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044457x13060184",
+      "title": "Температурная зависимость констант ионной ассоциации в неводных растворах перхлоратов металлов",
+      "authors": [
+        "А. И. Мишустин"
+      ],
+      "journal": "Журнал неорганической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044457x13060184",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металло",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2023.15.119",
+      "title": "ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ ПРОВОДИМОСТИ ПЛЕНКИ Cu:SnO2 НА ВОЗДУХЕ",
+      "authors": [
+        "Н.А. Клычков",
+        "В.В. Симаков",
+        "И.В. Синёв"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2023,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2023.15.119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044453719020298",
+      "title": "Температурная зависимость теплоемкости моноэтаноламина",
+      "authors": [
+        "А. В. Тюрин",
+        "И. А. Солонина",
+        "М. Н. Родникова"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044453719020298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023291220050146",
+      "title": "Температурная зависимость краевого угла жидкости на деформируемой твердой поверхности",
+      "authors": [
+        "А. И. Русанов"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023291220050146",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1988.3.04",
+      "title": "ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ ЭКСИТОННЫХ СПЕКТРОВ ПОГЛОЩЕНИЯ. ВЫЧИСЛЕНИЕ НА ОСНОВЕ РЕКУРСИВНОГО МЕТОДА",
+      "authors": [
+        "A. Šerman"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1988,
+          1,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1988.3.04",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1988-280-293_20230424165524.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1988,
+                1,
+                31
+              ]
+            ],
+            "date-time": "1988-01-31T00:00:00Z",
+            "timestamp": 570585600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

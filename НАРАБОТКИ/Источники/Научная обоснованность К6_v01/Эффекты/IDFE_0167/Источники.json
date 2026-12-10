@@ -1,0 +1,202 @@
+{
+  "IDFE": "167",
+  "name": "Эффект поверхностного натяжения",
+  "text": "Hа поверхностный слой жидкости, контактирующий с воздушной средой, действует сила, направленная внутрь от поверхности жидкости и обусловленная силами притяжения между молекулами. Силы поверхностного натяжения оказывают на жидкость дополнительное давление, нормальное к ее поверхности. Величина этого давления равна p = б * (1/r(1) + 1/r(2)), где б - коэффициент поверхностного натяжения (у ртути б=0.5 H/м, у расплавленной платины б достигает 1.8 м); r(1) и r(2) - радиусы кривизны рассматриваемого элемента жидкости (поверхности раздела фаз в данной точке).",
+  "textInp": "Кривизна поверхности (м**-1). Увеличение.",
+  "textObj": "Граница раздела жидкость-воздух.",
+  "textOut": "Силовое (механическое) воздействие. Постоянное. Давление(Па). Увеличение.",
+  "query": "surface tension",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/s0026-0576(01)85319-8",
+      "title": "Surface tension",
+      "authors": [
+        "Norbert Sajdera"
+      ],
+      "journal": "Metal Finishing",
+      "published": [
+        [
+          2001,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0026-0576(01)85319-8",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2001,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2001-01-01T00:00:00Z",
+            "timestamp": 978307200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "surface",
+        "tension"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9120/15/3/408",
+      "title": "Surface tension",
+      "authors": [
+        "K Gaglardi"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1980,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/15/3/408",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "surface",
+        "tension"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9120/11/5/103",
+      "title": "Surface tension",
+      "authors": [
+        "J W Warren"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1976,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/11/5/103",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "surface",
+        "tension"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/043437c0",
+      "title": "Surface Tension",
+      "authors": [
+        "RAYLEIGH"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1891,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1038/043437c0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/043437c0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/043437c0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1891,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1891-03-01T00:00:00Z",
+            "timestamp": -2487888000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "surface",
+        "tension"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00086495.2022.2105011",
+      "title": "Surface Tension",
+      "authors": [
+        "Ada M. Patterson"
+      ],
+      "journal": "Caribbean Quarterly",
+      "published": [
+        [
+          2022,
+          7,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00086495.2022.2105011",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "surface",
+        "tension"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

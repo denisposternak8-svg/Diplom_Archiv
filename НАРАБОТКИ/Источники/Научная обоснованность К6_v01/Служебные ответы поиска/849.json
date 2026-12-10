@@ -1,0 +1,146 @@
+{
+  "IDFE": "849",
+  "name": "Влияние лазерного облучения на восстановление интенсивности рассеянного излучения на границе раздела сред",
+  "query": "Влияние лазерного облучения на восстановление интенсивности рассеянного излучения на границе раздела сред",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.55934/2587-8824-2024-31-4-614-621",
+      "title": "Влияние лазерного облучения на продуктивность молодняка овец",
+      "authors": [
+        "Сергей Владимирович Оськин",
+        "Дмитрий Сергеевич Цокур",
+        "Михаил Анатольевич Афанасьев",
+        "Игорь Николаевич Шишигин"
+      ],
+      "journal": "АПК России",
+      "published": [
+        [
+          2024,
+          11,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.55934/2587-8824-2024-31-4-614-621",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "лазерно",
+        "облучен"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2018.09.46070.17024",
+      "title": "Характер деформаций на границе раздела упругих сред при условии скольжения",
+      "authors": [
+        "Н.В. Чертова",
+        "Ю.В. Гриняев"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.09.46070.17024",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "границе",
+        "раздела",
+        "сред"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2021.02.50502.9533",
+      "title": "Влияние интенсивности ионизирующего облучения на отклик МОП-структур",
+      "authors": [
+        "О.В. Александров"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2021.02.50502.9533",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси",
+        "облучен"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0568528117010170",
+      "title": "ВЛИЯНИЕ ИНТЕНСИВНОСТИ МАССООБМЕНА НА ДИНАМИЧЕСКИЕ УСЛОВИЯ НА ГРАНИЦЕ РАЗДЕЛА ФАЗ, \"Известия Российской академии наук. Механика жидкости и газа\"",
+      "authors": [
+        "А. В. Жуков"
+      ],
+      "journal": "Известия Российской академии наук. Механика жидкости и газа",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0568528117010170",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "границе",
+        "интенси",
+        "раздела"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17586/1023-5086-2023-90-07-68-75",
+      "title": "Влияние рассеянного излучения на характеристики качества оптических систем",
+      "authors": [],
+      "journal": "Оптический журнал",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.17586/1023-5086-2023-90-07-68-75",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "рассеян"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

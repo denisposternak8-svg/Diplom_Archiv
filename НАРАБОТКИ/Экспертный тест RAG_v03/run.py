@@ -1,0 +1,68 @@
+import json,re,subprocess,time,html
+from pathlib import Path
+from urllib.request import Request,urlopen
+root=Path(__file__).resolve().parent
+old=root.with_name('Экспертный тест RAG_v01')
+from verify import evaluate
+root=root/'Новый прогон'
+root.mkdir(exist_ok=True)
+runtime=root.parent/'Локальный ИИ'
+ids=['RU2439586C1','RU2439636C1','RU2420562C1']
+def read(p):return json.loads(p.read_text(encoding='utf-8-sig'))
+def save(p,x):
+ tmp=p.with_suffix('.tmp');tmp.write_text(json.dumps(x,ensure_ascii=False,indent=2),encoding='utf8');tmp.replace(p)
+def obj(fields):return dict(type='object',properties=fields,required=list(fields),additionalProperties=False)
+string={'type':'string','minLength':1}
+refs=dict(type='array',items=dict(type='integer',minimum=1),minItems=1,maxItems=3)
+def arr(fields):return dict(type='array',maxItems=4,items=obj(fields))
+schema=obj(dict(mentions=arr(dict(name=string,ids=refs)),mechanisms=arr(dict(input=string,object=string,change=string,ids=refs))))
+prompt="""Прочитай пронумерованные предложения патента. Верни два независимых списка. mentions: дословные названия прямо упомянутых физических эффектов, сил или физических явлений и номера предложений. Название достаточно, даже когда принцип не раскрыт. mechanisms: физическое воздействие (input), объект воздействия (object), изменение в объекте (change), номера предложений, подтверждающих причинную связь. Оба списка могут ссылаться на одно предложение. Учитывай разные физические явления в одном фрагменте. Устройство, конечную цель и материал сами по себе эффектом не считай. Если оснований для записи нет, оставь соответствующий список пустым. Подсказки могут описывать другой механизм. Все утверждения обоснуй только текстом патента. Цитаты не переписывай."""
+def report():
+ experts={x['patent']:x for x in read(old/'expert.json')}
+ out=['<!doctype html><meta charset=utf-8><title>Проверка извлечения ФЭ</title><style>body{max-width:1000px;margin:30px auto;font:16px/1.5 system-ui}pre{white-space:pre-wrap;background:#f4f6f6;padding:12px}</style><h1>Bonsai 2 9B. Упоминания и механизмы</h1>']
+ for pid in ids:
+  out+=['<h2>'+pid+'</h2><p>Экспертная разметка всего документа: '+html.escape(', '.join(e['name'] for e in experts[pid]['effects']))+'</p>']
+  for mode in ['без подсказок']:
+   p=root/f'{pid}_{mode}.json';out+=['<h3>'+mode+'</h3>']
+   if not p.exists():out+=['Ожидается'];continue
+   d=read(p);out+=['<p>'+str(d['seconds'])+' с. '+html.escape(d['status'])+'</p><pre>'+html.escape(json.dumps(d['findings'],ensure_ascii=False,indent=2))+'</pre><a href="'+p.name+'">Полный протокол</a>']
+  out+=['<p><a href="../../Экспертный тест RAG_v01/Отчёт.html">Ответы предыдущего прогона</a></p>']
+ (root/'Отчёт.html').write_text('\n'.join(out),encoding='utf8')
+def run(pid,mode):
+ prev=read(old/f'{pid}_author.json')
+ sents=[s.strip() for s in re.split(r'\n+|(?<=[.!?])\s+(?=[А-ЯЁ])',prev['text']) if s.strip()]
+ hints=read(old/f'original_{pid}_author.json')['examples'] if mode=='RAG' else []
+ context=[]
+ user=json.dumps({'hints':context,'sentences':dict(enumerate(sents,1))},ensure_ascii=False)
+ payload=dict(messages=[dict(role='system',content=prompt),dict(role='user',content=user)],temperature=0,seed=42,max_tokens=700,chat_template_kwargs={'enable_thinking':False},response_format={'type':'json_schema','json_schema':{'name':'extraction','schema':schema}})
+ start=time.monotonic()
+ with urlopen(Request(url+'/v1/chat/completions',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json'}),timeout=1000) as r:raw=json.load(r)
+ choice=raw['choices'][0];checked={};status='Обработан'
+ try:
+  if choice['finish_reason']=='length':raise ValueError('Достигнут лимит ответа')
+  parsed=json.loads(choice['message']['content'])
+  for group in schema['required']:
+   checked[group]=[]
+   for item in parsed[group]:
+    quotes=[sents[i-1] for i in item['ids'] if 1<=i<=len(sents)]
+    ok=len(quotes)==len(item['ids']) and len(set(item['ids']))==len(quotes)
+    if group=='mentions':ok=ok and any(item['name'].casefold() in q.casefold() for q in quotes)
+    checked[group].append(dict(**item,quotes=quotes,source_check=ok))
+ except (KeyError,TypeError,ValueError) as e:status=str(e)
+ record=dict(patent=pid,seconds=round(time.monotonic()-start,2),status=status,checked=checked,request=payload,raw=raw)
+ record['findings']=evaluate(record)
+ save(root/f'{pid}_{mode}.json',record)
+ report()
+url='http://127.0.0.1:8522'
+report()
+server=subprocess.Popen([str(runtime/'llama-cpu/llama-server.exe'),'-m',str(runtime/'Модели/Ternary-Bonsai-2-9B-PQ2_0.gguf'),'--host','127.0.0.1','--port','8522','-c','6144','-t','6','-ngl','0','--parallel','1'],stdout=(root/'server.log').open('w'),stderr=subprocess.STDOUT,creationflags=subprocess.CREATE_NO_WINDOW)
+try:
+ for i in range(120):
+  if server.poll() is not None:raise RuntimeError('Ошибка запуска сервера')
+  try:urlopen(url+'/health',timeout=2).close();break
+  except OSError:time.sleep(1)
+ for pid in ids:
+  for mode in ['без подсказок']:
+   if not (root/f'{pid}_{mode}.json').exists():run(pid,mode)
+finally:server.terminate();server.wait()
+

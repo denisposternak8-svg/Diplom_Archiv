@@ -1,0 +1,150 @@
+{
+  "IDFE": "852",
+  "name": "Зависимость времени люминесценции связанных экситонов в неактивированных конденсирован.средах от длины волны",
+  "query": "Зависимость времени люминесценции связанных экситонов в неактивированных конденсирован.средах от длины волны",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftp.2019.08.47999.9130",
+      "title": "Зависимость интенсивности спонтанной люминесценции наностержней ZnO от их длины",
+      "authors": [
+        "А.Н. Грузинцев",
+        "А.Н. Редькин",
+        "Е.Е. Якимов"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2019.08.47999.9130",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "длины",
+        "люминес"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320010814030048",
+      "title": "Зависимость поляризации излучения аккреционного диска от длины волны: тестирование моделей аккреционного диска",
+      "authors": [
+        "С. Д. Булига",
+        "Ю. Н. Гнедин",
+        "Т. М. Нацвлишвили",
+        "М. Ю. Пиотрович",
+        "Н. А. Силантьев"
+      ],
+      "journal": "Письма в астрономический журнал: Астрономия и космическая астрофизика",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320010814030048",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "длины"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352815080119",
+      "title": "Измерение диффузионной длины и времени жизни свободных экситонов в нитриде галлия катодолюминесцентным методом при различных условиях возбуждения люминесценции",
+      "authors": [
+        "Н. А. Никифорова",
+        "М. А. Степович",
+        "Н. Н. Михеев",
+        "M. Hocker",
+        "I. Tischer"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352815080119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "времени",
+        "длины",
+        "люминес",
+        "экситон"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s2686954321060096",
+      "title": "ЗАВИСИМОСТЬ ДИНАМИКИ МОДЕЛИ СВЯЗАННЫХ ОСЦИЛЛЯТОРОВ ОТ ЧИСЛА ОСЦИЛЛЯТОРОВ",
+      "authors": [
+        "А. А. Кащенко"
+      ],
+      "journal": "Доклады Российской академии наук. Математика, информатика, процессы управления",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2686954321060096",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "связанн"
+      ],
+      "title_overlap_ratio": 0.111,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0016794020050144",
+      "title": "Экваториальные плазменные пузыри: зависимость вероятности наблюдения от местного времени",
+      "authors": [
+        "Л. Н. Сидорова"
+      ],
+      "journal": "Геомагнетизм и аэрономия",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0016794020050144",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "времени"
+      ],
+      "title_overlap_ratio": 0.111,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

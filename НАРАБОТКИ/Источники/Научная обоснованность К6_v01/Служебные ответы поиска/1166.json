@@ -1,0 +1,184 @@
+{
+  "IDFE": "1166",
+  "name": "Разгрузка напряженно-деформированного состояния горных породвокруг выработок способом тампонирования",
+  "query": "Разгрузка напряженно-деформированного состояния горных породвокруг выработок способом тампонирования",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22227/1997-0935.2012.4.108-115",
+      "title": "моделирование напряженно-деформированного состояния контура выработки\nв трещиноватых горных массивах",
+      "authors": [
+        "D. N. Nizomov",
+        "A. A. Hodzhiboev",
+        "O. A. Hodzhiboev"
+      ],
+      "journal": "Vestnik MGSU",
+      "published": [
+        [
+          2012,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.22227/1997-0935.2012.4.108-115",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выработ",
+        "горных",
+        "деформи",
+        "напряже",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.556,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.53085/0034-026x_2025_3_91",
+      "title": "ОЦЕНКА НАПРЯЖЕННО-ДЕФОРМИРОВАННОГО СОСТОЯНИЯ МАССИВА ГОРНЫХ ПОРОД В СКЛОНАХ И ВОЗВЫШЕННОСТЯХ",
+      "authors": [
+        "Ю.А. Боровков",
+        "Р.Р. Кадыргулов",
+        "А.А. Верчеба",
+        "А.Л. Вильмис"
+      ],
+      "journal": "Prospect &amp; protection of mineral resources",
+      "published": [
+        [
+          2025,
+          6,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.53085/0034-026x_2025_3_91",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "деформи",
+        "напряже",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/ftprpi20240621",
+      "title": "ОЦЕНКА НАПРЯЖЕННО-ДЕФОРМИРОВАННОГО СОСТОЯНИЯ МАССИВА ГОРНЫХ ПОРОД ПО ЕГО ЭЛЕКТРОМАГНИТНОМУ ИЗЛУЧЕНИЮ",
+      "authors": [
+        "А.А. БИЗЯЕВ",
+        "А.Г. ВОСТРЕЦОВ",
+        "И.И. СМИРНЯГИН",
+        "М.Д. ШАРАПОВА"
+      ],
+      "journal": "Физико-технические проблемы разработки полезных ископаемых",
+      "published": [
+        [
+          2024,
+          12,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.15372/ftprpi20240621",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "деформи",
+        "напряже",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.11603/mie.1996-1960.2015.4.5470",
+      "title": "РЕЗУЛЬТАТЫ МОДЕЛИРОВАНИЯ НАПРЯЖЕННО-ДЕФОРМИРОВАННОГО СОСТОЯНИЯ ГЛАЗА",
+      "authors": [
+        "M. L. Kochina",
+        "I. V. Kaplin",
+        "N. M. Kovtun"
+      ],
+      "journal": "Medical Informatics and Engineering",
+      "published": [
+        [
+          2015,
+          12,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.11603/mie.1996-1960.2015.4.5470",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://ojs.tdmu.edu.ua/index.php/here/article/viewFile/5470/5025",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформи",
+        "напряже",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15673/ret.v53i1.541",
+      "title": "МОДЕЛИРОВАНИЕ НАПРЯЖЕННО-ДЕФОРМИРОВАННОГО СОСТОЯНИЯ ЗАВИХРИТЕЛЯ ВИХРЕВОЙ ГОРЕЛКИ",
+      "authors": [
+        "В.В. Афтанюк",
+        "С. К. Бандуркин",
+        "С. Е. Жолудь"
+      ],
+      "journal": "Refrigeration Engineering and Technology",
+      "published": [
+        [
+          2017,
+          9,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.15673/ret.v53i1.541",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.onaft.edu.ua/index.php/reftech/article/download/541/542",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформи",
+        "напряже",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "IDFE": "914",
+  "name": "Пороэлектронная эмиссия",
+  "text": "Под действием внешнего электрического поля происходитН\nэмиттирование электронов из газового объема микропоры. ЭтоН\nобусловлено ионизационными процессами, при воздействииН\nэлектронов с поверхностных уровней границы твердого те-Н\nла-газ. Вольт-амперная характеристика (ВАХ) газового разрядаН\nв микропорах катода, насыщенных газом, имеет два четко выра-Н\nженных участка: начальный-линейный и второй-близкий к экспо-Н\nненте с разными углами наклона. Переход к экспоненциальномуН\nучастку ВАХ часто сопровождается свечением в вакуумном про-Н\nмежутке. Экспериментально полученные результаты дают основа-Н\nние предположить, что линейный участок ВАХ соответствует не-Н\nсамостоятельному разряду, для существования которого необхо-Н\nдима эмиссия электронов в канал микропоры, где происходитН\nионизация газа, давление которого определяет вид ВАХ. \"кспо-Н\nненциальный участок ВАХ соответствует переходу к самостоя-Н\nтельному разряду типа \"тлеющего\".",
+  "textInp": "Электрическое поле. Hапряжение (В).",
+  "textObj": "Электроды (например, из молибдена) с микропорами поверхнос-Н\nти.",
+  "textOut": "Электрический ток (А).",
+  "query": "Пороэлектронная эмиссия",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0025.194103i.0379",
+      "title": "Термоионная эмиссия",
+      "authors": [
+        "G.A. Tyagunov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1941
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0025.194103i.0379",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0016.193604d.0467",
+      "title": "Вторичная электронная эмиссия",
+      "authors": [
+        "N.S. Khlebnikov",
+        "V.V. Nalimov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193604d.0467",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0016.193605e.0689",
+      "title": "Аномальная вторичная эмиссия",
+      "authors": [
+        "N.S. Khlebnikov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193605e.0689",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0075.196109f.0169",
+      "title": "Внутреннея автоэлектронная эмиссия",
+      "authors": [
+        "A.G. Chynoweth"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1961
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0075.196109f.0169",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791913050067",
+      "title": "Сейсмоакустическая эмиссия нефтепродуктивного пласта",
+      "authors": [
+        "В. В. Дрягин"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791913050067",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

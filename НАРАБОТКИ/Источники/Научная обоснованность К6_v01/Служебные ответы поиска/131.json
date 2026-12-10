@@ -1,0 +1,221 @@
+{
+  "IDFE": "131",
+  "name": "Зависимость температуры перехода в сверхпроводящее состояниеот массы ядра (изотопический эффект)",
+  "query": "superconductivity isotope effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/0370-1298/63/7/113",
+      "title": "Isotope Effect in Superconductivity",
+      "authors": [
+        "H Fröhlich"
+      ],
+      "journal": "Proceedings of the Physical Society. Section A",
+      "published": [
+        [
+          1950,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0370-1298/63/7/113",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "isotope",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0016-0032(50)90928-8",
+      "title": "Isotope effect in superconductivity",
+      "authors": [],
+      "journal": "Journal of the Franklin Institute",
+      "published": [
+        [
+          1950,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0016-0032(50)90928-8",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1950,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1950-10-01T00:00:00Z",
+            "timestamp": -607564800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1950,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1950-10-01T00:00:00Z",
+            "timestamp": -607564800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "isotope",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.11.114",
+      "title": "Isotope Effect in Superconductivity",
+      "authors": [
+        "James W. Garland"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          1963,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.11.114",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1963,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1963-08-01T00:00:00Z",
+            "timestamp": -202608000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "isotope",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0038-1098(90)90351-b",
+      "title": "Isotope effect and hole superconductivity",
+      "authors": [
+        "J. Kasperczyk",
+        "H. Büttner"
+      ],
+      "journal": "Solid State Communications",
+      "published": [
+        [
+          1990,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0038-1098(90)90351-b",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1990,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1990-07-01T00:00:00Z",
+            "timestamp": 646790400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "isotope",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3067418",
+      "title": "The isotope effect in superconductivity",
+      "authors": [
+        "E. Maxwell"
+      ],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1952,
+          12,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3067418",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/5/12/14/7427423/14_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "isotope",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

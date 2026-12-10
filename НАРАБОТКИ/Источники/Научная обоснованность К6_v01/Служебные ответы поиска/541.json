@@ -1,0 +1,178 @@
+{
+  "IDFE": "541",
+  "name": "Влияние электрического поля СВЧ-волны на угол поворота ееплоскости поляризации в полупроводниках",
+  "query": "Влияние электрического поля СВЧ-волны на угол поворота ееплоскости поляризации в полупроводниках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31618/esu.2413-9335.2019.4.65.273",
+      "title": "ВЛИЯНИЕ СИЛЬНОГО СВЧ – ЭЛЕКТРИЧЕСКОГО ПОЛЯ НА ПОТЕНЦИАЛЬНЫЕ КОЛЕБАНИЯ МНОГОКОМПОНЕНТНОЙ ХОЛОДНОЙ ИОНО — МАГНИТОСФЕРЫ",
+      "authors": [
+        "O.V. Shestakova"
+      ],
+      "journal": "EurasianUnionScientists",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.31618/esu.2413-9335.2019.4.65.273",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "свч",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0205961415010078",
+      "title": "Влияние поляризации волны на текстурные характеристики объектов на радиолокационном изображении",
+      "authors": [
+        "Н. В. Родионова"
+      ],
+      "journal": "Исследования Земли из космоса",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0205961415010078",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2021.09.51294.24",
+      "title": "Влияние электрического поля на движущийся экситон в GaAs",
+      "authors": [
+        "Д.К. Логинов",
+        "П.А. Белов",
+        "И.Я. Герловин",
+        "И.В. Игнатьев"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2021.09.51294.24",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.54503/0002-3035-2025-60.4-470",
+      "title": "Влияние электрического поля на графитовое покрытие алюминиевой фольги",
+      "authors": [
+        "Р. Н. Баласанян",
+        "Г. P. Бадалян",
+        "И. М. Григорьян",
+        "П. Г. Мужикян",
+        "Р. Б. Костанян"
+      ],
+      "journal": "Proceedings of the NAS RA: Physics",
+      "published": [
+        [
+          2025,
+          1,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.54503/0002-3035-2025-60.4-470",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf00648687",
+      "title": "Микрофлуктуации электрического поля на фронте ударной волны в модельном эксперименте",
+      "authors": [
+        "И. М. Подгорный",
+        "ю. В. Андриянов",
+        "Э. М. Дубинин"
+      ],
+      "journal": "Astrophysics and Space Science",
+      "published": [
+        [
+          1973,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00648687",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00648687.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1973-09-01T00:00:00Z",
+            "timestamp": 115689600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

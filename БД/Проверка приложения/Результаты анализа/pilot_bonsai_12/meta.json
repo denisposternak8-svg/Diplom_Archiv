@@ -1,0 +1,9 @@
+{
+  "name": "pilot_bonsai_12",
+  "n_patents": 12,
+  "n_dgh": 9,
+  "n_years": 2,
+  "csv_source": "C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\БД\\Проверка приложения\\pilot_12.csv",
+  "n_unique_years": 2,
+  "avg_dghs_per_patent": 1.0
+}

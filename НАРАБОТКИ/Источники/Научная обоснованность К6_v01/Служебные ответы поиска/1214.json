@@ -1,0 +1,165 @@
+{
+  "IDFE": "1214",
+  "name": "Температурная зависимость электрического сопротивления аморфных сплавов",
+  "query": "Температурная зависимость электрического сопротивления аморфных сплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0040364419020017",
+      "title": "Температурная зависимость электрического сопротивления оксида графена",
+      "authors": [
+        "А. А. Бабаев",
+        "М. Е. Зобов",
+        "Д. Ю. Корнилов",
+        "С. В. Ткачев",
+        "Е. И. Теруков",
+        "В. С. Левицкий"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040364419020017",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти",
+        "темпера",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676520050099",
+      "title": "Температурная зависимость сопротивления тонких пленок полидифениленфталида",
+      "authors": [
+        "А. Ф. Галиев",
+        "А. Н. Лачинов",
+        "В. М. Корнилов",
+        "Р. М. Гадиев"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676520050099",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s001532302111005x",
+      "title": "Температурная зависимость импеданса аморфных упругодеформированных лент CoFeSiB",
+      "authors": [
+        "Д. А. Букреев",
+        "М. С. Деревянко",
+        "А. А. Моисеев",
+        "Г. В. Курляндская",
+        "А. В. Семиров"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s001532302111005x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.59251/2181-1296.v5.1351.1147",
+      "title": "ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ ЭЛЕКТРОСОПРОТИВЛЕНИЯ, КОЭФФИЦИЕНТА ХОЛЛА И ТЕРМО-ЭЛЕКТРОДВИЖУЩЕЙ СИЛЫ АМОРФНЫХ СПЛАВОВ НА ОСНОВЕ Ti И Cu С ДОБАВЛЕНИЕМ МАГНИТНЫХ МЕТАЛЛОВ",
+      "authors": [
+        "",
+        "Н С Хамраев",
+        "З М Шодиев",
+        "Б А Хайруллаев",
+        "Н Н Хамраева"
+      ],
+      "journal": "2022-yil, 3-son (133/1) ANIQ FANLAR SERIYASI",
+      "published": [
+        [
+          2022,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.59251/2181-1296.v5.1351.1147",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аморфны",
+        "сплавов",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453716060030",
+      "title": "Зависимость механических свойств быстрозакаленных аморфных сплавов Zr–Cu–Al от состава",
+      "authors": [
+        "Н. А. Арутюнян",
+        "А. И. Зайцев",
+        "С. Ф. Дунаев",
+        "К. Б. Калмыков",
+        "А. И. Плохих",
+        "Н. Л. Федотова"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453716060030",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

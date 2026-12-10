@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ru" xml:lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>
+		ИССЛЕДОВАНИЕ ВОЗДЕЙСТВИЯ РАЗМЕРА ПОПУЛЯЦИИ НА БЫСТРОДЕЙСТВИЕ ГЕНЕТИЧЕСКОГО АЛГОРИТМА
+							| Известия ЮФУ. Технические науки.
+			</title>
+
+	
+<meta name="csrf-token" content="l06JG0lWbrFIReukyb4hwu0DOYnk6XP3sbvxoh8W" />
+<meta name="generator" content="Open Journal Systems 3.5.0.5" />
+<link rel='alternate' hreflang='en' href='https://izv-tn.tti.sfedu.ru/index.php/izv_tn/en/article/view/964' />
+<link rel='alternate' hreflang='ru' href='https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/article/view/964' />
+<link rel='alternate' hreflang='x-default' href='https://izv-tn.tti.sfedu.ru/index.php/izv_tn/article/view/964' />
+<link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" />
+<meta name="DC.Creator.PersonalName" content="В.А. Цыганков "/>
+<meta name="DC.Creator.PersonalName" content="О. А. Шабалина "/>
+<meta name="DC.Creator.PersonalName" content="А.В. Катаев "/>
+<meta name="DC.Date.created" scheme="ISO8601" content="2024-08-12"/>
+<meta name="DC.Date.dateSubmitted" scheme="ISO8601" content="2024-08-12"/>
+<meta name="DC.Date.issued" scheme="ISO8601" content="2024-07-24"/>
+<meta name="DC.Date.modified" scheme="ISO8601" content="2024-08-12"/>
+<meta name="DC.Description" xml:lang="en" content="The paper investigates ways to determine the population size in a genetic algorithm and studies therelationship between the number of individuals and the speed of the algorithm. Methods for determiningthe optimal number of individuals in a population by different methods are described: depending on thesize of the chromosomes, for a tree-like type of chromosomes, in the presence of a noise factor and by themethod of a neighboring element with a maximum and minimum boundary. The data obtained by performingeach method differ from each other, for this reason, an assessment was made in order to verify theaccuracy of theoretical data by comparing them with experimental ones. To conduct experiments, a program was developed on the Unity graphics platform with the ability to change the number of individuals inthe population. After receiving the results, the experimental data were compared with the data obtained onthe basis of methods for determining the population size in the genetic algorithm from the first part of thework. The experiment showed that the optimal population size lies in the range of 100-160 individuals.With a decrease in their number, the execution time of the task begins to increase significantly, and withan increase beyond the calculated limit, the reduction in execution time does not correspond to the computingresources expended. The experimental data obtained themselves have the smallest error with themethod used by the tree representation of chromosomes. The results of the study can be used to select thesize of the population during training in order to achieve a better ratio of computing power to learningspeed, and a method defined in the course of work can help in theoretical calculations"/>
+<meta name="DC.Description" xml:lang="ru" content="Исследованы способы определения размера популяции в генетическом алгоритме и изученазависимость между количеством особей и скоростью работы алгоритма. Описываются методыопределения оптимального количества особей в популяции разными методами: в зависимости отразмера хромосом, для древовидного типа хромосом, при наличии фактора зашумленности и пометоду соседнего элемента с выставлением максимальной и минимальной границы. Данные, полу-ченные по выполнении каждого метода, отличаются между собой, по причине этого произведенаоценка с целью проверить точность теоретических данных, сравнив их с экспериментальными.Для проведения экспериментов была разработана программа на графической платформе «Unity» свозможностью изменения количества особей в популяции. После получения результатов былопроведено сравнение экспериментальных данных с данными, полученными на основе методов оп-ределения размера популяции в генетическом алгоритме из первой части работы. Экспериментпоказал, что оптимальный размер популяции лежит в диапазоне 100-160 особей. При уменьшенииих количества время выполнения поставленной задачи начинает существенно увеличиваться, апри увеличении за расчетный предел – сокращение времени выполнения не соответствует затра-чиваемым вычислительным ресурсам. Сами полученные экспериментальные данные имеют наи-меньшую погрешность с методом, используемым древовидное представление хромосом. Резуль-таты исследования могут быть использованы для выбора размера популяции при обучении длядостижения лучшего соотношения затрачиваемой вычислительной мощности к скорости обуче-ния, а определенный в процессе работы метод может помочь в теоретических расчетах."/>
+<meta name="DC.Format" scheme="IMT" content="application/pdf"/>
+<meta name="DC.Identifier" content="964"/>
+<meta name="DC.Identifier.URI" content="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/article/view/964"/>
+<meta name="DC.Language" scheme="rfc5646" content="ru"/>
+<meta name="DC.Source" content="Известия ЮФУ. Технические науки."/>
+<meta name="DC.Source.ISSN" content="2311-3103"/>
+<meta name="DC.Source.Issue" content="3"/>
+<meta name="DC.Source.URI" content="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/izv_tn"/>
+<meta name="DC.Subject" xml:lang="ru" content="Генетический алгоритм"/>
+<meta name="DC.Subject" xml:lang="ru" content="размер популяции"/>
+<meta name="DC.Subject" xml:lang="ru" content="метод определения размера популяции"/>
+<meta name="DC.Subject" xml:lang="ru" content="имитационная модель"/>
+<meta name="DC.Subject" xml:lang="ru" content="хромосома"/>
+<meta name="DC.Subject" xml:lang="ru" content="коэффициент зашумленности"/>
+<meta name="DC.Subject" xml:lang="ru" content="оптимизация"/>
+<meta name="DC.Subject" xml:lang="ru" content="объект с изменяемым поведением"/>
+<meta name="DC.Subject" xml:lang="ru" content="неигровой персонаж"/>
+<meta name="DC.Subject" xml:lang="ru" content="мутация"/>
+<meta name="DC.Subject" xml:lang="en" content="Genetic algorithm"/>
+<meta name="DC.Subject" xml:lang="en" content="population size"/>
+<meta name="DC.Subject" xml:lang="en" content="population size determination method"/>
+<meta name="DC.Subject" xml:lang="en" content="simulation model"/>
+<meta name="DC.Subject" xml:lang="en" content="chromosome"/>
+<meta name="DC.Subject" xml:lang="en" content="noise factor"/>
+<meta name="DC.Subject" xml:lang="en" content="optimization"/>
+<meta name="DC.Subject" xml:lang="en" content="object with variable behavior"/>
+<meta name="DC.Subject" xml:lang="en" content="non-player character"/>
+<meta name="DC.Subject" xml:lang="en" content="mutation"/>
+<meta name="DC.Title" content="ИССЛЕДОВАНИЕ ВОЗДЕЙСТВИЯ РАЗМЕРА ПОПУЛЯЦИИ НА БЫСТРОДЕЙСТВИЕ ГЕНЕТИЧЕСКОГО АЛГОРИТМА"/>
+<meta name="DC.Title.Alternative" xml:lang="en" content="INVESTIGATION OF THE IMPACT OF POPULATION SIZE ON THE PERFORMANCE OF A GENETIC ALGORITHM"/>
+<meta name="DC.Type" content="Text.Serial.Journal"/>
+<meta name="DC.Type.articleType" content="РАЗДЕЛ II. АЛГОРИТМЫ ОБРАБОТКИ ИНФОРМАЦИИ"/>
+<meta name="gs_meta_revision" content="1.1"/>
+<meta name="citation_journal_title" content="Известия ЮФУ. Технические науки."/>
+<meta name="citation_journal_abbrev" content="izv_tn"/>
+<meta name="citation_issn" content="2311-3103"/> 
+<meta name="citation_author" content="В.А. Цыганков "/>
+<meta name="citation_author_institution" content="Федеральное государственное бюджетное образовательное учреждение высшего образования Волгоградский государственный технический университет"/>
+<meta name="citation_author" content="О. А. Шабалина "/>
+<meta name="citation_author_institution" content="Федеральное государственное бюджетное образовательное учреждение высшего образования Волгоградский государственный технический университет"/>
+<meta name="citation_author" content="А.В. Катаев "/>
+<meta name="citation_author_institution" content="Федеральное государственное бюджетное образовательное учреждение высшего образования Волгоградский государственный технический университет"/>
+<meta name="citation_title" content="ИССЛЕДОВАНИЕ ВОЗДЕЙСТВИЯ РАЗМЕРА ПОПУЛЯЦИИ НА БЫСТРОДЕЙСТВИЕ ГЕНЕТИЧЕСКОГО АЛГОРИТМА"/>
+<meta name="citation_language" content="ru"/>
+<meta name="citation_date" content="2024/08/12"/>
+<meta name="citation_issue" content="3"/>
+<meta name="citation_abstract_html_url" content="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/article/view/964"/>
+<meta name="citation_abstract" xml:lang="ru" content="Исследованы способы определения размера популяции в генетическом алгоритме и изученазависимость между количеством особей и скоростью работы алгоритма. Описываются методыопределения оптимального количества особей в популяции разными методами: в зависимости отразмера хромосом, для древовидного типа хромосом, при наличии фактора зашумленности и пометоду соседнего элемента с выставлением максимальной и минимальной границы. Данные, полу-ченные по выполнении каждого метода, отличаются между собой, по причине этого произведенаоценка с целью проверить точность теоретических данных, сравнив их с экспериментальными.Для проведения экспериментов была разработана программа на графической платформе «Unity» свозможностью изменения количества особей в популяции. После получения результатов былопроведено сравнение экспериментальных данных с данными, полученными на основе методов оп-ределения размера популяции в генетическом алгоритме из первой части работы. Экспериментпоказал, что оптимальный размер популяции лежит в диапазоне 100-160 особей. При уменьшенииих количества время выполнения поставленной задачи начинает существенно увеличиваться, апри увеличении за расчетный предел – сокращение времени выполнения не соответствует затра-чиваемым вычислительным ресурсам. Сами полученные экспериментальные данные имеют наи-меньшую погрешность с методом, используемым древовидное представление хромосом. Резуль-таты исследования могут быть использованы для выбора размера популяции при обучении длядостижения лучшего соотношения затрачиваемой вычислительной мощности к скорости обуче-ния, а определенный в процессе работы метод может помочь в теоретических расчетах."/>
+<meta name="citation_keywords" xml:lang="ru" content="Генетический алгоритм"/>
+<meta name="citation_keywords" xml:lang="ru" content="размер популяции"/>
+<meta name="citation_keywords" xml:lang="ru" content="метод определения размера популяции"/>
+<meta name="citation_keywords" xml:lang="ru" content="имитационная модель"/>
+<meta name="citation_keywords" xml:lang="ru" content="хромосома"/>
+<meta name="citation_keywords" xml:lang="ru" content="коэффициент зашумленности"/>
+<meta name="citation_keywords" xml:lang="ru" content="оптимизация"/>
+<meta name="citation_keywords" xml:lang="ru" content="объект с изменяемым поведением"/>
+<meta name="citation_keywords" xml:lang="ru" content="неигровой персонаж"/>
+<meta name="citation_keywords" xml:lang="ru" content="мутация"/>
+<meta name="citation_pdf_url" content="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/article/download/964/1149"/>
+	<link rel="stylesheet" href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/$$$call$$$/page/page/css?name=stylesheet" type="text/css" /><link rel="stylesheet" href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/$$$call$$$/page/page/css?name=font" type="text/css" /><link rel="stylesheet" href="https://izv-tn.tti.sfedu.ru/lib/pkp/styles/fontawesome/fontawesome.css?v=3.5.0.5" type="text/css" /><link rel="stylesheet" href="https://izv-tn.tti.sfedu.ru/plugins/themes/sfedu/js/lib/swiper/swiper-bundle.min.css?v=3.5.0.5" type="text/css" />
+</head>
+<body class="pkp_page_article pkp_op_view has_site_logo" dir="ltr">
+
+	<div class="pkp_structure_page">
+
+				<header class="pkp_structure_head" id="headerNavigationContainer" role="banner">
+						 <nav class="cmp_skip_to_content" aria-label="Переходы к ссылкам на контент">
+	<a href="#pkp_content_main">Перейти к основному контенту</a>
+	<a href="#siteNav">Перейти к главному меню навигации</a>
+		<a href="#pkp_content_footer">Перейти к нижнему колонтитулу сайта</a>
+</nav>
+
+			<div class="pkp_head_wrapper">
+
+				<div class="pkp_site_name_wrapper">
+					
+										<div class="pkp_site_name">
+																<a href="https://sfedu.ru" class="is_img pkp_main_container">
+								<img src="https://izv-tn.tti.sfedu.ru/public/journals/1/pageHeaderLogoImage_ru.png" width="140" height="140" alt="##common.pageHeaderLogo.altText##" />
+								<div class="pkp_main_titleContainer">
+									<div class="pkp_main_title">Известия ЮФУ</div>
+									<span class="pkp_main_subtitle">Технические науки</span>
+								</div>
+									
+							</a>
+										</div>
+				</div>
+
+				
+				<nav class="pkp_site_nav_menu" aria-label="Навигация сайта">
+					<a id="siteNav"></a>
+					<div class="pkp_navigation_primary_row">
+						<div class="pkp_navigation_primary_wrapper">
+																				<ul id="navigationPrimary" class="pkp_navigation_primary pkp_nav_list">
+								<li class="">
+				<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/issue/current">
+					Текущий выпуск
+				</a>
+							</li>
+								<li class="">
+				<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/previous_issues">
+					Предыдущие выпуски
+				</a>
+									<ul>
+																					<li class="">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/issue/archive">
+										Архив
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/oldissues">
+										Выпуски 1995 – 2019
+									</a>
+								</li>
+																		</ul>
+							</li>
+								<li class="">
+				<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/editorialboard">
+					Редакционный совет
+				</a>
+							</li>
+								<li class="">
+				<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/aboutjournal">
+					О журнале
+				</a>
+									<ul>
+																					<li class="">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/official">
+										Официально
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/tasks">
+										Основные задачи
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/sections">
+										Основные рубрики
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/vak1">
+										Специальности ВАК РФ
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/editorinchief1">
+										Главный редактор
+									</a>
+								</li>
+																		</ul>
+							</li>
+			</ul>
+
+				
+
+																						<div class="pkp_navigation_search_wrapper">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/search" class="pkp_search pkp_search_desktop">
+										<span class="fa fa-search" aria-hidden="true"></span>
+										Найти
+									</a>
+								</div>
+														<div class="mobile_nav">
+							<img src="https://izv-tn.tti.sfedu.ru/plugins/themes/sfedu/images/languageIc.png"/>
+							
+														
+								
+							</div>
+
+						</div>
+					</div>
+					
+				</nav>
+
+				<nav class="pkp_navigation_user_wrapper pkp_navigation_primary_wrapper" id="navigationUserWrapper" aria-label="Навигация пользователя">
+					<div class="pkp_isn_container">
+					<span>
+					ISSN <a target="_blank" href="https://portal.issn.org/resource/ISSN/1999-9429">1999-9429</a>
+					print
+					</span>
+					<div class="pkp_isn_line"></div>
+					<span>
+					ISSN <a target="_blank" href="https://portal.issn.org/resource/ISSN/2311-3103">2311-3103</a>
+					online
+					</span>
+					</div>
+						<ul id="navigationUser" class="pkp_navigation_user pkp_nav_list">
+															<li class="profile">
+				<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/login">
+					Вход
+				</a>
+							</li>
+										</ul>
+
+				</nav>
+			</div><!-- .pkp_head_wrapper -->
+		</header><!-- .pkp_structure_head -->
+
+						<div class="pkp_structure_content has_sidebar">
+			<div class="pkp_structure_main" role="main">
+				<a id="pkp_content_main"></a>
+
+<div class="page page_article">
+			<nav class="cmp_breadcrumbs" role="navigation" aria-label="Вы здесь:">
+	<ol>
+		<li>
+			<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/index">
+				Главная
+			</a>
+			<span class="separator">/</span>
+		</li>
+		<li>
+			<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/issue/archive">
+				Архивы
+			</a>
+			<span class="separator">/</span>
+		</li>
+					<li>
+				<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/issue/view/45">
+					№ 3 (2024)
+				</a>
+				<span class="separator">/</span>
+			</li>
+				<li class="current" aria-current="page">
+			<span aria-current="page">
+									РАЗДЕЛ II. АЛГОРИТМЫ ОБРАБОТКИ ИНФОРМАЦИИ
+							</span>
+		</li>
+	</ol>
+</nav>
+	
+		     
+<article class="obj_article_details">
+
+        
+    <h1 class="page_title">
+        ИССЛЕДОВАНИЕ ВОЗДЕЙСТВИЯ РАЗМЕРА ПОПУЛЯЦИИ НА БЫСТРОДЕЙСТВИЕ ГЕНЕТИЧЕСКОГО АЛГОРИТМА
+    </h1>
+
+    
+    <div class="row">
+        <div class="main_entry">
+            <div class="tabs">
+                <div class="nav nav-tabs tab-buttons">
+                    <button class="active tab-link"><a href="#abstract" data-tab="abstract">Аннотация</a></button>
+                    <button class="tab-link"><a href="#authors" data-tab="authors">Авторы</a></button>
+                    <button class="tab-link"><a href="#references" data-tab="references">Список литературы</a></button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane active" id="abstract">
+                                                    <section class="item abstract">
+                                <h2 class="label">Аннотация</h2>
+                                <p>Исследованы способы определения размера популяции в генетическом алгоритме и изучена зависимость между количеством особей и скоростью работы алгоритма. Описываются методы определения оптимального количества особей в популяции разными методами: в зависимости от размера хромосом, для древовидного типа хромосом, при наличии фактора зашумленности и по методу соседнего элемента с выставлением максимальной и минимальной границы. Данные, полу- ченные по выполнении каждого метода, отличаются между собой, по причине этого произведена оценка с целью проверить точность теоретических данных, сравнив их с экспериментальными. Для проведения экспериментов была разработана программа на графической платформе «Unity» с возможностью изменения количества особей в популяции. После получения результатов было проведено сравнение экспериментальных данных с данными, полученными на основе методов оп- ределения размера популяции в генетическом алгоритме из первой части работы. Эксперимент показал, что оптимальный размер популяции лежит в диапазоне 100-160 особей. При уменьшении их количества время выполнения поставленной задачи начинает существенно увеличиваться, а при увеличении за расчетный предел – сокращение времени выполнения не соответствует затра- чиваемым вычислительным ресурсам. Сами полученные экспериментальные данные имеют наи- меньшую погрешность с методом, используемым древовидное представление хромосом. Резуль- таты исследования могут быть использованы для выбора размера популяции при обучении для достижения лучшего соотношения затрачиваемой вычислительной мощности к скорости обуче- ния, а определенный в процессе работы метод может помочь в теоретических расчетах.</p>
+                            </section>
+                                            </div>
+                    <div class="tab-pane" id="authors">
+                                                    <section class="item authors">
+                                <h2 class="pkp_screen_reader">Авторы</h2>
+                                <ul class="authors">
+                                                                    <li>
+                                        <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&authors=В.А. Цыганков " target="_blank">
+                                            <span class="name">
+                                                В.А. Цыганков 
+                                            </span>
+                                        </a>
+                                                                                                                    </li>
+                                                                    <li>
+                                        <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&authors=О. А. Шабалина " target="_blank">
+                                            <span class="name">
+                                                О. А. Шабалина 
+                                            </span>
+                                        </a>
+                                                                                                                    </li>
+                                                                    <li>
+                                        <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&authors=А.В. Катаев " target="_blank">
+                                            <span class="name">
+                                                А.В. Катаев 
+                                            </span>
+                                        </a>
+                                                                                                                    </li>
+                                                                </ul>
+                            </section>
+                                            </div>
+                    <div class="tab-pane" id="references">
+                                                    <section class="item references">
+                                <h2 class="label">Список литературы</h2>
+                                <div class="value">
+                                                                                                                                                </div>
+                            </section>
+                                            </div>
+                </div>
+            </div>
+
+            
+        </div><!-- .main_entry -->
+
+        <div class="entry_details">
+           
+                            <div class="item galleys">
+                    <h2 class="pkp_screen_reader">Скачивания</h2>
+                    <ul class="value galleys_links">
+                                                    <li>
+                                
+	
+							
+
+<a class="obj_galley_link pdf" href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/article/view/964/1149">
+
+		
+	17
+
+	</a>
+                            </li>
+                                            </ul>
+                </div>
+                        
+                        <div class="item published">
+                <section class="sub_item">
+                    <h2 class="label">Опубликовано:</h2>
+                    <div class="value">
+                                                    <span>2024-08-12</span>
+                                            </div>
+                </section>
+                            </div>
+            
+            
+                            <div class="item issue">
+                                            <section class="sub_item">
+                            <h2 class="label">Номер:</h2>
+                            <div class="value">
+                                <a class="title" href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/issue/view/45">
+                                    № 3 (2024)
+                                </a>
+                            </div>
+                        </section>
+                    
+                                            <section class="sub_item">
+                            <h2 class="label">Раздел:</h2>
+                            <div class="value">
+                                РАЗДЕЛ II. АЛГОРИТМЫ ОБРАБОТКИ ИНФОРМАЦИИ
+                            </div>
+                        </section>
+                    
+                                    </div>
+            
+
+            
+            			<section class="item keywords">
+				<h2 class="label">
+										Ключевые слова:
+				</h2>
+				<span class="value">
+					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=Генетический алгоритм" target="_blank">
+						Генетический алгоритм, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=размер популяции" target="_blank">
+						размер популяции, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=метод определения размера популяции" target="_blank">
+						метод определения размера популяции, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=имитационная модель" target="_blank">
+						имитационная модель, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=хромосома" target="_blank">
+						хромосома, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=коэффициент зашумленности" target="_blank">
+						коэффициент зашумленности, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=оптимизация" target="_blank">
+						оптимизация, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=объект с изменяемым поведением" target="_blank">
+						объект с изменяемым поведением, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=неигровой персонаж" target="_blank">
+						неигровой персонаж, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=мутация" target="_blank">
+						мутация									</span>
+			</section>
+			
+
+
+                                    
+            
+        </div><!-- .entry_details -->
+    </div><!-- .row -->
+</article>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const tabButtons = document.querySelectorAll('.tab-link');
+        const tabPanes = document.querySelectorAll('.tab-pane');
+
+        tabButtons.forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault(); 
+               
+                tabButtons.forEach(btn => btn.classList.remove('active'));
+                tabPanes.forEach(pane => pane.classList.remove('active'));
+
+               
+                this.classList.add('active');
+
+               
+                const tabId = this.querySelector('a').getAttribute('data-tab'); 
+                const tabPane = document.getElementById(tabId);
+                if (tabPane) {
+                    tabPane.classList.add('active');
+                }
+            });
+        });
+    });
+</script>
+
+	
+
+</div><!-- .page -->
+
+	</div><!-- pkp_structure_main -->
+
+									<div class="pkp_structure_sidebar left" role="complementary" aria-label="Боковая панель">
+				<div class="pkp_block block_custom" id="customblock-links">
+	<h2 class="title pkp_screen_reader">links</h2>
+	<div class="content">
+		<div class="conateiner"><span class="title">Для авторов</span></div>
+<div class="content">
+<ul>
+<li class="show"><a href="/index.php/izv_tn/submitarticle">Подать статью</a></li>
+<li class="show"><a href="/index.php/izv_tn/authorrequirements"> Требования к рукописи </a></li>
+<li class="show"><a href="/index.php/izv_tn/editorialpolicy"> Редакционная политика </a></li>
+<li class="show"><a href="/index.php/izv_tn/editorialpolicy#reviewing">Рецензирование</a></li>
+<li class="show"><a href="/index.php/izv_tn/editorialpolicy#ethics">Этика научных публикаций</a></li>
+<li class="show"><a href="/index.php/izv_tn/openaccesspolicy">Политика открытого доступа</a></li>
+<li class="show"><a href="/index.php/izv_tn/acompdocs">Сопроводительные документы</a></li>
+</ul>
+</div>
+	</div>
+</div>
+<div class="pkp_block block_language">
+	<div class="conateiner">
+		<span class="title">
+			Язык
+		</span>
+	</div>
+	
+
+	<div class="content">
+		<ul>
+							<li class="locale_en">
+					<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/user/setLocale/en?source=%2Findex.php%2Fizv_tn%2Fru%2Farticle%2Fview%2F964">
+						English
+					</a>
+				</li>
+							<li class="locale_ru current">
+					<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/user/setLocale/ru?source=%2Findex.php%2Fizv_tn%2Fru%2Farticle%2Fview%2F964">
+						русский
+					</a>
+				</li>
+					</ul>
+	</div>
+</div><!-- .block_language -->
+<div class="pkp_block block_custom" id="customblock-journal">
+	<h2 class="title pkp_screen_reader">journal</h2>
+	<div class="content">
+		<div id="sidebarCrossref" class="block flex">
+<div class="rec_container"><a id="crAP" class="flexNormal" href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/editorialpolicy" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/mainLinks/openAccess.png"></a><a id="crAP" class="flexNormal" href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/editorialpolicy" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/mainLinks/Antiplagiat.png"></a> <a id="crAP" class="flexNormal" href="https://creativecommons.org/licenses/by/4.0/deed.ru" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/mainLinks/cc.png"></a> <a id="crAP" class="flexNormal" href="https://search.crossref.org/search/works?q=IZVESTIYA+SFedU.+ENGINEERING+SCIENCES&amp;from_ui=yes" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/mainLinks/Monster.png"></a></div>
+<div class="noadv"><a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/editorialpolicy" target="_blank" rel="nofollow noopener">* не является рекламой</a></div>
+</div>
+	</div>
+</div>
+<div class="pkp_block block_custom" id="customblock-index">
+	<h2 class="title pkp_screen_reader">index</h2>
+	<div class="content">
+		<div id="sidebarCrossref" class="block flex">
+<div class="conateiner"><span class="title"> Индексация журнала </span></div>
+<div class="rec_container"><a id="crOA" class="flexNormal" title="Политика свободного доступа" href="https://elibrary.ru/title_about_new.asp?id=26690" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/Library.png"> </a> <a id="crCR" class="flexNormal" title="Статьи журнала в Crossref" href="https://vak.minobrnauki.gov.ru/uploader/loader?type=19&amp;name=91107547002&amp;f=23267" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/VAK.png"> </a> <a id="crAP" class="flexNormal" href="https://scholar.google.com/scholar?hl=ru&amp;as_sdt=0%2C5&amp;q=Izvestiya+SFedU&amp;btnG=" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/jurnal/akademy.png"> </a> <a id="crAP" class="flexNormal" href="https://cyberleninka.ru/journal/n/izvestiya-yuzhnogo-federalnogo-universiteta-tehnicheskie-nauki?i=1128455" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/jurnal/Cyber.png"> </a> <a id="crAP" class="flexNormal" href="https://elibrary.ru/title_about_new.asp?id=26690" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/jurnal/science.png"> </a> <a id="crAP" class="flexNormal" href="https://search.rsl.ru/ru/search#q=%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%8F%20%D0%AE%D0%A4%D0%A3" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/jurnal/monum.png"> </a><a id="crAP" class="flexNormal" href="https://library.lib.sfedu.ru" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/jurnal/zonllib.png"> </a><a id="crAP" class="flexNormal" href="https://app.dimensions.ai/discover/publication?search_mode=content&amp;search_text=IZVESTIYA%20SFedU.%20ENGINEERING%20SCIENCES&amp;search_type=kws&amp;search_field=full_search&amp;and_facet_journal=jour.1299022&amp;and_facet_source_title=jour.1159663" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/dimensions.png" width="118" height="44"> </a> <a id="crAP" class="flexNormal" href="https://www.mendeley.com/search/?page=1&amp;query=2311-3103&amp;sortBy=relevance" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/mendeley.png" width="118" height="44"> </a> <a id="crAP" class="flexNormal" href="https://www.scilit.com/sources?q=2311-3103&amp;sort=relevancy&amp;facet=%7B%22is_journal%22%3A%5Btrue%5D%2C%22is_active%22%3A%5Btrue%5D%7D" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/scilit.png" width="120" height="45"> </a> <a id="crAP" class="flexNormal" href="https://openalex.org/works?page=1&amp;filter=ids.openalex:s4210212763" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/openalex.png" width="118" height="44"> </a> <a id="crAP" class="flexNormal" href="https://hinari.summon.serialssolutions.com/#!/search?pn=1&amp;ho=f&amp;include.ft.matches=f&amp;l=en&amp;q=2311-3103" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/R4L.png"> </a> <a id="crAP" class="flexNormal" href="https://www.wikidata.org/wiki/Q96709166" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/wikidata.png"> </a> <a id="crAP" class="flexNormal" href="https://ulrichsweb.serialssolutions.com/login" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/ulrichs.png"> </a> <a id="crAP" class="flexNormal" href="https://jgatenext.com/" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/jgate.png"> </a> <a id="crAP" class="flexNormal" href="https://doaj.org/toc/2311-3103" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/DOAJ.jpg" width="112" height="43"> </a></div>
+</div>
+<div class="noadv"><a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/editorialpolicy">* не является рекламой</a></div>
+	</div>
+</div>
+<div class="pkp_block block_information">
+	<div class="conateiner">
+		<span class="title">Информация</span>
+	</div>
+	
+	<div class="content">
+		<ul>
+							<li>
+					<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/information/readers">
+						Для читателей
+					</a>
+				</li>
+										<li>
+					<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/information/authors">
+						Для авторов
+					</a>
+				</li>
+										<li>
+					<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/information/librarians">
+						Для библиотек
+					</a>
+				</li>
+					</ul>
+	</div>
+</div>
+
+			</div><!-- pkp_sidebar.left -->
+			</div><!-- pkp_structure_content -->
+
+<div class="pkp_structure_footer_wrapper" role="contentinfo">
+	
+ <div class="pkp_structure_footer">
+
+	 
+	 <div class="pkp_brand_footer" role="complementary">
+	
+	 <div class="pkp_footer_left_container">
+		 <div class="pkp_footer_info">
+			 <span>Адрес редакции: 347900, г. Таганрог, ул. Чехова, д. 22, А-211</span>
+			 <span>Телефон: +7 (8634) 37-19-80</span>
+			 <span>Электронная почта: <a href="mailto:iborodyanskiy@sfedu.ru" type="email"> iborodyanskiy@sfedu.ru</a></span>
+		 </div>
+		 <span class="pkp_footer_public">Публикация в журнале бесплатна</span>
+	 </div>
+	 <div class="pkp_footer_right_container">
+	 <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/about/aboutThisPublishingSystem">
+		 <img alt="Больше информации об этой издательской системе, платформе и рабочем процессе от OJS/PKP." src="https://izv-tn.tti.sfedu.ru/templates/images/ojs_brand.png">
+	 </a>
+	 <div class="pkp_footer_develop">
+	 <img src="/plugins/themes/sfedu/images/rdc.svg" alt="logo"> <span>Сайт разработан командой</span> <a href="https://rdcenter.ru/" target="_blank"> ЦИИР</a></div>
+ </div>
+ </div>
+</div><!-- pkp_structure_footer_wrapper -->
+
+</div><!-- pkp_structure_page -->
+
+<script src="https://izv-tn.tti.sfedu.ru/js/build/jquery/jquery.min.js?v=3.5.0.5" type="text/javascript"></script><script src="https://izv-tn.tti.sfedu.ru/js/build/jquery-ui/jquery-ui.min.js?v=3.5.0.5" type="text/javascript"></script><script src="https://izv-tn.tti.sfedu.ru/plugins/themes/sfedu/js/lib/popper/popper.js?v=3.5.0.5" type="text/javascript"></script><script src="https://izv-tn.tti.sfedu.ru/plugins/themes/sfedu/js/lib/bootstrap/util.js?v=3.5.0.5" type="text/javascript"></script><script src="https://izv-tn.tti.sfedu.ru/plugins/themes/sfedu/js/lib/bootstrap/dropdown.js?v=3.5.0.5" type="text/javascript"></script><script src="https://izv-tn.tti.sfedu.ru/plugins/themes/sfedu/js/lib/swiper/swiper-bundle.min.js?v=3.5.0.5" type="text/javascript"></script><script type="text/javascript">var pkpDefaultThemeI18N = {"nextSlide":"\u0421\u043b\u0435\u0434\u0443\u044e\u0449\u0438\u0439 \u0441\u043b\u0430\u0439\u0434","prevSlide":"\u041f\u0440\u0435\u0434\u044b\u0434\u0443\u0449\u0438\u0439 \u0441\u043b\u0430\u0439\u0434"}</script><script src="https://izv-tn.tti.sfedu.ru/plugins/themes/sfedu/js/main.js?v=3.5.0.5" type="text/javascript"></script>
+
+
+</body>
+</html>

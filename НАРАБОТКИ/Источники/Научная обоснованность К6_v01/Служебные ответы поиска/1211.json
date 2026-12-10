@@ -1,0 +1,169 @@
+{
+  "IDFE": "1211",
+  "name": "Влияние отжига на температуру Кюри аморфных магнитных сплавов",
+  "query": "Влияние отжига на температуру Кюри аморфных магнитных сплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0015323014020119",
+      "title": "О зависимости точки Кюри аморфных сплавов от температуры отжига",
+      "authors": [
+        "Б. А. Корниенков",
+        "М. А. Либман",
+        "Э. И. Эстрин"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014020119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кюри",
+        "отжига",
+        "сплавов",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.833,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676521110351",
+      "title": "Влияние магнитоимпульсной обработки на состояние поверхности, эмиссионные и магнитные свойства аморфных магнитных сплавов",
+      "authors": [
+        "М. Н. Шипко",
+        "М. А. Степович",
+        "А. Л. Сибирев",
+        "А. И. Тихонов",
+        "Е. С. Савченко",
+        "Т. П. Каминская"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676521110351",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "магнитн",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14498/vsgtu298",
+      "title": "Влияние микролегирования на механические свойства аморфных сплавов",
+      "authors": [
+        "А П Семин",
+        "A P Semin",
+        "Александр Маркович Глезер",
+        "Aleksandr Markovich Glezer",
+        "В Е Громов",
+        "V E Gromov",
+        "С В Коновалов",
+        "S V Konovalov"
+      ],
+      "journal": "Вестник Самарского государственного технического университета. Серия Физико-математические науки; Vestnik Samarskogo Gosudarstvennogo Tekhnicheskogo Universiteta. Seriya \"Fiziko-Matematicheskie Nauki\"",
+      "published": [
+        [
+          2004
+        ]
+      ],
+      "url": "https://doi.org/10.14498/vsgtu298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323013030133",
+      "title": "Влияние химически активной среды на частотную зависимость магнитных потерь лент аморфных магнитомягких сплавов на основе железа",
+      "authors": [
+        "Н. А. Скулкина",
+        "О. А. Иванов",
+        "Е. А. Степанова",
+        "И. О. Павлова"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323013030133",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "магнитн",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2019.07.47798.411-18",
+      "title": "Влияние токового отжига на температурные зависимости магнитоимпеданса в аморфных микропроводах",
+      "authors": [
+        "А. Джумъазода",
+        "Л.В. Панина",
+        "М.Г. Неъматов",
+        "Н.А. Юданов",
+        "Ф.С. Табаров",
+        "A.T. Морченко",
+        "А.А. Ухасов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2019.07.47798.411-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аморфны",
+        "отжига",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

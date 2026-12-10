@@ -1,0 +1,167 @@
+{
+  "IDFE": "1141",
+  "name": "Эффект детонационного горения",
+  "text": "Под действием сверхзвуковой плазменной струи электродуговой горелки происходит разрушение горной породы. С увеличением ударного импульса струи разрушение идет быстрее, а вероятность оплавления забоя уменьшается. Этого можно достигнуть, используя явление детонации. Более полное действие детонационных импульсов по разрушению горной породы будет происходить при отражающем экране в форме параболоида вращения, направляющем ударные волны на поверхность забоя. Для возникновения эффекта детонационного горения необходимо, чтобы факел горелки имел сверхзвуковое истечение и избыток одного из химических компонентов.",
+  "textInp": "Поток вещества. Плазма. Сверхзвуковая струя. Скорость (м/с).",
+  "textObj": "Крепкая горная порода (гранит, кварцит и др.).",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Вышепредела прочности.",
+  "query": "Эффект детонационного горения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2023.18.56177.19657",
+      "title": "Гашение детонационного горения водородно-воздушной смеси в плоском канале",
+      "authors": [
+        "В.А. Левин",
+        "Т.А. Журавская"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2023.18.56177.19657",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горения",
+        "детонац"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30826/ce24170411",
+      "title": "ВЛИЯНИЕ ДЕТОНАЦИОННОГО НАНОАЛМАЗА НА ПАРАМЕТРЫ ГОРЕНИЯ МОДЕЛЬНЫХ ТВЕРДОТОПЛИВНЫХ КОМПОЗИЦИЙ",
+      "authors": [
+        "",
+        "А.И. ЛЕВШЕНКОВ",
+        "Л.Е. БОГДАНОВА",
+        ""
+      ],
+      "journal": "Gorenie i vzryv (Moskva) - Combustion and Explosion",
+      "published": [
+        [
+          2024,
+          11,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.30826/ce24170411",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горения",
+        "детонац"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0040364421040207",
+      "title": "Эффективность детонационного горения паров керосина в соплах различной конфигурации",
+      "authors": [
+        "Ю. В. Туник",
+        "Г. Я. Герасимов",
+        "В. Ю. Левашов",
+        "М. С. Ассад"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364421040207",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горения",
+        "детонац"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0207401x21060145",
+      "title": "Сравнительный анализ детонационного горения паров керосина и бензина в сопле Лаваля",
+      "authors": [
+        "Ю. В. Туник",
+        "Г. Я. Герасимов",
+        "В. Ю. Левашов"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0207401x21060145",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горения",
+        "детонац"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207401x13030023",
+      "title": "Циклический переход горения в детонацию в проточной камере сгорания импульсно-детонационного горелочного устройства",
+      "authors": [
+        "С. М. Фролов",
+        "В. С. Аксенов",
+        "К. А. Авдеев",
+        "А. А. Борисов",
+        "В. С. Иванов",
+        "А. С. Коваль",
+        "С. Н. Медведев",
+        "В. А. Сметанюк",
+        "Ф. С. Фролов",
+        "И. О. Шамшин"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x13030023",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горения",
+        "детонац"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

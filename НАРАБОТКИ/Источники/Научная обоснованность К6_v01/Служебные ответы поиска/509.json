@@ -1,0 +1,154 @@
+{
+  "IDFE": "509",
+  "name": "Адсорбция после предварительного освещения (\"эффект памяти\"",
+  "query": "Адсорбция после предварительного освещения (\"эффект памяти\"",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25628/uniip.2025.67.4.008",
+      "title": "Особенности выполнения предварительного расчета коэффициента естественного освещения",
+      "authors": [
+        "Антон Викторович Колмаков"
+      ],
+      "journal": "Академический вестник УралНИИпроект РААСН",
+      "published": [
+        [
+          2025,
+          12,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.25628/uniip.2025.67.4.008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "освещен",
+        "предвар"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51217/npsyresearch_2026_06_02_01",
+      "title": "Цифровизация памяти: эффект Google и запоминание информации",
+      "authors": [
+        "В.А. Худова",
+        "Н.Р. Глебко"
+      ],
+      "journal": "New Psychological Research",
+      "published": [
+        [
+          2026
+        ]
+      ],
+      "url": "https://doi.org/10.51217/npsyresearch_2026_06_02_01",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "памяти"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2020.20.50156.18251",
+      "title": "Эффект памяти тройной формы полиуретанового композиционного материала",
+      "authors": [
+        "Т.А. Шалыгина",
+        "С.Ю. Воронина",
+        "А.Ю. Власов",
+        "К.А. Пасечник",
+        "И.В. Обверткин",
+        "М.А. Титов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2020.20.50156.18251",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "памяти"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2020.05.49236.12m",
+      "title": "Магнитокалорический эффект и эффект памяти формы в сплаве Гейслера Mn-=SUB=-2-=/SUB=-NiGa",
+      "authors": [
+        "А.П. Каманцев",
+        "Ю.С. Кошкидько",
+        "Э.O. Быков",
+        "В.С. Калашников",
+        "А.В. Кошелев",
+        "А.В. Маширов",
+        "И.И. Мусабиров",
+        "М.А. Пауков",
+        "В.В. Соколовский"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.05.49236.12m",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "памяти"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044451020040161",
+      "title": "ЭФФЕКТ ПАМЯТИ ПРИ ПЕРЕНОСЕ ЗАРЯДА В СИЛЬНОРАЗУПОРЯДОЧЕННЫХ ПЛЕНКАХ СУРЬМЫ",
+      "authors": [
+        "Н. Н. ОРЛОВА",
+        "С. И. БОЖКО",
+        "Э. В. ДЕВЯТОВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044451020040161",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "памяти"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

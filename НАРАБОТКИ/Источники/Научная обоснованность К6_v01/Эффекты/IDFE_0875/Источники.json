@@ -1,0 +1,153 @@
+{
+  "IDFE": "875",
+  "name": "Аномальный макроскопический массоперенос в металлах",
+  "text": "При облучении пучком быстрых электронов (ПБЭ) малойН\nплотности в поверхностных слоях металла возникают значитель-Н\nные градиенты плотности точечных дефектов и температуры, чтоН\nприводит к аномальному массопереносу и перераспределениюН\nэлементов в макрообластях металла. Hаблюдается перенос ато-Н\nмов примеси на ближайшие свободные поверхности, в том числеН\nна боковые и тыльную (при толщинах образцов менее 8 мм).Н\nТак, при облучении при 550град С в течение 3*10^3 с об-Н\nразца альфа-железа ПБЭ с энергией 4,2 МэВ примесные атомыН\nкремния, фосфора и др.образовали на поверхности слой с повы-Н\nшенной их концентрацией. В объеме образца чистота повышает-Н\nся. Эффективный коэффициент диффузии примесей зависит отН\nтемпературы и при 650-700град С может достигать значенийН\n10^-6 см^2*с^-1.",
+  "textInp": "Поток электронов.Энергия электрона (эВ). Свыше 1,5 МэВ.",
+  "textObj": "Чистые металлы (содержание примеси менее 0,3%).",
+  "textOut": "Эффективный коэффициент диффузии примесных атомов(м^2/с).Увеличение.",
+  "query": "Аномальный макроскопический массоперенос в металлах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25712/astu.1811-1416.2023.04.012",
+      "title": "АНОМАЛЬНЫЙ МАССОПЕРЕНОС БОРА ПРИ ИНДУКЦИОННОМ БОРИРОВАНИИ СТАЛИ 20",
+      "authors": [
+        "Е.П. Шевчук",
+        "В.А. Плотников",
+        "С.В. Макаров"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2023,
+          12,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2023.04.012",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аномаль",
+        "массопе"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14498/vsgtu225",
+      "title": "Массоперенос в металлах под действием коротких импульсов лазера",
+      "authors": [
+        "Владислав Алексеевич Путилин",
+        "Vladislav Alexeevich Putilin",
+        "Александр Моисеевич Штеренберг",
+        "Alexandr Moiseevich Shterenberg"
+      ],
+      "journal": "Вестник Самарского государственного технического университета. Серия Физико-математические науки; Vestnik Samarskogo Gosudarstvennogo Tekhnicheskogo Universiteta. Seriya \"Fiziko-Matematicheskie Nauki\"",
+      "published": [
+        [
+          1999
+        ]
+      ],
+      "url": "https://doi.org/10.14498/vsgtu225",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "массопе",
+        "металла"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0111.197311r.0563",
+      "title": "Магнитный резонанс в металлах",
+      "authors": [
+        "G.V. Skrotskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1973
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0111.197311r.0563",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металла"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0015.193508g.1048",
+      "title": "Электромагнитные процессы в металлах",
+      "authors": [
+        "N. Nikitin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1935
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0015.193508g.1048",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металла"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0056.195508b.0477",
+      "title": "Фотоэффект в металлах",
+      "authors": [
+        "S.V. Vonsovskii",
+        "A.V. Sokolov",
+        "A.Z. Veksler"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1955
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0056.195508b.0477",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металла"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

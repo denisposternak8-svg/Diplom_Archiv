@@ -1,0 +1,186 @@
+{
+  "IDFE": "760",
+  "name": "Ультразвуковое воздействие на трение",
+  "text": "Под воздействием ультразвуковых колебаний на плоскость касания двух соприкасающихся тел, движущихся относительно друг друга, происходит уменьшение силы контактного трения. Количество вводимой ультразвуковой энергии зависит от направления колебаний; оно максимально при перпендикулярной к поверхности контакта ориентации. Степень уменьшения сил контактного трения возрастает с увеличением интенсивности звуковых волн и с уменьшением скорости скольжения.",
+  "textInp": "Вход1. Упругие (акустические) волны. Ультразвук. Интенсив ность звука (Вт/м**2). Увеличение.Вход2. Скорость относительного движения (м/с).",
+  "textObj": "Поверхность двух трущихся твердых тел.",
+  "textOut": "Силовое (механическое) воздействие. Сила трения (Н). Уменьшение.",
+  "query": "Ультразвуковое воздействие на трение",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25699/sssb.2020.29.56928",
+      "title": "Ультразвуковое воздействие через промежуточные среды",
+      "authors": [
+        "В.Н. Хмелев",
+        "С.Н. Цыганок",
+        "В.А. Шакура"
+      ],
+      "journal": "Южно-Сибирский научный вестник",
+      "published": [
+        [
+          2020,
+          2,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.25699/sssb.2020.29.56928",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v22i5.195",
+      "title": "Ультразвуковое воздействие на генерационно-рекомбинационные свойства межфазной границы МДП структур",
+      "authors": [
+        "Б.X. Кучкаров",
+        "O.O. Маматкаримов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2019,
+          10,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v22i5.195",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.ufj.uz/index.php/ufj/article/download/195/167",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25689/np.2024.3.153-164",
+      "title": "Ультразвуковое воздействие как метод снижения вязкости тяжелых нефтей и битумов",
+      "authors": [
+        "Д.И. Валеев",
+        "А.В. Деньгаев",
+        "Р.К. Хайртдинов",
+        "Р.Р. Хазиев"
+      ],
+      "journal": "Нефтяная провинция",
+      "published": [
+        [
+          2024,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.25689/np.2024.3.153-164",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32743/26870142.2022.27.250.344046",
+      "title": "ВОЗДЕЙСТВИЕ ЦВЕТА НА ВОСПРИЯТИЕ",
+      "authors": [
+        "Александра Кыштымова"
+      ],
+      "journal": "Internauka",
+      "published": [
+        [
+          2022,
+          7,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.32743/26870142.2022.27.250.344046",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "воздейс"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52013/2524-0935-58-4-14",
+      "title": "ГОСУДАРСТВЕННОЕ ВОЗДЕЙСТВИЕ НА НОТАРИАТ",
+      "authors": [
+        "А.Л. ЛЬВОВ",
+        "В.В. НИКУЛИН"
+      ],
+      "journal": "Archivarius",
+      "published": [
+        [
+          2021,
+          4,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.52013/2524-0935-58-4-14",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                4,
+                20
+              ]
+            ],
+            "date-time": "2021-04-20T00:00:00Z",
+            "timestamp": 1618876800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

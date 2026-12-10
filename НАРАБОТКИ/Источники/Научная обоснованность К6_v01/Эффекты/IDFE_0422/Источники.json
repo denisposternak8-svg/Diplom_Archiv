@@ -1,0 +1,210 @@
+{
+  "IDFE": "422",
+  "name": "Закалка металлов",
+  "text": "Закалка-быстрое охлаждение вещества с целью предотвратить развитие процессов перехода его из состояния, равновесного при высокой температуре, в состояние устойчивое при низкой температуре.",
+  "textInp": "Температура (К). Уменьшение от (1270-1020)К до комнатной.",
+  "textObj": "Металл, сплав.",
+  "textOut": "Твердость (Н/м**2). Увеличение.",
+  "query": "metal quenching",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1515/zna-1980-1113",
+      "title": "Thionine Fluorescence Quenching by Metal Cations",
+      "authors": [
+        "G. Köhler",
+        "S. Solar",
+        "N. Getoff"
+      ],
+      "journal": "Zeitschrift für Naturforschung A",
+      "published": [
+        [
+          1980,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1515/zna-1980-1113",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1980,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1980-11-01T00:00:00Z",
+            "timestamp": 341884800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "metal",
+        "quenchi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.4721388",
+      "title": "Fluorescence quenching near small metal nanoparticles",
+      "authors": [
+        "V. N. Pustovit",
+        "T. V. Shahbazyan"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          2012,
+          5,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.4721388",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/doi/10.1063/1.4721388/13889576/204701_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "metal",
+        "quenchi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/nass/nrl069",
+      "title": "Fluorescence quenching by methylcytosine-metal complexation",
+      "authors": [
+        "Kazuo Tanaka",
+        "Kazuki Tainaka",
+        "Akimitsu Okamoto"
+      ],
+      "journal": "Nucleic Acids Symposium Series",
+      "published": [
+        [
+          2006,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1093/nass/nrl069",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "metal",
+        "quenchi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20318/arys.2022.6856",
+      "title": "Quenching greedy souls in metal lakes",
+      "authors": [
+        "Daniele Morrone"
+      ],
+      "journal": "ARYS. Antigüedad: Religiones y Sociedades",
+      "published": [
+        [
+          2022,
+          10,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.20318/arys.2022.6856",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://e-revistas.uc3m.es/index.php/ARYS/article/download/6856/5728",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                10,
+                7
+              ]
+            ],
+            "date-time": "2022-10-07T00:00:00Z",
+            "timestamp": 1665100800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "metal",
+        "quenchi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1039/tf9595500532",
+      "title": "The quenching of excited metal atoms",
+      "authors": [
+        "D. J. Dowling",
+        "E. Warhurst",
+        "G. R. H. Jones"
+      ],
+      "journal": "Transactions of the Faraday Society",
+      "published": [
+        [
+          1959
+        ]
+      ],
+      "url": "https://doi.org/10.1039/tf9595500532",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "metal",
+        "quenchi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

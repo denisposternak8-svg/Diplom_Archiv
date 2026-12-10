@@ -1,0 +1,155 @@
+{
+  "IDFE": "266",
+  "name": "Излучение электромагнитных волн контактом Джозефсона",
+  "text": "При подаче на контакт Джозефсона постоянного электрического напряжения, превышающего некоторое критическое значение, ток через контакт приобретает осциллирующую составляющую (нестационарный эффект Джозефсона) .При этом происходит испусканиеН\nквантов электромагнитного излучения с энергией, определяемойН\nвеличиной заряда куперовской пары и напряжением на контакте V (E = 2*e*V, где е - заряд электрона). Hапример, при V = =10**-4 В джозефсоновская частота приблизительно равна 50 ГГц, а соответствующая длина волны 6*10**-3 м; при V = 10** -6 В частота уменьшается до 0.5 ГГц, а длина волны увеличивается до 0.6 м.",
+  "textInp": "Электрическое поле. Постоянное. Разность потенциалов (В).Увеличение.",
+  "textObj": "Контакт Джозефсона: два одинаковых или различных сверхпро-Н\nпроводника, разделенных тонким слоем диэлектрика, например Sn-Sn с прослойкой оксида олова.",
+  "textOut": "Электромагнитное излучение. Радиоволны. Длина волны (м).Уменьшение.",
+  "query": "Излучение электромагнитных волн контактом Джозефсона",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0568528116030051",
+      "title": "ИЗЛУЧЕНИЕ ЭЛЕКТРОМАГНИТНЫХ ВОЛН СФЕРОИДАЛЬНОЙ ЗАРЯЖЕННОЙ КАПЛЕЙ, ОСЦИЛЛИРУЮЩЕЙ В ОДНОРОДНОМ ЭЛЕКТРОСТАТИЧЕСКОМ ПОЛЕ",
+      "authors": [
+        "А. И. Григорьев",
+        "Н. Ю. Колбнева",
+        "С. О. Ширяева"
+      ],
+      "journal": "Известия Российской академии наук. Механика жидкости и газа",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0568528116030051",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "излучен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0100.197001i.0172",
+      "title": "Теории электромагнитных волн",
+      "authors": [
+        "N.N. Malov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1970
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0100.197001i.0172",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0016.193602j.0288",
+      "title": "Концентрированное излучение ультразвуковых волн",
+      "authors": [
+        "N.N. Malov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193602j.0288",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "излучен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0006.192603c.0216",
+      "title": "Новая шкала электромагнитных волн",
+      "authors": [
+        "A.A. Glagoleva-Arkad'eva"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192603c.0216",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s003384942104015x",
+      "title": "Излучение электромагнитных волн при спиновой инжекции током в тунельном магнитном переходе со спейсером из NiO",
+      "authors": [
+        "Е. А. Вилков",
+        "С. Г. Чигарев",
+        "И. В. Маликов",
+        "А. В. Черных",
+        "С. Н. Марышев"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s003384942104015x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "излучен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

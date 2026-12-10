@@ -1,0 +1,149 @@
+{
+  "IDFE": "527",
+  "name": "Зависимость температуры Кюри твердых растворов сегнетоэлек триков от концентрации внедренной компоненты",
+  "query": "Зависимость температуры Кюри твердых растворов сегнетоэлек триков от концентрации внедренной компоненты",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676514020033",
+      "title": "Зависимость температуры Кюри от толщины ультратонкой пленки",
+      "authors": [
+        "Л. Л. Афремов",
+        "Ю. В. Кириенко",
+        "А. А. Петров"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514020033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кюри",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453717100417",
+      "title": "Зависимость коэффициентов активности электролитов от температуры и концентрации, \"Журнал физической химии\"",
+      "authors": [
+        "Н. А. Тихонов",
+        "Г. Б. Сидельников"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453717100417",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "концент",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453714020277",
+      "title": "Зависимость структуры водных растворов нитрата лютеция от концентрации по данным рентгенодифракционного анализа",
+      "authors": [
+        "П. Р. Смирнов",
+        "О. В. Гречин",
+        "В. Н. Тростин"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453714020277",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "концент",
+        "раствор"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453713050245",
+      "title": "Зависимость структуры водных растворов трихлорида самария от концентрации по данным рентгеновской дифракции",
+      "authors": [
+        "П. Р. Смирнов",
+        "О. В. Гречин",
+        "В. Н. Тростин"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453713050245",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "концент",
+        "раствор"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453717060140",
+      "title": "ЗАВИСИМОСТЬ ЭЛЕКТРОННЫХ СПЕКТРОВ ПОГЛОЩЕНИЯ ВОДНЫХ РАСТВОРОВ ИОДА ОТ КОНЦЕНТРАЦИИ, \"Журнал физической химии\"",
+      "authors": [
+        "В.В. Клюбин",
+        "К.А. Клюбина",
+        "К.Н. Маковецкая"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453717060140",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "концент",
+        "раствор"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

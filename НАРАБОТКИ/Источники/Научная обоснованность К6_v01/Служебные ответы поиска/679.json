@@ -1,0 +1,171 @@
+{
+  "IDFE": "679",
+  "name": "Измерение уровня жидкости на основе нарушения полного внутреннего отражения света",
+  "query": "Измерение уровня жидкости на основе нарушения полного внутреннего отражения света",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2018.16.46481.17212",
+      "title": "Измерение показателя экстинкции диэлектрических пленок на основе спектроскопии нарушенного полного внутреннего отражения",
+      "authors": [
+        "V.B. Nguyen",
+        "Л.А. Губанова"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.16.46481.17212",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "внутрен",
+        "измерен",
+        "нарушен",
+        "основе",
+        "отражен",
+        "полного"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0032816213020134",
+      "title": "Установка для визуализации испарения капли жидкости методом нарушенного полного внутреннего отражения лазерного пучка",
+      "authors": [
+        "И. Н. Павлов",
+        "Б. С. Ринкевичюс",
+        "А. В. Толкачев"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032816213020134",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "внутрен",
+        "жидкост",
+        "нарушен",
+        "отражен",
+        "полного"
+      ],
+      "title_overlap_ratio": 0.556,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044450219020075",
+      "title": "Аналитический отклик сенсорных матриц на основе фотонных кристаллов: измерение диффузного отражения",
+      "authors": [
+        "А. В. Иванов",
+        "Е. С. Большаков",
+        "В. В. Апяри",
+        "А. А. Козлов",
+        "М. В. Горбунова",
+        "С. Д. Абдуллаев"
+      ],
+      "journal": "Журнал аналитической химии",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044450219020075",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "измерен",
+        "основе",
+        "отражен"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0023476119060134",
+      "title": "Возможности рентгеновской абсорбционной спектроскопии в геометрии полного внешнего отражения для исследования белковых пленок на жидкости",
+      "authors": [
+        "Н. Н. Новикова",
+        "С. Н. Якунин",
+        "М. В. Ковальчук",
+        "Э. А. Юрьева",
+        "Н. Д. Степина",
+        "А. В. Рогачев",
+        "М. А. Кременная",
+        "Г. Э. Яловега",
+        "О. В. Космачевская",
+        "А. Ф. Топунов"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0023476119060134",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "отражен",
+        "полного"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0544126921040037",
+      "title": "Трансформация спектров нарушенного полного внутреннего отражения в процессе сушки диазохинон-новолачного фоторезиста",
+      "authors": [
+        "Д. И. Бринкевич",
+        "С. Д. Бринкевич",
+        "А. Н. Петлицкий",
+        "В. С. Просолович"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0544126921040037",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "внутрен",
+        "нарушен",
+        "отражен",
+        "полного"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

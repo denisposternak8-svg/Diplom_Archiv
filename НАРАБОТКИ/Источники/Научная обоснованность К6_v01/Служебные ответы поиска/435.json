@@ -1,0 +1,185 @@
+{
+  "IDFE": "435",
+  "name": "Закон Генри (зависимость концентрации растворенного газа отдавления этого газа над раствором)",
+  "query": "Henry law",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1136/bmj.1.492.591-a",
+      "title": "Henry Law Kempthorne",
+      "authors": [],
+      "journal": "BMJ",
+      "published": [
+        [
+          1870,
+          6,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1136/bmj.1.492.591-a",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "henry"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1049/jiee-3.1956.0301",
+      "title": "Alexander Henry Law",
+      "authors": [],
+      "journal": "Journal of the Institution of Electrical Engineers",
+      "published": [
+        [
+          1956,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1049/jiee-3.1956.0301",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "henry"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf02712640",
+      "title": "Henry sumner Maine’sAncient law",
+      "authors": [
+        "Dante J. Scala"
+      ],
+      "journal": "Society",
+      "published": [
+        [
+          2002,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02712640",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02712640.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2002,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2002-05-01T00:00:00Z",
+            "timestamp": 1020211200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "henry"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2307/3040676",
+      "title": "Henry Fielding's 'Lost' Law Book",
+      "authors": [
+        "William B. Coley"
+      ],
+      "journal": "Modern Language Notes",
+      "published": [
+        [
+          1961,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.2307/3040676",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "henry"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1177/0040571x5305640207",
+      "title": "William Law and Henry Newman",
+      "authors": [
+        "W. K. Lowther Clarke"
+      ],
+      "journal": "Theology",
+      "published": [
+        [
+          1953,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1177/0040571x5305640207",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.sagepub.com/doi/pdf/10.1177/0040571X5305640207",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1953,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1953-12-01T00:00:00Z",
+            "timestamp": -507600000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "henry"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

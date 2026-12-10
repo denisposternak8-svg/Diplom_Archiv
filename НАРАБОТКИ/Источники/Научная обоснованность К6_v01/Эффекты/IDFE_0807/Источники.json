@@ -1,0 +1,145 @@
+{
+  "IDFE": "807",
+  "name": "Явление продольного термостимулированного диффузионноготока в диэлектриках",
+  "text": "При непрерывном нагреве в поле температурного градиентаН\nоблученного диэлектрика с равномерно распределенными радиа-Н\nционными дефектами в нем в направлении градиента температурыН\nвозникает электрический ток, обусловленный неравномерной де-Н\nлокализацией носителей заряда в образце за счет экспоненци-Н\nальной зависимости вероятности делокализации носителей заря-Н\nда от температуры. Зависимость ТСДТ от T представляет собойН\nсуперпозицию кривых с максимумами, интенсивность, положениеН\nи форма которых зависит от глубины и концентрации ловушекН\nносителей заряда, кинетики и вероятности делокализации но-Н\nсителей заряда, а также их подвижности. Изменение знака де-Н\nлокализованных носителей заряда или направления градиентаН\nтемпературы приводит к изменению направления ТСДТ.",
+  "textInp": "Вход1. Скорость нагрева образца (К/с). Порядка 0,03 К/с.Вход2. Градиент температуры (К/м). Порядка 5*10-3 /м.",
+  "textObj": "Облученный щелочно - галоидный монокристалл, например,Н\nLiF, NaCl, KCl.",
+  "textOut": "Термостимулированный диффузионный ток (ТСДТ). Электроннодырочный. Плотность электрического тока (А/м^2).",
+  "query": "Явление продольного термостимулированного диффузионноготока в диэлектриках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0002.192102ab.0308",
+      "title": "Электрические диполи в жидких диэлектриках",
+      "authors": [
+        "Vas Shuleikin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1921
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0002.192102ab.0308",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-05-2023-205",
+      "title": "Афоризм как лингвистическое явление",
+      "authors": [
+        "Э.С Комикова .,",
+        "Ж.Н. Сарангаева"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-05-2023-205",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7498/aps.18.670",
+      "title": "НЕИЗОХРОННОЕ ЯВЛЕНИЕ В ИЗОХРОННОМ ЦИКЛОТРОНЕ",
+      "authors": [
+        "方守贤,魏开煜"
+      ],
+      "journal": "Acta Physica Sinica",
+      "published": [
+        [
+          1962
+        ]
+      ],
+      "url": "https://doi.org/10.7498/aps.18.670",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33876/2687-119x/2023-32/3-13",
+      "title": "Русский патриотизм как историческое явление",
+      "authors": [
+        "Олег Викторович Кириченко"
+      ],
+      "journal": "Традиции и современность",
+      "published": [
+        [
+          2023,
+          5,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.33876/2687-119x/2023-32/3-13",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

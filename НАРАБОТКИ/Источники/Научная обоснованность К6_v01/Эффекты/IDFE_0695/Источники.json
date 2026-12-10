@@ -1,0 +1,153 @@
+{
+  "IDFE": "695",
+  "name": "Контракция газового разряда",
+  "text": "Контракция газового разряда (сжатие газового разряда) резкое скачкообразное уменьшение поперечного размера области, заполненной разрядным током, возникающее при превышении некоторого критического давления газа или разрядного тока. При этом в несколько раз возрастает объемная плотность энергии в плазме столба, резко увеличивается общая яркость свечения и изменяется его спектральный состав. Явление характерно для всех видов газового разряда.",
+  "textInp": "Давление (Па). Увеличение до значений больше критического.",
+  "textObj": "Газ: инертный, молекулярный.",
+  "textOut": "Поперечный размер области, заполненный разрядным током (м).Скачкообразное уменьшение.",
+  "query": "Контракция газового разряда",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0013.193304f.0593",
+      "title": "О зажигании газового разряда",
+      "authors": [
+        "V. Rogovskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1933
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0013.193304f.0593",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газовог",
+        "разряда"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0032.194705a.0001",
+      "title": "Некоторые вопросы оптики газового разряда",
+      "authors": [
+        "V.A. Fabrikant"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1947
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0032.194705a.0001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газовог",
+        "разряда"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0014.193405e.0675",
+      "title": "Введение в физику газового разряда",
+      "authors": [
+        "G.V. Spivak"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1934
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0014.193405e.0675",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газовог",
+        "разряда"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2019.03.47269.17585",
+      "title": "Контракция микроволнового разряда в реакторе для газофазного осаждения алмаза",
+      "authors": [
+        "С.А. Богданов",
+        "А.М. Горбачев",
+        "Д.Б. Радищев",
+        "А.Л. Вихарев",
+        "М.А. Лобаев"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.03.47269.17585",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "контрак",
+        "разряда"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s004445101408015x",
+      "title": "РЕКОМБИНАЦИЯ В НЕИДЕАЛЬНОЙ ИОННОЙ ПЛАЗМЕ ПОСЛЕСВЕЧЕНИЯ ГАЗОВОГО РАЗРЯДА",
+      "authors": [
+        "Р. Х. Амиров",
+        "А. В. Ланкин",
+        "Г. Э. Норман"
+      ],
+      "journal": "Журнал Экспериментальной и Теоретической Физики",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s004445101408015x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газовог",
+        "разряда"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

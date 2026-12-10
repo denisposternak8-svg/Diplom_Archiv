@@ -1,0 +1,183 @@
+{
+  "IDFE": "711",
+  "name": "Влияние поверхностно-активных веществ на механические свойства твердых тел (эффект Ребиндера)",
+  "text": "Эффект Ребиндера-понижение прочности и пластичности твердых тел в результате физико-химического влияния окружающей среды и соответствующего снижения свободной поверхностной энергии тела.Эффект может проявляться в разных формах (пластифицирование или возникновение хрупкости) в зависимости от состава твердого тела и окружающей среды, температуры, структуры твердого тела, характера напряженного состояния и других факторов.Для проявления эффекта Ребиндера необходимо совместное,одновременное действие растягивающих напряжений и поверхностно-активного вещества.",
+  "textInp": "Вход1. Поверхностно-активное вещество. Толщина слоя (м). Увеличение от нуля.Вход2. Силовое (механическое) воздействие. Растягивающее напряжение (Па).",
+  "textObj": "Твердое тело, например, W, Mo, Al(2)O(3), алмаз, лед, стекло и др. в контакте с поверхностно-активным веществом.",
+  "textOut": "Поверхностное натяжение (удельная поверхностная энергия)(Дж/м**2). Уменьшение.",
+  "query": "Влияние поверхностно-активных веществ на механические свойства твердых тел (эффект Ребиндера)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.33644/scienceandconstruction.v11i1.29",
+      "title": "ВЛИЯНИЕ КОЛЛОИДНЫХ ПОВЕРХНОСТНО-АКТИВНЫХ ВЕЩЕСТВ НА ДЕФОРМАТИВНЫЕ СВОЙСТВА МЕЛКОЗЕРНИСТЫХ БЕТОНОВ",
+      "authors": [
+        "А.Н. БАМБУРА",
+        "А.А. ШИШКИНА"
+      ],
+      "journal": "Наука та будівництво",
+      "published": [
+        [
+          2019,
+          5,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.33644/scienceandconstruction.v11i1.29",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://journal-niisk.com/index.php/scienceandconstruction/article/download/29/28",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "активны",
+        "веществ",
+        "поверхн",
+        "свойств"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33622/0869-7019.2026.01.63-72",
+      "title": "Влияние поверхностно-активных веществ на пропускную способность трубопроводов и огнетушащие свойства воды",
+      "authors": [
+        "Валентин Иванович БАЙКОВ",
+        "Виктор Евгеньевич ЛЕВКЕВИЧ",
+        "Дмитрий Станиславович МИКАНОВИЧ",
+        "Дмитрий Михайлович НАХАЙ",
+        "Михаил Олегович БУСЕЛ"
+      ],
+      "journal": "Promyshlennoe i Grazhdanskoe Stroitel'stvo",
+      "published": [
+        [
+          2026,
+          1,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.33622/0869-7019.2026.01.63-72",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "активны",
+        "веществ",
+        "поверхн",
+        "свойств"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023119320050149",
+      "title": "Влияние поверхностно-активных веществ на форму наночастиц золота",
+      "authors": [
+        "М. Г. Спирин",
+        "С. Б. Бричкин",
+        "Е. С. Юшков",
+        "В. Ф. Разумов"
+      ],
+      "journal": "Химия высоких энергий",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023119320050149",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "активны",
+        "веществ",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21179/2074-9414-2017-1-81-86",
+      "title": "ВЛИЯНИЕ ПОВЕРХНОСТНО-АКТИВНЫХ ВЕЩЕСТВ НА КИНЕТИКУ КРИСТАЛЛИЗАЦИИ ГЛЮКОЗЫ",
+      "authors": [
+        "",
+        "Л.С. Хворова",
+        "Н.Р. Андреев",
+        "",
+        "Д.Н. Лукин",
+        ""
+      ],
+      "journal": "ТЕХНИКА И ТЕХНОЛОГИЯ ПИЩЕВЫХ ПРОИЗВОДСТВ",
+      "published": [
+        [
+          2017,
+          3,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.21179/2074-9414-2017-1-81-86",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "активны",
+        "веществ",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0132342315020050",
+      "title": "Влияние поверхностно-активных веществ различной природы на бактериолитическую активность лизоцима",
+      "authors": [
+        "Р. А. Иванов",
+        "О. А. Соболева",
+        "С. А. Смирнов",
+        "П. А. Левашов"
+      ],
+      "journal": "Биоорганическая химия",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0132342315020050",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "активны",
+        "веществ",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

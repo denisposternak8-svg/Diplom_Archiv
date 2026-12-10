@@ -1,0 +1,154 @@
+{
+  "IDFE": "495",
+  "name": "Закономерность взаимодействия ультрамягкого рентгеновского излучения с многоэлектронными атомами (открытие 297)",
+  "query": "Закономерность взаимодействия ультрамягкого рентгеновского излучения с многоэлектронными атомами (открытие 297)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044451014100022",
+      "title": "ПЕРЕИЗЛУЧЕНИЕ УЛЬТРАКОРОТКИХ ИМПУЛЬСОВ ЭЛЕКТРОМАГНИТНОГО ПОЛЯ МНОГОЭЛЕКТРОННЫМИ АТОМАМИ",
+      "authors": [
+        "Д. Н. Макаров",
+        "В. И. Матвеев"
+      ],
+      "journal": "Журнал Экспериментальной и Теоретической Физики",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044451014100022",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "атомами",
+        "многоэл"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367292121070039",
+      "title": "Исследование собственного рентгеновского излучения плазмы мишеней, нагреваемых мощными импульсами мягкого рентгеновского излучения",
+      "authors": [
+        "В. В. Александров",
+        "М. М. Баско",
+        "А. В. Браницкий",
+        "Е. В. Грабовский",
+        "А. Н. Грицук",
+        "К. Н. Митрофанов",
+        "Г. М. Олейник",
+        "П. В. Сасоров",
+        "И. Н. Фролов"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367292121070039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "рентген"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2022.04.52262.59-21",
+      "title": "Моделирование рентгеновского излучения субпикосекундного лазерно-плазменного рентгеновского источника",
+      "authors": [
+        "М.В. Седов",
+        "С.Н. Рязанцев",
+        "С.А. Пикуз"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2022.04.52262.59-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "рентген"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0095.196808f.0689",
+      "title": "Исследование рентгеновского излучения на баллонах",
+      "authors": [
+        "L. Piterson",
+        "R. Dzherd",
+        "A. Dzhejkobson"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1968
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0095.196808f.0689",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "рентген"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352813080155",
+      "title": "Закон Малюса для рентгеновского излучения",
+      "authors": [
+        "А. Н. Волобуев",
+        "А. П. Толстоногов"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования.",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352813080155",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "рентген"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

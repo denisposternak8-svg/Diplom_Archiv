@@ -1,0 +1,238 @@
+{
+  "IDFE": "423",
+  "name": "Бетатронное излучение плазмы",
+  "query": "betatron radiation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/s41598-020-72053-z",
+      "title": "Attosecond betatron radiation pulse train",
+      "authors": [
+        "Vojtěch Horný",
+        "Miroslav Krůs",
+        "Wenchao Yan",
+        "Tünde Fülöp"
+      ],
+      "journal": "Scientific Reports",
+      "published": [
+        [
+          2020,
+          9,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1038/s41598-020-72053-z",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/s41598-020-72053-z.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41598-020-72053-z.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                9,
+                15
+              ]
+            ],
+            "date-time": "2020-09-15T00:00:00Z",
+            "timestamp": 1600128000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                9,
+                15
+              ]
+            ],
+            "date-time": "2020-09-15T00:00:00Z",
+            "timestamp": 1600128000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "betatro",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/09500340408230411",
+      "title": "Betatron harmonic radiation from harmonic undulators",
+      "authors": [
+        "Upma Gupta",
+        "G. Mishra",
+        "A. K. Dutta",
+        "C. Basu"
+      ],
+      "journal": "Journal of Modern Optics",
+      "published": [
+        [
+          2004,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1080/09500340408230411",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "betatro",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.2918657",
+      "title": "Betatron radiation from density tailored plasmas",
+      "authors": [
+        "K. Ta Phuoc",
+        "E. Esarey",
+        "V. Leurent",
+        "E. Cormier-Michel",
+        "C. G. R. Geddes",
+        "C. B. Schroeder",
+        "A. Rousse",
+        "W. P. Leemans"
+      ],
+      "journal": "Physics of Plasmas",
+      "published": [
+        [
+          2008,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.2918657",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/1.2918657/15604345/063102_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "betatro",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3109/05678067209176135",
+      "title": "45 MeV Betatron for Radiation Therapy",
+      "authors": [
+        "N. Maikoff",
+        "M. Sempert"
+      ],
+      "journal": "Acta Radiologica",
+      "published": [
+        [
+          1972
+        ]
+      ],
+      "url": "https://doi.org/10.3109/05678067209176135",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "betatro",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1177/0284185172012s31315",
+      "title": "45 MeV Betatron for Radiation Therapy",
+      "authors": [
+        "N. Maikoff",
+        "M. Sempert"
+      ],
+      "journal": "Acta Radiologica. Diagnosis",
+      "published": [
+        [
+          1972,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1177/0284185172012s31315",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.sagepub.com/doi/pdf/10.1177/0284185172012S31315",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1972-01-01T00:00:00Z",
+            "timestamp": 63072000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "betatro",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

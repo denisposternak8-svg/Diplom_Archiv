@@ -1,0 +1,209 @@
+{
+  "IDFE": "241",
+  "name": "Магнетокалорический эффект",
+  "query": "magnetocaloric effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/j.jmmm.2005.07.028",
+      "title": "Magnetocaloric effect in",
+      "authors": [
+        "M.B. Gomes",
+        "N.A. de Oliveira"
+      ],
+      "journal": "Journal of Magnetism and Magnetic Materials",
+      "published": [
+        [
+          2006,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.jmmm.2005.07.028",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2006-06-01T00:00:00Z",
+            "timestamp": 1149120000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3615296",
+      "title": "Oscillating magnetocaloric effect",
+      "authors": [
+        "M. S. Reis"
+      ],
+      "journal": "Applied Physics Letters",
+      "published": [
+        [
+          2011,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3615296",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/apl/article-pdf/doi/10.1063/1.3615296/14456227/052511_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.jmmm.2008.02.037",
+      "title": "Magnetocaloric effect in",
+      "authors": [
+        "N.A. de Oliveira"
+      ],
+      "journal": "Journal of Magnetism and Magnetic Materials",
+      "published": [
+        [
+          2008,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.jmmm.2008.02.037",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2008-07-01T00:00:00Z",
+            "timestamp": 1214870400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22226/2410-3535-2012-4-194-197",
+      "title": "Magnetocaloric effect Ni2MnIn alloy",
+      "authors": [
+        "Kh. Ya. Mulyukov",
+        "I. I. Musabirov",
+        "A. V. Mashirov"
+      ],
+      "journal": "Letters on Materials",
+      "published": [
+        [
+          2012
+        ]
+      ],
+      "url": "https://doi.org/10.22226/2410-3535-2012-4-194-197",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s10973-013-3362-2",
+      "title": "Magnetocaloric effect in La1.25Sr0.75MnCoO6",
+      "authors": [
+        "Mahmoud A. Hamad"
+      ],
+      "journal": "Journal of Thermal Analysis and Calorimetry",
+      "published": [
+        [
+          2013,
+          8,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s10973-013-3362-2",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s10973-013-3362-2.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                8,
+                29
+              ]
+            ],
+            "date-time": "2013-08-29T00:00:00Z",
+            "timestamp": 1377734400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

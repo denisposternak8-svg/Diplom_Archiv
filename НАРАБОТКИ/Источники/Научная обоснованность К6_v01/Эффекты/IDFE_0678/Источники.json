@@ -1,0 +1,190 @@
+{
+  "IDFE": "678",
+  "name": "Зависимость емкости плоского конденсатора от влажности воздуха",
+  "text": "Плоским конденсатором называется система из двух параллельных металлических пластин, заряженных равными по абсолютной величине и противоположными по знаку зарядами, и разделенных тонким слоем диэлектрика. Электрическая емкость плоского конденсатора зависит от влажности воздуха, что позволяет сконструировать недорогие и простые в обращении датчики влажности. Изменение емкости преобразуется в постоянное напряжение с помощью соответствующей измерительной схемы (емкостной мост). Поскольку емкость нелинейно зависит от влажности, то непосредственную индикацию можно осуществить только при откалиброванной шкале или с помощью дополнительно включенной схемы линеаризации. Важной характеристикой, определяющей применимость датчика, является его время срабатывания или постоянная времени. При резком изменении влажности типичному емкостному датчику требуется около 2 мин для достижения 90 % окончательного показания, соответствующего вновь установившейся влажности.Н",
+  "textInp": "Относительная влажность воздуха (%). Увеличение от 10 до90 %.",
+  "textObj": "Плоский конденсатор, например диэлектрическая пленка с напыленным с двух сторон слоем золота.",
+  "textOut": "Электрическая емкость (Ф). Hелинейное увеличение.",
+  "query": "Зависимость емкости плоского конденсатора от влажности воздуха",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s2218117220040094",
+      "title": "Зависимость транспортных свойств перфторированных сульфокатионитных мембран от ионообменной емкости",
+      "authors": [
+        "И. А. Прихно",
+        "Е. Ю. Сафронова",
+        "И. А. Стенина",
+        "П. А. Юрова",
+        "А. Б. Ярославцев"
+      ],
+      "journal": "Мембраны и Мембранные технологии",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2218117220040094",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "емкости"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.12845/bitp.39.3.2015.11",
+      "title": "Зависимость предела огнестойкости строительных бетонных конструкций от влажности бетона",
+      "authors": [
+        "Novak, S.V."
+      ],
+      "journal": "Bezpieczeństwo i Technika Pożarnicza",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.12845/bitp.39.3.2015.11",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "влажнос"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32683/0536-1052-2025-797-5-105-115",
+      "title": "ЗАВИСИМОСТЬ ТЕМПЕРАТУРОПРОВОДНОСТИ ПЕСКА ОТ ЕГО ВЛАЖНОСТИ И ГРАНУЛОМЕТРИЧЕСКОГО СОСТАВА",
+      "authors": [
+        "И. СЕБЕЛЕВ",
+        "К. БЕСКАЛЕЕВ",
+        "Р. РЕЗАЕВ",
+        "Е. БАРТЕНЬЕВА"
+      ],
+      "journal": "News of higher educational institutions. Construction",
+      "published": [
+        [
+          2025,
+          6,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.32683/0536-1052-2025-797-5-105-115",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://elibrary.ru/download/elibrary_82375084_17444283.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "влажнос"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0032180x18120122",
+      "title": "Зависимость осмотического давления и электропроводности растворов от влажности почв",
+      "authors": [
+        "А. В. Смагин",
+        "Н. Б. Садовникова",
+        "А. В. Кириченко",
+        "Ю. В. Егоров",
+        "В. Г. Витязев",
+        "А. С. Башина"
+      ],
+      "journal": "Почвоведение",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0032180x18120122",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "влажнос"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/biol.1972.1.05",
+      "title": "ЗАВИСИМОСТЬ ЦИТОГЕНЕТИЧЕСКОГО ДЕЙСТВИЯ ЭТИЛЕНИМИНА ОТ ТЕМПЕРАТУРЫ И ВЛАЖНОСТИ СЕМЯН ПШЕНИЦЫ",
+      "authors": [
+        "Tamara Šnaider",
+        "Oskar Priilinn"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Biology",
+      "published": [
+        [
+          1972,
+          4,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.3176/biol.1972.1.05",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/biol-1-1972-33-39_20230421163045.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                4,
+                11
+              ]
+            ],
+            "date-time": "1972-04-11T00:00:00Z",
+            "timestamp": 71798400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "влажнос"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,159 @@
+{
+  "IDFE": "1170",
+  "name": "Термодинамическое разрушение горных пород",
+  "text": "Hа поверхностном слое горной породы высокоскоростным высокотемпературным газовым потоком создаются термоупругие напряжения и одновременно производится воздействие на напряженный слой породы твердыми частицами, обладающими высокой кинетической энергией. Это приводит к разрушению горной породы.",
+  "textInp": "Вход 1. Поток вещества. Высокоскоростной,высокотемпературный, газовый. Скорость (м/с).Вход 2. Поток вещества. Твердые частицы с высокойкинетической энергией. Энергия (Дж).",
+  "textObj": "Крепкая горная порода (например, кварцит, гранит и др.)",
+  "textOut": "Силовое (механическое) воздействие. Hапряжение (Па).Увеличение выше предела прочности горной породы.",
+  "query": "Термодинамическое разрушение горных пород",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.48498/minmag.2025.237.1.008",
+      "title": "ДИНАМИЧЕСКОЕ РАЗРУШЕНИЕ ГОРНЫХ ПОРОД: ЭКСПЕРИМЕНТАЛЬНЫЕ И ЧИСЛЕННЫЕ МЕТОДЫ",
+      "authors": [
+        "К.Т. Атагелдиев",
+        "Н.Б. Бахтыбаев",
+        "О.А. Абиль"
+      ],
+      "journal": "Горный журнал Казахстана",
+      "published": [
+        [
+          2025,
+          1,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.48498/minmag.2025.237.1.008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2018.1-2018.12476",
+      "title": "РАЗРУШЕНИЕ ГОРНЫХ ПОРОД ЭЛЕКТРОИМПУЛЬСНЫМ споСОБОМ в технологиях шахтного строительства",
+      "authors": [
+        "И.Л. Абрамов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2018,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2018.1-2018.12476",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21455/gpb2024.2-5",
+      "title": "ТРЕЩИНЫ И РАЗРУШЕНИЕ ГОРНЫХ ПОРОД В ПЛАСТОВЫХ УСЛОВИЯХ: СОСТОЯНИЕ ПРОБЛЕМЫ",
+      "authors": [],
+      "journal": "ГEOФИЗИЧЕСКИЕ ПРОЦЕССЫ И БИОСФЕРА",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.21455/gpb2024.2-5",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214070202",
+      "title": "Электрические свойства влажных горных пород",
+      "authors": [
+        "В. К. Сидоров",
+        "М. В. Тарантин"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214070202",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17072/psu.geol.27.17",
+      "title": "Комплексная методика исследования нефтесодержащих горных пород",
+      "authors": [
+        "K. P. Kazymov",
+        "A. N. Bagaev",
+        "V. M. Zhdanov"
+      ],
+      "journal": "Вестник Пермского университета. Геология",
+      "published": [
+        [
+          2015,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.17072/psu.geol.27.17",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

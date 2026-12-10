@@ -1,0 +1,197 @@
+{
+  "IDFE": "231",
+  "name": "Фотоадсорбционный эффект",
+  "text": "Уменьшение адсорбционной способности поверхности полупроводника в газе при освещении в области видимой и ультрафиолетовой части спектра.",
+  "textInp": "Электромагнитное излучение. Видимое (свет). УльтрафиолетовоеКруговая (циклическая) частота (с**-1). Выше пороговой частоты поглощения полупроводника.",
+  "textObj": "Поверхность полупроводника в газе.",
+  "textOut": "Адсорбционная способность (м**-2). Уменьшение.",
+  "query": "photoadsorption",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1063/1.3122934",
+      "title": "Photoadsorption and photodesorption for GaN",
+      "authors": [
+        "M. Foussekis",
+        "A. A. Baski",
+        "M. A. Reshchikov"
+      ],
+      "journal": "Applied Physics Letters",
+      "published": [
+        [
+          2009,
+          4,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3122934",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/apl/article-pdf/doi/10.1063/1.3122934/13872612/162116_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "photoad"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0021-9517(73)90310-2",
+      "title": "Photoadsorption and photocatalysis at rutile surfaces I. Photoadsorption of oxygen",
+      "authors": [
+        "R BICKLEY"
+      ],
+      "journal": "Journal of Catalysis",
+      "published": [
+        [
+          1973,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0021-9517(73)90310-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1973-12-01T00:00:00Z",
+            "timestamp": 123552000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoad"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0021-9517(68)90060-2",
+      "title": "Photoadsorption and phofodesorption of oxygen on titanium dioxide",
+      "authors": [
+        "S FUKUZAWA"
+      ],
+      "journal": "Journal of Catalysis",
+      "published": [
+        [
+          1968,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0021-9517(68)90060-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1968-08-01T00:00:00Z",
+            "timestamp": -44755200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoad"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1524/zpch.1999.213.part_1.009",
+      "title": "Destructive Photoadsorption of Freons on Atmospheric Aerosols",
+      "authors": [
+        "V. N. Parmon",
+        "V. S. Zakharenko"
+      ],
+      "journal": "Zeitschrift für Physikalische Chemie",
+      "published": [
+        [
+          1999,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1524/zpch.1999.213.part_1.009",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoad"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/la00081a049",
+      "title": "Photoadsorption of sulfur dioxide on synthetic goethites",
+      "authors": [
+        "Naomitsu Inoue",
+        "Akihiko Matsumoto",
+        "Takaomi Suzuki",
+        "Sumio Ozeki",
+        "Katsumi Kaneko"
+      ],
+      "journal": "Langmuir",
+      "published": [
+        [
+          1988,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1021/la00081a049",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoad"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,177 @@
+{
+  "IDFE": "954",
+  "name": "Явление самопереключения излучения изменением фазы",
+  "query": "Явление самопереключения излучения изменением фазы",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.20535/s0021347012010074",
+      "title": "Обнаружение фазоманипулированных сигналов с плавным изменением фазы при приеме на фоне шума",
+      "authors": [
+        "Геннадий Симонович Нахмансон",
+        "Андрей Викторович Суслин"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          2012,
+          1,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s0021347012010074",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "фазы"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/aoo20260408",
+      "title": "ВЛИЯНИЕ ШУМОВ ИЗЛУЧЕНИЯ НА СТАБИЛИЗАЦИЮ ФАЗЫ НЕСУЩЕЙ ЧАСТОТЫ ОТНОСИТЕЛЬНО ОГИБАЮЩЕЙ ИМПУЛЬСОВ",
+      "authors": [
+        "Г.В. КУПЦОВ",
+        "А.В. КИРПИЧНИКОВ",
+        "В.В. ПЕТРОВ",
+        "В.А. ПЕТРОВ",
+        "А.О. КУПЦОВА",
+        "В.И. ТРУНОВ"
+      ],
+      "journal": "Optika atmosfery i okeana",
+      "published": [
+        [
+          2026,
+          4,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.15372/aoo20260408",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "фазы"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-7296.fros.2019.13.6.524.530",
+      "title": "Закалка крупногабаритных деталей с использованием сканирующего излучения оптоволоконного лазера с программным изменением мощности",
+      "authors": [
+        "О.Г. Девойно",
+        "В.В. Жарский",
+        "А.П. Пилипчук",
+        "В.В. Рудый"
+      ],
+      "journal": "PHOTONICS Russia",
+      "published": [
+        [
+          2019,
+          10,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-7296.fros.2019.13.6.524.530",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "изменен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023476121060242",
+      "title": "Образование метастабильной фазы Si(III) в кремнии при воздействии фемтосекундного лазерного излучения",
+      "authors": [
+        "Э. М. Пашаев",
+        "В. Н. Корчуганов",
+        "И. А. Субботин",
+        "И. А. Лихачёв",
+        "М. М. Борисов",
+        "Е. И. Мареев",
+        "Ф. В. Потёмкин"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023476121060242",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "фазы"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0032816224020092",
+      "title": "Сравнение методов определения фазы зондирующего СВЧ-излучения на примере интерферометра стенда ПН-3",
+      "authors": [
+        "Е. Ю. Брагин",
+        "E. A. Бунин",
+        "Д. Е. Диас Михайлова",
+        "A. С. Дрозд",
+        "В. A. Жильцов",
+        "Д. С. Сергеев",
+        "А. Е. Сухов",
+        "Э. Н. Хайрутдинов"
+      ],
+      "journal": "Pribory i tehnika èksperimenta",
+      "published": [
+        [
+          2024,
+          10,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0032816224020092",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0032-8162/article/viewFile/266092/245055",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "фазы"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

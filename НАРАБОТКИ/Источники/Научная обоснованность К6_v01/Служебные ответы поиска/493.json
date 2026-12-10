@@ -1,0 +1,144 @@
+{
+  "IDFE": "493",
+  "name": "Двойное лучепреломление в магнитных жидкостях",
+  "query": "Двойное лучепреломление в магнитных жидкостях",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0013.193302c.0209",
+      "title": "Двойное лучепреломление в электрическом и магнитном поле",
+      "authors": [
+        "J.W. Beams"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1933
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0013.193302c.0209",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "двойное",
+        "лучепре",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0023291214030100",
+      "title": "Дипольное взаимодействие частиц в магнитных жидкостях",
+      "authors": [
+        "А. В. Лебедев"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023291214030100",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676513080218",
+      "title": "Ориентационный порядок и двойное лучепреломление в нанослоях полимерных пленок",
+      "authors": [
+        "А. В. Максимов",
+        "Т. А. Валькова",
+        "О. Г. Максимова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513080218",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "двойное",
+        "лучепре"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0023291216020026",
+      "title": "Оценка максимального размера частиц в магнитных жидкостях",
+      "authors": [
+        "И. М. Арефьев",
+        "А. В. Лебедев"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023291216020026",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403416020094",
+      "title": "ДВОЙНОЕ ЛУЧЕПРЕЛОМЛЕНИЕ И РАССЕЯНИЕ СВЕТА В КОЛЛОИДНЫХ РАСТВОРАХ МАГНЕТИТА В КЕРОСИНЕ",
+      "authors": [
+        "К. В. Ерин"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403416020094",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "двойное",
+        "лучепре"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "IDFE": "950",
+  "name": "Фотопроводимость фуллеренов",
+  "query": "Фотопроводимость фуллеренов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0013.193303c.0385",
+      "title": "Фотопроводимость",
+      "authors": [
+        "F. Niks"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1933
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0013.193303c.0385",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фотопро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0072.196011f.0587",
+      "title": "Фотопроводимость германия",
+      "authors": [
+        "R. N'yumen",
+        "V. Tajler"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1960
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0072.196011f.0587",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фотопро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044460x20100078",
+      "title": "БИОЛОГИЧЕСКИ АКТИВНЫЕ СОЕДИНЕНИЯ ФУЛЛЕРЕНОВ",
+      "authors": [
+        "",
+        "З. М. САРКИСЯН"
+      ],
+      "journal": "ЖУРНАЛ ОБЩЕЙ ХИМИИ",
+      "published": [
+        [
+          2020,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044460x20100078",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фуллере"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v21i1.42",
+      "title": "ПОВЕРХНОСТНАЯ ФОТОПРОВОДИМОСТЬ МНОГОДОЛИННОГО ПОЛУБЕСКОНЕЧНОГО ПОЛУПРОВОДНИКА",
+      "authors": [
+        "Р.Я. Расулов",
+        "В.Р. Расулов",
+        "И.М. Эшболтаев",
+        "Н.З. Мамадалиева"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2019,
+          2,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v21i1.42",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ufj.uz/index.php/ufj/article/download/42/21",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "фотопро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0090.196609c.0085",
+      "title": "Фотопроводимость в далекой инфракрасной области",
+      "authors": [
+        "E. Patli"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1966,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0090.196609c.0085",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фотопро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

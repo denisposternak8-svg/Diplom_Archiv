@@ -1,0 +1,201 @@
+{
+  "IDFE": "476",
+  "name": "Зависимость мощности излучения газовой плазмы от силы раз рядного тока",
+  "text": "При пропускании электрического тока через газовую плаз му наблюдается излучение электромагнитных волн, которое объясняется тем, что электроны сталкиваются с частицами га за (электронный удар) и возбуждают их.Создается инверсная населенность уровней энергии.Обратный переход сопровождает ся испусканием электромагнитных волн.Мощность излучения во зрастает с увеличением разрядного тока до некоторого макси мума.",
+  "textInp": "Электрический ток.Однородный.Постоянный.Сила тока (А).Уве личение до 300 А.",
+  "textObj": "Классическая идеальная газовая плазма.Однородная.В ограни ченной области пространства.",
+  "textOut": "Электромагнитные волны.Плоские.Монохроматические.Мощность (Вт).Увеличение до 10**5 Вт.",
+  "query": "Зависимость мощности излучения газовой плазмы от силы раз рядного тока",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367292118060033",
+      "title": "ЗАВИСИМОСТЬ ЭНЕРГИИ УСКОРЕННЫХ В ТОКОВЫХ СЛОЯХ ПОТОКОВ ПЛАЗМЫ ОТ ВЕЛИЧИНЫ ПРОТЕКАЮЩЕГО В СЛОЕ ТОКА, \"Физика плазмы\"",
+      "authors": [
+        "А.Г. Франк",
+        "Н.П. Кирий",
+        "В.С. Марков",
+        "Е.В. Воронова"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292118060033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "плазмы",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01697590",
+      "title": "ЗАВИСИМОСТЬ КОЭРЦИТ ИВНОЙ СИЛЫ ОТ ПЛАСТИЧ ЕСКОЙ ДЕФОРМАЦИИ",
+      "authors": [
+        "Zdeněk Málek"
+      ],
+      "journal": "Czechoslovak Journal of Physics",
+      "published": [
+        [
+          1957,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01697590",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01697590.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1957,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1957-03-01T00:00:00Z",
+            "timestamp": -405129600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "силы"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0016794013010045",
+      "title": "Зависимость параметров магнитных пульсаций диапазона<i>Рc</i>4 от мощности излучения КВ нагревного стенда EISCAT/Heating",
+      "authors": [
+        "Т. Д. Борисова",
+        "Н. Ф. Благовещенская",
+        "И. М. Иванова",
+        "М. Т. Риетвельд"
+      ],
+      "journal": "Геомагнетизм и аэрономия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0016794013010045",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "мощност"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01687732",
+      "title": "ЗАВИСИМОСТЬ ПОЧЕРНЕ НИЯ ФОТОГРАФИЧЕСКОЙ ЭМУЛЬСИИ ОТ ЭНЕРГИИβ-ИЗЛУЧЕНИЯ",
+      "authors": [
+        "Miroslav Rozkoš",
+        "Václav Petržílka"
+      ],
+      "journal": "Czechoslovak Journal of Physics",
+      "published": [
+        [
+          1956,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01687732",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01687732.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1956,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1956-06-01T00:00:00Z",
+            "timestamp": -428716800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.56304/s2079562923030156",
+      "title": "Зависимость характеристик излучения импульсного разряда от состава плазмообразующей среды",
+      "authors": [
+        "С. В. Гавриш"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s2079562923030156",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

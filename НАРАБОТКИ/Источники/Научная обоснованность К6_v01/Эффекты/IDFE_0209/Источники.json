@@ -1,0 +1,295 @@
+{
+  "IDFE": "209",
+  "name": "Лавинный пробой",
+  "text": "При ускорении электрическим полем, приложенным к p-n-переходу, неосновного носителя заряда в полупроводнике с легирующей добавкой вероятна передача части энергии электрону валентной зоны и перенос его в зону проводимости. Возникающие в результате электронно-дырочная пара и первичный электрон ускоряются внешним полем, инициируя образование следующих носителей заряда. Таким образом, увеличение количества носителей приводит к резкому возрастанию тока через переход. Ток I(R) лавинного пробоя определяется эмпирической формулой I(R)=I(S)/M, где I(S) - ток насыщения, M=1-[U(R)/U(B)]**n, U(R)-напряжение обратного смещения, U(B)-напряжение пробоя.",
+  "textInp": "Электрическое поле. Разность потенциалов (В). Увеличение отдесятых долей вольта до сотен вольт.",
+  "textObj": "P-n-переход в слабо легированных полупроводниках.",
+  "textOut": "Электрический ток. Сила тока (А). Резкое увеличение.",
+  "query": "avalanche breakdown",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1109/proc.1970.7574",
+      "title": "Avalanche breakdown sinusoidal oscillator",
+      "authors": [
+        "Z.D. Farkas"
+      ],
+      "journal": "Proceedings of the IEEE",
+      "published": [
+        [
+          1970,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1109/proc.1970.7574",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1970,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1970-01-01T00:00:00Z",
+            "timestamp": 0
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1970,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1970-01-01T00:00:00Z",
+            "timestamp": 0
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1970,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1970-01-01T00:00:00Z",
+            "timestamp": 0
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "avalanc",
+        "breakdo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrev.94.877",
+      "title": "Avalanche Breakdown in Silicon",
+      "authors": [
+        "K. G. McKay"
+      ],
+      "journal": "Physical Review",
+      "published": [
+        [
+          1954,
+          5,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrev.94.877",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1954,
+                5,
+                15
+              ]
+            ],
+            "date-time": "1954-05-15T00:00:00Z",
+            "timestamp": -493344000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "avalanc",
+        "breakdo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1658160",
+      "title": "Avalanche Breakdown in GaP",
+      "authors": [
+        "M. H. Pilkuhn"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1969,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1658160",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/40/8/3162/18351114/3162_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "avalanc",
+        "breakdo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/t-ed.1980.19966",
+      "title": "The anomalous avalanche breakdown",
+      "authors": [
+        "H. Albrecht",
+        "R. Muller"
+      ],
+      "journal": "IEEE Transactions on Electron Devices",
+      "published": [
+        [
+          1980,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1109/t-ed.1980.19966",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1980,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1980-05-01T00:00:00Z",
+            "timestamp": 325987200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1980,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1980-05-01T00:00:00Z",
+            "timestamp": 325987200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1980,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1980-05-01T00:00:00Z",
+            "timestamp": 325987200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "avalanc",
+        "breakdo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrev.99.1234",
+      "title": "Avalanche Breakdown in Germanium",
+      "authors": [
+        "S. L. Miller"
+      ],
+      "journal": "Physical Review",
+      "published": [
+        [
+          1955,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrev.99.1234",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1955,
+                8,
+                15
+              ]
+            ],
+            "date-time": "1955-08-15T00:00:00Z",
+            "timestamp": -453859200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "avalanc",
+        "breakdo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

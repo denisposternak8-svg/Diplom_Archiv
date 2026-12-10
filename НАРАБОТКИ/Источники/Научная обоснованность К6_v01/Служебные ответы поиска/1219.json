@@ -1,0 +1,173 @@
+{
+  "IDFE": "1219",
+  "name": "Кристаллизация аморфных сплавов при криогенных температурах",
+  "query": "Кристаллизация аморфных сплавов при криогенных температурах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0015323020070104",
+      "title": "Моно- и мультистадийная кристаллизация аморфных сплавов",
+      "authors": [
+        "С. В. Терехов"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0015323020070104",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33113/mkmk.ras.2024.30.02.07",
+      "title": "Пластические эффекты при разрушении на границе нанокристаллического и кристаллического сплавов при криогенных температурах",
+      "authors": [
+        "",
+        "А. Д. Ошоров",
+        "И. В. Ушаков",
+        "",
+        "И. М. Хозром",
+        "",
+        "И. С. Сафронов",
+        ""
+      ],
+      "journal": "Механика композиционных материалов и конструкций",
+      "published": [
+        [
+          2024,
+          6,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.33113/mkmk.ras.2024.30.02.07",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "криоген",
+        "кристал",
+        "сплавов",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.8,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-8578.2020.13.3s.347.352",
+      "title": "ИССЛЕДОВАНИЕ НИТРИД-ГАЛЛИЕВЫХ МАЛОШУМЯЩИХ УСИЛИТЕЛЕЙ ПРИ КРИОГЕННЫХ ТЕМПЕРАТУРАХ",
+      "authors": [
+        "Д.Г. Алипа",
+        "В.В. Краснов",
+        "В.М. Минненбаев",
+        "А.В. Редька",
+        "Ю.В. Федоров"
+      ],
+      "journal": "NANOINDUSTRY Russia",
+      "published": [
+        [
+          2020,
+          6,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-8578.2020.13.3s.347.352",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "криоген",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040364417020181",
+      "title": "ТЕМПЕРАТУРОПРОВОДНОСТЬ СПЛАВОВ ЦИРКОНИЙ-НИОБИЙ ПРИ ВЫСОКИХ ТЕМПЕРАТУРАХ, \"Теплофизика высоких температур\"",
+      "authors": [
+        "А.Л. Смирнов",
+        "С.Г. Талуц",
+        "А.Д. Ивлиев",
+        "В.И. Горбатов",
+        "В.Ф. Полев",
+        "И.Г. Коршунов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364417020181",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сплавов",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.54503/0002-3035-2025-60.1-33",
+      "title": "Детальный спектроскопический и теоретический анализ кристалла YB:LuAG при криогенных и комнатных температурах",
+      "authors": [
+        "Г. Демирханян",
+        "B. Patrizi",
+        "G. Toci",
+        "П. Мужикян",
+        "М. Vannini",
+        "A. Pirri",
+        "М. Маркарян",
+        "Р. Костанян"
+      ],
+      "journal": "Proceedings of NAS RA. Physics",
+      "published": [
+        [
+          2025,
+          5,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.54503/0002-3035-2025-60.1-33",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "криоген",
+        "кристал",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "IDFE": "207",
+  "name": "Закон Кулона для магнитов",
+  "text": "При взаимодействии длинных тонких намагниченных тел, формально называемых магнитными зарядами, вдоль линии, соединяющей их полюса, сила этого взаимодействия, зависящая от расстояния между полюсами, определяется законом Кулона для магнитов: F = M * q(1) * q(2) / (4 * п * r**2), где q(1,2)=p(1,2)/l(1,2) - величина магнитного заряда, равная величине дипольного магнитного момента, деленного на расстояние между его полюсами, r - расстояние между точечными полюсами взаимодействующих тел, M - абсолютная магнитная проницаемость среды.",
+  "textInp": "Магнитный дипольный момент (А*м**2).",
+  "textObj": "Два намагниченных твердых тела в форме тонких длинных стержней в газовой (жидкой) среде.",
+  "textOut": "Силовое (механическое) воздействие. Сила (Н).",
+  "query": "Закон Кулона для магнитов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0869780922040063",
+      "title": "ЗАКОН КУЛОНА–МОРА И ИЗМЕНЕНИЕ НАПРЯЖЕННО-ДЕФОРМИРОВАННОГО СОСТОЯНИЯ ОПОЛЗНЕОПАСНОГО МАССИВА",
+      "authors": [],
+      "journal": "Геоэкология. Инженерная геология. Гидрогеология. Геокриология",
+      "published": [
+        [
+          2022,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0869780922040063",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кулона"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352813080155",
+      "title": "Закон Малюса для рентгеновского излучения",
+      "authors": [
+        "А. Н. Волобуев",
+        "А. П. Толстоногов"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования.",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352813080155",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034564225080176",
+      "title": "ИЗМЕРЕНИЕ ПАРАМЕТРОВ ПОСТОЯННЫХ МАГНИТОВ ДЛЯ ПРОТОТИПОВ ПОВОРОТНЫХ МАГНИТОВ ЭНЕРГОСБЕРЕГАЮЩЕГО ИСТОЧНИКА СИНХРОТРОННОГО ИЗЛУЧЕНИЯ",
+      "authors": [
+        "A. I. Gorbaceva"
+      ],
+      "journal": "Приборы и техника эксперимента / Instruments and Experimental Techniques",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034564225080176",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнито"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0203030620060152",
+      "title": "Общий закон подобия для землетрясений",
+      "authors": [
+        "А. К. Некрасова",
+        "В. Г. Кособоков"
+      ],
+      "journal": "Вулканология и сейсмология",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0203030620060152",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25633/apsn.2024.02.01",
+      "title": "ВТОРОЙ ЗАКОН НЬЮТОНА ДЛЯ ЧЕТЫРЕХМЕРНОГО ПРОСТРАНСТВА",
+      "authors": [
+        "Э.В. Гайнуллин"
+      ],
+      "journal": "Актуальные проблемы современной науки",
+      "published": [
+        [
+          2024,
+          3,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.25633/apsn.2024.02.01",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

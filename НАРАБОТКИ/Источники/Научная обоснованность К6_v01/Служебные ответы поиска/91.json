@@ -1,0 +1,236 @@
+{
+  "IDFE": "91",
+  "name": "Поляризация диэлектриков",
+  "query": "dielectric polarization",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/s11182-013-9918-6",
+      "title": "Inertial dielectric polarization",
+      "authors": [
+        "А. G. Zavodovskii"
+      ],
+      "journal": "Russian Physics Journal",
+      "published": [
+        [
+          2013,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s11182-013-9918-6",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s11182-013-9918-6.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2013-02-01T00:00:00Z",
+            "timestamp": 1359676800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dielect",
+        "polariz"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1146/annurev.pc.17.100166.002245",
+      "title": "Dielectric Polarization and Relaxation",
+      "authors": [
+        "C P Smyth"
+      ],
+      "journal": "Annual Review of Physical Chemistry",
+      "published": [
+        [
+          1966,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1146/annurev.pc.17.100166.002245",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dielect",
+        "polariz"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.18.458",
+      "title": "Nonlinear Polarization of Dielectric",
+      "authors": [
+        "Hari Prakash"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          1967,
+          3,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.18.458",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1967,
+                3,
+                20
+              ]
+            ],
+            "date-time": "1967-03-20T00:00:00Z",
+            "timestamp": -87955200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dielect",
+        "polariz"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf00748872",
+      "title": "Dielectric polarization of clathrates",
+      "authors": [
+        "Ya. K. Syrkin",
+        "V. M. Ezuchevskaya"
+      ],
+      "journal": "Journal of Structural Chemistry",
+      "published": [
+        [
+          1964,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00748872",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/BF00748872.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/BF00748872.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1964,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1964-05-01T00:00:00Z",
+            "timestamp": -178934400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1964,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1964-05-01T00:00:00Z",
+            "timestamp": -178934400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dielect",
+        "polariz"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ja01332a508",
+      "title": "DIELECTRIC POLARIZATION IN SOLIDS",
+      "authors": [
+        "S. O. Morgan",
+        "W. A. Yager",
+        "A. H. White"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "published": [
+        [
+          1933,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ja01332a508",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dielect",
+        "polariz"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

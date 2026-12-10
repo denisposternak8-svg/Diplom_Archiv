@@ -1,0 +1,160 @@
+{
+  "IDFE": "1215",
+  "name": "Изменение длины образцов при кристаллизации некоторых аморфных сплавов",
+  "query": "Изменение длины образцов при кристаллизации некоторых аморфных сплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0023476120030030",
+      "title": "Об образовании метастабильных фаз при кристаллизации аморфных сплавов на основе железа",
+      "authors": [
+        "Г. Е. Абросимова",
+        "А. С. Аронин"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023476120030030",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044453724030139",
+      "title": "Особенности кристаллизации аморфных сплавов Al–Ni–Co – редкоземельные металлы",
+      "authors": [
+        "Б. А. Русанов",
+        "В. Е. Сидоров"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2024,
+          10,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044453724030139",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0044-4537/article/viewFile/265507/244418",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.11.45066.142",
+      "title": "Изменение структуры аморфных сплавов под действием высокого давления",
+      "authors": [
+        "Г.Е. Абросимова",
+        "А.С. Аронин"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.11.45066.142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аморфны",
+        "изменен",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2020.06.49332.31m",
+      "title": "Особенности кристаллизации аморфных сплавов TiNiCu с высоким содержанием меди",
+      "authors": [
+        "А.В. Шеляков",
+        "Н.Н. Ситников",
+        "И.А. Хабибуллина",
+        "Р.В. Сундеев",
+        "О.Н. Севрюков"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.06.49332.31m",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0126.197809g.0152",
+      "title": "Изменение длины волны света при рассеянии",
+      "authors": [
+        "C.V. Raman"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1978
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0126.197809g.0152",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "длины",
+        "изменен"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

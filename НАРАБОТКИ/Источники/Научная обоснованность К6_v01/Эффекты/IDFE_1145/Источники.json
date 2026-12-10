@@ -1,0 +1,194 @@
+{
+  "IDFE": "1145",
+  "name": "Повышение давления газов при разложении гидратов нагреванием",
+  "text": "Газовые гидраты (клатраты) - продукты присоединения молекул воды к молекулам, атомам или ионам. Газовые гидраты состоят из молекул газов или легкокипящих жидкостей и молекул воды, образующих кристаллический каркас. При переходе воды в гидратное состояние происходит увеличение ее удельного объема на 26-32%. При разложении гидратов путем подогрева в эамкнутом объеме давление газа значительно повышается. При разложении гидрата этана, например, полученного при 5,2*10**5 Па и 273 К и нагретого в замкнутом объеме до 370 К давление газа можно повысить до 4*10**8 Па.",
+  "textInp": "Температура (К). Увеличение.",
+  "textObj": "Газовый гидрат, например, гидрат этана и др.",
+  "textOut": "Давление газа (Па). Увеличение.",
+  "query": "Повышение давления газов при разложении гидратов нагреванием",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.30888/2415-7538.2018-11-01-058",
+      "title": "ВОЗДЕЙСТВИЕ ХИМИЧЕСКИХ ВЕЩЕСТВ НА ОБРАЗОВАНИЕ ГИДРАТОВ ПРИРОДНЫХ ГАЗОВ ПРИ РАЗРАБОТКЕ МЕСТОРОЖДЕНИЙ",
+      "authors": [
+        "Olena Volodimirivna Mihajlovska",
+        "Sergij Viktorovich Sitnik"
+      ],
+      "journal": "Научный взгляд в будущее",
+      "published": [
+        [
+          2018,
+          11,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.30888/2415-7538.2018-11-01-058",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.scilook.eu/index.php/slif/article/download/slif11-01-058/pdf11-01-058",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газов",
+        "гидрато"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/oil.1989.3.12",
+      "title": "ОЦЕНКА ВЛИЯНИЯ СКОРОСТИ НАГРЕВА НА КИНЕТИКУ ВЫХОДА ОТДЕЛЬНЫХ ГАЗОВ ПРИ ТЕРМИЧЕСКОМ РАЗЛОЖЕНИИ ГОРЮЧИХ СЛАНЦЕВ",
+      "authors": [
+        "V. Zakharov",
+        "I. Shchuchkin",
+        "Yu. Rundygin"
+      ],
+      "journal": "Oil Shale",
+      "published": [
+        [
+          1989,
+          9,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.3176/oil.1989.3.12",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/OS-3-1989-297-304_20230317182258.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1989,
+                9,
+                15
+              ]
+            ],
+            "date-time": "1989-09-15T00:00:00Z",
+            "timestamp": 621820800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "газов",
+        "нагрева",
+        "разложе"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453716090338",
+      "title": "Метод расчета параметров образования гидратов из многокомпонентных газов",
+      "authors": [
+        "Е. П. Запорожец",
+        "Н. А. Шостак"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453716090338",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газов",
+        "гидрато"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18198/j.ind.gases.2016.0819",
+      "title": "ПОВЫШЕНИЕ ЭКОНОМИЧНОСТИ УСТАНОВОК РЕКОНДЕНСАЦИИ ПАРА СЖИЖЕННЫХ ГАЗОВ",
+      "authors": [
+        "А. А. Вассерман",
+        "А. Г. Слынько",
+        "О. А. Россамаха"
+      ],
+      "journal": "Технические газы",
+      "published": [
+        [
+          2016,
+          6,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.18198/j.ind.gases.2016.0819",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газов",
+        "повышен"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48081/zkdz2211",
+      "title": "ПОВЫШЕНИЕ ЭФФЕКТИВНОСТИ РЕЦИРКУЛЯЦИИ ОТРАБОТАВШИХ ГАЗОВ В ДИЗЕЛЯХ",
+      "authors": [
+        "А.Р. Кульчицкий",
+        "Ю.И. Честнов"
+      ],
+      "journal": "Science and Technology of Kazakhstan",
+      "published": [
+        [
+          2021,
+          12,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.48081/zkdz2211",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "газов",
+        "повышен"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

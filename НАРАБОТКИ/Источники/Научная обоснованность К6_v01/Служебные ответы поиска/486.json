@@ -1,0 +1,156 @@
+{
+  "IDFE": "486",
+  "name": "Температурная зависимость скорости ионно-звуковых волн в газовой плазме",
+  "query": "Температурная зависимость скорости ионно-звуковых волн в газовой плазме",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0044466921110119",
+      "title": "Нелинейные уравнения теории ионно-звуковых волн в плазме",
+      "authors": [
+        "М. О. Корпусов"
+      ],
+      "journal": "Журнал вычислительной математики и математической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044466921110119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "звуковы",
+        "ионно",
+        "плазме"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292118060070",
+      "title": "СТОЛКНОВЕНИЕ УЕДИНЕННЫХ ИОННО-ЗВУКОВЫХ ВОЛН В ПЛАЗМЕ, \"Физика плазмы\"",
+      "authors": [
+        "Ю.В. Медведев"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292118060070",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "звуковы",
+        "ионно",
+        "плазме"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367292120060025",
+      "title": "Нелинейное взаимодействие волн с позитронным пучком в релятивистской плазме: анализ гиперзвуковых пылевых ионно-звуковых волн",
+      "authors": [
+        "B. Boro",
+        "A. N. Dev",
+        "B. K. Saikia",
+        "N. C. Adhikary"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367292120060025",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "звуковы",
+        "ионно",
+        "плазме"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.59251/2181-1296.2023.v3.139.1.2113",
+      "title": "ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ СКОРОСТИ И ЗАТУХАНИЯ АКУСТИЧЕСКИХ ВОЛН В ГАММА ОБЛУЧЕННЫХ КРИСТАЛЛАХ ФТОРИДА ЛИТИЯ",
+      "authors": [
+        "",
+        "Ф.Р Ахмеджанов"
+      ],
+      "journal": "2016-yil, 1-son (95) ANIQ VA TABIIY FANLAR SERIYASI",
+      "published": [
+        [
+          2023,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.59251/2181-1296.2023.v3.139.1.2113",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волн",
+        "скорост",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2020.01.48660.134-18",
+      "title": "Нелинейная теория обратных и боковых ионно-звуковых волн в плазме с однонаправлено движущимися ионами",
+      "authors": [
+        "А.Е. Дубинов",
+        "И.Н. Китаев"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2020.01.48660.134-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волн",
+        "звуковы",
+        "ионно",
+        "плазме"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

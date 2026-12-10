@@ -1,0 +1,334 @@
+{
+  "IDFE": "10",
+  "name": "Термическая ионизация",
+  "text": "Распад атомов и молекул нейтрального газа на заряженные частицы в результате столкновения вследствие теплового движения при достаточно высокой температуре. Степень термической ионизации газа как функция его температуры и давления оценивается формулой Саха для слабоионизированного газа в состоянии термодинамического равновесия.",
+  "textInp": "Температура (К). От 10**3 до 10**4 К.",
+  "textObj": "Газ.",
+  "textOut": "Поток микрочастиц. Заряженные частицы (ионы, электроны).Степень ионизации (величина безразмерная). От 0 до 1.",
+  "query": "thermal ionization",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1023/b:mpag.0000034613.13746.8a",
+      "title": "Thermal Ionization",
+      "authors": [
+        "Jürg Fröhlich",
+        "Marco Merkli"
+      ],
+      "journal": "Mathematical Physics, Analysis and Geometry",
+      "published": [
+        [
+          2004,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1023/b:mpag.0000034613.13746.8a",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1023/B:MPAG.0000034613.13746.8a.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1023/B:MPAG.0000034613.13746.8a.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2004,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2004-08-01T00:00:00Z",
+            "timestamp": 1091318400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2004,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2004-08-01T00:00:00Z",
+            "timestamp": 1091318400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "ionizat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/mnras/stz1335",
+      "title": "Magnetic ionization–thermal instability",
+      "authors": [
+        "A E Dudorov",
+        "C E Stepanov",
+        "S O Fomin",
+        "S A Khaibrakhmanov"
+      ],
+      "journal": "Monthly Notices of the Royal Astronomical Society",
+      "published": [
+        [
+          2019,
+          5,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.1093/mnras/stz1335",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://academic.oup.com/mnras/advance-article-pdf/doi/10.1093/mnras/stz1335/28656784/stz1335.pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                5,
+                16
+              ]
+            ],
+            "date-time": "2019-05-16T00:00:00Z",
+            "timestamp": 1557964800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "ionizat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1098/rspa.1940.0093",
+      "title": "Thermal ionization of strontium",
+      "authors": [
+        "B. N. : Srivastava"
+      ],
+      "journal": "Proceedings of the Royal Society of London. Series A. Mathematical and Physical Sciences",
+      "published": [
+        [
+          1940,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1098/rspa.1940.0093",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1940.0093",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://royalsocietypublishing.org/rspa/article-pdf/176/966/343/37837/rspa.1940.0093.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1940,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1940-11-01T00:00:00Z",
+            "timestamp": -920419200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://royalsociety.org/journals/ethics-policies/data-sharing-mining/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "ionizat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1098/rspa.1940.0041",
+      "title": "Thermal ionization of barium",
+      "authors": [
+        "B. N. Srivastava"
+      ],
+      "journal": "Proceedings of the Royal Society of London. Series A. Mathematical and Physical Sciences",
+      "published": [
+        [
+          1940,
+          3,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.1098/rspa.1940.0041",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1940.0041",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://royalsocietypublishing.org/rspa/article-pdf/175/960/26/37643/rspa.1940.0041.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1940,
+                3,
+                28
+              ]
+            ],
+            "date-time": "1940-03-28T00:00:00Z",
+            "timestamp": -939254400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://royalsociety.org/journals/ethics-policies/data-sharing-mining/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "ionizat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/tei.1987.298909",
+      "title": "Internal Field-Assisted Thermal Ionization",
+      "authors": [
+        "V. Dallacasa",
+        "C. Paracchini"
+      ],
+      "journal": "IEEE Transactions on Electrical Insulation",
+      "published": [
+        [
+          1987,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1109/tei.1987.298909",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1987,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1987-08-01T00:00:00Z",
+            "timestamp": 554774400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1987,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1987-08-01T00:00:00Z",
+            "timestamp": 554774400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1987,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1987-08-01T00:00:00Z",
+            "timestamp": 554774400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "ionizat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

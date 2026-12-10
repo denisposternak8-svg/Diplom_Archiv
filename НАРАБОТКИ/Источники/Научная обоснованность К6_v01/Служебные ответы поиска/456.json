@@ -1,0 +1,282 @@
+{
+  "IDFE": "456",
+  "name": "Экзоэлектронная эмиссия",
+  "query": "exoelectron emission",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7567/jjaps.24s4.38",
+      "title": "Laser-Stimulated Exoelectron Emission",
+      "authors": [
+        "Peter Bräunlich",
+        "Paul Kelly"
+      ],
+      "journal": "Japanese Journal of Applied Physics",
+      "published": [
+        [
+          1985,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.7567/jjaps.24s4.38",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.7567/JJAPS.24S4.38/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.7567/JJAPS.24S4.38/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.7567/JJAPS.24S4.38/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1985-01-01T00:00:00Z",
+            "timestamp": 473385600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/page/copyright"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1985-01-01T00:00:00Z",
+            "timestamp": 473385600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "emissio",
+        "exoelec"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.5.749",
+      "title": "Thermally Stimulated Exoelectron Emission",
+      "authors": [
+        "Paul Kelly"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          1972,
+          1,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.5.749",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                1,
+                15
+              ]
+            ],
+            "date-time": "1972-01-15T00:00:00Z",
+            "timestamp": 64281600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "emissio",
+        "exoelec"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1380/jsssj.9.734",
+      "title": "Exoelectron emission and tribology.",
+      "authors": [
+        "Nobuo OHMAE"
+      ],
+      "journal": "Hyomen Kagaku",
+      "published": [
+        [
+          1988
+        ]
+      ],
+      "url": "https://doi.org/10.1380/jsssj.9.734",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "emissio",
+        "exoelec"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/pssa.2210290208",
+      "title": "Exoelectron emission of ZnO",
+      "authors": [
+        "W. Kriegseis",
+        "A. Scharmann"
+      ],
+      "journal": "Physica Status Solidi (a)",
+      "published": [
+        [
+          1975,
+          6,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.1002/pssa.2210290208",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2015-09-01T00:00:00Z",
+            "timestamp": 1441065600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 14687,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "emissio",
+        "exoelec"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1023/a:1012381611754",
+      "title": "Exoelectron Emission from Pyroceramic",
+      "authors": [
+        "A. S. Veksler",
+        "O. V. Lemzyakov"
+      ],
+      "journal": "Russian Physics Journal",
+      "published": [
+        [
+          2001,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1023/a:1012381611754",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1023/A:1012381611754.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1023/A:1012381611754.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2001,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2001-05-01T00:00:00Z",
+            "timestamp": 988675200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2001,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2001-05-01T00:00:00Z",
+            "timestamp": 988675200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "emissio",
+        "exoelec"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

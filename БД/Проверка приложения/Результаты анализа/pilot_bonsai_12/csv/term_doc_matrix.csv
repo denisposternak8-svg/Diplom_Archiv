@@ -1,0 +1,11 @@
+patent_id,dgh_id,weight,is_direct
+1,1,1.0,True
+2,2,1.0,True
+4,3,1.0,True
+5,4,1.0,True
+6,5,1.0,True
+7,6,1.0,True
+8,7,1.0,True
+9,8,1.0,True
+10,0,1.0,True
+11,0,1.0,True

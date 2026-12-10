@@ -1,0 +1,185 @@
+{
+  "IDFE": "339",
+  "name": "Сдвиг температуры сегнетоэлектрического фазового перехода электрическим полем",
+  "query": "Сдвиг температуры сегнетоэлектрического фазового перехода электрическим полем",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/phys.math.1977.4.08",
+      "title": "О ВОЗМОЖНОСТИ СЕГНЕТОЭЛЕКТРИЧЕСКОГО ФАЗОВОГО ПЕРЕХОДА, ОБУСЛОВЛЕННОГО ПРИМЕСНЫМИ НОСИТЕЛЯМИ",
+      "authors": [
+        "P. Konsin"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1977,
+          1,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1977.4.08",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-4-1977-411-416_20230427184512.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1977,
+                1,
+                17
+              ]
+            ],
+            "date-time": "1977-01-17T00:00:00Z",
+            "timestamp": 222307200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "сегнето",
+        "фазовог"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2020.01.48841.216-19",
+      "title": "Неравновесные флуктуации интенсивности светорассеяния в окрестности температуры фазового перехода",
+      "authors": [
+        "А.Н. Алексеев",
+        "Л.Ю. Вэргун",
+        "Ю.Ф. Забашта",
+        "В.И. Ковальчук",
+        "М.М. Лазаренко",
+        "Е.Г. Рудников",
+        "Л.А. Булавин"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2020.01.48841.216-19",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "темпера",
+        "фазовог"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2016.12.43859.466",
+      "title": "О механизме повышения температуры фазового перехода в сегнетоактивных нанокомпозитах",
+      "authors": [
+        "В.Н. Нечаев",
+        "А.В. Висковатых"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2016.12.43859.466",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "сегнето",
+        "темпера",
+        "фазовог"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565216350164",
+      "title": "СДВИГ ТЕМПЕРАТУРЫ ПЕРЕХОДА НЕМАТИК – ИЗОТРОПНАЯ ФАЗА В ТОНКОМ СЛОЕ МЕТАЛЛОМЕЗОГЕННОГО КОМПЛЕКСА",
+      "authors": [
+        "С. Г. Полушин",
+        "В. Б. Рогожин",
+        "Г. Е. Полушина",
+        "И. Е. Лезова",
+        "Е. И. Рюмцев",
+        "А. А. Князев",
+        "Ю. Г. Галяметдинов"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565216350164",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход",
+        "сдвиг",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2018.05.45797.251",
+      "title": "О вычислении температуры Дебая и температуры фазового перехода кристалл-жидкость для бинарного сплава замещения",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.05.45797.251",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "темпера",
+        "фазовог"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

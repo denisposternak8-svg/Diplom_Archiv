@@ -1,0 +1,182 @@
+{
+  "IDFE": "577",
+  "name": "Электромагнитные всплески в проводящей среде (открытие N80)",
+  "text": "Электромагнитные всплески в проводящей среде - возникновение в глубине металла пространственно периодической системы узких всплесков переменного тока и поля. Перенос электромагнитного поля в глубь металла осуществляется отдельными группами электронов проводимости, каждый из которых, двигаясь в постоянном магнитном поле, излучает поглощенную в скин-слое электромагнитную энергию на тех участках своей траектории, где он движется параллельно поверхности. Для наблюдения эффекта требуются низкие температуры и чистые металлы.",
+  "textInp": "Вход1. Магнитное поле. Постоянное. Напряженность магнитного поля (А/м).Вход2. Электромагнитное излучение. Спектр. Частота (Гц).",
+  "textObj": "Чистые металлы, например олово.",
+  "textOut": "Электрическое поле. Неоднородное. Переменное. Напряженностьэлектрического поля (В/м). Немонотонное изменение в пространстве и времени.",
+  "query": "Электромагнитные всплески в проводящей среде (открытие N80)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0033849421010022",
+      "title": "Активация нанокомпозитных липосомальных капсул в проводящей водной среде ультракоротким электрическим воздействием",
+      "authors": [
+        "Ю. В. Гуляев",
+        "В. А. Черепенин",
+        "И. В. Таранов",
+        "В. А. Вдовин",
+        "Г. Б. Хомутов"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0033849421010022",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "проводя",
+        "среде"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2020.24.50426.18464",
+      "title": "Медленные электромагнитные волны в левой среде на основе магнитоактивного плазменного метаматериала",
+      "authors": [
+        "А.В. Богомолова",
+        "С.В. Гришин",
+        "Ю.П. Шараевский"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2020.24.50426.18464",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "среде",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2018.05.45706.16954",
+      "title": "Усиление альфвеновских волн в результате нелинейного взаимодействия с быстрой магнитоакустической волной в акустически активной проводящей среде",
+      "authors": [
+        "С.А. Белов",
+        "Н.Е. Молевич",
+        "Д.И. Завершинский"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.05.45706.16954",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "проводя",
+        "среде"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51582/interconf.19-20.05.2022.044",
+      "title": "ЭЛЕКТРОМАГНИТНЫЕ КОНТАКТОРЫ",
+      "authors": [
+        "Уткиржон Убайдуллаев",
+        "Шахбоз Ахмедов"
+      ],
+      "journal": "InterConf",
+      "published": [
+        [
+          2022,
+          5,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.51582/interconf.19-20.05.2022.044",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://archive.interconf.center/index.php/2709-4685/article/download/383/404",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                5,
+                20
+              ]
+            ],
+            "date-time": "2022-05-20T00:00:00Z",
+            "timestamp": 1653004800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "электро"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0044.195107a.0321",
+      "title": "Медленные электромагнитные волны",
+      "authors": [
+        "A.I. Akhiezer",
+        "Ya.B. Fainberg"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1951,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0044.195107a.0321",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электро"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

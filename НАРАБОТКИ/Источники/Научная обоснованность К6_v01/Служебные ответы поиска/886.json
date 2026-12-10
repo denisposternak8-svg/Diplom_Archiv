@@ -1,0 +1,151 @@
+{
+  "IDFE": "886",
+  "name": "Закономерность изменения проницаемости пористой среды",
+  "query": "Закономерность изменения проницаемости пористой среды",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.33764/2618-981x-2025-2-1-236-241",
+      "title": "Исследование изменения проницаемости песка,\r\nзакрепленного полиуретановыми составами",
+      "authors": [
+        "Т. В. Шилова",
+        "И. М. Сердюк"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2025,
+          5,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2025-2-1-236-241",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "проница"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0572329920040108",
+      "title": "МОДЕЛИРОВАНИЕ УПОРЯДОЧЕННОГО РАЗРУШЕНИЯ ДВУХМАСШТАБНОЙ ПОРИСТОЙ СРЕДЫ ПРИ СЖАТИИ",
+      "authors": [
+        "В. В. Мокряков",
+        "Н. М. Осипенко"
+      ],
+      "journal": "Известия Российской академии наук. Механика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0572329920040108",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "пористо",
+        "среды"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25587/svfu.2022.10.86.002",
+      "title": "ОБ ОДНОЙ ОБРАТНОЙ ДИНАМИЧЕСКОЙ ЗАДАЧЕ ПОРОУПРУГОСТИ ДЛЯ ПОРИСТОЙ СРЕДЫ",
+      "authors": [
+        "Х.Х. Имомназаров",
+        "Л.Х. Хужаев",
+        "З.Ш. Янгибоев"
+      ],
+      "journal": "Журнал «Математические заметки СВФУ»",
+      "published": [
+        [
+          2022,
+          7,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.25587/svfu.2022.10.86.002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "пористо",
+        "среды"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-12-2021-258",
+      "title": "Математическое моделирование влияния диэлектрической проницаемости среды на сверхвысокочастотный нагрев",
+      "authors": [
+        "Г.И. Егоров",
+        "Т.К. Гараев"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-12-2021-258",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "проница",
+        "среды"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2018.04.45632.16943",
+      "title": "Вытеснение нефти из пористой среды с использованием графитовой суспензии",
+      "authors": [
+        "Ю.В. Пахаруков",
+        "Ф.К. Шабиев",
+        "Р.Ф. Сафаргалиев"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.04.45632.16943",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "пористо",
+        "среды"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

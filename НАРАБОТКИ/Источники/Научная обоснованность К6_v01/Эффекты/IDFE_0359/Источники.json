@@ -1,0 +1,160 @@
+{
+  "IDFE": "359",
+  "name": "Влияние магнитного поля на электрический ток, проходящийчерез контакт Джозефсона",
+  "text": "С увеличением напряженности магнитного поля, направленного вдоль плоскости Джозефсоновского перехода, постоянный Джозефсоновский ток испытывает периодические изменения.",
+  "textInp": "Вход1: Электрический ток. Постоянный. Сила электрическоготока (А). Меньше критического значения.Вход2: Магнитное поле. Напряженность магнитного поля (А/м).Увеличение.",
+  "textObj": "Сверхпроводник, разделенный тонким слоем диэлектрика (контакт Джозефсона).",
+  "textOut": "Электрический ток. Сила электрического тока (А). Периодические изменения.",
+  "query": "Влияние магнитного поля на электрический ток, проходящийчерез контакт Джозефсона",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0004629916040034",
+      "title": "Влияние мелкомасштабного магнитного поля на обратный ток позитронов во внутренних зазорах радиопульсаров",
+      "authors": [
+        "Д. П. Барсуков",
+        "О. А. Гогличидзе",
+        "А. И. Цыган"
+      ],
+      "journal": "Астрономический журнал",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0004629916040034",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля",
+        "ток"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.46573/2658-5030-2024-2-15-22",
+      "title": "ВЛИЯНИЕ МАГНИТНОГО ПОЛЯ НА ХРУПКОЕ РАЗРУШЕНИЕ ФЕРРОМАГНИТНОГО МАТЕРИАЛА",
+      "authors": [
+        "А.Н. БОЛОТОВ"
+      ],
+      "journal": "Вестник Тверского государственного технического университета. Серия Технические науки",
+      "published": [
+        [
+          2024,
+          5,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.46573/2658-5030-2024-2-15-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s004445102012010x",
+      "title": "ВЛИЯНИЕ МАГНИТНОГО ПОЛЯ НА МАГНИТНОЕ СОСТОЯНИЕ МОНОКРИСТАЛЛА GDBACO1.86O5.32",
+      "authors": [
+        "Т. И. АРБУЗОВА",
+        "С. В. НАУМОВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s004445102012010x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2015.7.137",
+      "title": "Влияние магнитного поля на структуру и смазочные свойства наноструктурного магнитного масла",
+      "authors": [
+        "А.Н. Болотов",
+        "Г.Б. Бурдо",
+        "В.В. Новиков",
+        "О.О. Новикова"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2015,
+          11,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2015.7.137",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403415110215",
+      "title": "ВЛИЯНИЕ МАГНИТНОГО ПОЛЯ НА ОПТИЧЕСКИЕ СВОЙСТВА КВАНТОВЫХ ПРОВОЛОК",
+      "authors": [
+        "Э. П. Синявский",
+        "Е. Ю. Канаровский",
+        "Н. С. Костюкевич"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403415110215",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

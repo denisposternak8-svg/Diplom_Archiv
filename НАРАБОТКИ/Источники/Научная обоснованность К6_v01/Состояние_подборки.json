@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-01",
+  "effects": 1199,
+  "search_statuses": {
+    "searched": 1199
+  },
+  "candidate_links": 5868,
+  "unique_dois": 3660,
+  "effects_with_lexical_hint": 415,
+  "selected_sources": 15,
+  "effects_with_selected_sources": 87,
+  "pdf_files": 12,
+  "fully_critically_reviewed_sources": 0,
+  "K6_scores_assigned": 0,
+  "effects_with_search_results": 1184,
+  "empty_search_results": 15
+}

@@ -1,0 +1,250 @@
+{
+  "IDFE": "48",
+  "name": "Диэлектрический гистерезис",
+  "query": "dielectric hysteresis",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0005-2795(73)90254-7",
+      "title": "Dielectric hysteresis in proteins",
+      "authors": [
+        "R.H. Tredgold",
+        "R.C. Sproule"
+      ],
+      "journal": "Biochimica et Biophysica Acta (BBA) - Protein Structure",
+      "published": [
+        [
+          1973,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0005-2795(73)90254-7",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1973-08-01T00:00:00Z",
+            "timestamp": 113011200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dielect",
+        "hystere"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0031-8914(59)95933-6",
+      "title": "Dielectric hysteresis in pyrolusite",
+      "authors": [
+        "V.G. Bhide",
+        "R.V. Damle",
+        "R.H. Dani"
+      ],
+      "journal": "Physica",
+      "published": [
+        [
+          1959,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0031-8914(59)95933-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1959,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1959-01-01T00:00:00Z",
+            "timestamp": -347155200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dielect",
+        "hystere"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/jrproc.1914.216624",
+      "title": "Dielectric Hysteresis at Radio Frequencies",
+      "authors": [
+        "E.F.W. Alexanderson"
+      ],
+      "journal": "Proceedings of the IRE",
+      "published": [
+        [
+          1914,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1109/jrproc.1914.216624",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1914,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1914-06-01T00:00:00Z",
+            "timestamp": -1754179200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dielect",
+        "hystere"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/tce.1956.6372529",
+      "title": "Hysteresis loops in dielectric amplifiers",
+      "authors": [
+        "Earl Wingrove",
+        "Louis Depian",
+        "W. Lee Shevel"
+      ],
+      "journal": "Transactions of the American Institute of Electrical Engineers, Part I: Communication and Electronics",
+      "published": [
+        [
+          1956,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1109/tce.1956.6372529",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1956,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1956-07-01T00:00:00Z",
+            "timestamp": -426124800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1956,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1956-07-01T00:00:00Z",
+            "timestamp": -426124800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1956,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1956-07-01T00:00:00Z",
+            "timestamp": -426124800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dielect",
+        "hystere"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/1478-7814/24/1/344",
+      "title": "Dielectric Hysteresis at Low Frequencies",
+      "authors": [
+        "W M Thornton"
+      ],
+      "journal": "Proceedings of the Physical Society of London",
+      "published": [
+        [
+          1911,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1478-7814/24/1/344",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dielect",
+        "hystere"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

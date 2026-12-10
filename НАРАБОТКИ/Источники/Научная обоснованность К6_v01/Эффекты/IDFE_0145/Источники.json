@@ -1,0 +1,226 @@
+{
+  "IDFE": "145",
+  "name": "Аэродинамический нагрев",
+  "text": "При обтекании тела газом со скоростью, превышающей скорость звука, перед телом в области ударной волны газ нагревается вследствие его адиабатического сжатия. Тепло с фронта ударной волны передается конвективно и радиационно поверхности тела, повышая его температуру. Увеличение температуры зависит от скорости движения по квадратичному закону.",
+  "textInp": "Скорость поступательного движения (м/с). Увеличение от 1000до 8000 м/с.",
+  "textObj": "Твердое тело, движущееся в газовой среде.",
+  "textOut": "Температура (K). Увеличение от 400 до 8000 Кельвинов.",
+  "query": "aerodynamic heating",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1090/qam/38773",
+      "title": "Note on aerodynamic heating",
+      "authors": [
+        "H. W. Emmons"
+      ],
+      "journal": "Quarterly of Applied Mathematics",
+      "published": [
+        [
+          1951,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1090/qam/38773",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "aerodyn",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2514/8.4717",
+      "title": "Magnetohydrodynamics and Aerodynamic Heating",
+      "authors": [
+        "RUDOLF X. MEYER"
+      ],
+      "journal": "ARS Journal",
+      "published": [
+        [
+          1959,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.2514/8.4717",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "aerodyn",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/nsr/nwy035",
+      "title": "New principle for aerodynamic heating",
+      "authors": [
+        "Bohua Sun",
+        "Elaine S Oran"
+      ],
+      "journal": "National Science Review",
+      "published": [
+        [
+          2018,
+          3,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.1093/nsr/nwy035",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://academic.oup.com/nsr/article-pdf/5/5/606/31569095/nwy035.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                3,
+                13
+              ]
+            ],
+            "date-time": "2018-03-13T00:00:00Z",
+            "timestamp": 1520899200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "aerodyn",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/pt.3.4888",
+      "title": "Aerodynamic heating in hypersonic flows",
+      "authors": [
+        "Charles R. Smith"
+      ],
+      "journal": "Physics Today",
+      "published": [
+        [
+          2021,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/pt.3.4888",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/74/11/66/10125018/66_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "aerodyn",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1140/epjst/e2011-01425-0",
+      "title": "Aerodynamic levitation and laser heating:",
+      "authors": [
+        "L. Hennet",
+        "V. Cristiglio",
+        "J. Kozaily",
+        "I. Pozdnyakova",
+        "H. E. Fischer",
+        "A. Bytchkov",
+        "J. W. E. Drewitt",
+        "M. Leydier",
+        "D. Thiaudière",
+        "S. Gruner",
+        "S. Brassamin",
+        "D. Zanghi",
+        "G. J. Cuello",
+        "M. Koza",
+        "S. Magazù",
+        "G. N. Greaves",
+        "D. L. Price"
+      ],
+      "journal": "The European Physical Journal Special Topics",
+      "published": [
+        [
+          2011,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1140/epjst/e2011-01425-0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1140/epjst/e2011-01425-0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2011-05-01T00:00:00Z",
+            "timestamp": 1304208000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "aerodyn",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

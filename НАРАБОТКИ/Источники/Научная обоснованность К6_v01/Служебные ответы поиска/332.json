@@ -1,0 +1,157 @@
+{
+  "IDFE": "332",
+  "name": "Температурная зависимость двойного лучепреломления в поляр ных кристаллах",
+  "query": "Температурная зависимость двойного лучепреломления в поляр ных кристаллах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676513030241",
+      "title": "Температурная зависимость подвижности нетермализованных неравновесных дырок в кристаллах ZnS",
+      "authors": [
+        "Р. М. Магомадов",
+        "Р. Р. Дельмиханов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513030241",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кристал",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044453719020298",
+      "title": "Температурная зависимость теплоемкости моноэтаноламина",
+      "authors": [
+        "А. В. Тюрин",
+        "И. А. Солонина",
+        "М. Н. Родникова"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044453719020298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.59251/2181-1296.2023.v3.139.1.2113",
+      "title": "ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ СКОРОСТИ И ЗАТУХАНИЯ АКУСТИЧЕСКИХ ВОЛН В ГАММА ОБЛУЧЕННЫХ КРИСТАЛЛАХ ФТОРИДА ЛИТИЯ",
+      "authors": [
+        "",
+        "Ф.Р Ахмеджанов"
+      ],
+      "journal": "2016-yil, 1-son (95) ANIQ VA TABIIY FANLAR SERIYASI",
+      "published": [
+        [
+          2023,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.59251/2181-1296.2023.v3.139.1.2113",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "кристал",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v27i3.599",
+      "title": "Температурная зависимость упругих констант и анизотропия акустического затухания в чистых и легированных кристаллах Y3Al5O12",
+      "authors": [
+        "Ф.Р. Ахмеджанов",
+        "И.Ш. Тошпулатов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2025,
+          10,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v27i3.599",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.ufj.uz/index.php/ufj/article/download/599/445",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "кристал",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453713050026",
+      "title": "Температурная зависимость поверхностного натяжения индия",
+      "authors": [
+        "Б. Б. Алчагиров",
+        "Р. Х. Дадашев",
+        "Ф. Ф. Дышекова",
+        "Дж. З. Элимханов"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453713050026",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

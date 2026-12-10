@@ -1,0 +1,153 @@
+{
+  "IDFE": "910",
+  "name": "Увеличение теплопроводности диэлектрических жидкостей ввысокочастотных электрических полях (3)",
+  "query": "Увеличение теплопроводности диэлектрических жидкостей ввысокочастотных электрических полях (3)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2018.15.46434.17261",
+      "title": "Цепочки наноразмерных диполей в переменных электрических полях",
+      "authors": [
+        "Е.Г. Фатеев"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.15.46434.17261",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "полях",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207401x15070110",
+      "title": "Радиационно-импульсная электропроводность полимеров в сильных электрических полях",
+      "authors": [
+        "А. П. Тютнев",
+        "Б. Л. Линецкий",
+        "А. В. Никеров",
+        "В. С. Саенко"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x15070110",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полях",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0003.192304s.0491",
+      "title": "Оптические константы некоторых жидкостей для коротких электрических волн",
+      "authors": [
+        "S.N. Rzhevkin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1923
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0003.192304s.0491",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31489/2024no1/138-144",
+      "title": "Методика измерения диэлектрических коэффициентов полярных жидкостей в диапазоне микроволн",
+      "authors": [
+        "С. Азизов"
+      ],
+      "journal": "Eurasian Physical Technical Journal",
+      "published": [
+        [
+          2024,
+          3,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.31489/2024no1/138-144",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://fast4.ksu.kz/index.php/EPTJ/article/download/912/313",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "диэлект",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2022.05.52340.264",
+      "title": "Графен/нанотрубные квази-1D-структуры в сильных электрических полях",
+      "authors": [
+        "О.Е. Глухова",
+        "М.М. Слепченков"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2022.05.52340.264",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "полях",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

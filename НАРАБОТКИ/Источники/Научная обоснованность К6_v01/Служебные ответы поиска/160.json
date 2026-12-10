@@ -1,0 +1,268 @@
+{
+  "IDFE": "160",
+  "name": "Парамагнетизм",
+  "query": "paramagnetism",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1021/ed040pa409.2",
+      "title": "Paramagnetism",
+      "authors": [
+        "Yu-tsai Peng"
+      ],
+      "journal": "Journal of Chemical Education",
+      "published": [
+        [
+          1963,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ed040pa409.2",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "paramag"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0034-4885/12/1/302",
+      "title": "Nuclear paramagnetism",
+      "authors": [
+        "B V Rollin"
+      ],
+      "journal": "Reports on Progress in Physics",
+      "published": [
+        [
+          1949,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0034-4885/12/1/302",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "paramag"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3035706",
+      "title": "Electron Paramagnetism",
+      "authors": [
+        "H. Hollis Wickman"
+      ],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1969,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3035706",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/22/7/87/11269438/87_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "paramag"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0305-4470/16/6/015",
+      "title": "Relativistic paramagnetism",
+      "authors": [
+        "W T Grandy"
+      ],
+      "journal": "Journal of Physics A: Mathematical and General",
+      "published": [
+        [
+          1983,
+          4,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0305-4470/16/6/015",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "paramag"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.jmmm.2021.167905",
+      "title": "Paramagnetism and super paramagnetism of nanocrystalline titanium dioxide powders",
+      "authors": [
+        "E.K. Frolova",
+        "I.S. Petrik",
+        "O.F. Kolomys",
+        "O.G. Sarbey",
+        "N.P. Smirnova",
+        "O.I. Oranska"
+      ],
+      "journal": "Journal of Magnetism and Magnetic Materials",
+      "published": [
+        [
+          2021,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.jmmm.2021.167905",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2021-07-01T00:00:00Z",
+            "timestamp": 1625097600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2021-07-01T00:00:00Z",
+            "timestamp": 1625097600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2021-07-01T00:00:00Z",
+            "timestamp": 1625097600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2021-07-01T00:00:00Z",
+            "timestamp": 1625097600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2021-07-01T00:00:00Z",
+            "timestamp": 1625097600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2021-07-01T00:00:00Z",
+            "timestamp": 1625097600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2021-07-01T00:00:00Z",
+            "timestamp": 1625097600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "paramag"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

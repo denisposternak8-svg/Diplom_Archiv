@@ -1,0 +1,216 @@
+{
+  "IDFE": "512",
+  "name": "Влияние газовых примесей на интенсивность радикало-рекомби национной люминесценции",
+  "query": "Влияние газовых примесей на интенсивность радикало-рекомби национной люминесценции",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/bf02064790",
+      "title": "Влияние молекулярной компоненты газа на выход и интенсивность радикало-рекомбинационной люминесценции",
+      "authors": [
+        "М. Д. Нуржанов",
+        "В. Ф. Харламов"
+      ],
+      "journal": "Reaction Kinetics and Catalysis Letters",
+      "published": [
+        [
+          1982,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02064790",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02064790.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1982,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1982-03-01T00:00:00Z",
+            "timestamp": 383788800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "интенси",
+        "люминес",
+        "радикал",
+        "рекомби"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352814110110",
+      "title": "Влияние размерного фактора на интенсивность люминесценции фотолюминофоров для светодиодов видимого диапазона спектра",
+      "authors": [
+        "М. М. Михайлов"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования.",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352814110110",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "интенси",
+        "люминес"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1974.3.06",
+      "title": "ВЛИЯНИЕ МОНОХРОМАТИЧЕСКОГО ВОЗБУЖДЕНИЯ НА ШИРИНУ И ИНТЕНСИВНОСТЬ НЕОДНОРОДНО УШИРЕННЫХ ЛИНИЙ В СПЕКТРЕ ЛЮМИНЕСЦЕНЦИИ",
+      "authors": [
+        "R. Avarmaa"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1974,
+          1,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1974.3.06",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1974-238-247_20230428173328.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1974,
+                1,
+                12
+              ]
+            ],
+            "date-time": "1974-01-12T00:00:00Z",
+            "timestamp": 127180800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси",
+        "люминес"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v22i1.175",
+      "title": "ВЛИЯНИЕ ВРЕМЕНИ ОБЛУЧЕНИЯ УЛЬТРАФИОЛЕТОВЫМ ЛАЗЕРОМ ВЫСОКОЙ ПЛОТНОСТИ МОЩНОСТИ НА СПЕКТР И ИНТЕНСИВНОСТЬ ЛЮМИНЕСЦЕНЦИИ НАНОЧАСТИЦ ДИОКСИДА КРЕМНИЯ",
+      "authors": [
+        "З.Ш. Шаймарданов",
+        "С.С. Курбанов",
+        "Ш.З. Уролов",
+        "Р.Р. Жалолов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2019,
+          11,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v22i1.175",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ufj.uz/index.php/ufj/article/download/175/147",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси",
+        "люминес"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/chem.geol.1973.1.14",
+      "title": "ВЛИЯНИЕ НЕОРГАНИЧЕСКИХ ПРИМЕСЕЙ НА СКОРОСТЬ БИООКИСЛЕНИЯ ФЕНОЛОВ",
+      "authors": [
+        "Maila Hannus",
+        "Uuve Kirso",
+        "Liidia Leesment"
+      ],
+      "journal": "Eesti NSV Teaduste Akadeemia Toimetised. Keemia. Geoloogia",
+      "published": [
+        [
+          1973,
+          11,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.3176/chem.geol.1973.1.14",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/chem.geol-1-1973-82-84_20230329163805.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "примесе"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

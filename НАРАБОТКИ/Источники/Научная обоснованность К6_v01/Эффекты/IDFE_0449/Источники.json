@@ -1,0 +1,157 @@
+{
+  "IDFE": "449",
+  "name": "Явление конвекции газа под действием температурных напряже ний",
+  "text": "Явление конвекции газа под действием температурных на пряжений (термострессовая конвекция) заключается в том, что при состоянии газа как сплошной среды существует движение газа, вызванное температурными напряжениями и обусловленное неоднородностью и ассиметрией поля температур в этом газе.",
+  "textInp": "Температура (К).Неоднородная.",
+  "textObj": "Газ.",
+  "textOut": "Скорость (м/с).",
+  "query": "Явление конвекции газа под действием температурных напряже ний",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0572329919030097",
+      "title": "Изгиб круглой пластины под действием давления газа",
+      "authors": [
+        "М. А. Ильгамов",
+        "В. Е. Моисеева"
+      ],
+      "journal": "Известия Российской академии наук. Механика твердого тела",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0572329919030097",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газа",
+        "действи",
+        "под"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0235711919030076",
+      "title": "НЕЛИНЕЙНЫЙ ИЗГИБ ПОЛОГОЙ ПАНЕЛИ ПОД ДЕЙСТВИЕМ ДАВЛЕНИЯ ГАЗА",
+      "authors": [
+        "М. А. Ильгамов",
+        "В. Е. Моисеева"
+      ],
+      "journal": "Проблемы машиностроения и надежности машин",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0235711919030076",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газа",
+        "действи",
+        "под"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0032823519010041",
+      "title": "ОБОБЩЕНИЕ УРАВНЕНИЯ ИЗГИБА ТОНКОЙ ПЛАСТИНЫ ПОД ДЕЙСТВИЕМ ДАВЛЕНИЯ ГАЗА",
+      "authors": [
+        "М. А. Ильгамов"
+      ],
+      "journal": "Прикладная математика и механика",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0032823519010041",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газа",
+        "действи",
+        "под"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2017.10.44992.2163",
+      "title": "Одиночный пузырек электроотрицательного газа в трансформаторном масле под действием электрического поля",
+      "authors": [
+        "М.Х. Гаджиев",
+        "А.С. Тюфтяев",
+        "М.В. Ильичев"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2017.10.44992.2163",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газа",
+        "действи",
+        "под"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2017.06.44401.16472",
+      "title": "Экспериментальное исследование ручейкового течения легкокипящей жидкости в мини-канале под действием потока газа",
+      "authors": [
+        "В.В. Чеверда",
+        "О.А. Кабов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2017.06.44401.16472",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "газа",
+        "действи",
+        "под"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

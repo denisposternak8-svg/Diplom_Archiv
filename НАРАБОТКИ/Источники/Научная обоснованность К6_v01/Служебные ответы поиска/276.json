@@ -1,0 +1,173 @@
+{
+  "IDFE": "276",
+  "name": "Влияние освещения на спонтанную поляризацию сегнетоэлек триков",
+  "query": "Влияние освещения на спонтанную поляризацию сегнетоэлек триков",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0367676518090260",
+      "title": "Влияние подслоя платины на микроструктуру и спонтанную поляризацию тонких пленок ниобата лития, нанесенных на подложку кремния",
+      "authors": [
+        "Р. Н. Жуков",
+        "Д. А. Киселев",
+        "Т. С. Ильина",
+        "А. А. Темиров",
+        "И. В. Кубасов",
+        "А. С. Быков",
+        "М. Д. Малинкович",
+        "Ю. Н. Пархоменко",
+        "А. Г. Савченко"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676518090260",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поляриз",
+        "спонтан"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2021.07.51044.025",
+      "title": "Влияние освещения на пьезоэлектрические характеристики кварцевых резонаторов",
+      "authors": [
+        "И.М. Шмытько"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.07.51044.025",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "освещен"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0320010819060056",
+      "title": "Влияние дискового ветра на собственную поляризацию молодых звезд",
+      "authors": [
+        "С. Г. Шульман",
+        "В. П. Гринин"
+      ],
+      "journal": "Письма в астрономический журнал: Астрономия и космическая астрофизика",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0320010819060056",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0015323018120021",
+      "title": "Влияние доменной стенки на спиновую поляризацию электрического тока",
+      "authors": [
+        "Н. Г. Бебенин"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0015323018120021",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30888/2410-6615.2020-06-07-124",
+      "title": "ВЛИЯНИЕ РАЗЛИЧНЫХ ИСТОЧНИКОВ ОСВЕЩЕНИЯ НА ПОКАЗАТЕЛИ КРОВИ ПЕРЕПЕЛОВ",
+      "authors": [
+        "Иван Кременчуг",
+        "Вячеслав Трач",
+        "Светлана Лайтер-Москалюк"
+      ],
+      "journal": "SWorldJournal",
+      "published": [
+        [
+          2018,
+          12,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.30888/2410-6615.2020-06-07-124",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.sworldjournal.com/index.php/swj/article/download/swj06-07-124/922",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                12,
+                30
+              ]
+            ],
+            "date-time": "2018-12-30T00:00:00Z",
+            "timestamp": 1546128000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "освещен"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

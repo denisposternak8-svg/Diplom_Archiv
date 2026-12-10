@@ -1,0 +1,210 @@
+{
+  "IDFE": "101",
+  "name": "Динамическое рассеяние света",
+  "query": "dynamic light scattering",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1295/kobunshi.42.964",
+      "title": "Dynamic Light Scattering.",
+      "authors": [
+        "Tadaya Kato"
+      ],
+      "journal": "Kobunshi",
+      "published": [
+        [
+          1993
+        ]
+      ],
+      "url": "https://doi.org/10.1295/kobunshi.42.964",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dynamic",
+        "light",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.19101",
+      "title": "Dynamic light scattering",
+      "authors": [
+        "W. I. Goldburg"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1999,
+          12,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.19101",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/67/12/1152/10115845/1152_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "dynamic",
+        "light",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physreva.52.1740",
+      "title": "Stimulated dynamic light scattering",
+      "authors": [
+        "H. Z. Wang",
+        "X. G. Zheng",
+        "W. D. Mao",
+        "Z. X. Yu",
+        "Z. L. Gao"
+      ],
+      "journal": "Physical Review A",
+      "published": [
+        [
+          1995,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physreva.52.1740",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1995,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1995-08-01T00:00:00Z",
+            "timestamp": 807235200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dynamic",
+        "light",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1126/sciadv.abc4628",
+      "title": "Dynamic light scattering imaging",
+      "authors": [
+        "Dmitry D. Postnov",
+        "Jianbo Tang",
+        "Sefik Evren Erdener",
+        "Kıvılcım Kılıç",
+        "David A. Boas"
+      ],
+      "journal": "Science Advances",
+      "published": [
+        [
+          2020,
+          11,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1126/sciadv.abc4628",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                11,
+                6
+              ]
+            ],
+            "date-time": "2020-11-06T00:00:00Z",
+            "timestamp": 1604620800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "dynamic",
+        "light",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1355021",
+      "title": "Phase-coherent light scattering spectroscopy. II. Depolarized dynamic light scattering",
+      "authors": [
+        "Shinsaku Takagi",
+        "Hajime Tanaka"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          2001,
+          4,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1355021",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/114/14/6296/19245787/6296_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "dynamic",
+        "light",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

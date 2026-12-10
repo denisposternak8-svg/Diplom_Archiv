@@ -1,0 +1,145 @@
+{
+  "IDFE": "889",
+  "name": "Hарушение закона Ома в металлах",
+  "text": "Зависимость плотности тока J в металлах от напряженностиН\nэлектрического поля Е является линейной (закон Ома) лишь приН\nотносительно слабых электрических полях, вплоть до значенийН\nEо при плотностях тока Jo.Hапример,для Pb Jo=1,2*10^3 А/см^2Н\nEо =1 В/м; для Al Jo=3,3 А/см^2,Eо=1,2 В/м;для CuН\nJo=2,2*10^4 А/cм^2,Eо=2.4 В/м; для Ni Jo=1,6*10^3 A/см^2, Eо=3,0 B/м; для Fe Jo =2*10^3 A/см^2,E =4,5 В/м.При большихН\nзначениях напряженности поля, таких что E>Eo вплоть до точкиН\nплавления, когда E=Eплавл , зависимость J от E являетсяН\nнелинейной (нарушение закона Ома), т.е. удельная электропро-Н\nводность металлов становится функцией E. Получены теорети-Н\nческие выражения для критериев слабого и сильного электриче-Н\nского поля по величине его напряженности и аналитическаяН\nзависимость удельной электропроводности металлов от E. Н",
+  "textInp": "Электрическое поле. Сильное. Hапряженность электрическогополя (В/м). Увеличение.",
+  "textObj": "Чистые металлы: Pb, Al, Cu, Au, Pt, Ni, W, Fe.",
+  "textOut": "Электрический ток.Плотность электрического тока (А/м^2)Hелинейное изменение.",
+  "query": "Hарушение закона Ома в металлах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s3034610x25010087",
+      "title": "О КОРРЕКТНОСТИ ИСПОЛЬЗОВАНИЯ ЗАКОНА ОМА И ЗАКОНА ФУРЬЕ ДЛЯ ОПИСАНИЯ КОНТАКТНОГО ЭЛЕКТРИЧЕСКОГО СОПРОТИВЛЕНИЯ",
+      "authors": [
+        "А. В. Костановский"
+      ],
+      "journal": "Теплофизика высоких температур / High Temperature",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034610x25010087",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "закона",
+        "ома"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0111.197311r.0563",
+      "title": "Магнитный резонанс в металлах",
+      "authors": [
+        "G.V. Skrotskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1973
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0111.197311r.0563",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металла"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0015.193508g.1048",
+      "title": "Электромагнитные процессы в металлах",
+      "authors": [
+        "N. Nikitin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1935
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0015.193508g.1048",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металла"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0056.195508b.0477",
+      "title": "Фотоэффект в металлах",
+      "authors": [
+        "S.V. Vonsovskii",
+        "A.V. Sokolov",
+        "A.Z. Veksler"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1955
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0056.195508b.0477",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металла"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0019.193804c.0492",
+      "title": "Диффузия в твердых металлах",
+      "authors": [
+        "R.F. Mehl"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1938
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0019.193804c.0492",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металла"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

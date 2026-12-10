@@ -1,0 +1,150 @@
+{
+  "IDFE": "952",
+  "name": "Оптическое самопереключение однонаправленных распределенно-связанных волн (ОРСВ)",
+  "query": "Оптическое самопереключение однонаправленных распределенно-связанных волн (ОРСВ)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25743/ict.2024.29.5.003",
+      "title": "Приемы оптимизации алгоритмов строгого анализа связанных волн",
+      "authors": [
+        "Антонов А.И.",
+        "Грейсух Г.И.",
+        "Ежов Е.Г."
+      ],
+      "journal": "Вычислительные технологии",
+      "published": [
+        [
+          2024,
+          10,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.25743/ict.2024.29.5.003",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волн",
+        "связанн"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2018.07.45878.16985",
+      "title": "Взаимная синхронизация наногенераторов, связанных с помощью спиновых волн",
+      "authors": [
+        "К.Н. Алешин",
+        "В.В. Матросов",
+        "К.Г. Мишагин"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.07.45878.16985",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волн",
+        "связанн"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37972/chgpu.2024.62.4.008",
+      "title": "Распространение связанных гармонических волн в теплоизолированном цилиндрическом волноводе",
+      "authors": [
+        "E.В. Мурашкин"
+      ],
+      "journal": "Вестник Чувашского государственного педагогического университета им. И.Я. Яковлева. Серия: Механика предельного состояния",
+      "published": [
+        [
+          2024,
+          12,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.37972/chgpu.2024.62.4.008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волн",
+        "связанн"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/80030403417070248",
+      "title": "Эффект самонасыщения в спектроскопии однонаправленных волн невырожденных переходов, \"Оптика и спектроскопия\"",
+      "authors": [
+        "Э.Г. Сапрыкин",
+        "А.А. Черненко"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/80030403417070248",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "однонап"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044451018080023",
+      "title": "ПОЛЯРИЗАЦИОННЫЕ ЯВЛЕНИЯ В ЭФФЕКТАХ ПРОЗРАЧНОСТИ И АБСОРБЦИИ, ИНДУЦИРОВАННЫХ ПОЛЕМ ОДНОНАПРАВЛЕННЫХ ВОЛН",
+      "authors": [
+        "САПРЫКИН Э.Г.",
+        "ЧЕРНЕНКО А.А."
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044451018080023",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "однонап"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+    {
+        "name":  "IDFE",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "Signature",
+        "type":  "System.String"
+    }
+]

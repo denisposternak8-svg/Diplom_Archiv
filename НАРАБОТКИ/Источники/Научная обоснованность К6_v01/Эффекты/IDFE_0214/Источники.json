@@ -1,0 +1,152 @@
+{
+  "IDFE": "214",
+  "name": "Радиационно-электретный эффект",
+  "text": "Возникновение внутреннего электрического поля (поляризации) в диэлектрике при облучении проникающей радиацией (гаммаизлучение). Поверхностные заряды, которые образуются в результате поляризации диэлектрика, длительно сохраняются и создают электрическое поле в окружающем пространстве.",
+  "textInp": "Электромагнитное излучение. Гамма-излучение. Интенсивностьизлучения (Вт/м**2).",
+  "textObj": "Диэлектрик",
+  "textOut": "Поверхностная плотность электрического заряда (Кл/м**2).До 10**-6 Кл/м**2.",
+  "query": "Радиационно-электретный эффект",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0869565213190250",
+      "title": "Прогнозирование зависимости доза–эффект для радиационно-индуцированной хромосомной нестабильности",
+      "authors": [
+        "С. Г. Андреев",
+        "О. А. Эйдельман",
+        "И. В. Сальников",
+        "С. В. Сланина"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565213190250",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "радиаци"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2016.22.43941.16377",
+      "title": "Радиационно-индуцированный гальванический эффект, наблюдаемый в интерфейсе металл-диэлектрик",
+      "authors": [
+        "В.И. Зайцев",
+        "И.А. Барыков",
+        "А.В. Карташов",
+        "О.В. Терентьев",
+        "Н.Б. Родионов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2016.22.43941.16377",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "радиаци"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2018.01.45321.8490",
+      "title": "Электретный эффект в композитах полимер-сегнетопьезокерамика с различной электроотрицательностью полимерной матрицы и катионов пьезофазы",
+      "authors": [
+        "М.А. Курбанов",
+        "И.С. Рамазанова",
+        "З.А. Дадашев",
+        "У.В. Юсифова",
+        "Г.Х. Гусейнова",
+        "К.К. Азизова",
+        "И.А. Фараджзаде"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2018.01.45321.8490",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "электре"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0005.192501e.0080",
+      "title": "Эффект Зеемана",
+      "authors": [
+        "S.E. Frish"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1925
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0005.192501e.0080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

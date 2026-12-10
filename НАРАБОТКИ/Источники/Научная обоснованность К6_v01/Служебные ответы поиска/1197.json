@@ -1,0 +1,149 @@
+{
+  "IDFE": "1197",
+  "name": "Уменьшение коэрцитивной силы при локальном нагреве аморфныхферримагнетиков лазерным излучением",
+  "query": "Уменьшение коэрцитивной силы при локальном нагреве аморфныхферримагнетиков лазерным излучением",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0040364416020150",
+      "title": "Терморадиационные характеристики тугоплавких оксидов при нагреве концентрированным лазерным излучением",
+      "authors": [
+        "В. А. Петров"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364416020150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "лазерны",
+        "нагреве"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040364414050020",
+      "title": "Влияние оптических свойств на формирование температурных полей в оксиде алюминия при его нагреве и плавлении концентрированным лазерным излучением",
+      "authors": [
+        "В. К. Битюков",
+        "В. А. Петров",
+        "И. В. Смирнов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364414050020",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "лазерны",
+        "нагреве"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2021.21.51622.18838",
+      "title": "Особенности эволюции канала при глубоком проплавлении металлов лазерным излучением",
+      "authors": [
+        "Р.Д. Сейдгазов",
+        "Ф.Х. Мирзаде"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2021.21.51622.18838",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "лазерны"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040364417010057",
+      "title": "ВЛИЯНИЕ ВЕЛИЧИНЫ КОЭФФИЦИЕНТА ТЕПЛОПРОВОДНОСТИ РАСПЛАВА НА ТЕМПЕРАТУРНЫЕ ПОЛЯ В ОКСИДЕ АЛЮМИНИЯ ПРИ ЕГО НАГРЕВЕ КОНЦЕНТРИРОВАННЫМ ЛАЗЕРНЫМ ИЗЛУЧЕНИЕМ, \"Теплофизика высоких температур\"",
+      "authors": [
+        "В.К. Битюков",
+        "В.А. Петров",
+        "И.В. Смирнов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364417010057",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "лазерны",
+        "нагреве"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207401x15120080",
+      "title": "Условия и характеристики зажигания высокопористых конденсированных веществ при локальном кондуктивном нагреве",
+      "authors": [
+        "А. В. Захаревич",
+        "Н. В. Барановский"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x15120080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "локальн",
+        "нагреве"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "IDFE": "745",
+  "name": "Зависимость критического тока в сверхпроводящей керамикеот формы гранул",
+  "text": "Для керамик типа S-I-S (сверхпроводник-диэлектрик-сверхпроводник) или S-I-N-I-S (N - металл в нормальном состоянии) обнаружено, что критический ток зависит от формы гранул. В керамике Y-Ba-Cu-O, например, в которой отдельные гранулы имеют игольчатый вид с длиной игл 40 - 600 мкм значение силы критического тока примерно на порядок больше, чем в керамике, изготовленной по обычной технологии. В теоретических моделях свойства тонких сверхпроводящих металлических пленок уподобляются свойствам систем из сверхпроводников, связанных между собой контактами Джозефсона; предполагается, что при минимальной толщине 1.5 - 2.0 нм пленка утрачивает однородность и ее следует рассматривать как систему связанных зерен-гранул.",
+  "textInp": "Линейный размер гранул (м). Увеличение.",
+  "textObj": "Сверхпроводящая керамика, например, Y-Ba-Cu-O.",
+  "textOut": "Критический ток (А). Увеличение.",
+  "query": "Зависимость критического тока в сверхпроводящей керамикеот формы гранул",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2019.02.47119.239",
+      "title": "Метод расчета критического тока неоднородных сверхпроводящих пленок",
+      "authors": [
+        "П.И. Безотосный",
+        "С.Ю. Гаврилкин",
+        "К.А. Дмитриева",
+        "А.Н. Лыков",
+        "А.Ю. Цветков"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2019.02.47119.239",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "критиче",
+        "сверхпр",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.08.52365.19076",
+      "title": "Зависимость скорости удаления диэлектриков от формы катода",
+      "authors": [
+        "А.А. Зарипов",
+        "Х.Б. Ашуров"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.08.52365.19076",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "формы"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36684/137-1-2024-55-58",
+      "title": "ЗАВИСИМОСТЬ ПАРАМЕТРОВ ТРЕУГОЛЬНИКА КОХА ОТ ФОРМЫ СЕРДЦА",
+      "authors": [
+        "Д.Н. Бусарин",
+        "А.Д. Ильина",
+        "М.М. Шелыгина",
+        "Э.Д. Ванагель"
+      ],
+      "journal": "Международная научно-практическая конференция «Киндаровские чтения»",
+      "published": [
+        [
+          2024,
+          9,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.36684/137-1-2024-55-58",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "формы"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2023.03.54735.540",
+      "title": "Увеличение критического тока сверхпроводящих композитов при имплантации ионов железа",
+      "authors": [
+        "И.А. Руднев",
+        "А.И. Подливаев",
+        "Д.А. Абин",
+        "С.В. Покровский",
+        "А.С. Стариковский",
+        "Р.Г. Батулин",
+        "П.А. Федин",
+        "К.Е. Прянишников",
+        "Т.В. Кулевой"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2023.03.54735.540",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "критиче",
+        "сверхпр",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0869605521030102",
+      "title": "Зависимость формы кристаллов корунда от состава примесей",
+      "authors": [
+        "Е. С. Сорокина"
+      ],
+      "journal": "Zapiski RMO (Proceedings of the Russian Mineralogical Society)",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0869605521030102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "формы"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

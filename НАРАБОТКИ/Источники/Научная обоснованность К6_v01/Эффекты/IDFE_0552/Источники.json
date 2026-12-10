@@ -1,0 +1,159 @@
+{
+  "IDFE": "552",
+  "name": "Явление резкого возрастания магнетосопротивления при определенном значении электрического поля (эффект Есаки)",
+  "text": "В прoводнике, помещенном в скрещенные электрическое и магнитное поля, при определенном значении напряженности электри- Н\nческого поля происходит резкое возрастание электрического сопротивления.",
+  "textInp": "Вход1: Электрическое поле. Напряженность электрического поля(В/м).Вход2: Магнитное поле. Магнитная индукция (Тл). Увеличение.",
+  "textObj": "Проводник.",
+  "textOut": "Удельное электрическое сопротивление (Ом*м). Увеличение.",
+  "query": "Явление резкого возрастания магнетосопротивления при определенном значении электрического поля (эффект Есаки)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0207401x2307004x",
+      "title": "Создание двумерной высокотемпературной сверхпроводимости при воздействии электрического поля",
+      "authors": [
+        "В. Л. Боднева",
+        "М. А. Кожушнер",
+        "Б. В. Лидский",
+        "В. С. Посвянский",
+        "Л. И. Трахтенберг"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2023,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0207401x2307004x",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0207-401X/article/viewFile/139923/117866",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0370274x19110110",
+      "title": "ЭФФЕКТ ЭЛЕКТРИЧЕСКОГО ПОЛЯ В ПЕРЕДАЧЕ ТЕПЛА МЕЖДУ МЕТАЛЛАМИ В ЭКСТРЕМАЛЬНОМ БЛИЖНЕМ ПОЛЕ",
+      "authors": [
+        "А. И. ВОЛОКИТИН"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x19110110",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/gig2019097",
+      "title": "О РЕГИСТРАЦИИ ВЕРТИКАЛЬНОЙ КОМПОНЕНТЫ ЭЛЕКТРИЧЕСКОГО ПОЛЯ ПРИ МАГНИТОТЕЛЛУРИЧЕСКОМ ЗОНДИРОВАНИИ",
+      "authors": [],
+      "journal": "Геология и геофизика",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.15372/gig2019097",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676515030461",
+      "title": "Роль среднего электрического поля при ускорении частиц ударными волнами",
+      "authors": [
+        "В. Н. Зиракашвили",
+        "В. С. Птускин"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676515030461",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2021.09.51344.2300-21",
+      "title": "Оптический эффект в магнитных эмульсиях при воздействии магнитного поля",
+      "authors": [
+        "С.С. Белых",
+        "К.В. Ерин"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2021.09.51344.2300-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля"
+      ],
+      "title_overlap_ratio": 0.111,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

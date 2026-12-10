@@ -1,0 +1,152 @@
+{
+  "IDFE": "825",
+  "name": "Релаксация инжекционного тока в высокоомных полупроводниках",
+  "text": "При приложении постоянного электрического напряжения кН\nсистеме Ме/ВП/Ме электрический ток, протекающий в ней, мед-Н\nленно изменяется во времени. Характер изменений тока опреде-Н\nляется величиной приложенного напряжения. При достаточно ма-Н\nлых напряжениях ток только уменьшается во времени со сравни-Н\nтельно большой постоянной спада. Такое поведение объясняетсяН\nна основе механизма переноса инжектированных носителей поН\nглубоким уровням захвата и аккумуляции объемного заряда вН\nВП. При увеличении напряжения временной спад тока при неко-Н\nтором значении времени сменяется ростом тока, продолжающимсяН\nдо установления стационарного значения. При достаточно боль-Н\nших напряжениях ток растет практически с самого начала. РостН\nтока связан с током утечки через емкость контакта Ме/ВП.",
+  "textInp": "Электрическое поле. Постоянное. Разность потенциалов (В)От 1 до 140 В.",
+  "textObj": "Гетерогенная система Ме/ВП/Ме, где Ме - металл, ВП - вы-Н\nсокоомный полупроводник с высокой плотностью локализованныхН\nсостояний в запрещенной зоне, например,монокристаллы CdS,Н\nCdSe,ZnS, GaS, GaSe, аморфные пленки GaSe, Ga2Se3 и другие.",
+  "textOut": "Инжекционный электрический ток. Сила тока (А). Изменениево времени.",
+  "query": "Релаксация инжекционного тока в высокоомных полупроводниках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0106.197202g.0360",
+      "title": "Состояние носителей тока в магнитных полупроводниках",
+      "authors": [
+        "M.A. Krivoglaz"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1972
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0106.197202g.0360",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полупро",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.01.43949.234",
+      "title": "Релаксация тока в Si-=SUB=-3-=/SUB=-N-=SUB=-4-=/SUB=-: эксперимент и численное моделирование",
+      "authors": [
+        "Ю.Н. Новиков",
+        "В.А. Гриценко"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.01.43949.234",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "релакса",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20535/s002134701504007x",
+      "title": "Особенности возникновения устойчивых колебаний тока большой амплитуды в длинных высокоомных планарно-эпитаксиальных структурах на основе арсенида галлия",
+      "authors": [
+        "Александр Иванович Михайлов",
+        "Антон Васильевич Митин",
+        "Илья Олегович Кожевников"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          2015,
+          4,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s002134701504007x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "высокоо",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044450215080174",
+      "title": "Спектрофотометрическое определение пуриновых алкалоидов методами проточно-инжекционного и последовательного инжекционного анализа",
+      "authors": [
+        "Л. К. Шпигун",
+        "Е. Ю. Андрюхина",
+        "Я. В. Шушеначев"
+      ],
+      "journal": "Журнал аналитической химии",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044450215080174",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "инжекци"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0080.196308d.0639",
+      "title": "Энергетические зоны в полупроводниках",
+      "authors": [
+        "D. Long"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1963
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0080.196308d.0639",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полупро"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,163 @@
+{
+  "IDFE": "1038",
+  "name": "Полевой транзистор на алмазе",
+  "query": "Полевой транзистор на алмазе",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0033849414030061",
+      "title": "Полевой транзистор на гидрированной поверхности алмаза",
+      "authors": [
+        "Ю. В. Гуляев",
+        "А. Ю. Митягин",
+        "Г. В. Чучева",
+        "М. С. Афанасьев",
+        "К. Н. Зяблюк",
+        "Н. Х. Талипов",
+        "П. Г. Недосекин",
+        "А. Э. Набиев"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0033849414030061",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полевой",
+        "транзис"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2023.02.54278.19327",
+      "title": "GaN-полевой транзистор с эффективным теплоотводом на Si-подложке",
+      "authors": [
+        "В.М. Лукашин",
+        "А.Б. Пашковский",
+        "И.В. Пашковская"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2023.02.54278.19327",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "полевой",
+        "транзис"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2018.03.45624.8594a",
+      "title": "Полевой транзистор на протонной проводимости пленок оксида графена и нафиона",
+      "authors": [
+        "В.А. Смирнов",
+        "А.Д. Мокрушин",
+        "Н.Н. Денисов",
+        "Ю.А. Добровольский"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2018.03.45624.8594a",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "полевой",
+        "транзис"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0544126913030022",
+      "title": "Полевой транзистор с каналом-нанопроводом на основе неравномерно легированного КНИ",
+      "authors": [
+        "С. В. Амитонов",
+        "Д. Е. Преснов",
+        "В. И. Рудаков",
+        "В. А. Крупенин"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0544126913030022",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полевой",
+        "транзис"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2021.07.50802.18640",
+      "title": "Полевой транзистор миллиметрового диапазона длин волн на основе псевдоморфной гетероструктуры с дополнительными потенциальными барьерами",
+      "authors": [
+        "С.А. Богданов",
+        "А.К. Бакаров",
+        "К.С. Журавлев",
+        "В.Г. Лапин",
+        "В.М. Лукашин",
+        "А.Б. Пашковский",
+        "И.А. Рогачёв",
+        "Е.В. Терёшкин",
+        "С.В. Щербаков"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2021.07.50802.18640",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "полевой",
+        "транзис"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

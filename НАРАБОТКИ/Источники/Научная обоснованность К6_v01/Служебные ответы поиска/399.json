@@ -1,0 +1,176 @@
+{
+  "IDFE": "399",
+  "name": "Влияние длины образца на интенсивность первой стоксовой компоненты вынужденного комбинационного рассеяния света",
+  "query": "Влияние длины образца на интенсивность первой стоксовой компоненты вынужденного комбинационного рассеяния света",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0033849421020017",
+      "title": "Резонаторный модуль для лазера на эффекте вынужденного комбинационного рассеяния на монокристалле алмаза",
+      "authors": [
+        "М. С. Андреева",
+        "Н. В. Артюшкин",
+        "К. М. Крымский",
+        "А. И. Лаптев",
+        "Н. И. Полушин",
+        "В. Е. Рогалин",
+        "С. А. Филин"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0033849421020017",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вынужде",
+        "комбина",
+        "рассеян"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s004445101905002x",
+      "title": "ВЛИЯНИЕ ОПТИЧЕСКОГО ПРОБОЯ НА ПРОЦЕССЫ ВЫНУЖДЕННОГО КОМБИНАЦИОННОГО РАССЕЯНИЯ В ВОДЕ В ПОЛЕ ПИКОСЕКУНДНЫХ ЛАЗЕРНЫХ ИМПУЛЬСОВ",
+      "authors": [
+        "В. А. БАБЕНКО",
+        "Н. Ф. БУНКИН",
+        "А. А. СЫЧЕВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s004445101905002x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вынужде",
+        "комбина",
+        "рассеян"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034576625060125",
+      "title": "Усиление вынужденного комбинационного рассеяния под действием ультразвука",
+      "authors": [
+        "M.A. Karpov"
+      ],
+      "journal": "Письма в Журнал экспериментальной и теоретической физики / JETP Letters (Journal of Experimental and Theoretical Physics Letters)",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034576625060125",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "вынужде",
+        "комбина",
+        "рассеян"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.tech.1963.3.01",
+      "title": "К ТЕОРИИ КОМБИНАЦИОННОГО РАССЕЯНИЯ СВЕТА МОЛЕКУЛОЙ",
+      "authors": [
+        "Karl K. Rebane",
+        "T. Rebane"
+      ],
+      "journal": "Eesti NSV Teaduste Akadeemia Toimetised. Füüsika-, Matemaatika- ja Tehnikateaduste Seeria",
+      "published": [
+        [
+          1963,
+          12,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.tech.1963.3.01",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math.tech-3-1963-227-237_20230324171557.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "комбина",
+        "рассеян",
+        "света"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-7296.fros.2025.19.1.50.60",
+      "title": "Анализ материалов на основе полилактида методом спектроскопии комбинационного рассеяния света",
+      "authors": [
+        "С.О. Любимовский",
+        "В.С. Новиков",
+        "Д.Д. Васимов",
+        "С.М. Кузнецов",
+        "Е.В. Анохин",
+        "А.В. Бакиров",
+        "К.Т. Калинин",
+        "В.А. Демина",
+        "Н.Г. Седуш",
+        "С.Н. Чвалун",
+        "М.Н. Московский",
+        "Г.Ю. Николаева"
+      ],
+      "journal": "PHOTONICS Russia",
+      "published": [
+        [
+          2025,
+          2,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-7296.fros.2025.19.1.50.60",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "комбина",
+        "рассеян",
+        "света"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

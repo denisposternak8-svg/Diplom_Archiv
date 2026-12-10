@@ -1,0 +1,155 @@
+{
+  "IDFE": "1185",
+  "name": "Явление усталости (Фретинг эффект)",
+  "text": "При воздействии вибрации на материал проявляется явление усталости, которое состоит в том, что в местах концентрации напряжений у хрупких материалов часть рассеянной в материале энергии уходит на развитие микротрещин,которые становятся новыми концентратами напряжений. В результате этого происходит разрушение тела при напряжениях, значителтно меньших,чем предел прочности,часто даже ниже предела упругости.",
+  "textInp": "Силовое (механическое) воздействие. Переменное. Сила (Н).",
+  "textObj": "Твердое тело.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Увеличение.",
+  "query": "Явление усталости (Фретинг эффект)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044002713040089",
+      "title": "Ридж-эффект и явление выстроенности",
+      "authors": [
+        "И. П. Лохтин",
+        "А. К. Манагадзе",
+        "А. М. Снигирев"
+      ],
+      "journal": "Ядерная физика",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044002713040089",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676515070121",
+      "title": "Явление дифракционного подъема сечений в передней полусфере углов как эффект ядерной и кластерной интерференции",
+      "authors": [
+        "К. А. Гриднев",
+        "В. В. Дьячков",
+        "А. В. Юшков"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676515070121",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.58224/2658-3313-2024-7-8-50-61",
+      "title": "Патогенез синдрома хронической усталости",
+      "authors": [
+        "В.А. Сидняев",
+        "А.Н. Федоров",
+        "Н.А. Гербиг",
+        "О.Ю. Введенская",
+        "М.А. Кузнецова",
+        "М.В. Свищева",
+        "А.В. Олсуфьева"
+      ],
+      "journal": "International Journal of Medicine and Psychology",
+      "published": [
+        [
+          2024,
+          12,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.58224/2658-3313-2024-7-8-50-61",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "усталос"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0453881114010122",
+      "title": "Явление изопараметричности и кинетический энтальпийно-энтропийный компенсационный эффект. Экспериментальные доказательства, полученные при изучении катализируемых пиридинами реакциий фенилоксирана с бензойными кислотами",
+      "authors": [
+        "И. В. Шпанько",
+        "И. В. Садовая"
+      ],
+      "journal": "Кинетика и катализ",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0453881114010122",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

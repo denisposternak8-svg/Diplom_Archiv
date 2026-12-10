@@ -1,0 +1,136 @@
+{
+  "IDFE": "785",
+  "name": "Светоэлектрический эффект (увлечение фотонами)",
+  "query": "Светоэлектрический эффект (увлечение фотонами)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0045.195111h.0469",
+      "title": "Звёзды, образованные фотонами высокой энергии",
+      "authors": [
+        "G.I."
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1951,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0045.195111h.0469",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фотонам"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034576625120213",
+      "title": "Квантовое кулоновское увлечение куперовских пар",
+      "authors": [
+        "A. Latysev",
+        "A.G. Semenov",
+        "A.D. Zaikin"
+      ],
+      "journal": "Письма в Журнал экспериментальной и теоретической физики / JETP Letters (Journal of Experimental and Theoretical Physics Letters)",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034576625120213",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "увлечен"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0042.195010e.0313",
+      "title": "Доказательство рождения фотонами нейтральных мезонов",
+      "authors": [
+        "Yu. Khokhlov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1950,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0042.195010e.0313",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фотонам"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0005.192501e.0080",
+      "title": "Эффект Зеемана",
+      "authors": [
+        "S.E. Frish"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1925
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0005.192501e.0080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

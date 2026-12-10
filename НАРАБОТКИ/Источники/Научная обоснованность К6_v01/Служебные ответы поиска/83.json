@@ -1,0 +1,185 @@
+{
+  "IDFE": "83",
+  "name": "Закон Архимеда",
+  "query": "Archimedes principle buoyancy",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1615/atoz.a.archimprin",
+      "title": "ARCHIMEDES PRINCIPLE",
+      "authors": [],
+      "journal": "A-to-Z Guide to Thermodynamics, Heat and Mass Transfer, and Fluids Engineering",
+      "published": [
+        [
+          2006
+        ]
+      ],
+      "url": "https://doi.org/10.1615/atoz.a.archimprin",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "archime",
+        "princip"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.12794",
+      "title": "Archimedes’ principle",
+      "authors": [
+        "Augustine C. Chen"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1982,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.12794",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/50/6/491/11742951/491_2_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "archime",
+        "princip"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1111/j.1949-8594.1929.tb02588.x",
+      "title": "ARCHIMEDES PRINCIPLE",
+      "authors": [
+        "J. C. Packard"
+      ],
+      "journal": "School Science and Mathematics",
+      "published": [
+        [
+          1929,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1111/j.1949-8594.1929.tb02588.x",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fj.1949-8594.1929.tb02588.x",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                3,
+                17
+              ]
+            ],
+            "date-time": "2010-03-17T00:00:00Z",
+            "timestamp": 1268784000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 29326,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "archime",
+        "princip"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1039/c2sm26120k",
+      "title": "What buoyancy really is. A generalized Archimedes' principle for sedimentation and ultracentrifugation",
+      "authors": [
+        "Roberto Piazza",
+        "Stefano Buzzaccaro",
+        "Eleonora Secchi",
+        "Alberto Parola"
+      ],
+      "journal": "Soft Matter",
+      "published": [
+        [
+          2012
+        ]
+      ],
+      "url": "https://doi.org/10.1039/c2sm26120k",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "archime",
+        "buoyanc",
+        "princip"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.16281",
+      "title": "Generalized Archimedes′ principle",
+      "authors": [
+        "Johannes A. Van den Akker"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1990,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.16281",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/58/11/1106/11407394/1106_2_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "archime",
+        "princip"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "IDFE": "142",
+  "name": "Акустическая голография",
+  "query": "acoustic holography",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/0031-9112/28/1/024",
+      "title": "Acoustic holography",
+      "authors": [
+        "E E Aldridge"
+      ],
+      "journal": "Physics Bulletin",
+      "published": [
+        [
+          1977,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9112/28/1/024",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousti",
+        "hologra"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/proc.1971.8407",
+      "title": "Acoustic holography",
+      "authors": [
+        "R.K. Mueller"
+      ],
+      "journal": "Proceedings of the IEEE",
+      "published": [
+        [
+          1971
+        ]
+      ],
+      "url": "https://doi.org/10.1109/proc.1971.8407",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1971,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1971-01-01T00:00:00Z",
+            "timestamp": 31536000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousti",
+        "hologra"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0041-624x(72)90389-7",
+      "title": "Acoustic holography",
+      "authors": [],
+      "journal": "Ultrasonics",
+      "published": [
+        [
+          1972,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0041-624x(72)90389-7",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1972-07-01T00:00:00Z",
+            "timestamp": 78796800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousti",
+        "hologra"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0041-624x(72)90376-9",
+      "title": "Acoustic holography",
+      "authors": [],
+      "journal": "Ultrasonics",
+      "published": [
+        [
+          1972,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0041-624x(72)90376-9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1972-07-01T00:00:00Z",
+            "timestamp": 78796800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousti",
+        "hologra"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/admi.202300034",
+      "title": "Ultrathin Acoustic Holography",
+      "authors": [
+        "Xin Li",
+        "Ming‐Hao Liu",
+        "Zong‐Lin Li",
+        "Xin‐Ye Zou",
+        "Xue‐Feng Zhu",
+        "Bin Liang",
+        "Jian‐Chun Cheng"
+      ],
+      "journal": "Advanced Materials Interfaces",
+      "published": [
+        [
+          2023,
+          2,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1002/admi.202300034",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/admi.202300034",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                2,
+                9
+              ]
+            ],
+            "date-time": "2023-02-09T00:00:00Z",
+            "timestamp": 1675900800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "acousti",
+        "hologra"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

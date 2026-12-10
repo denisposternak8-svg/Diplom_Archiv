@@ -1,0 +1,150 @@
+{
+  "IDFE": "1177",
+  "name": "Тепловой эффект при ультразвуковом воздействии на минеральные суспензии",
+  "query": "Тепловой эффект при ультразвуковом воздействии на минеральные суспензии",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.36773/1818-1212-2020-122-4-23-26",
+      "title": "ЭЛЕКТРОДУГОВАЯ НАПЛАВКА МЕТАЛЛОПОРОШКОВЫХ ПОКРЫТИЙ ПРИ УЛЬТРАЗВУКОВОМ ВОЗДЕЙСТВИИ НА ПРОЦЕСС ФОРМИРОВАНИЯ СТРУКТУРЫ",
+      "authors": [
+        "А. В. Кудина",
+        "И. О. Сокоров",
+        "А. А. Андрушевич"
+      ],
+      "journal": "Vestnik of Brest State Technical University. Civil Engineering and Architecture",
+      "published": [
+        [
+          2020,
+          12,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.36773/1818-1212-2020-122-4-23-26",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "воздейс",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2018.11.46192.16965",
+      "title": "Невероятный эффект скорости подъема тепловой нагрузки на удельный тепловой поток при кипении некоторых наножидкостей",
+      "authors": [
+        "Б.И. Бондаренко",
+        "В.Н. Морару",
+        "С.В. Сидоренко",
+        "Д.В. Комыш",
+        "Н.Н. Гудков"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.11.46192.16965",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "теплово"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0040357120030069",
+      "title": "Повышение эффективности коагуляции субмикронных частиц при ультразвуковом воздействии",
+      "authors": [
+        "В. Н. Хмелёв",
+        "А. В. Шалунов",
+        "Р. Н. Голых"
+      ],
+      "journal": "Теоретические основы химической технологии",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040357120030069",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "воздейс",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-02-2024-388",
+      "title": "Защитный эффект антигипоксантов при остром воздействии акриламида",
+      "authors": [
+        "Н.Ю. Хуснутдинова",
+        "Э.Ф. Репина",
+        "Т.Г. Якупова"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-02-2024-388",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2021.09.51344.2300-21",
+      "title": "Оптический эффект в магнитных эмульсиях при воздействии магнитного поля",
+      "authors": [
+        "С.С. Белых",
+        "К.В. Ерин"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2021.09.51344.2300-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

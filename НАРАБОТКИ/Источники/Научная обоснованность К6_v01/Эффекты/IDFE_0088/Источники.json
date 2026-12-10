@@ -1,0 +1,187 @@
+{
+  "IDFE": "88",
+  "name": "Второй закон Ньютона",
+  "text": "Под действием силы ( или равнодействующих сил) тело (материальная точка) приобретает ускорение, пропорциональ ное силе и направленное по прямой, по которой эта сила дей ствует.Закон выполняется только в инерциальных системах отсчета и перестает быть справедливым для движения объектов очень малых размеров, сравнимых с размерами атома и при движении со скоростями, близкими к скорости света.",
+  "textInp": "Силовое (механическое) воздействие.Сила (Н).",
+  "textObj": "Макроскопическое твердое тело (материальная точка).",
+  "textOut": "Ускорение (м/с**2).",
+  "query": "Newton second law",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1162/posc_a_00457",
+      "title": "Two Mathematics, Two Gods: Newton and the Second Law",
+      "authors": [
+        "Stuart Pierson"
+      ],
+      "journal": "Perspectives on Science",
+      "published": [
+        [
+          1994
+        ]
+      ],
+      "url": "https://doi.org/10.1162/posc_a_00457",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://direct.mit.edu/posc/article-pdf/2/2/231/2031995/posc_a_00457.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "newton",
+        "second"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9120/41/2/003",
+      "title": "Fluid flow, Newtons second law and river rescue",
+      "authors": [
+        "Michael J OShea"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          2006,
+          2,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/41/2/003",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "newton",
+        "second"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26599/phys.2025.9320242",
+      "title": "NEWTON SECOND LAW IS THE ROOT OF CLASSIC MECHANICS",
+      "authors": [
+        "Zuimin JIANG"
+      ],
+      "journal": "Physics and Engineering",
+      "published": [
+        [
+          2025,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.26599/phys.2025.9320242",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "newton",
+        "second"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.5539/apr.v14n1p33",
+      "title": "A Connection With Newton&amp;#39;s Second Law",
+      "authors": [
+        "Koji Ichidayama"
+      ],
+      "journal": "Applied Physics Research",
+      "published": [
+        [
+          2022,
+          3,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.5539/apr.v14n1p33",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ccsenet.org/journal/index.php/apr/article/download/0/0/46954/50213",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                3,
+                19
+              ]
+            ],
+            "date-time": "2022-03-19T00:00:00Z",
+            "timestamp": 1647648000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "newton",
+        "second"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/08924562.2002.10590996",
+      "title": "Scootin' with Newton: Teaching Newton's Second Law Using Motion",
+      "authors": [
+        "Deborah A. Stevens-Smith",
+        "Shelley W. Fones"
+      ],
+      "journal": "Strategies",
+      "published": [
+        [
+          2002,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1080/08924562.2002.10590996",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "newton",
+        "second"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T02"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

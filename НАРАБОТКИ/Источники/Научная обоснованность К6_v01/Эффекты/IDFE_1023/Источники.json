@@ -1,0 +1,179 @@
+{
+  "IDFE": "1023",
+  "name": "Полиморфное превращение алмаз-графит при ионной имплантации",
+  "text": "При ионной высокоэнергетической имплантации превращение алмаза в графит наблюдается при большой плотности потока ионов, когда в кристалле создается определенная концентрация дефектов. Алмаз, имеющий кубическую сингонию, переходит в графит с гексагональной сингонией. Переход сопровождается изменением электрических свойств. Гексагональная модификация углерода - графит является электропроводящей.",
+  "textInp": "Поток ионов. Плотность интегрального потока частиц (м**-2).",
+  "textObj": "Монокристаллический алмаз, превращающийся в графит.",
+  "textOut": "Удельное электрическое сопротивление (Ом*м). Уменьшение.",
+  "query": "Полиморфное превращение алмаз-графит при ионной имплантации",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.14258/izvasu(2019)4-01",
+      "title": "Особенности массопереноса при ионной имплантации",
+      "authors": [
+        "Риза Батырхановна Абылкалыкова",
+        "Людмила Иосифовна Квеглис",
+        "Бауржан Корабаевич Рахадилов",
+        "Гульсум Сафуановна Бектасова"
+      ],
+      "journal": "Izvestiya of Altai State University",
+      "published": [
+        [
+          2019,
+          9,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.14258/izvasu(2019)4-01",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya.asu.ru/article/download/%282019%294-01/5091",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "имплант",
+        "ионной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51885/15614212_2020_2_65",
+      "title": "ОСОБЕННОСТИ МАССОПЕРЕНОСА В ТАНТАЛЕ ПРИ ИОННОЙ ИМПЛАНТАЦИИ",
+      "authors": [
+        "Р.Б. Абылкалыкова",
+        "Л.И. Квеглис",
+        "К.Т. Иманжанова",
+        "Б.Д. Нуркенова",
+        "М.С. Жапарова"
+      ],
+      "journal": "Bulletin of D. Serikbayev EKTU",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.51885/15614212_2020_2_65",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "имплант",
+        "ионной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0544126915060022",
+      "title": "Модификация поверхности позитивного фоторезиста при ионной имплантации",
+      "authors": [
+        "Д. И. Бринкевич",
+        "С. Д. Бринкевич",
+        "М. Г. Лукашевич",
+        "В. С. Просолович",
+        "В. Б. Оджаев",
+        "Ю. Н. Янковский"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0544126915060022",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "имплант",
+        "ионной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2017.16.44937.16852",
+      "title": "Формирование гексагональной фазы кремния 9R при ионной имплантации",
+      "authors": [
+        "Д.С. Королев",
+        "А.А. Никольская",
+        "Н.О. Кривулин",
+        "А.И. Белов",
+        "А.Н. Михайлов",
+        "Д.А. Павлов",
+        "Д.И. Тетельбаум",
+        "Н.А. Соболев",
+        "M. Kumar"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2017.16.44937.16852",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "имплант",
+        "ионной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0207352819070187",
+      "title": "Фазовые превращения и автоэмиссионные свойства алмазографитовых структур при ионной имплантации азота",
+      "authors": [
+        "Р. К. Яфаров",
+        "А. В. Смирнов",
+        "А. Р. Яфаров"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0207352819070187",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "имплант",
+        "ионной",
+        "превращ"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

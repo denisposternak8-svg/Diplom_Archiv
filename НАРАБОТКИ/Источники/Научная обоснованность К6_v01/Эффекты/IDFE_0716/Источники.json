@@ -1,0 +1,177 @@
+{
+  "IDFE": "716",
+  "name": "Изменение вязкости HeII при уменьшении температуры",
+  "text": "При 2,17 К квантовая жидкость He испытывает переход 2 рода в новую фазу HeII,обладающую сверхтекучестью и аномально высокой теплопроводностью.Согласно теории Ландау,HеII состоит из двух компонентов-нормального (HК) и сверхтекучего (СК).Последний является идеальной жидкостью с потенциальным течением,не обладающей энтропией и не испытывающей сопротивления при протекании сквозь узкие капилляры.Относительное содержание СК в HeII зависит от температуры и в интервале (2,17-0)К изменяется от 0 до 1.Вязкость (величина обратная текучести) при этом соответственно уменьшается и равна 0 при 0 К,когда в HeII остается только сверхтекучий компонент.",
+  "textInp": "Температура (К). Уменьшение от 2,17 до 0 К.",
+  "textObj": "Квантовая жидкость (бозе-жидкость) HeII.",
+  "textOut": "Кинематическая вязкость (м**2/с). Уменьшение до 0 при 0 К.",
+  "query": "Изменение вязкости HeII при уменьшении температуры",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2019.20.48391.17944",
+      "title": "Изменение температуры Дебая при аморфизации однокомпонентного вещества",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.20.48391.17944",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2019.11.48424.484",
+      "title": "Изменение термодинамических свойств твердого раствора Si-Ge при уменьшении размера нанокристалла",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2019.11.48424.484",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "уменьше"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36107/spfp.2019.78",
+      "title": "Изменение полей влагосодержания и температуры в зерне при сушке",
+      "authors": [
+        "Владимир Федорович Сорочинский",
+        "Алексей Львович Догадин"
+      ],
+      "journal": "Хранение и переработка сельхозсырья",
+      "published": [
+        [
+          2019,
+          3,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.36107/spfp.2019.78",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://spfp-mgupp.ru/index.php/spfp/article/download/78/91",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                3,
+                26
+              ]
+            ],
+            "date-time": "2019-03-26T00:00:00Z",
+            "timestamp": 1553558400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2019.04.47426.267",
+      "title": "Изменение термодинамических свойств при изохорическом и изобарическом уменьшении размера нанокристалла кремния",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2019.04.47426.267",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "уменьше"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367059716020074",
+      "title": "Изменение липидного состава пресноводных губок при повышении температуры среды обитания",
+      "authors": [
+        "О. Ю. Глызина",
+        "С. В. Базарсадуева",
+        "А. В. Глызин",
+        "Л. Д. Раднаева"
+      ],
+      "journal": "Экология",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367059716020074",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

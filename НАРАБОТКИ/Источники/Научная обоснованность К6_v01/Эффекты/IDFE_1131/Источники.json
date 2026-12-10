@@ -1,0 +1,189 @@
+{
+  "IDFE": "1131",
+  "name": "Разрушение твердых материалов за счет сжигания экзотермического вещества",
+  "text": "В объеме твердого материала бурят шпуры, количество которых зависит от размера твердого тела. Глубина шпура равна 1/4 1/2 толщины твердого материала по направлению бурения этих шпуров. Далее в шпуры заливают небольшое количество воды, а после рассасывания воды в порах и микротрещинах в шпуры засыпают экзотермическое вещество, которое после засыпки поджигают. При этом нагреваемая жидкость в порах и микротрещинах создает дополнительные напряжения для дробления материала.",
+  "textInp": "Температура (К). Увеличение до температуры зажигания экзотермического вещества.",
+  "textObj": "Твердое тело в контакте с жидкостью и экзотермическим веществом.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Увеличение до значений выше предела прочности твердого тела.",
+  "query": "Разрушение твердых материалов за счет сжигания экзотермического вещества",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.71031/qhsi.2025.v1.i2.004",
+      "title": "УВЕЛИЧЕНИЕ ДОЛИ ОРГАНИЧЕСКОГО ВЕЩЕСТВА ЗА СЧЕТ ИЗМЕНЕНИЯ ПЛОТНОСТИ БИТУМА",
+      "authors": [
+        "А. Ахатов",
+        "С. Абдуллаев"
+      ],
+      "journal": "Вестник КаздорНИИ",
+      "published": [
+        [
+          2025,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.71031/qhsi.2025.v1.i2.004",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "веществ",
+        "счет"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2020.04.49079.249-18",
+      "title": "Разрушение стационарного вихря в упругой среде за счет внешнего энергетического воздействия",
+      "authors": [
+        "В.С. Сухомлинов",
+        "А.С. Мустафаев",
+        "А.А. Страхова",
+        "Н.А. Тимофеев"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2020.04.49079.249-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "разруше",
+        "счет"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22227/1997-0935.2012.6.88-91",
+      "title": "РАЗРУШЕНИЕ ВЛАЖНЫХ МАТЕРИАЛОВ УДАРОМ",
+      "authors": [
+        "N. M. Ladaev",
+        "P. P. Guyumdzhyan",
+        "E. V. Zhbanova"
+      ],
+      "journal": "Vestnik MGSU",
+      "published": [
+        [
+          2012,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.22227/1997-0935.2012.6.88-91",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0040363614060046",
+      "title": "Плазменно-циклонная технология сжигания твердых топлив",
+      "authors": [
+        "Ю. Е. Карпенко",
+        "В. Е. Мессерле",
+        "Е. И. Карпенко",
+        "А. П. Басаргин"
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040363614060046",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сжигани",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48076/2413-9890.2018-98-09",
+      "title": "ПОВЫШЕНИЕ ПОТРЕБИТЕЛЬСКИХ СВОЙСТВ СТЕНОВЫХ МАТЕРИАЛОВ ЗА СЧЕТ МОДИФИКАЦИИ ИХ ПОВЕРХНОСТИ С ЦЕЛЬЮ РАСШИРЕНИЯ СБЫТА",
+      "authors": [
+        "Ирина Огородник",
+        "Петр Захарченко",
+        "Петр Варшавец",
+        "Дарья Присяжная",
+        "Татьяна Оксамит"
+      ],
+      "journal": "Будівельні матеріали та вироби",
+      "published": [
+        [
+          2018,
+          7,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.48076/2413-9890.2018-98-09",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.building-journal.com.ua/index.php/bmap/article/download/bmap-98-09/101",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                7,
+                31
+              ]
+            ],
+            "date-time": "2018-07-31T00:00:00Z",
+            "timestamp": 1532995200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "счет"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,214 @@
+{
+  "IDFE": "35",
+  "name": "Изменение теплоемкости при переходе тела в сверхпроводящеесостояние",
+  "query": "superconducting heat capacity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/physrevlett.1.363",
+      "title": "Heat Capacity of Superconducting Zinc",
+      "authors": [
+        "Norman E. Phillips"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          1958,
+          11,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.1.363",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1958,
+                11,
+                15
+              ]
+            ],
+            "date-time": "1958-11-15T00:00:00Z",
+            "timestamp": -351216000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "heat",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.10.1912",
+      "title": "Anomalous heat capacity of superconducting vanadium",
+      "authors": [
+        "G. J. Sellers",
+        "M. Paalanen",
+        "A. C. Anderson"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          1974,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.10.1912",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1974,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1974-09-01T00:00:00Z",
+            "timestamp": 147225600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "heat",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0921-4526(99)02941-5",
+      "title": "Heat capacity of small superconducting disks",
+      "authors": [
+        "Anssi Lindell",
+        "Jukka Mattila",
+        "P.Singha Deo",
+        "Matti Manninen",
+        "Jukka Pekola"
+      ],
+      "journal": "Physica B: Condensed Matter",
+      "published": [
+        [
+          2000,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0921-4526(99)02941-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2000-07-01T00:00:00Z",
+            "timestamp": 962409600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "heat",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1209/epl/i2000-00319-x",
+      "title": "Heat capacity of mesoscopic superconducting disks",
+      "authors": [
+        "P. Singha Deo",
+        "J. P Pekola",
+        "M Manninen"
+      ],
+      "journal": "Europhysics Letters (EPL)",
+      "published": [
+        [
+          2000,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1209/epl/i2000-00319-x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "heat",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1126/science.177.4045.267",
+      "title": "Heat Capacity of Superconducting Ternary Molybdenum Sulfides",
+      "authors": [
+        "R. Viswanathan",
+        "A. C. Lawson"
+      ],
+      "journal": "Science",
+      "published": [
+        [
+          1972,
+          7,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.1126/science.177.4045.267",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "capacit",
+        "heat",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

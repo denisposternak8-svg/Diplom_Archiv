@@ -1,0 +1,200 @@
+{
+  "IDFE": "1087",
+  "name": "Зaвиcимocть yдeльнoгo элeктpичecкoгo coпpoтивлeния oт пpeдeлa пpoчнocти гopнoй пopoды",
+  "query": "Зaвиcимocть yдeльнoгo элeктpичecкoгo coпpoтивлeния oт пpeдeлa пpoчнocти гopнoй пopoды",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0022-3115(61)90207-0",
+      "title": "зaвиcимocть пpoNицaeмocти oт плoтNocти b иccкycтвeNNoй oкиcи бepиллия",
+      "authors": [
+        "Дж.C. O'Neйль",
+        "A.B. Xeй",
+        "Л.T. Ливeй"
+      ],
+      "journal": "Journal of Nuclear Materials",
+      "published": [
+        [
+          1961,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-3115(61)90207-0",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1961,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1961-03-01T00:00:00Z",
+            "timestamp": -278899200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "зaвиcим"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0017-9310(75)90060-5",
+      "title": "Пoдщeмнoe тeчeниe oт нaгpeтoи пoлycфepы",
+      "authors": [],
+      "journal": "International Journal of Heat and Mass Transfer",
+      "published": [
+        [
+          1975,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0017-9310(75)90060-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1975-10-01T00:00:00Z",
+            "timestamp": 181353600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.46687/gkep3248",
+      "title": "„Въображаеми животи“ oт Марсел Швоб",
+      "authors": [],
+      "journal": "Lyuboslovie",
+      "published": [
+        [
+          2025,
+          8,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.46687/gkep3248",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0017-9310(75)90100-3",
+      "title": "Teплooбмeн в эмuляcияч cлaбoпpoвoдящич зидкocтeи пoд вoздeиcтвиeм элeктpичecкoгo пoля",
+      "authors": [],
+      "journal": "International Journal of Heat and Mass Transfer",
+      "published": [
+        [
+          1975,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0017-9310(75)90100-3",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1975-10-01T00:00:00Z",
+            "timestamp": 181353600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "элeктpи"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.70413/cajar-v03-i05-p4-003",
+      "title": "МЕЖДУНАРOДНO-ПРАВOВЫЕ OСНOВЫ ЗАЩИТЫ OТ ДИСКРИМИНАЦИИ В ТРУДOВЫХ OТНOШЕНИЯХ",
+      "authors": [
+        "Исламбек Уснаддинов"
+      ],
+      "journal": "Central Asian Journal of Academic Research",
+      "published": [
+        [
+          2025,
+          5,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.70413/cajar-v03-i05-p4-003",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                5,
+                27
+              ]
+            ],
+            "date-time": "2025-05-27T00:00:00Z",
+            "timestamp": 1748304000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "IDFE": "1027",
+  "name": "Зависимость электрического сопротивления алмазной керамикиот частоты переменного тока",
+  "text": "Модель структуры алмазной керамики можно представить в виде трехкомпонентной системы: алмаз (неполярный диэлектрик с относительной диэлектрической проницаемостью 5.7), проводящая фаза и поры, заполненные воздухом. Электрическое сопротивление образцов ОКМАЛ сильно зависит от частоты переменного тока. Уже на частоте 100 Гц сопротивление более чем на порядок меньше статического. Hа верхней частоте рабочего диапазона (10**8 Гц) сопротивление уменьшается на 5-6 порядков.",
+  "textInp": "Электрический ток. Переменный. Частота колебаний (Гц). Увеличение до 10**8 Гц.",
+  "textObj": "Алмазная керамика ОКМАЛ.",
+  "textOut": "Электрическое сопротивление (Ом). Уменьшение.",
+  "query": "Зависимость электрического сопротивления алмазной керамикиот частоты переменного тока",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0023117713050022",
+      "title": "Влияние частоты электрического переменного тока на вязкость каменноугольной смолы",
+      "authors": [
+        "Ш. К. Амерханова",
+        "М. И. Байкенов",
+        "Р. М. Шляпов",
+        "А. С. Уали"
+      ],
+      "journal": "Химия твердого топлива",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023117713050022",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "перемен",
+        "тока",
+        "частоты",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0040364419020017",
+      "title": "Температурная зависимость электрического сопротивления оксида графена",
+      "authors": [
+        "А. А. Бабаев",
+        "М. Е. Зобов",
+        "Д. Ю. Корнилов",
+        "С. В. Ткачев",
+        "Е. И. Теруков",
+        "В. С. Левицкий"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040364419020017",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0032816218050105",
+      "title": "ЦИФРОВОЙ РЕГУЛЯТОР НАПРЯЖЕНИЯ ПЕРЕМЕННОГО ТОКА ПРОМЫШЛЕННОЙ ЧАСТОТЫ",
+      "authors": [
+        "А. А. Куриченко",
+        "А. Д. Ивлиев"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0032816218050105",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "перемен",
+        "тока",
+        "частоты"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044457x20110045",
+      "title": "Излучение хиральных золотых нанотрубок под действием переменного электрического тока",
+      "authors": [
+        "П. Н. Дьячков"
+      ],
+      "journal": "Журнал неорганической химии",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044457x20110045",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "перемен",
+        "тока",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1978.1.10",
+      "title": "СТАЦИОНАРНЫЕ ПРОЦЕССЫ В ТРАНСФОРМАТОРНОМ РЕГУЛЯТОРЕ ПЕРЕМЕННОГО ТОКА УДВОЕННОЙ ЧАСТОТЫ",
+      "authors": [
+        "Tiiu Sakkos"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1978,
+          1,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1978.1.10",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-1-1978-85-95_20230427171644.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1978,
+                1,
+                18
+              ]
+            ],
+            "date-time": "1978-01-18T00:00:00Z",
+            "timestamp": 253929600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "перемен",
+        "тока",
+        "частоты"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

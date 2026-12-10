@@ -1,0 +1,153 @@
+{
+  "IDFE": "522",
+  "name": "Индуцированное двойное лучепреломление в нематических жид ких кристаллах",
+  "text": "В результате действия монохроматического лазерного из лучения на нематический жидкий кристалл наблюдается явление двойного лучепреломления - раздвоение падающего луча на два разделенных поляризованных луча света, обыкновенный и нео быкновенный.Разность фазовых скоростей этих лучей зависит от интенсивности падающего излучения и угла падения.",
+  "textInp": "Электромагнитное излучение.Монохроматическое.Линейно-поля ризованное.Видимое (свет).Интенсивность излучения (Вт/м**2)",
+  "textObj": "Heматический жидкий кристалл.",
+  "textOut": "Электромагнитное излучение.Видимое (свет).Фазовая скорость (м/с).Различная для обыкновенного и необыкновенного лучей.",
+  "query": "Индуцированное двойное лучепреломление в нематических жид ких кристаллах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0013.193302c.0209",
+      "title": "Двойное лучепреломление в электрическом и магнитном поле",
+      "authors": [
+        "J.W. Beams"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1933
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0013.193302c.0209",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "двойное",
+        "лучепре"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413070027",
+      "title": "Особенности диффузии света в нематических жидких кристаллах",
+      "authors": [
+        "Е. В. Аксенова",
+        "Д. И. Кокорин",
+        "В. П. Романов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413070027",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кристал",
+        "нематич"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676513080218",
+      "title": "Ориентационный порядок и двойное лучепреломление в нанослоях полимерных пленок",
+      "authors": [
+        "А. В. Максимов",
+        "Т. А. Валькова",
+        "О. Г. Максимова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513080218",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "двойное",
+        "лучепре"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51790/2712-9942-2024-5-4-12",
+      "title": "Моделирование ориентационной термоупругости в нематических жидких кристаллах",
+      "authors": [
+        "И. В. Смолехо"
+      ],
+      "journal": "Успехи кибернетики / Russian Journal of Cybernetics",
+      "published": [
+        [
+          2024,
+          12,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.51790/2712-9942-2024-5-4-12",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "кристал",
+        "нематич"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0023476113010086",
+      "title": "К вопросу об ориентационных флуктуациях в нематических жидких кристаллах",
+      "authors": [
+        "О. А. Капустина"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023476113010086",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кристал",
+        "нематич"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,136 @@
+{
+  "IDFE": "406",
+  "name": "Фотоиндуцированный магнетизм ферромагнетиков",
+  "query": "Фотоиндуцированный магнетизм ферромагнетиков",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0108.197209f.0177",
+      "title": "Магнетизм луны",
+      "authors": [
+        "Palmer Dyal",
+        "Curtis W. Parkin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1972
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0108.197209f.0177",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнети"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0056.195507e.0429",
+      "title": "Ядерный магнетизм",
+      "authors": [
+        "F. Bloch"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1955
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0056.195507e.0429",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнети"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0014.193402g.0249",
+      "title": "Электричество и магнетизм",
+      "authors": [
+        "S.I. Vavilov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1934
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0014.193402g.0249",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнети"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0015.193502j.0320",
+      "title": "Магнетизм и материя",
+      "authors": [
+        "V.K. Arkad'ev"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1935
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0015.193502j.0320",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнети"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7498/aps.19.103",
+      "title": "К ТЕОРИИ СВЕРХПРОВОДИМОСТИ ФЕРРОМАГНЕТИКОВ",
+      "authors": [
+        "吴杭生"
+      ],
+      "journal": "Acta Physica Sinica",
+      "published": [
+        [
+          1963
+        ]
+      ],
+      "url": "https://doi.org/10.7498/aps.19.103",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "феррома"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

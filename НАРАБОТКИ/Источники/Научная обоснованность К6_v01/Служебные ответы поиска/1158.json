@@ -1,0 +1,157 @@
+{
+  "IDFE": "1158",
+  "name": "Крепление горной выработки путем обжатия баллона с твердеющей смесью",
+  "query": "Крепление горной выработки путем обжатия баллона с твердеющей смесью",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.37101/ftpgp21.01.012",
+      "title": "Синергетика взаимодействия горной выработки с массивом пород",
+      "authors": [
+        "О.Е. Хоменко О.Е. Хоменко"
+      ],
+      "journal": "Fiziko-tehničeskie problemy gornogo proizvodstva",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.37101/ftpgp21.01.012",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выработ",
+        "горной"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2025.92.37.004",
+      "title": "ТЕЧЕНИЕ СВЕРХЗВУКОВОГО ГАЗОВОЗДУШНОГО ПОТОКА В ОКРЕСТНОСТИ ПОВОРОТА ГОРНОЙ ВЫРАБОТКИ",
+      "authors": [
+        "С.В. Черданцев",
+        "П.А. Шлапаков",
+        "Е.А. Шлапаков",
+        "В.В. Колыхалов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2025,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2025.92.37.004",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "горной"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2023.3.20",
+      "title": "ВЛИЯНИЕ ТЕПЛОВЫХ ФАКТОРОВ НА ВЕЛИЧИНУ АЭРОДИНАМИЧЕСКОГО СОПРОТИВЛЕНИЯ ГОРНОЙ ВЫРАБОТКИ",
+      "authors": [
+        "А.В. Шалимов",
+        "М.Д. Попов"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2023.3.20",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выработ",
+        "горной"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48498/minmag.2021.197.9.002",
+      "title": "Исследование деформированного состояния приконтурного углепородного массива вокруг горной выработки с анкерным креплением",
+      "authors": [
+        "Р.Қ. Қамаров",
+        "В.Ф. Демин",
+        "Т.В. Демина",
+        "А.Е. Жумабекова"
+      ],
+      "journal": "Горный журнал Казахстана",
+      "published": [
+        [
+          2021,
+          10,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.48498/minmag.2021.197.9.002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "горной",
+        "креплен"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/ftprpi20240501",
+      "title": "ЛОКАЦИЯ НЕОДНОРОДНОСТЕЙ В ОКРЕСТНОСТИ ГОРНОЙ ВЫРАБОТКИ ПО ФАЗОВОЙ СКОРОСТИ ПОВЕРХНОСТНОЙ СЕЙСМИЧЕСКОЙ ВОЛНЫ",
+      "authors": [
+        "В.В. СКАЗКА",
+        "М.В. КУРЛЕНЯ",
+        "А.В. АЗАРОВ",
+        "А.С. СЕРДЮКОВ"
+      ],
+      "journal": "Физико-технические проблемы разработки полезных ископаемых",
+      "published": [
+        [
+          2024,
+          11,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.15372/ftprpi20240501",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "горной"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

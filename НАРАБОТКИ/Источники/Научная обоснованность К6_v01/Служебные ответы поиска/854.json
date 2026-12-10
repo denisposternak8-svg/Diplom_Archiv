@@ -1,0 +1,155 @@
+{
+  "IDFE": "854",
+  "name": "Явление спонтанной субнаносекундной электронной эмиссии(ССЭЭ) из металлов в постоянных электрических полях",
+  "query": "Явление спонтанной субнаносекундной электронной эмиссии(ССЭЭ) из металлов в постоянных электрических полях",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/jtf.2020.06.49295.441-18",
+      "title": "Квантовая теория эмиссии электронов из структуры \"металл-диэлектрик\" в сильных электрических полях",
+      "authors": [
+        "С.И. Берил",
+        "С.А. Баренгольц",
+        "Ю.А. Баренгольц",
+        "А.С. Старчук"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2020.06.49295.441-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "полях",
+        "электри",
+        "электро",
+        "эмиссии"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352815090127",
+      "title": "Взаимосвязь вторичной электронной эмиссии с параметрами электронной структуры атомов мишени",
+      "authors": [
+        "И. А. Подчерняева",
+        "В. М. Панашенко",
+        "А. Д. Верхотуров",
+        "Я. А. Востриков"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352815090127",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электро",
+        "эмиссии"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565216280094",
+      "title": "Эффект шунтирования во взрывной электронной эмиссии",
+      "authors": [
+        "Г. А. Месяц",
+        "Е. В. Паркевич",
+        "С. А. Пикуз",
+        "М. И. Яландин"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565216280094",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электро",
+        "эмиссии"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2018.15.46434.17261",
+      "title": "Цепочки наноразмерных диполей в переменных электрических полях",
+      "authors": [
+        "Е.Г. Фатеев"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.15.46434.17261",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "полях",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207401x15070110",
+      "title": "Радиационно-импульсная электропроводность полимеров в сильных электрических полях",
+      "authors": [
+        "А. П. Тютнев",
+        "Б. Л. Линецкий",
+        "А. В. Никеров",
+        "В. С. Саенко"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x15070110",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полях",
+        "электри",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

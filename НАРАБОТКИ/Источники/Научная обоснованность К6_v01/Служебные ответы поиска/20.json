@@ -1,0 +1,266 @@
+{
+  "IDFE": "20",
+  "name": "Вторичная электронная эмиссия",
+  "query": "secondary electron emission",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1109/tns.1968.4324934",
+      "title": "Secondary-Electron Emission",
+      "authors": [
+        "R. E. Simon",
+        "B. F. Williams"
+      ],
+      "journal": "IEEE Transactions on Nuclear Science",
+      "published": [
+        [
+          1968
+        ]
+      ],
+      "url": "https://doi.org/10.1109/tns.1968.4324934",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1968-01-01T00:00:00Z",
+            "timestamp": -63158400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio",
+        "seconda"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0031-8914(38)80033-1",
+      "title": "Secondary electron emission",
+      "authors": [
+        "H. Bruining"
+      ],
+      "journal": "Physica",
+      "published": [
+        [
+          1938,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0031-8914(38)80033-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1938,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1938-12-01T00:00:00Z",
+            "timestamp": -980985600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio",
+        "seconda"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/1751112b0",
+      "title": "Secondary Electron Emission",
+      "authors": [
+        "S. RODDA"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1955,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.1038/1751112b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/1751112b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/1751112b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1955,
+                6,
+                25
+              ]
+            ],
+            "date-time": "1955-06-25T00:00:00Z",
+            "timestamp": -458265600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1955,
+                6,
+                25
+              ]
+            ],
+            "date-time": "1955-06-25T00:00:00Z",
+            "timestamp": -458265600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio",
+        "seconda"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0031-8914(38)80103-8",
+      "title": "Secondary electron emission",
+      "authors": [
+        "H. Bruining",
+        "J.H. De Boer"
+      ],
+      "journal": "Physica",
+      "published": [
+        [
+          1938,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0031-8914(38)80103-8",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1938,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1938-01-01T00:00:00Z",
+            "timestamp": -1009843200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio",
+        "seconda"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0031-8914(38)80032-x",
+      "title": "Secondary electron emission",
+      "authors": [
+        "H. Bruining"
+      ],
+      "journal": "Physica",
+      "published": [
+        [
+          1938,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0031-8914(38)80032-x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1938,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1938-12-01T00:00:00Z",
+            "timestamp": -980985600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio",
+        "seconda"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

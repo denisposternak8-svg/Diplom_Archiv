@@ -1,0 +1,157 @@
+{
+  "IDFE": "709",
+  "name": "Возникновение диамагнитного тока при наличии градиента плотности заряженных частиц в плазме",
+  "query": "Возникновение диамагнитного тока при наличии градиента плотности заряженных частиц в плазме",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0207401x20080105",
+      "title": "Термофорез в плазме со структурами из заряженных пылевых частиц",
+      "authors": [
+        "В. В. Шумова",
+        "Д. Н. Поляков",
+        "Л. М. Василяк"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0207401x20080105",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "заряжен",
+        "плазме",
+        "частиц"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0544126913040066",
+      "title": "Электрофизические параметры и концентрации заряженных частиц в плазме метана",
+      "authors": [
+        "О. А. Семенова",
+        "А. М. Ефремов",
+        "С. М. Баринов",
+        "А. А. Кучумов",
+        "В. И. Светцов"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0544126913040066",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "заряжен",
+        "плазме",
+        "частиц"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676515030060",
+      "title": "Измерение спектра локальной плотности заряженных частиц на установке СКТ",
+      "authors": [
+        "М. Б. Амельчаков",
+        "А. Г. Богданов",
+        "В. В. Исаков",
+        "Р. П. Кокоулин",
+        "А. А. Петрухин",
+        "С. С. Хохлов",
+        "И. А. Шульженко",
+        "И. И. Яшин"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676515030060",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "заряжен",
+        "плотнос",
+        "частиц"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0032.194705i.0135",
+      "title": "Испускание лёгких заряженных частиц при делении урана",
+      "authors": [
+        "B.T. Geilikman"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1947
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0032.194705i.0135",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "заряжен",
+        "частиц"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367292122010127",
+      "title": "Влияние радиального градиента плотности на нелинейные магнитогидродинамические явления во вращающейся плазме",
+      "authors": [
+        "Е. П. Потанин"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367292122010127",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "градиен",
+        "плазме",
+        "плотнос"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

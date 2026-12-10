@@ -1,0 +1,149 @@
+{
+  "IDFE": "560",
+  "name": "Изменение удельного сопротивления жидких металлов при изменении их температуры",
+  "query": "Изменение удельного сопротивления жидких металлов при изменении их температуры",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s057232991903005x",
+      "title": "ДЕФОРМАЦИЯ ПОЛЗУЧЕСТИ ПРИ ИЗМЕНЕНИИ ТЕМПЕРАТУРЫ",
+      "authors": [
+        "М. Я. Бровман"
+      ],
+      "journal": "Известия Российской академии наук. Механика твердого тела",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s057232991903005x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2026.18.787",
+      "title": "Изменение массового состава кластеров щелочных металлов при изменении геометрии поверхности полевого источника",
+      "authors": [
+        "Д.П. Бернацкий",
+        "В.Г. Павлов"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2026,
+          11,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2026.18.787",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "металло"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2023.05.55489.46",
+      "title": "Изменение температуры плавления металлов с ростом давления",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2023.05.55489.46",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "металло",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.56619/2078-7138-2023-155-1-35-40",
+      "title": "Исследование температурной зависимости удельного сопротивления обрата молока при изменении его кислотности и содержания в нем хлорида натрия",
+      "authors": [
+        "",
+        "Михаил Александрович Прищепов",
+        "Иосиф Геннадьевич Рутковский",
+        ""
+      ],
+      "journal": "Журнал «Агропанорама»",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.56619/2078-7138-2023-155-1-35-40",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "сопроти",
+        "темпера",
+        "удельно"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2019.20.48391.17944",
+      "title": "Изменение температуры Дебая при аморфизации однокомпонентного вещества",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.20.48391.17944",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

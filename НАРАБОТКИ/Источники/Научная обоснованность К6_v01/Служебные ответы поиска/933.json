@@ -1,0 +1,164 @@
+{
+  "IDFE": "933",
+  "name": "Переходное излучение при пересечении резкой границы раздела (1)",
+  "query": "Переходное излучение при пересечении резкой границы раздела (1)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044451018010042",
+      "title": "ИЗЛУЧЕНИЕ КАСКАДА ВБЛИЗИ ПЛОСКОЙ ГРАНИЦЫ РАЗДЕЛА И В ПЛОСКОМ СЛОЕ, \"Журнал экспериментальной и теоретической физики\"",
+      "authors": [
+        "В.А. Рябов",
+        "В. А. Чечин"
+      ],
+      "journal": "Журнал экспериментальной и теоретической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044451018010042",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "границы",
+        "излучен",
+        "раздела"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.1811-1416.2022.03.005",
+      "title": "МЕХАНИЗМ ФОРМИРОВАНИЯ ГРАНИЦЫ РАЗДЕЛА «ВЫСОКОЭНТРОПИЙНОЕ ПОКРЫТИЕ/ПОДЛОЖКА» ПРИ ХОЛОДНОМ ПЕРЕНОСЕ МЕТАЛЛА",
+      "authors": [
+        "С.А. Невский",
+        "В.Д. Сарычев",
+        "С.В. Коновалов",
+        "Ю.Ф. Иванов",
+        "К.А. Осинцев",
+        "В.Е. Громов"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2022,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2022.03.005",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "границы",
+        "раздела"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v22i5.196",
+      "title": "Образование заряженных наночастиц при ионной бомбардировке границы раздела двух разнородных металлов",
+      "authors": [
+        "Р.Т. Курбанов",
+        "З.А. Исаханов",
+        "З.А. Мухтаров"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2020,
+          6,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v22i5.196",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.ufj.uz/index.php/ufj/article/download/196/168",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "границы",
+        "раздела"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-8578.2020.13.4s.223.225",
+      "title": "ОСОБЕННОСТИ ФОРМИРОВАНИЯ ГРАНИЦЫ РАЗДЕЛА ПОЛУПРОВОДНИК - ДИЭЛЕКТРИК ПРИ ПЛАЗМОХИМИЧЕСКОМ ОСАЖДЕНИИ ДИЭЛЕКТРИЧЕСКИХ ПЛЕНОК",
+      "authors": [
+        "А.В. Волосов"
+      ],
+      "journal": "NANOINDUSTRY Russia",
+      "published": [
+        [
+          2020,
+          9,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-8578.2020.13.4s.223.225",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "границы",
+        "раздела"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044451014100071",
+      "title": "ДИФРАГИРОВАННОЕ ПЕРЕХОДНОЕ ИЗЛУЧЕНИЕ РЕЛЯТИВИСТСКОГО ЭЛЕКТРОНА В ТРЕХСЛОЙНОЙ СТРУКТУРЕ",
+      "authors": [
+        "С. В. Блажевич",
+        "Р. А. Загороднюк",
+        "А. В. Носков"
+      ],
+      "journal": "Журнал Экспериментальной и Теоретической Физики",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044451014100071",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "переход"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

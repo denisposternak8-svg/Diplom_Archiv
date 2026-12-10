@@ -1,0 +1,183 @@
+{
+  "IDFE": "408",
+  "name": "Зависимость напряжения фотопластической деформации в щелочно-галоидных кристаллах от длины волны ЭМИ",
+  "query": "Зависимость напряжения фотопластической деформации в щелочно-галоидных кристаллах от длины волны ЭМИ",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/os.2023.05.55719.73-22",
+      "title": "Микроспектроскопия единичных центров окраски в щелочно-галоидных кристаллах",
+      "authors": [
+        "Е.Ф. Мартынович",
+        "С.А. Зилов",
+        "В.П. Дресвянский"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2023.05.55719.73-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "галоидн",
+        "кристал",
+        "щелочно"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320010814030048",
+      "title": "Зависимость поляризации излучения аккреционного диска от длины волны: тестирование моделей аккреционного диска",
+      "authors": [
+        "С. Д. Булига",
+        "Ю. Н. Гнедин",
+        "Т. М. Нацвлишвили",
+        "М. Ю. Пиотрович",
+        "Н. А. Силантьев"
+      ],
+      "journal": "Письма в астрономический журнал: Астрономия и космическая астрофизика",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320010814030048",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "длины"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.46813/2019-120-013",
+      "title": "РАДИАЦИОННО-ИНДУЦИРОВАННОЕ ДВИЖЕНИЕ ЖИДКИХ  ВКЛЮЧЕНИЙ В ЩЕЛОЧНО-ГАЛОИДНЫХ КРИСТАЛЛАХ",
+      "authors": [
+        "А.П. Кулик",
+        "О.В. Подшивалова",
+        "И.Г. Марченко"
+      ],
+      "journal": "Problems of Atomic Science and Technology",
+      "published": [
+        [
+          2019,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.46813/2019-120-013",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "галоидн",
+        "кристал",
+        "щелочно"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.03.44157.107",
+      "title": "Обнаружение дефектов, связывающих свободные поляроны в окрашенных щелочно-галоидных кристаллах",
+      "authors": [
+        "Е.В. Коровкин"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.03.44157.107",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "галоидн",
+        "кристал",
+        "щелочно"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1990.2.05",
+      "title": "ПОЛЯРИЗОВАННАЯ ЛЮМИНЕСЦЕНЦИЯ Gе2+vc–-ЦEHTPOB В ЩЕЛОЧНО-ГАЛОИДНЫХ КРИСТАЛЛАХ. II. KBr–Ge",
+      "authors": [
+        "Svetlana Zazubovich",
+        "Vitali Nagirnyi",
+        "Abdikajum Usarov",
+        "Nelli Jaanson"
+      ],
+      "journal": "Proceedings of the Estonian Academy of Sciences. Physics. Mathematics",
+      "published": [
+        [
+          1990,
+          2,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1990.2.05",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-2-1990-118-126_20230221184114.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1990,
+                2,
+                21
+              ]
+            ],
+            "date-time": "1990-02-21T00:00:00Z",
+            "timestamp": 635558400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "галоидн",
+        "кристал",
+        "щелочно"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

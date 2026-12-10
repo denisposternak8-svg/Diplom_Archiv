@@ -1,0 +1,169 @@
+<html>
+ <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <title>Journal "Software Engineering" (Programmnaya Ingeneria) | A Method for Improving the Caching Strategy for Computing Systems with Shared Memory</title>
+        <!--
+    <base href="/"/>
+    <base href="/prin/"/>
+    -->
+    <base href="/prin/"/>
+
+
+  <link href="common_styles.css" rel="stylesheet" type="text/css"/>
+  
+ </head>
+
+ <body>
+
+ <div id="top_title">
+   <div id="pi_logo"><img src="images/mini_logo.png"/></div>
+   <div id="title_main"><p>Journal "Software Engineering" <br/> a journal on theoretical and applied science and technology
+<br/>ISSN 2220-3397</p></div>
+   <div id="right_space"></div>
+
+ </div>
+
+
+
+ <div id="content_body">
+
+  <div id="nav_links">
+
+   <div id="main_link" class="menu_item">
+     <a href="eng/index.html">Main</a>
+   </div>
+   <div id="new_issue" class="menu_item">
+     <a href="eng/issues/17_10_2026.html
+">New Issue</a>
+   </div>
+   <div id="archive" class="menu_item">
+     <a href="eng/archive.html">Archive</a>
+   </div>
+   <div id="most_cited" class="menu_item">
+     <a href="eng/most_cited.html">Most cited articles</a>
+   </div>
+   <div id="editor_chief" class="menu_item">
+     <a href="eng/vasenin.html">Editor in chief</a>
+   </div>
+   <div id="editorial_board" class="menu_item">
+     <a href="eng/editorial_board.html">Editorial board</a>
+   </div>
+   <div id="for_authors" class="menu_item">
+     <a href="eng/for_authors.html">For the authors</a>
+   </div>
+   <div id="ethic" class="menu_item">
+     <a href="eng/ethic.html">Publishing ethic</a>
+   </div>
+   <div id="peer_reviewing" class="menu_item">
+     <a href="eng/peer_reviewing.html">Peer reviewing</a>
+   </div>
+   <div id="publisher" class="menu_item">
+     <a href="http://novtex.ru">Publishing House</a>
+   </div>
+   <div id="old_site" class="menu_item">
+     <a href="http://novtex.ru/prin/old_site/pi_en.html">Old site</a>
+   </div>
+
+
+   <div id="russian_link" class="menu_item">
+     <a href="rus/10.17587/prin.14.329-338.html">Russian</a>
+   </div>
+
+  </div>
+
+ <!--  Main content DIV -->
+
+
+  <div id="main_content">
+
+
+   <p><b><font size="+2">Issue N7 2023 year</font></b></p>
+   <div class="issue_content">
+    <div class="issue_item">
+
+     
+      <div id= "item_doi" class="item_element"> DOI: 10.17587/prin.14.329-338</div>
+     
+
+
+          <div id="item_name" class="item_element">A Method for Improving the Caching Strategy for Computing Systems with Shared Memory</div>
+
+     <div id="item_authors" class="item_element"><b>V. A. Egunov</b>, Assistant Professor, vegunov@mail.ru,
+<b>A. G. Kravets</b>, Professor, allagkravets@yandex.ru,
+Volgograd State Technical University, Volgograd, 400005, Russian Federation
+</div>
+
+     
+      <div id="item_corr_author" class="item_element"><i>Corresponding author:</i> Vitaly A. Egunov, Assistant Professor, Volgograd State Technical University, Volgograd, 400005, Russian Federation, E-mail: vegunov@mail.ru</div>
+     
+
+     
+      <div id="item_rec" class="item_element"><i>Received on April 14, 2023 </i></div>
+     
+
+     
+      <div id="item_acc" class="item_element"><i>Accepted on May 11, 2023 </i></div>
+     
+
+     <div id="item_annot" class="item_element"><p> This paper considers the problem of increasing the software efficiency in terms of reducing the costs of their development and operation in the process of solving production and research tasks. We have analysed the existing approaches to solving this problem by example of parameterized algorithms for implementing mVm (matrix—vector multiplication) and MMM (matrix—matrix multiplication)) BLAS (Basic Linear Algebra Subroutines) operations. To achieve the goal of increasing the software efficiency, we proposed a new design method, designed to improve data caching algorithms in the software development for computing systems with a hierarchical memory structure. Using the proposed design procedure, we developed an analytical approach to evaluating the software effectiveness from the point of view of using a memory subsystem with a hierarchical structure is implemented. We applied the proposed method to the two-sided Householder transformation for the task of reducing the general form matrix to the Hessenberg form. Then we presented new algorithms for solving the problem, which are optimized variants of the Householder classical transformation: Row-Oriented Householder and Single-Pass Householder. The use of these algorithms can significantly reduce the software execution time. Computational experiments were carried out on a parallel computing system with shared memory, which is one of the nodes of the computing cluster of the Volgograd State Technical University. We made a comparison of the software execution time that reduce general-form matrices to Hessenberg form, written using the proposed algorithms and using the LAPACKE_dgehrd() function of the Intel MKL library. The conclusions made in the work are confirmed by the results of the conducted computational experiments.</p>
+</div>
+
+
+     
+       <div id="item_keywords" class="item_element" >Keywords: program efficiency, memory hierarchy, cache memory, householder transformation, efficiency evaluation</div>
+     
+     <div id="item_pages" class="item_element" >pp. 329–338</div>
+
+     
+      <div class="item_element" id="item_citation">For citation: <br>Egunov V. A., Kravets A. G. A Method for Improving the Caching Strategy for Computing Systems with Shared Memory, <i>Programmnaya Ingeneria</i>, 2023, vol. 14, no. 7, pp. 329—338. DOI: 10.17587/prin.14.329-338. (in Russian)</div>
+     
+     
+     
+      <div class="item_element" id="item_references">References:
+        <ol><li>Nethercote N., Seward J. Valgrind. A Framework for Heavyweight Dynamic Binary Instrumentation, Proceedings of ACM SIGPLAN 2007 Conference on Programming Language Design and Implementation (PLDI 2007). ACM, 2007, pp. 89-100. DOI:10.1145/1273442.1250746.</li>
+<li>Lawson C. L., Hanson R. J., Kincaid D. R., Krogh F. T. Basic Linear Algebra Subprograms for Fortran Usage, ACM Trans­actions on Mathematical Software, 1979, vol. 5, no. 3, pp. 308—323. DOI: 10.1145/355841.355847.</li>
+<li>Dongarra J. J., Du Croz J., Hammarling S., Hanson R. J. An Extended Set of FORTRAN Basic Linear Algebra Subprograms, ACM Transactions on Mathematical Software, 1988. Vol. 14, no. 1. P. 1—17. DOI: 10.1145/42288.42291.</li>
+<li>Dongarra J. J., Du Croz J., Hammarling S., Duff I. S. A Set of Level 3 Basic Linear Algebra Subprograms, ACM Trans­actions on Mathematical Software, 1990, vol. 16, no. 1, pp. 1—17. DOI: 10.1145/77626.79170.</li>
+<li>Golub G., Van Loan C. Matrix Computations, 3rd ed.; The Johns Hopkins University Press: Baltimore, MD, USA, 1996, 728 p.</li>
+<li>Xianyi Z., Qian W., Yunquan Z. Model-driven level 3 BLAS performance optimization on Loongson 3A processor, 2012 IEEE 18th International Conference on Parallel and Distributed Systems, Singapore, December 17—19, 2012, Boston, Massachusetts, USA, IEEE Xplore Digital Library, 2012, pp. 684—691. DOI: 10.1109/ICPADS.2012.97.</li>
+<li>Intel. Get Started with Intel® oneAPI Math Kernel Library, available at: https://www.intel.com/content/www/us/en/docs/onemkl/get-started-guide/2023-0/overview.html (date of access 14.05.2023).</li>
+<li>Goto K., Van De Geijn R. High-Performance Implementation of the Level-3 BLAS, ACM Transactions on Mathematical Software, 2008, vol. 35, no. 1, pp. 4:1—4:14. DOI: 10.1145/1377603.1377607.</li>
+<li>Goto K., Geijn R. A. Anatomy of High-Performance Matrix Multiplication, ACM Transactions on Mathematical Software, 2008, vol. 34, no. 3, pp. 12:1—12:25. DOI: 10.1145/1356052.1356053.</li>
+<li>Low T. M., Igual F. D., Smith T. M., Quintana-Orti E. S. Analytical Modeling Is Enough for High-Performance BLIS, ACM Transactions on Mathematical Software, 2016, vol. 43, no. 2, pp. 12:1—12:18. DOI: 10.1145/2925987.</li>
+<li>Levchenko N. N., Zmeev D. N. Dynamic control of the integrity of the computing process in a parallel streaming computing system, Informacionnye tekhnologii, 2021, vol. 27, no. 12, pp. 625—633. DOI: 10.17587/it.27.625-633 (in Russian).</li>
+<li>Bychkov I. V., Gorskij S. A., Feoktistov A. G., Kostromin R. O. Support for computing in distributed environments based on continuous integration, Informacionnye tekhnologii, 2021, vol. 27, no.12, pp. 619—625. DOI: 10.17587/it.27.619-625 (in Russian).</li>
+<li>Popov A. Yu. Principles of organization of a heterogeneous computing system with a set of discrete mathematics commands, Informacionnye tekhnologii, 2020, vol. 26, no. 2. pp. 67—79. DOI: 10.17587/it.26.67-79 (in Russian).</li>
+<li>Ortega J. M. Introduction to Parallel and Vector Solution of Linear Systems, Plenum Press, New York, NY, USA, 1988, 305 p.</li>
+<li>Demmel J. W. Applied Numerical Linear Algebra, SIAM, Philadelphia, PA, USA, 1997, 430 p.</li>
+<li>Tomov S., Nath R., Dongarra J. Accelerating the reduction to upper hessenberg, tridiagonal, and bidiagonal forms through hybrid GPU-based computing, Parallel Computing, 2010, vol. 36, pp. 645—654. DOI: 10.1016/j.parco.2010.06.001.</li>
+<li>Egunov V. A., Kravets A. G. Improving the efficiency of programs for computing systems with a hierarchical memory structure, Matematicheskie metody v tekhnologiyah i tekhnike, 2022, no. 4. pp. 100— 103. DOI: 10.52348/2712-8873_MMTT_2022_4_100 (in Russian).</li>
+<li>Kravets A. G., Egunov V. The Software Cache Optimization-Based Method for Decreasing Energy Consumption of Computational Clusters, Energies, 2022, 15, 7509. DOI: 10.3390/en15207509.</li>
+</ol>
+      </div>
+     
+
+    </div>
+   </div>
+
+ </div>
+
+
+ <!-- End of "content_body" div -->
+  </div>
+
+ <div id="footer">
+
+  <div id="ck_links">
+  </div>
+
+  <div id="feature">
+  </div>
+
+  <div id="footer_contacts">
+  Copyright (c) 2015-2026, Publisher "New technologies"
+  </div>
+
+ </div>
+
+</body></html>
+

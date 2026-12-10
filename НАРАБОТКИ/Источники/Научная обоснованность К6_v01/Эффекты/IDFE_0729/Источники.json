@@ -1,0 +1,154 @@
+{
+  "IDFE": "729",
+  "name": "Твердотельные лазеры на люминесцирующих средах",
+  "text": "Твердотельный лазер с оптической накачкой - устройство, преобразующее световую энергию в энергию когерентного электромагнитного излучения оптического диапазона. В основе работы лазера лежит процесс вынужденного испускания фотонов активной средой точно совпадающих по частоте, фазе, направлению распространения и поляризации с фотонами вынуждающего поля. По мере распространения в активной среде энергия излучения усиливается за счет энергии, сообщаемой рабочему веществу в процессе накачки.",
+  "textInp": "Электромагнитное излучение. 1. Поток излучения (мощность накачки) (Вт). 2. Круговая (циклическая) частота (с**-1).",
+  "textObj": "Рабочее вещество лазера - твердое тело, например, рубин, иттрий-алюминиевый гранат, с неодимом, ниобат никеля, пентафосфат неодима, фторидные кристаллы, твердые растворы.",
+  "textOut": "Электромагнитное излучение.Непрерывное.Импульсное.Лазерное,инфракрасное,видимое (свет),ультрафиолетовое. 1. Поток (мощность) излучения(Вт).2.Круговая(циклическая) частота (с**-1)",
+  "query": "Твердотельные лазеры на люминесцирующих средах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.18411/trnio-06-2022-62",
+      "title": "Твердотельные лазеры",
+      "authors": [
+        "Р.Ш. Суфиянов"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-06-2022-62",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "лазеры",
+        "твердот"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0105.197111e.0521",
+      "title": "Лазеры на красителях",
+      "authors": [
+        "M. Bass",
+        "T.F. Deutsch",
+        "M.J. Weber"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1971
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0105.197111e.0521",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазеры"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0097.196904e.0697",
+      "title": "Мощные лазеры на двуокиси углерода",
+      "authors": [
+        "K. Patel"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1969
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0097.196904e.0697",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазеры"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s2308113914020132",
+      "title": "Твердотельные электролиты на основе ионных сетчатых полимеров",
+      "authors": [
+        "А. С. Шаплов",
+        "Д. О. Понкратов",
+        "П. С. Власов",
+        "Е. И. Лозинская",
+        "И. А. Малышкина",
+        "F. Vidal",
+        "P. H. Aubert",
+        "M. Armand",
+        "Я. С. Выгодский"
+      ],
+      "journal": "Высокомолекулярные соединения Б",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s2308113914020132",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердот"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2304487x17020092",
+      "title": "Высоковольтные твердотельные коммутаторы на последовательно соединенных МОП-транзисторах",
+      "authors": [
+        "С. П. Масленников",
+        "А. С. Серебрякова"
+      ],
+      "journal": "Вестник НИЯУ МИФИ",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2304487x17020092",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердот"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

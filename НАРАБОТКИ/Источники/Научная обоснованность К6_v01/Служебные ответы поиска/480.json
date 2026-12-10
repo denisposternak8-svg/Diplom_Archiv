@@ -1,0 +1,180 @@
+{
+  "IDFE": "480",
+  "name": "Зависимость частоты электронных плазменных волн от плотно сти газовой плазмы",
+  "query": "Зависимость частоты электронных плазменных волн от плотно сти газовой плазмы",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s2304487x13020089",
+      "title": "Зависимость анизотропии раствора осесимметричных молекул от частоты электромагнитного поля",
+      "authors": [
+        "В. М. Дубовик",
+        "М. И. Рязанов"
+      ],
+      "journal": "Вестник НИЯУ МИФИ",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2304487x13020089",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "частоты",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18799/24131830/2019/12/2406",
+      "title": "ЗАВИСИМОСТЬ ТЕПЛОВОГО СОСТОЯНИЯ ЭЛЕКТРОЦЕНТРОБЕЖНОГО НАСОСА ОТ ЧАСТОТЫ ВРАЩЕНИЯ ДВИГАТЕЛЯ",
+      "authors": [
+        "Диана Азатовна Сарачева",
+        "Роза Ильгизовна Вахитова",
+        "Камил Рахматуллович Уразаков"
+      ],
+      "journal": "Izvestiya Tomskogo Politekhnicheskogo Universiteta Inziniring Georesursov",
+      "published": [
+        [
+          2019,
+          12,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.18799/24131830/2019/12/2406",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya-tpu.ru/archive/article/download/2406/2126",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "частоты",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1978.3.16",
+      "title": "ЗАВИСИМОСТЬ ПЛАЗМЕННОЙ ЧАСТОТЫ НОСИТЕЛЕЙ ВИБРОННОГО СЕГНЕТОЭЛЕКТРИКА ОТ СПОНТАННОГО ИСКАЖЕНИЯ РЕШЕТКИ",
+      "authors": [
+        "Nikolai Kristoffel"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1978,
+          1,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1978.3.16",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1978-373-375_20230427172545.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1978,
+                1,
+                18
+              ]
+            ],
+            "date-time": "1978-01-18T00:00:00Z",
+            "timestamp": 253929600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "плазмен",
+        "частоты"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292117030064",
+      "title": "Возбуждение плазменных волн нелинейными токами, возникающими под воздействием импульса высокочастотного излучения, \"Физика плазмы\"",
+      "authors": [
+        "В. Е. Гришков",
+        "С. А. Урюпин"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292117030064",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "плазмен",
+        "плазмы"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0002333720010019",
+      "title": "Зависимость погрешности определения параметров землетрясений от набора записей поверхностных волн",
+      "authors": [
+        "А. С. Фомочкина",
+        "Б. Г. Букчин"
+      ],
+      "journal": "Физика Земли",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002333720010019",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

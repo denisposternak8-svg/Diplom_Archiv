@@ -1,0 +1,146 @@
+{
+  "IDFE": "183",
+  "name": "Эффект увеличения массы (релятивистской)",
+  "query": "Эффект увеличения массы (релятивистской)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0026898414030100",
+      "title": "Отсроченный эффект увеличения продукции цитокинов после гипертермического воздействия",
+      "authors": [
+        "K. Kinoshita",
+        "A. Sakurai",
+        "J. Yamaguchi",
+        "M. Furukawa",
+        "K. Tanjoh"
+      ],
+      "journal": "Молекулярная биология",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0026898414030100",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "увеличе"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0869813921060078",
+      "title": "Механизмы увеличения мышечной массы и силы при регулярных силовых тренировках",
+      "authors": [
+        "Е. А. Лысенко",
+        "О. Л. Виноградова",
+        "Д. В. Попов"
+      ],
+      "journal": "Российский физиологический журнал им  И  М  Сеченова",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0869813921060078",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "массы",
+        "увеличе"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565215070117",
+      "title": "Эффект накопления избыточной внутренней энергии тела при гравитационном сжатии в релятивистской теории гравитации",
+      "authors": [
+        "А. А. Логунов",
+        "М. А. Мествиришвили"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565215070117",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "релятив"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044451019010085",
+      "title": "ЭФФЕКТ УВЕЛИЧЕНИЯ РАЗМЕРОВ ПЕНТАМЕРОВ ПРИ СКАНИРУЮЩЕЙ ТУННЕЛЬНОЙ МИКРОСКОПИИ: РОЛЬ ПОВЕРХНОСТНЫХ РАДИКАЛОВ",
+      "authors": [
+        "Р.А. ЖАЧУК",
+        "Ж. КУТИНЬО"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044451019010085",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "увеличе"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676514030077",
+      "title": "Эффект изменения массы электрона в фотонных кристаллах и перспективы его использования",
+      "authors": [
+        "Р. Х. Гайнутдинов",
+        "М. А. Хамадеев",
+        "М. Х. Салахов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514030077",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "массы"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "IDFE": "203",
+  "name": "Силовое действие давления",
+  "query": "pressure force",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1056/nejm196209202671221",
+      "title": "Force versus Pressure",
+      "authors": [],
+      "journal": "New England Journal of Medicine",
+      "published": [
+        [
+          1962,
+          9,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.1056/nejm196209202671221",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1097/00006247-198901000-00027",
+      "title": "A Pressure Sore Task Force",
+      "authors": [
+        "CAROLE SOMERS",
+        "BARBARA E. DRAKE"
+      ],
+      "journal": "Nursing Management (Springhouse)",
+      "published": [
+        [
+          1989,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1097/00006247-198901000-00027",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/scientificamerican06221872-415b",
+      "title": "Weight, Pressure, Force, Power, Work",
+      "authors": [],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1872,
+          6,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican06221872-415b",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/16.936563",
+      "title": "Force balanced micromachined pressure sensors",
+      "authors": [
+        "B.P. Gogoi",
+        "Chuan Che Wang",
+        "C.H. Mastrangelo"
+      ],
+      "journal": "IEEE Transactions on Electron Devices",
+      "published": [
+        [
+          2001
+        ]
+      ],
+      "url": "https://doi.org/10.1109/16.936563",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2001,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2001-01-01T00:00:00Z",
+            "timestamp": 978307200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf02327218",
+      "title": "Pressure-sensitive-paint force transducers",
+      "authors": [
+        "P. R. Ukrainetz",
+        "P. B. Hertz"
+      ],
+      "journal": "Experimental Mechanics",
+      "published": [
+        [
+          1966,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02327218",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02327218.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1966-07-01T00:00:00Z",
+            "timestamp": -110592000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "IDFE": "904",
+  "name": "Активизация разрушения массива горных пород слабыми вибровоздействиями",
+  "text": "При слабых вибровоздействиях, по величине на 1-2 порядкаН\nменьше численного значения предела прочности горных породН\nпри одноосном сжатии, происходит активизация процесса разру-Н\nшения горных пород. Если через породную пробку на различныхН\nрасстояниях от вибратора, установленного в угольном пласте,Н\nпробурить ряд скважин, в которых производить замеры скоростиН\nгазовыделения, то до вибровоздействия скорость газовыделенияН\nнезначительна, а максимум ее находится вблизи забоя. ПослеН\nже вибровоздействия в течение 30-50 минут, скорость газовы-Н\nделения возрастает в 2-5 раз, а максимум ее перемещается вН\nглубину массива. Это свидетельствует об увеличении трещино-Н\nватости в зоне вибровоздействия, и о росте размеров разрых-Н\nления. Угольный пласт в призабойной области весьма чувстви-Н\nтелен даже к непродолжительному вибровоздействию.",
+  "textInp": "Силовое (механическое) воздействие. Переменное (вибровоздействие). Слабое (по величине на 1-2 порядка меньше численного значения предела прочности при одноосном сжатии).Давление (Па).",
+  "textObj": "Горный массив угля.",
+  "textOut": "Поток вещества. Газ. Объемный расход (м /с). Увеличениев 2-5 раз.",
+  "query": "Активизация разрушения массива горных пород слабыми вибровоздействиями",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25730/vsu.0536.18.018",
+      "title": "Бутстреп методы оценки положения зон разрушения в модели сжатого массива горных пород*",
+      "authors": [
+        "A.S. Losev"
+      ],
+      "journal": "Математический вестник Вятского государственного университета",
+      "published": [
+        [
+          2018,
+          10,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.25730/vsu.0536.18.018",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "массива",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18101/2304-5728-2026-4-36-49",
+      "title": "ОБОСНОВАНИЕ МЕХАНИЧЕСКОЙ МОДЕЛИ РАЗРУШЕНИЯ ГОРНЫХ ПОРОД",
+      "authors": [
+        "Ж. Г. Дамбаев"
+      ],
+      "journal": "Bulletin of the Buryat State University Mathematics Informatics",
+      "published": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.18101/2304-5728-2026-4-36-49",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34185/1562-9945-5-130-2020-06",
+      "title": "МОДЕЛИРОВАНИЕ ПРОЦЕССА РАЗРУШЕНИЯ ЦИЛИНДРИЧЕСКИХ ОБРАЗЦОВ ГОРНЫХ ПОРОД",
+      "authors": [
+        "Leonid Vasilyev",
+        "Dmytro Vasilyev",
+        "Mykola Malich",
+        "Alexander Nazarov"
+      ],
+      "journal": "System technologies",
+      "published": [
+        [
+          2020,
+          5,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.34185/1562-9945-5-130-2020-06",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.nmetau.edu.ua/index.php/st/article/download/216/126",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/ftprpi20240406",
+      "title": "ОПРЕДЕЛЕНИЕ РАЦИОНАЛЬНЫХ РЕЖИМОВ ИНЕРЦИОННО-УДАРНОГО РАЗРУШЕНИЯ ГОРНЫХ ПОРОД",
+      "authors": [
+        "Е.Г. КУЛИКОВА",
+        "С.Я. ЛЕВЕНСОН",
+        "А.В. МОРОЗОВ"
+      ],
+      "journal": "Физико-технические проблемы разработки полезных ископаемых",
+      "published": [
+        [
+          2024,
+          9,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.15372/ftprpi20240406",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2022.91.58.001",
+      "title": "ПРИМЕНЕНИЕ НА ПРАКТИКЕ ТЕХНОГЕННОЙ СТРУКТУРИЗАЦИИ МАССИВА ГОРНЫХ ПОРОД",
+      "authors": [
+        "Е.Н. Козырева",
+        "М.В. Шинкевич"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2022,
+          4,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2022.91.58.001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "массива",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

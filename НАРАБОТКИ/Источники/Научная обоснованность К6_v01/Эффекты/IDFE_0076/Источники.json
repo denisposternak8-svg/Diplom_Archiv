@@ -1,0 +1,171 @@
+{
+  "IDFE": "76",
+  "name": "Основное уравнение динамики вращательного движения твердого тела вокруг неподвижной оси",
+  "text": "Если на тело, имеющее ось вращения, действуют внешние силы, то результирующий момент сил относительно этой оси изменяет угловую скорость, т.е. создает угловое ускорение. Произведение момента инерции твердого тела относительно не подвижной оси вращения на угловое ускорение равно моменту внешних сил относительно той же оси.",
+  "textInp": "Силовое (механическое) воздействие.Момент силы (Н*м).",
+  "textObj": "Твердое тело.",
+  "textOut": "Угловое ускорение (рад/с**2).",
+  "query": "Основное уравнение динамики вращательного движения твердого тела вокруг неподвижной оси",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0002338815030026",
+      "title": "Квазиоптимальное управление поворотом твердого тела вокруг неподвижной оси с учетом трения",
+      "authors": [
+        "Л. Д. Акуленко",
+        "Н. Н. Болотник",
+        "А. E. Борисов",
+        "А. А. Гавриков",
+        "Г. А. Емельянов"
+      ],
+      "journal": "Известия Российской академии наук. Теория и системы управления",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002338815030026",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вокруг",
+        "неподви",
+        "оси",
+        "твердог",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-04-2022-24",
+      "title": "Определение углового ускорения при вращении твердого тела вокруг неподвижной точки",
+      "authors": [
+        "Т.И. Орлянская"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-04-2022-24",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "вокруг",
+        "неподви",
+        "твердог",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18500/0869-6632-2014-22-2-3-15",
+      "title": "О ДИНАМИКЕ ВРАЩЕНИЯ ТВЕРДОГО ТЕЛА ВОКРУГ НЕПОДВИЖНОЙ ОСИ, ПРОХОДЯЩЕЙ ЧЕРЕЗ ЦЕНТР МАСС, ПРИ СУХОМ ТРЕНИИ В ОПОРАХ",
+      "authors": [
+        "",
+        "Виктор Владимирович Чистяков"
+      ],
+      "journal": "Applied nonlinear dynamics. Izvestiya VUZ",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.18500/0869-6632-2014-22-2-3-15",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вокруг",
+        "динамик",
+        "неподви",
+        "оси",
+        "твердог",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25791/intstg.2.2025.1526",
+      "title": "ИСТОРИЯ И МЕТОДОЛОГИЯ РАЗВИТИЯ ПРОБЛЕМЫ ВРАЩЕНИЯ ТВЕРДОГО ТЕЛА ВОКРУГ НЕПОДВИЖНОЙ ТОЧКИ В XVIII-XX ВЕКАХ",
+      "authors": [
+        "О. ЮЛИНА А"
+      ],
+      "journal": "История науки и техники",
+      "published": [
+        [
+          2025,
+          2,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.25791/intstg.2.2025.1526",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "вокруг",
+        "неподви",
+        "твердог",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32743/25419846.2022.9-10.51.345937",
+      "title": "ЭКСПЕРИМЕНТАЛЬНАЯ ПРОВЕРКА ОСНОВНОГО ЗАКОНА ДИНАМИКИ ВРАЩАТЕЛЬНОГО ДВИЖЕНИЯ",
+      "authors": [
+        "Валентина Анатольевна, Кузнецова"
+      ],
+      "journal": "Химия, физика, биология, математика: теоретические и прикладные исследования",
+      "published": [
+        [
+          2022,
+          10,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.32743/25419846.2022.9-10.51.345937",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вращате",
+        "движени",
+        "динамик",
+        "основно"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T02"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

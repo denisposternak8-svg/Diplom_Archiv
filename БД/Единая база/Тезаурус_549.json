@@ -1,0 +1,3845 @@
+[
+    {
+        "id":  "2CONFAZ",
+        "name":  "2 фазы",
+        "parent":  "CONTACT",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "2CONFAZ1",
+        "name":  "1:2",
+        "parent":  "2CONFAZ",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "2CONFAZ2",
+        "name":  "1:2:1",
+        "parent":  "2CONFAZ",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "2MIXFAZ",
+        "name":  "2 фазы",
+        "parent":  "MIXTURE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "3CONFAZ",
+        "name":  "3 фазы",
+        "parent":  "CONTACT",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "3CONFAZ1",
+        "name":  "1:2:3",
+        "parent":  "3CONFAZ",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "3MIXFAZ",
+        "name":  "3 фазы",
+        "parent":  "MIXTURE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "ACTIONS",
+        "name":  "Воздействия",
+        "parent":  "VOCBL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "ALLACTIONS",
+        "name":  "Воздействия",
+        "parent":  "SERVICE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "APERIODIC",
+        "name":  "Непериодическое",
+        "parent":  "POLY",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C",
+        "name":  "Специальные характеристики",
+        "parent":  "DESCOBJECT",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C1",
+        "name":  "МАГНИТО-ИЗОТРОПНЫЙ",
+        "parent":  "CM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C10",
+        "name":  "НЕОРГАНИЧЕСКИЙ",
+        "parent":  "CR",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C11",
+        "name":  "ЛИНЕЙНЫЙ",
+        "parent":  "COP",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C12",
+        "name":  "НЕЛИНЕЙНЫЙ",
+        "parent":  "COP",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C13",
+        "name":  "ИДЕАЛЬНЫЙ",
+        "parent":  "CS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C14",
+        "name":  "НЕИДЕАЛЬНЫЙ",
+        "parent":  "CS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C15",
+        "name":  "МЕТАСТАБИЛЬНЫЙ",
+        "parent":  "C",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C16",
+        "name":  "ПОВЕРХНОСТЬ",
+        "parent":  "CPF",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C17",
+        "name":  "ТОНКАЯ ПЛЕНКА",
+        "parent":  "CPF",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C18",
+        "name":  "ОПРЕДЕЛЕННАЯ ФОРМА",
+        "parent":  "CPF",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C19",
+        "name":  "КОНКРЕТНЫЕ РАЗМЕРЫ",
+        "parent":  "CP",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C2",
+        "name":  "ОПТИЧЕСКИ-ИЗОТРОП.",
+        "parent":  "COS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C20",
+        "name":  "МАТЕРИАЛЬНАЯ ТОЧКА",
+        "parent":  "CP",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C3",
+        "name":  "МЕХАНИЧ.-ИЗОТРОПН.",
+        "parent":  "CD",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C4",
+        "name":  "ЭЛЕКТРИЧ.-ИЗОТРОП.",
+        "parent":  "CE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C5",
+        "name":  "МАГНИТО-АНИЗОТРОП.",
+        "parent":  "CM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C6",
+        "name":  "ОПТИЧЕСКИ-АНИЗОТР.",
+        "parent":  "COS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C7",
+        "name":  "МЕХАНИЧ.-АНИЗОТРОП",
+        "parent":  "CD",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C8",
+        "name":  "ЭЛЕКТР.-АНИЗОТРОП.",
+        "parent":  "CE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "C9",
+        "name":  "ОРГАНИЧЕСКИЙ",
+        "parent":  "CR",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "CD",
+        "name":  "МЕХАНИЧЕСКИЕ",
+        "parent":  "C",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "CE",
+        "name":  "ЭЛЕКТРИЧЕСКИЕ",
+        "parent":  "C",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "CHANGE",
+        "name":  "Изменение",
+        "parent":  "CHARACTER",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "CHARACTER",
+        "name":  "Характер изменения физической величины",
+        "parent":  "SERVICE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "CM",
+        "name":  "МАГНИТНЫЕ",
+        "parent":  "C",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "CO",
+        "name":  "ОПТИЧЕСКИЕ",
+        "parent":  "C",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "CONST",
+        "name":  "Постоянство",
+        "parent":  "CHARACTER",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "CONTACT",
+        "name":  "Контакт",
+        "parent":  "POLYFAZ",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "COP",
+        "name":  "ПРЕЛОМЛЕНИЕ",
+        "parent":  "CO",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "COS",
+        "name":  "ПОЛЯРИЗАЦИЯ",
+        "parent":  "CO",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "CP",
+        "name":  "ПРОСТРАНСТВЕННЫЕ",
+        "parent":  "C",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "CPF",
+        "name":  "ФОРМА",
+        "parent":  "CP",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "CR",
+        "name":  "ОРГАНИЧЕСКИЕ",
+        "parent":  "C",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "CS",
+        "name":  "СОСТАВ",
+        "parent":  "C",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "D",
+        "name":  "Механическое состояние",
+        "parent":  "DESCOBJECT",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "D1",
+        "name":  "ДВИЖУЩИЙСЯ",
+        "parent":  "D",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "D2",
+        "name":  "ДВИЖ.ПОСТУПАТЕЛЬНО",
+        "parent":  "D1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "D3",
+        "name":  "ВРАЩАЮЩИЙСЯ",
+        "parent":  "D1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "D4",
+        "name":  "КОЛЕБЛЮЩИЙСЯ",
+        "parent":  "D1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "D5",
+        "name":  "ВЯЗКИЙ",
+        "parent":  "D",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "D6",
+        "name":  "УПРУГО ДЕФОРМИРОВ.",
+        "parent":  "D8",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "D7",
+        "name":  "ПЛАСТИЧ.ДЕФОРМИРОВ",
+        "parent":  "D8",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "D8",
+        "name":  "ДЕФОРМИРОВАННЫЙ",
+        "parent":  "D",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "DEC",
+        "name":  "Уменьшение",
+        "parent":  "MONO",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "DECDEG",
+        "name":  "Скачкообразное",
+        "parent":  "DEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "DECLINE",
+        "name":  "Линейное",
+        "parent":  "DEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "DECVIP",
+        "name":  "Выпуклое",
+        "parent":  "DEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "DECVOG",
+        "name":  "Вогнутое",
+        "parent":  "DEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "DESCOBJECT",
+        "name":  "Описание (фазы) объекта",
+        "parent":  "VOCBL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "E",
+        "name":  "Электрическая проводимость",
+        "parent":  "DESCOBJECT",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "E1",
+        "name":  "ПРОВОДНИК",
+        "parent":  "E",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "E10",
+        "name":  "ПЬЕЗОЭЛЕКТРИК",
+        "parent":  "E9",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "E11",
+        "name":  "ПИРОЭЛЕКТРИК",
+        "parent":  "E9",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "E12",
+        "name":  "СЕГНЕТОЭЛЕКТРИК",
+        "parent":  "E9",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "E2",
+        "name":  "МЕТАЛЛИЧ.ПРОВОДНИК",
+        "parent":  "E1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "E3",
+        "name":  "ЭЛЕКТРОЛИТ",
+        "parent":  "E1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "E4",
+        "name":  "ПРОВ.СО СМЕШ.ПРОВ.",
+        "parent":  "E1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "E5",
+        "name":  "СВЕРХПРОВОДНИК",
+        "parent":  "E",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "E6",
+        "name":  "ПОЛУПРОВОДНИК",
+        "parent":  "E1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "E7",
+        "name":  "П/ПРОВ.С СОБС.ПРОВ",
+        "parent":  "E6",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "E8",
+        "name":  "П/ПР.С НЕСОБС.ПРОВ",
+        "parent":  "E6",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "E9",
+        "name":  "ДИЭЛЕКТРИК",
+        "parent":  "E",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "EXT_ACTIONS",
+        "name":  "Внешнее",
+        "parent":  "ACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "F",
+        "name":  "Фазовое состояние",
+        "parent":  "DESCOBJECT",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "F1",
+        "name":  "ГАЗ",
+        "parent":  "F",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "F10",
+        "name":  "КВАНТОВАЯ ЖИДКОСТЬ",
+        "parent":  "F2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "F11",
+        "name":  "ЖИДКИЙ КРИСТАЛЛ",
+        "parent":  "F2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "F2",
+        "name":  "ЖИДКОСТЬ",
+        "parent":  "F",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "F3",
+        "name":  "ПЛАЗМА",
+        "parent":  "F",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "F4",
+        "name":  "ТВЕРДОЕ ТЕЛО",
+        "parent":  "F",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "F5",
+        "name":  "КРИСТАЛЛИЧ.ТВ.ТЕЛО",
+        "parent":  "F4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "F6",
+        "name":  "АМОРФНОЕ ТВ.ТЕЛО",
+        "parent":  "F4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "F7",
+        "name":  "МОНОКРИСТ.ТВ.ТЕЛО",
+        "parent":  "F5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "F8",
+        "name":  "ПОЛИКРИСТ.ТВ.ТЕЛО",
+        "parent":  "F5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "F9",
+        "name":  "НОРМАЛЬН. ЖИДКОСТЬ",
+        "parent":  "F2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "GARMONIC",
+        "name":  "Гармоническое",
+        "parent":  "PERIODIC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "INC",
+        "name":  "Увеличение",
+        "parent":  "MONO",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "INCDEG",
+        "name":  "Скачкообразное",
+        "parent":  "INC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "INCLINE",
+        "name":  "Линейное",
+        "parent":  "INC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "INCVIP",
+        "name":  "Выпуклое",
+        "parent":  "INC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "INCVOG",
+        "name":  "Вогнутое",
+        "parent":  "INC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "INT_ACTIONS",
+        "name":  "Внутреннее",
+        "parent":  "ACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "LPERIODIC",
+        "name":  "Почти периодическое",
+        "parent":  "APERIODIC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "M",
+        "name":  "Магнитная структура",
+        "parent":  "DESCOBJECT",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "M1",
+        "name":  "ДИАМАГНЕТИК",
+        "parent":  "M",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "M2",
+        "name":  "ПАРАМАГНЕТИК",
+        "parent":  "M",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "M3",
+        "name":  "ФЕРРОМАГНЕТИК",
+        "parent":  "M",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "M4",
+        "name":  "АНТИФЕРРОМАГНЕТИК",
+        "parent":  "M",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "M5",
+        "name":  "ФЕРРИМАГНЕТИК",
+        "parent":  "M",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "MIXTURE",
+        "name":  "Смесь",
+        "parent":  "POLYFAZ",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "MONO",
+        "name":  "Монотонное",
+        "parent":  "CHANGE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "MONOFAZ",
+        "name":  "Однофазное",
+        "parent":  "STRUCTOBJECT",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "NODE_TYPE",
+        "name":  "Тип вершины",
+        "parent":  "PAR_DESC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "NODE_TYPE_NO",
+        "name":  "Противоречит",
+        "parent":  "NODE_TYPE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "NODE_TYPE_UN",
+        "name":  "Нет информации",
+        "parent":  "NODE_TYPE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "NODE_TYPE_YES",
+        "name":  "Соответствует",
+        "parent":  "NODE_TYPE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "O",
+        "name":  "Оптическое состояние",
+        "parent":  "DESCOBJECT",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "O1",
+        "name":  "ПРОЗРАЧНЫЙ",
+        "parent":  "O",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "O2",
+        "name":  "ОПТИЧЕС.НЕОДНОРОД.",
+        "parent":  "O",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "O3",
+        "name":  "СИЛЬНО РАССЕИВАЮЩ.",
+        "parent":  "O",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "O4",
+        "name":  "ОПТИЧЕСКИ АКТИВНЫЙ",
+        "parent":  "O",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "O5",
+        "name":  "ЛЮМИНОФОР",
+        "parent":  "O",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "PAR_DESC",
+        "name":  "Признаки ФЭ",
+        "parent":  "PARAMETERS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "PAR_TREE",
+        "name":  "Тип вершины И/ИЛИ дерева",
+        "parent":  "PARAMETERS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "PARAMETERS",
+        "name":  "Параметры вершин",
+        "parent":  "SERVICE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "PEREHOD",
+        "name":  "Переходное",
+        "parent":  "APERIODIC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "PERIODIC",
+        "name":  "Периодическое",
+        "parent":  "POLY",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "POLY",
+        "name":  "Немонотонное",
+        "parent":  "CHANGE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "POLYFAZ",
+        "name":  "Многофазное",
+        "parent":  "STRUCTOBJECT",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "POLYGARMONIC",
+        "name":  "Полигармоническое",
+        "parent":  "PERIODIC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "ROOT",
+        "name":  "Корень тезауруса",
+        "parent":  "",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "SERVICE",
+        "name":  "Вспомогательные словари",
+        "parent":  "ROOT",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "STRUCTOBJECT",
+        "name":  "Структура",
+        "parent":  "VOCBL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "TREE_AND",
+        "name":  "И-вершина",
+        "parent":  "PAR_TREE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "TREE_LEAF",
+        "name":  "ЛИСТ-вершина",
+        "parent":  "PAR_TREE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "TREE_OR",
+        "name":  "ИЛИ-вершина",
+        "parent":  "PAR_TREE",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOCBL",
+        "name":  "Cловари",
+        "parent":  "ROOT",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1",
+        "name":  "Электрическое поле",
+        "parent":  "ALLACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_FIZVEL",
+        "name":  "Физическая величина",
+        "parent":  "VOZ1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_FIZVEL_1",
+        "name":  "НАПРЯЖЕННОСТЬ ЭЛ.ПОЛЯ (В/М)",
+        "parent":  "VOZ1_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_FIZVEL_2",
+        "name":  "РАЗНОСТЬ ПОТЕНЦИАЛОВ (В)",
+        "parent":  "VOZ1_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_FIZVEL_3",
+        "name":  "ЭЛЕКТРОДВИЖУЩАЯ СИЛА (В)",
+        "parent":  "VOZ1_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_FIZVEL_4",
+        "name":  "ДЛИТЕЛЬНОСТЬ ИМПУЛЬСА (С)",
+        "parent":  "VOZ1_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_FIZVEL_5",
+        "name":  "ЧАСТОТА КОЛЕБАНИЙ ЭЛ.ПОЛЯ (Гц)",
+        "parent":  "VOZ1_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_FIZVEL_6",
+        "name":  "МОЩНОСТЬ ИМПУЛЬСА (Вт)",
+        "parent":  "VOZ1_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_FIZVEL_7",
+        "name":  "ГРАДИЕНТ НАПРЯЖ.ЭЛ.ПОЛЯ(В/м^2)",
+        "parent":  "VOZ1_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_PROS",
+        "name":  "Пространственные характеристики",
+        "parent":  "VOZ1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_PROS1",
+        "name":  "ОДНОРОДНОЕ",
+        "parent":  "VOZ1_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_PROS2",
+        "name":  "НЕОДНОРОДНОЕ",
+        "parent":  "VOZ1_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_SPEC",
+        "name":  "Специальные характеристики",
+        "parent":  "VOZ1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_SPEC1",
+        "name":  "СЛАБОЕ",
+        "parent":  "VOZ1_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_SPEC2",
+        "name":  "СИЛЬНОЕ",
+        "parent":  "VOZ1_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_SPEC3",
+        "name":  "СВЕРХСИЛЬНОЕ",
+        "parent":  "VOZ1_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_VREM",
+        "name":  "Временные характеристики",
+        "parent":  "VOZ1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_VREM1",
+        "name":  "ПОСТОЯННОЕ",
+        "parent":  "VOZ1_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_VREM2",
+        "name":  "ПЕРЕМЕННОЕ",
+        "parent":  "VOZ1_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_VREM3",
+        "name":  "ИМПУЛЬСНОЕ",
+        "parent":  "VOZ1_VREM2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_VREM4",
+        "name":  "ВЫСОКОЧАСТОТНОЕ",
+        "parent":  "VOZ1_VREM6",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_VREM5",
+        "name":  "НИЗКОЧАСТОТНОЕ",
+        "parent":  "VOZ1_VREM6",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ1_VREM6",
+        "name":  "ПЕРИОДИЧЕСКОЕ",
+        "parent":  "VOZ1_VREM2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10",
+        "name":  "Электрический ток",
+        "parent":  "ALLACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_FIZVEL",
+        "name":  "Физическая величина",
+        "parent":  "VOZ10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_FIZVEL_1",
+        "name":  "СИЛА ЭЛЕКТРИЧЕСКОГО ТОКА (A)",
+        "parent":  "VOZ10_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_FIZVEL_2",
+        "name":  "ЧАСТОТА КОЛЕБАНИЙ (Гц)",
+        "parent":  "VOZ10_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_FIZVEL_3",
+        "name":  "ДЕЙСТВ.ЗНАЧЕНИЕ СИЛЫ ТОКА(А)",
+        "parent":  "VOZ10_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_FIZVEL_4",
+        "name":  "СРЕД.ЗН.СИЛЫ ТОКА ЗА ПЕРИОД(А)",
+        "parent":  "VOZ10_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_FIZVEL_5",
+        "name":  "ПЛОТНОСТЬ ЭЛ. ТОКА (А/М^2)",
+        "parent":  "VOZ10_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_FIZVEL_6",
+        "name":  "СКОР-ТЬ ИЗМЕНЕН.СИЛЫ ТОКА(А/С)",
+        "parent":  "VOZ10_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_PROS",
+        "name":  "Пространственные характеристики",
+        "parent":  "VOZ10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_PROS1",
+        "name":  "ОДНОРОДНЫЙ",
+        "parent":  "VOZ10_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_PROS2",
+        "name":  "НЕОДНОРОДНЫЙ",
+        "parent":  "VOZ10_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_SPEC",
+        "name":  "Специальные характеристики",
+        "parent":  "VOZ10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_SPEC1",
+        "name":  "ЭЛЕКТРОННЫЙ",
+        "parent":  "VOZ10_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_SPEC2",
+        "name":  "ИОННЫЙ",
+        "parent":  "VOZ10_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_SPEC3",
+        "name":  "ЭЛЕКТРОН.-ИОНН.",
+        "parent":  "VOZ10_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_VREM",
+        "name":  "Временные характеристики",
+        "parent":  "VOZ10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_VREM1",
+        "name":  "ПОСТОЯННЫЙ",
+        "parent":  "VOZ10_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_VREM2",
+        "name":  "ПЕРЕМЕННЫЙ",
+        "parent":  "VOZ10_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_VREM3",
+        "name":  "СИНУСОИДАЛЬНЫЙ",
+        "parent":  "VOZ10_VREM2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_VREM4",
+        "name":  "НЕСИНУСОИДАЛЬН.",
+        "parent":  "VOZ10_VREM2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_VREM5",
+        "name":  "ИМПУЛЬСНЫЙ",
+        "parent":  "VOZ10_VREM4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_VREM6",
+        "name":  "ВИХРЕВОЙ",
+        "parent":  "VOZ10_VREM4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ10_VREM7",
+        "name":  "ВЫСОКОЧАСТОТНЫЙ",
+        "parent":  "VOZ10_VREM3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11",
+        "name":  "Изменение параметров (параметрический)",
+        "parent":  "ALLACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL",
+        "name":  "Физическая величина",
+        "parent":  "VOZ11",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1",
+        "name":  "Механика",
+        "parent":  "VOZ11_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_1",
+        "name":  "МАССА (КГ)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_10",
+        "name":  "ПЛОСКИЙ УГОЛ (РАД)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_11",
+        "name":  "УГЛОВАЯ СКОРОСТЬ (РАД/С)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_12",
+        "name":  "УГЛОВОЕ УСКОРЕНИЕ(РАД/С^2)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_13",
+        "name":  "ПЕРЕМЕЩЕНИЕ (М)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_14",
+        "name":  "ИМПУЛЬС (КГ*М/С)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_15",
+        "name":  "МОМЕНТ ИМПУЛЬСА (КГ*М^2/С)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_16",
+        "name":  "МОДУЛЬ ЮНГА (ПА)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_17",
+        "name":  "МОДУЛЬ СДВИГА (ПА)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_18",
+        "name":  "ОТНОСИТЕЛЬНАЯ ДЕФОРМАЦИЯ",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_19",
+        "name":  "ОТНОСИТЕЛЬНЫЙ ОБЪЕМ",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_2",
+        "name":  "МОМЕНТ ИНЕРЦИИ (КГ*М^2)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_20",
+        "name":  "СКОРОСТЬ ОТНОС.ДЕФОРМ. (С^-1)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_21",
+        "name":  "АБСОЛЮТНОЕ УДЛИНЕН.(СЖАТИЕ)(М)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_22",
+        "name":  "ПОВЕРХНОСТНОЕ НАТЯЖЕНИЕ (Н/М)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_23",
+        "name":  "ПРЕДЕЛ ПРОЧНОСТИ (ПА)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_24",
+        "name":  "ПРЕДЕЛ ТЕКУЧЕСТИ (ПА)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_25",
+        "name":  "ДИНАМИЧЕСКАЯ ВЯЗКОСТЬ (ПА*С)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_26",
+        "name":  "КИНЕМАТИЧ.ВЯЗКОСТЬ(ПА*c)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_27",
+        "name":  "ТВЕРДОСТЬ (Н/М^2)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_28",
+        "name":  "КОЭФ-Т ГИДРОДИН.СОПРОТИВЛЕНИЯ",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_29",
+        "name":  "КОЭФ-Т ПОГЛОЩ.АКУСТ.ВОЛН(М^-1)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_3",
+        "name":  "ЛИНЕЙНЫЙ РАЗМЕР (М)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_30",
+        "name":  "КРИВИЗНА ПОВЕРХНОСТИ (М^-1)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_31",
+        "name":  "ПЛОТНОСТЬ ДИСЛОКАЦИИ (М^-2)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_32",
+        "name":  "СКОРОСТЬ ДЕФОРМАЦИИ (M/C)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_33",
+        "name":  "СКОРОСТЬ ПОЛЗУЧЕСТИ (С^-1)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_34",
+        "name":  "УДАРНАЯ ВЯЗКОСТЬ (Дж/М^2)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_35",
+        "name":  "К-ВО ТРЕЩИН В ЕД.ОБЪЕМА (М^-3)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_36",
+        "name":  "ПОКАЗАТЕЛЬ ОБЩЕЙ ПОРИСТОСТИ",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_37",
+        "name":  "ЧАСТОТА ВРАЩЕНИЯ (С^-1)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_38",
+        "name":  "К.П.Д.",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_39",
+        "name":  "ПЬЕЗОМОДУЛЬ (м/В)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_4",
+        "name":  "ПЛОЩАДЬ (М^2)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_40",
+        "name":  "КОЭФ-Т ТРЕНИЯ",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_41",
+        "name":  "КОЭФ-Т ЖЕСТКОСТИ ИЗНОСА",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_42",
+        "name":  "ПОРИСТОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_43",
+        "name":  "КОЭФ-Т ПРОНИЦАЕМОСТИ (м^2)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_44",
+        "name":  "ОТНОСИТЕЛЬНАЯ ВЛАЖНОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_5",
+        "name":  "ОБЪЕМ (М^3)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_6",
+        "name":  "ПЛОТНОСТЬ (КГ/М^3)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_7",
+        "name":  "СКОРОСТЬ (М/С)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_8",
+        "name":  "УСКОРЕНИЕ (М/С^2)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_9",
+        "name":  "ГРАДИЕНТ СКОРОСТИ (C^-1)",
+        "parent":  "VOZ11_FIZVEL_R1",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2",
+        "name":  "Термодинамика",
+        "parent":  "VOZ11_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_1",
+        "name":  "ТЕМПЕРАТУРА (К)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_10",
+        "name":  "ТЕМПЕРАТУРА КЮРИ (К)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_11",
+        "name":  "ЭЛЕКТРОННАЯ ТЕМПЕРАТУРА (К)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_12",
+        "name":  "ШУМОВАЯ ТЕМПЕРАТУРА",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_13",
+        "name":  "ОБЪЕМ (М^3)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_14",
+        "name":  "МАССА (КГ)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_15",
+        "name":  "ПЛОТНОСТЬ(КГ/М^3)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_16",
+        "name":  "ДАВЛЕНИЕ (ПА)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_17",
+        "name":  "РАЗНОСТЬ ДАВЛЕНИЙ (ПА)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_18",
+        "name":  "ГРАДИЕНТ ДАВЛЕНИЯ (ПА/М)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_19",
+        "name":  "МОЛЯРНАЯ ТЕПЛОЕМК.(ДЖ/МОЛЬ*К)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_2",
+        "name":  "ГРАДИЕНТ ТЕМПЕРАТУРЫ (К/M)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_20",
+        "name":  "УДЕЛЬН.ТЕПЛОЕМКОСТЬ (ДЖ/КГ*К)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_21",
+        "name":  "КОЭФФИЦИЕНТ ТЕПЛОПРОВ.(ВТ/М*К)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_22",
+        "name":  "КОНЦЕНТРАЦИЯ (М^-3)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_23",
+        "name":  "МАССОВАЯ КОНЦЕНТРАЦИЯ (КГ/М^3)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_24",
+        "name":  "МОЛЯРНАЯ КОНЦЕНТРАЦ.(МОЛЬ/М^3)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_25",
+        "name":  "ОТНОСИТ.(ДОЛЕВАЯ) КОНЦЕНТРАЦИЯ",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_26",
+        "name":  "ГРАДИЕНТ КОНЦЕНТРАЦИИ (М^-4)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_27",
+        "name":  "РАЗНОСТЬ КОНЦЕНТРАЦИЙ (М^-3)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_28",
+        "name":  "СКОР.ИЗМ.МАСС.КОНЦ.(КГ/М^3*С)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_29",
+        "name":  "СКОР-ТЬ ИЗМ.КОНЦЕН.(М^-3*С^-1)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_3",
+        "name":  "РАЗНОСТЬ ТЕМПЕРАТУР (К)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_30",
+        "name":  "АДСОРБЦИОННАЯ СПОСОБН.(М^-2)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_31",
+        "name":  "МОЛЯР.ТЕПЛОТА АДСОРБ.(ДЖ/МОЛЬ)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_32",
+        "name":  "РАСТВОРИМОСТЬ (М^-3)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_33",
+        "name":  "КОЭФФИЦИЕНТ РАСПЫЛЕНИЯ(БЕЗРАЗ)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_34",
+        "name":  "СТЕПЕНЬ ДАЛЬНЕГО ПОРЯДКА",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_35",
+        "name":  "РАЗНОСТЬ МОЛЯРН.МАСС (КГ/МОЛЬ)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_36",
+        "name":  "КОЭФ-Т ТЕРМОСТОЙКОСТИ (Дж/м*c)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_37",
+        "name":  "АКТИВНОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_38",
+        "name":  "СТЕПЕНЬ НЕСТЕХИОМЕТРИЧНОСТИ",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_39",
+        "name":  "КОЭФФИЦИЕНТ ДИФФУЗИИ (М^2/С)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_4",
+        "name":  "НЕОДНОРОДНАЯ ТЕМПЕРАТУРА (К)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_40",
+        "name":  "ЭНТРОПИЯ (ДЖ/К)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_41",
+        "name":  "КАТАЛИТ.АКТИВНОСТЬ(М^-3*С^-1)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_42",
+        "name":  "ТЕМП.К-Т ЛИН.РАСШИРЕНИЯ (К^-1)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_43",
+        "name":  "КОНЦЕНТРАЦИЯ ДЕФЕКТОВ (М^-3)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_44",
+        "name":  "ОТНОСИТЕЛЬНАЯ РАСТВОРИМОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_45",
+        "name":  "СТЕПЕНЬ ПЕРЕСЫЩЕНИЯ РАСТВОРА",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_46",
+        "name":  "АТОМНЫЙ ОБЪЕМ (М^3)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_47",
+        "name":  "КРИТ.ДОЗА ОБР-Я ДЕФ-ТА ИОН/М^2",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_48",
+        "name":  "К-Т ТЕМПЕРАТУРОПРОВОДН.(М^2/С)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_5",
+        "name":  "СКОРОСТЬ ИЗМ.ТЕМПЕРАТУРЫ(К/С)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_6",
+        "name":  "ТЕМПЕРАТУРА ФАЗОВОГО ПЕРЕХ.(К)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_7",
+        "name":  "ТЕМПЕРАТУРА ПЛАВЛЕНИЯ (К)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_8",
+        "name":  "ТЕМПЕРАТУРА КИПЕНИЯ (К)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_9",
+        "name":  "ТЕМ-РА ПЕРЕХ.В СВЕРХПР.СОСТ(К)",
+        "parent":  "VOZ11_FIZVEL_R2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3",
+        "name":  "Электричество",
+        "parent":  "VOZ11_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_1",
+        "name":  "ЭЛЕКТРИЧЕСКИЙ ЗАРЯД (КЛ)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_10",
+        "name":  "УДЕЛЬНОЕ ЭЛЕКТ.СОПРОТИВ.(ОМ*М)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_11",
+        "name":  "УДЕЛЬНАЯ ЭЛЕКТ.ПРОВОДИМ.(СМ/М)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_12",
+        "name":  "ПОТЕНЦИАЛ ИОНИЗАЦИИ (В)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_13",
+        "name":  "КОЭФФИЦИЕНТ ИОНИЗАЦИИ (С^-1)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_14",
+        "name":  "СТЕПЕНЬ ПОВЕРХНОСТН. ИОНИЗАЦИИ",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_15",
+        "name":  "ПОСТОЯННАЯ ХОЛЛА (М^3/КЛ)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_16",
+        "name":  "ХОЛЛОВСКОЕ СОПРОТИВЛЕНИЕ (ОМ)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_17",
+        "name":  "ТЕМПЕР.КОЭФФ.СОПРОТИВЛ. (К^-1)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_18",
+        "name":  "ВРЕМЯ ПЕРЕПОЛЯРИЗАЦИИ (С)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_19",
+        "name":  "ПЛОТНОСТЬ НОСИТЕЛЕЙ ТОКА(М^-3)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_2",
+        "name":  "ПОВЕРХ.ПЛОТН.ЭЛ.ЗАР. (КЛ/М^2)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_20",
+        "name":  "ТЕРМОЭЛЕКТРИЧ.ЭФ-СТЬ (К^-1)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_21",
+        "name":  "ДОЛЯ ИОННОЙ(ЭЛЕКТР.) ПРОВОД-ТИ",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_22",
+        "name":  "ЭФФЕКТИВНОЕ СЕЧЕНИЕ РАССЕЯНИЯ",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_23",
+        "name":  "ТАНГЕНС УГЛА ДИЭЛЕКТРИЧ.ПОТЕРЬ",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_24",
+        "name":  "КОНЦЕНТРАЦИЯ ЭКСИТОНОВ (М^-3)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_25",
+        "name":  "ЭЛЕКТРИЧЕСКАЯ ПРОЧНОСТЬ (В/М)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_26",
+        "name":  "ИНТЕГРАЛЬНЫЙ КОЭФФИЦИЕНТ ИОННО-ЭЛЕКТРОННОЙ ЭМИССИИ",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_27",
+        "name":  "ИНТЕГРАЛЬНЫЙ КОЭФФИЦИЕНТ ИОННО-ИОННОЙ ЭМИССИИ",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_28",
+        "name":  "ИНТЕГРАЛЬНЫЙ КОЭФФИЦИЕНТ ЭЛЕКТРОННО-ЭЛЕКТРОННОЙ ЭМИССИИ",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_3",
+        "name":  "ЭЛЕКТРИЧ.МОМЕНТ ДИПОЛЯ (КЛ*М)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_4",
+        "name":  "ПОЛЯРИЗОВАННОСТЬ (КЛ/М^2)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_5",
+        "name":  "ДИЭЛЕКТРИЧЕСКАЯ ПРОНИЦАЕМОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_6",
+        "name":  "ДИЭЛЕКТРИЧЕСК. ВОСПРИИМЧИВОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_7",
+        "name":  "ЭЛЕКТРИЧЕСКАЯ ЕМКОСТЬ(Ф)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_8",
+        "name":  "ЭЛЕКТРИЧ. СОПРОТИВЛЕНИЕ (ОМ)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_9",
+        "name":  "ЭЛЕКТРИЧЕСКАЯ ПРОВОДИМОСТЬ(СМ)",
+        "parent":  "VOZ11_FIZVEL_R3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4",
+        "name":  "Магнетизм",
+        "parent":  "VOZ11_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4_1",
+        "name":  "МАГНИТНАЯ ПРОНИЦАЕМОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4_2",
+        "name":  "МАГНИТНАЯ ВОСПРИИМЧИВОСТЬ",
+        "parent":  "VOZ11_FIZVEL_R4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4_3",
+        "name":  "ДИПОЛЬНЫЙ МАГНИТ.МОМЕНТ(А*М^2)",
+        "parent":  "VOZ11_FIZVEL_R4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4_4",
+        "name":  "НАМАГНИЧЕННОСТЬ (А/М)",
+        "parent":  "VOZ11_FIZVEL_R4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4_5",
+        "name":  "ИНДУКТИВНОСТЬ(ВЗАИМ.ИНДУК)(ГН)",
+        "parent":  "VOZ11_FIZVEL_R4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4_6",
+        "name":  "УД.МАГН.ВОСПРИИМЧИВОСТЬ М^3/КГ",
+        "parent":  "VOZ11_FIZVEL_R4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4_7",
+        "name":  "ТЕМ.К-Т УД.МАГН.ВОСПР.КГ/М^3*К",
+        "parent":  "VOZ11_FIZVEL_R4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5",
+        "name":  "Оптика",
+        "parent":  "VOZ11_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_1",
+        "name":  "ПОКАЗАТЕЛЬ ПРЕЛОМЛЕНИЯ",
+        "parent":  "VOZ11_FIZVEL_R5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_10",
+        "name":  "КРАСНАЯ ГРАНИЦА ФОТОЭФФЕКТА Гц",
+        "parent":  "VOZ11_FIZVEL_R5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_11",
+        "name":  "КРАЙ СОБСТВ.ПОГЛОЩЕНИЯ (С^-1)",
+        "parent":  "VOZ11_FIZVEL_R5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_12",
+        "name":  "СКОР.РЕКОМБИНАЦИИ (М^-3*С-1)",
+        "parent":  "VOZ11_FIZVEL_R5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_13",
+        "name":  "ПОПЕР.СЕЧ.ПОГЛОЩ.Г-КВАНТОВ М^2",
+        "parent":  "VOZ11_FIZVEL_R5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_2",
+        "name":  "РАЗ-ТЬ ПОКАЗАТЕЛЕЙ ПРЕЛОМЛЕНИЯ",
+        "parent":  "VOZ11_FIZVEL_R5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_3",
+        "name":  "КОЭФФИЦИЕНТ ПОГЛОЩЕНИЯ",
+        "parent":  "VOZ11_FIZVEL_R5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_4",
+        "name":  "ЛИН.ПОКАЗАТ.ПОГЛОЩЕНИЯ(М^-1)",
+        "parent":  "VOZ11_FIZVEL_R5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_5",
+        "name":  "КОЭФФИЦИЕНТ ОТРАЖЕНИЯ",
+        "parent":  "VOZ11_FIZVEL_R5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_6",
+        "name":  "КОЭФФИЦИЕНТ ПРОПУСКАНИЯ",
+        "parent":  "VOZ11_FIZVEL_R5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_7",
+        "name":  "КОЭФФИЦИЕНТ РАССЕЯНИЯ",
+        "parent":  "VOZ11_FIZVEL_R5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_8",
+        "name":  "ИСПУСКАТЕЛЬН.СПОСОБН.(ВТ/М^3)",
+        "parent":  "VOZ11_FIZVEL_R5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_9",
+        "name":  "ПОСТОЯННАЯ ВРАЩЕНИЯ(ГРАДУС/М)",
+        "parent":  "VOZ11_FIZVEL_R5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ12",
+        "name":  "Электронные плазменные волны",
+        "parent":  "ALLACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ12_FIZVEL",
+        "name":  "Физическая величина",
+        "parent":  "VOZ12",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ12_FIZVEL_1",
+        "name":  "КРУГОВАЯ (ЦИКЛ.) ЧАСТОТА(С^-1)",
+        "parent":  "VOZ12_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ12_FIZVEL_2",
+        "name":  "ГРУППОВАЯ СКОРОСТЬ (М/С)",
+        "parent":  "VOZ12_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ12_FIZVEL_3",
+        "name":  "ВОЛНОВОЕ ЧИСЛО (М^-1)",
+        "parent":  "VOZ12_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ12_FIZVEL_4",
+        "name":  "ДЛИНА ВОЛНЫ (М)",
+        "parent":  "VOZ12_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ12_PROS",
+        "name":  "Пространственные характеристики",
+        "parent":  "VOZ12",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ12_PROS1",
+        "name":  "ПЛОСКИЕ",
+        "parent":  "VOZ12_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ12_PROS2",
+        "name":  "ПРОДОЛЬНЫЕ",
+        "parent":  "VOZ12_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ12_SPEC",
+        "name":  "Специальные характеристики",
+        "parent":  "VOZ12",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ12_SPEC1",
+        "name":  "МОНОХРОМАТИЧ.",
+        "parent":  "VOZ12_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ13",
+        "name":  "Плазменные ионно-звуковые волны",
+        "parent":  "ALLACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ13_FIZVEL",
+        "name":  "Физическая величина",
+        "parent":  "VOZ13",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ13_FIZVEL_1",
+        "name":  "КРУГОВАЯ (ЦИКЛ.) ЧАСТОТА(С^-1)",
+        "parent":  "VOZ13_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ13_FIZVEL_2",
+        "name":  "ГРУППОВАЯ СКОРОСТЬ (М/С)",
+        "parent":  "VOZ13_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ13_FIZVEL_3",
+        "name":  "ВОЛНОВОЕ ЧИСЛО (М^-1)",
+        "parent":  "VOZ13_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ13_FIZVEL_4",
+        "name":  "ДЛИНА ВОЛНЫ (М)",
+        "parent":  "VOZ13_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ13_PROS",
+        "name":  "Пространственные характеристики",
+        "parent":  "VOZ13",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ13_PROS1",
+        "name":  "ПЛОСКИЕ",
+        "parent":  "VOZ13_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ13_PROS2",
+        "name":  "ПРОДОЛЬНЫЕ",
+        "parent":  "VOZ13_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ13_SPEC",
+        "name":  "Специальные характеристики",
+        "parent":  "VOZ13",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ13_SPEC1",
+        "name":  "МОНОХРОМАТИЧ.",
+        "parent":  "VOZ13_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2",
+        "name":  "Магнитное поле",
+        "parent":  "ALLACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_FIZVEL",
+        "name":  "Физическая величина",
+        "parent":  "VOZ2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_FIZVEL_1",
+        "name":  "МАГНИТНАЯ ИНДУКЦИЯ (Тл)",
+        "parent":  "VOZ2_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_FIZVEL_2",
+        "name":  "НАПРЯЖЕННОСТЬ МАГН.ПОЛЯ (А/М)",
+        "parent":  "VOZ2_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_FIZVEL_3",
+        "name":  "ПОТОК МАГНИТНОЙ ИНДУКЦИИ (Вб)",
+        "parent":  "VOZ2_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_FIZVEL_4",
+        "name":  "ГРАД.НАПРЯЖЕН.МАГН.ПОЛЯ(A/М^2)",
+        "parent":  "VOZ2_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_PROS",
+        "name":  "Пространственные характеристики",
+        "parent":  "VOZ2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_PROS1",
+        "name":  "ОДНОРОДНОЕ",
+        "parent":  "VOZ2_PROS4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_PROS2",
+        "name":  "НЕОДНОРОДНОЕ",
+        "parent":  "VOZ2_PROS4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_PROS3",
+        "name":  "ПРОДОЛЬНОЕ",
+        "parent":  "VOZ2_PROS5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_PROS4",
+        "name":  "ОДНОРОДНОСТЬ",
+        "parent":  "VOZ2_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_PROS5",
+        "name":  "ГЕОМЕТРИЯ",
+        "parent":  "VOZ2_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_SPEC",
+        "name":  "Специальные характеристики",
+        "parent":  "VOZ2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_SPEC1",
+        "name":  "СИЛЬНОЕ",
+        "parent":  "VOZ2_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_VREM",
+        "name":  "Временные характеристики",
+        "parent":  "VOZ2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_VREM1",
+        "name":  "ПОСТОЯННОЕ",
+        "parent":  "VOZ2_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_VREM2",
+        "name":  "ПЕРЕМЕННОЕ",
+        "parent":  "VOZ2_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ2_VREM3",
+        "name":  "ВЫСОКОЧАСТОТНОЕ",
+        "parent":  "VOZ2_VREM2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ3",
+        "name":  "Гравитационное поле",
+        "parent":  "ALLACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ3_FIZVEL",
+        "name":  "Физическая величина",
+        "parent":  "VOZ3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ3_FIZVEL_1",
+        "name":  "НАПРЯЖЕННОСТЬ ГРАВ.ПОЛЯ (Н/Кг)",
+        "parent":  "VOZ3_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ3_FIZVEL_2",
+        "name":  "РАЗН.ПОТЕНЦ.ГРАВ.ПОЛЯ (Дж/Кг)",
+        "parent":  "VOZ3_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ3_FIZVEL_3",
+        "name":  "ГРАД.ПОТЕНЦ.ГР.ПОЛЯ(Дж/(Кг*М))",
+        "parent":  "VOZ3_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ3_PROS",
+        "name":  "Пространственные характеристики",
+        "parent":  "VOZ3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ3_PROS1",
+        "name":  "ОДНОРОДНОЕ",
+        "parent":  "VOZ3_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ3_PROS2",
+        "name":  "НЕОДНОРОДНОЕ",
+        "parent":  "VOZ3_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ3_VREM",
+        "name":  "Временные характеристики",
+        "parent":  "VOZ3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ3_VREM1",
+        "name":  "ПОСТОЯННОЕ",
+        "parent":  "VOZ3_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ3_VREM2",
+        "name":  "ПЕРЕМЕННОЕ",
+        "parent":  "VOZ3_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4",
+        "name":  "Силовое (механическое воздействие)",
+        "parent":  "ALLACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_FIZVEL",
+        "name":  "Физическая величина",
+        "parent":  "VOZ4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_FIZVEL_1",
+        "name":  "СИЛА (РАЗНОСТЬ СИЛ) (Н)",
+        "parent":  "VOZ4_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_FIZVEL_2",
+        "name":  "ДАВЛЕНИЕ (РАЗН.ДАВЛЕНИЙ) (Па)",
+        "parent":  "VOZ4_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_FIZVEL_3",
+        "name":  "НАПРЯЖЕНИЕ (МЕХАНИЧЕСКОЕ) (Па)",
+        "parent":  "VOZ4_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_FIZVEL_4",
+        "name":  "МОМЕНТ СИЛЫ (Н*M)",
+        "parent":  "VOZ4_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_FIZVEL_5",
+        "name":  "ГРАДИЕНТ ДАВЛЕНИЯ (Па/М)",
+        "parent":  "VOZ4_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_FIZVEL_6",
+        "name":  "МОЩНОСТЬ (Вт)",
+        "parent":  "VOZ4_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_FIZVEL_7",
+        "name":  "ЧАСТОТА ИМПУЛЬСОВ (С^-1)",
+        "parent":  "VOZ4_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_PROS",
+        "name":  "Пространственные характеристики",
+        "parent":  "VOZ4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_PROS1",
+        "name":  "ОДНОРОДНОЕ",
+        "parent":  "VOZ4_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_PROS2",
+        "name":  "НЕОДНОРОДНОЕ",
+        "parent":  "VOZ4_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_VREM",
+        "name":  "Временные характеристики",
+        "parent":  "VOZ4",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_VREM1",
+        "name":  "ПОСТОЯННОЕ",
+        "parent":  "VOZ4_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_VREM2",
+        "name":  "ПЕРЕМЕННОЕ",
+        "parent":  "VOZ4_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ4_VREM3",
+        "name":  "ИМПУЛЬСНОЕ",
+        "parent":  "VOZ4_VREM2",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5",
+        "name":  "Поток вещества",
+        "parent":  "ALLACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_FIZVEL",
+        "name":  "Физическая величина",
+        "parent":  "VOZ5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_FIZVEL_1",
+        "name":  "ОБЪЕМНЫЙ РАСХОД (M^3/C)",
+        "parent":  "VOZ5_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_FIZVEL_2",
+        "name":  "МАССОВЫЙ РАСХОД (Кг/С)",
+        "parent":  "VOZ5_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_FIZVEL_3",
+        "name":  "ПЛОТНОСТЬ ОБЪЕМН.РАСХОДА (М/С)",
+        "parent":  "VOZ5_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_FIZVEL_4",
+        "name":  "ПЛОТН.МАСС.РАСХОДА(Кг/(С*М^2))",
+        "parent":  "VOZ5_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_FIZVEL_5",
+        "name":  "ДАВЛЕНИЕ (Па)",
+        "parent":  "VOZ5_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_FIZVEL_6",
+        "name":  "СКОРОСТЬ ПОТОКА (М/С)",
+        "parent":  "VOZ5_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_PROS",
+        "name":  "Пространственные характеристики",
+        "parent":  "VOZ5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_PROS1",
+        "name":  "ОДНОРОДНЫЙ",
+        "parent":  "VOZ5_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_PROS2",
+        "name":  "НЕОДНОРОДНЫЙ",
+        "parent":  "VOZ5_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_SPEC",
+        "name":  "Специальные характеристики",
+        "parent":  "VOZ5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_SPEC1",
+        "name":  "ЖИДКОСТЬ",
+        "parent":  "VOZ5_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_SPEC2",
+        "name":  "ГАЗ",
+        "parent":  "VOZ5_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_VREM",
+        "name":  "Временные характеристики",
+        "parent":  "VOZ5",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_VREM1",
+        "name":  "ПОСТОЯННЫЙ",
+        "parent":  "VOZ5_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ5_VREM2",
+        "name":  "ПЕРЕМЕННЫЙ",
+        "parent":  "VOZ5_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ6",
+        "name":  "Поток тепла",
+        "parent":  "ALLACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ6_FIZVEL",
+        "name":  "Физическая величина",
+        "parent":  "VOZ6",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ6_FIZVEL_1",
+        "name":  "КОЛИЧЕСТВО ТЕПЛОТЫ (Дж)",
+        "parent":  "VOZ6_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ6_FIZVEL_2",
+        "name":  "ТЕПЛОВОЙ ПОТОК (Вт)",
+        "parent":  "VOZ6_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ6_FIZVEL_3",
+        "name":  "ПОВ.ПЛОТН.ТЕПЛ.ПОТОКА(Вт/М^2)",
+        "parent":  "VOZ6_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ6_FIZVEL_4",
+        "name":  "ОБЪЕМ.ПЛОТ.ТЕПЛ.ПОТОКА(Вт/М^2)",
+        "parent":  "VOZ6_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ6_PROS",
+        "name":  "Пространственные характеристики",
+        "parent":  "VOZ6",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ6_PROS1",
+        "name":  "ОДНОРОДНЫЙ",
+        "parent":  "VOZ6_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ6_PROS2",
+        "name":  "НЕОДНОРОДНЫЙ",
+        "parent":  "VOZ6_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ6_VREM",
+        "name":  "Временные характеристики",
+        "parent":  "VOZ6",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ6_VREM1",
+        "name":  "ПОСТОЯННЫЙ",
+        "parent":  "VOZ6_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ6_VREM2",
+        "name":  "ПЕРЕМЕННЫЙ",
+        "parent":  "VOZ6_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7",
+        "name":  "Поток микрочастиц",
+        "parent":  "ALLACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_FIZVEL",
+        "name":  "Физическая величина",
+        "parent":  "VOZ7",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_FIZVEL_1",
+        "name":  "ПОТОК ЧАСТИЦ (C^-1)",
+        "parent":  "VOZ7_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_FIZVEL_10",
+        "name":  "ПЛОТН.ИНТЕГРАЛЬН.ПОТОКА(М^-2)",
+        "parent":  "VOZ7_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_FIZVEL_11",
+        "name":  "КОЭФФИЦИЕНТ РАСПЫЛЕНИЯ",
+        "parent":  "VOZ7_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_FIZVEL_12",
+        "name":  "ЧАСТОТА ИМПУЛЬСОВ (С^-1)",
+        "parent":  "VOZ7_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_FIZVEL_13",
+        "name":  "ГЛУБИНА ПРОНИКНОВЕНИЯ ПУЧКА(М)",
+        "parent":  "VOZ7_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_FIZVEL_2",
+        "name":  "ПЛОТН.ПОТОКА ЧАСТИЦ(С^-1*М^-2)",
+        "parent":  "VOZ7_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_FIZVEL_3",
+        "name":  "СКОРОСТЬ ЧАСТИЦ (M/C)",
+        "parent":  "VOZ7_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_FIZVEL_4",
+        "name":  "ЭНЕРГИЯ ЧАСТИЦ (Дж)",
+        "parent":  "VOZ7_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_FIZVEL_5",
+        "name":  "СТЕПЕНЬ ИОНИЗАЦИИ",
+        "parent":  "VOZ7_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_FIZVEL_6",
+        "name":  "СКОР.ОБРЗ.ПАР ИОНОВ(М^-3*С^-1)",
+        "parent":  "VOZ7_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_FIZVEL_7",
+        "name":  "МАССА (КГ)",
+        "parent":  "VOZ7_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_FIZVEL_8",
+        "name":  "УГОЛ ПАДЕНИЯ (Градус)",
+        "parent":  "VOZ7_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_FIZVEL_9",
+        "name":  "ИНТЕГРАЛЬНЫЙ ПОТОК ЧАСТИЦ",
+        "parent":  "VOZ7_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_PROS",
+        "name":  "Пространственные характеристики",
+        "parent":  "VOZ7",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_PROS1",
+        "name":  "ОДНОРОДНЫЙ",
+        "parent":  "VOZ7_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_PROS2",
+        "name":  "НЕОДНОРОДНЫЙ",
+        "parent":  "VOZ7_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_SPEC",
+        "name":  "Специальные характеристики",
+        "parent":  "VOZ7",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_SPEC1",
+        "name":  "МОЛЕКУЛЫ",
+        "parent":  "VOZ7_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_SPEC2",
+        "name":  "АТОМЫ",
+        "parent":  "VOZ7_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_SPEC3",
+        "name":  "ЭЛЕМ.ЧАСТИЦЫ",
+        "parent":  "VOZ7_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_SPEC4",
+        "name":  "ЭЛЕКТРОНЫ",
+        "parent":  "VOZ7_SPEC3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_SPEC5",
+        "name":  "ИОНЫ",
+        "parent":  "VOZ7_SPEC3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_SPEC6",
+        "name":  "ПРОТОНЫ",
+        "parent":  "VOZ7_SPEC3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_SPEC7",
+        "name":  "НЕЙТРОНЫ",
+        "parent":  "VOZ7_SPEC3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_SPEC8",
+        "name":  "МЕЗОНЫ",
+        "parent":  "VOZ7_SPEC3",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_VREM",
+        "name":  "Временные характеристики",
+        "parent":  "VOZ7",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_VREM1",
+        "name":  "ПОСТОЯННЫЙ",
+        "parent":  "VOZ7_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ7_VREM2",
+        "name":  "ПЕРЕМЕННЫЙ",
+        "parent":  "VOZ7_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8",
+        "name":  "Упругие (акустические) волны",
+        "parent":  "ALLACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_FIZVEL",
+        "name":  "Физическая величина",
+        "parent":  "VOZ8",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_FIZVEL_1",
+        "name":  "ЧАСТОТА КОЛЕБАНИЙ (Гц)",
+        "parent":  "VOZ8_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_FIZVEL_10",
+        "name":  "УГОЛ ПАДЕНИЯ (Градус)",
+        "parent":  "VOZ8_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_FIZVEL_11",
+        "name":  "УГОЛ ОТРАЖЕНИЯ (Градус)",
+        "parent":  "VOZ8_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_FIZVEL_2",
+        "name":  "КРУГОВАЯ (ЦИКЛ.) ЧАСТОТА(С^-1)",
+        "parent":  "VOZ8_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_FIZVEL_3",
+        "name":  "ДЛИНА ВОЛНЫ (M)",
+        "parent":  "VOZ8_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_FIZVEL_4",
+        "name":  "ФАЗОВАЯ СКОРОСТЬ (M/C)",
+        "parent":  "VOZ8_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_FIZVEL_5",
+        "name":  "АМПЛИТУДА КОЛЕБАНИЙ (M)",
+        "parent":  "VOZ8_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_FIZVEL_6",
+        "name":  "ИНТЕНСИВНОСТЬ ЗВУКА (Вт/М^2)",
+        "parent":  "VOZ8_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_FIZVEL_7",
+        "name":  "ПОТОК ЗВУКОВОЙ ЭНЕРГИИ (Вт)",
+        "parent":  "VOZ8_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_FIZVEL_8",
+        "name":  "УРОВЕНЬ ЗВУКОВОГО ДАВЛЕНИЯ(Дб)",
+        "parent":  "VOZ8_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_FIZVEL_9",
+        "name":  "ДАВЛЕНИЕ ЗВУК. ИЗЛУЧЕНИЯ (Па)",
+        "parent":  "VOZ8_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS",
+        "name":  "Пространственные характеристики",
+        "parent":  "VOZ8",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS1",
+        "name":  "БЕГУЩИЕ",
+        "parent":  "VOZ8_PROS14",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS10",
+        "name":  "ГЕОМЕТРИЯ",
+        "parent":  "VOZ8_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS11",
+        "name":  "НАПРАВЛЕННОСТЬ",
+        "parent":  "VOZ8_PROS10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS12",
+        "name":  "ФОРМА",
+        "parent":  "VOZ8_PROS10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS13",
+        "name":  "ПОЛЯРИЗОВАННОСТЬ",
+        "parent":  "VOZ8_PROS10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS14",
+        "name":  "ДИНАМИКА",
+        "parent":  "VOZ8_PROS10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS2",
+        "name":  "ПРОДОЛЬНЫЕ",
+        "parent":  "VOZ8_PROS11",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS3",
+        "name":  "ПОПЕРЕЧНЫЕ",
+        "parent":  "VOZ8_PROS11",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS4",
+        "name":  "ПЛОСКИЕ",
+        "parent":  "VOZ8_PROS12",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS5",
+        "name":  "СФЕРИЧЕСКИЕ",
+        "parent":  "VOZ8_PROS12",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS6",
+        "name":  "ПЛОСК.ПОЛЯРИЗОВ",
+        "parent":  "VOZ8_PROS13",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS7",
+        "name":  "ЭЛЛИП.ПОЛЯРИЗОВ",
+        "parent":  "VOZ8_PROS13",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS8",
+        "name":  "СТОЯЧИЕ",
+        "parent":  "VOZ8_PROS14",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_PROS9",
+        "name":  "ПОВЕРХНОСТНЫЕ",
+        "parent":  "VOZ8_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_SPEC",
+        "name":  "Специальные характеристики",
+        "parent":  "VOZ8",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_SPEC1",
+        "name":  "ЗВУК",
+        "parent":  "VOZ8_SPEC7",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_SPEC2",
+        "name":  "УЛЬТРАЗВУК",
+        "parent":  "VOZ8_SPEC7",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_SPEC3",
+        "name":  "ИНФРАЗВУК",
+        "parent":  "VOZ8_SPEC7",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_SPEC4",
+        "name":  "ГИПЕРЗВУК",
+        "parent":  "VOZ8_SPEC7",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_SPEC5",
+        "name":  "МОНОХРОМАТИЧ.",
+        "parent":  "VOZ8_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_SPEC6",
+        "name":  "СПЕКТР",
+        "parent":  "VOZ8_SPEC7",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_SPEC7",
+        "name":  "ЧАСТОТА",
+        "parent":  "VOZ8_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_VREM",
+        "name":  "Временные характеристики",
+        "parent":  "VOZ8",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_VREM1",
+        "name":  "ГАРМОНИЧ.(Sin)",
+        "parent":  "VOZ8_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ8_VREM2",
+        "name":  "НЕСИНУСОИДАЛЬН.",
+        "parent":  "VOZ8_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9",
+        "name":  "Электромагнитное излучение",
+        "parent":  "ALLACTIONS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL",
+        "name":  "Физическая величина",
+        "parent":  "VOZ9",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_1",
+        "name":  "ЧАСТОТА КОЛЕБАНИЙ (Гц)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_10",
+        "name":  "УГОЛ ОТРАЖЕНИЯ (Градус)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_11",
+        "name":  "УГОЛ ПРЕЛОМЛЕНИЯ (Градус)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_12",
+        "name":  "УГОЛ РАССЕИВАНИЯ (Градус)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_13",
+        "name":  "УГОЛ СКОЛЬЖЕНИЯ (Градус)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_14",
+        "name":  "УГОЛ РАСХОЖДЕНИЯ (Градус)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_15",
+        "name":  "УГОЛ ПОВОРОТА ПЛ-ТИ ПОЛЯРИЗАЦ.",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_16",
+        "name":  "СПЕКТР.ПЛОТНОСТЬ ПОТОКА (Вт/М)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_17",
+        "name":  "ВОЛНОВОЕ ЧИСЛО (М^-1)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_18",
+        "name":  "ФАЗА КОЛЕБАНИЙ (рад)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_19",
+        "name":  "СТЕПЕНЬ ПОЛЯРИЗАЦИИ",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_2",
+        "name":  "КРУГОВАЯ (ЦИКЛ.) ЧАСТОТА(С^-1)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_20",
+        "name":  "ОСВЕЩЕННОСТЬ (Лк)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_21",
+        "name":  "СПЕКТР.ПЛОТН.ЭН.ОСВЕЩ.(Дж/М^2)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_22",
+        "name":  "СВЕТОВОЙ ПОТОК (Лм)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_23",
+        "name":  "ЭНЕРГИЯ ФОТОНА (Дж)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_24",
+        "name":  "ПЛОТ.ПОТОКА ФОТОНОВ(С^-1*М^-2)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_25",
+        "name":  "НАПРЯЖЕННОСТЬ ЭЛ.ПОЛЯ (В/М)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_26",
+        "name":  "СКОР-ТЬ СКАНИРОВАНИЯ ЛУЧА(М/С)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_27",
+        "name":  "ЭНЕРГИЯ ИЗЛУЧЕНИЯ (Дж)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_28",
+        "name":  "СИЛА СВЕТА (Кд)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_29",
+        "name":  "ОБ.ПЛ-ТЬ ПОТОКА ИЗЛУЧ.(Вт/М^3)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_3",
+        "name":  "ДЛИНА ВОЛНЫ (M)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_30",
+        "name":  "СИЛА СВЕТА (Кд)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_31",
+        "name":  "ПЛОТНОСТЬ ПОТОКА (Вт/М^3)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_32",
+        "name":  "ДЛИТЕЛЬНОСТЬ ИМПУЛЬСА (С)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_33",
+        "name":  "АМПЛИТУДА (М)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_4",
+        "name":  "ФАЗОВАЯ СКОРОСТЬ (M/C)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_5",
+        "name":  "ИНТЕН-СТЬ ИЗЛУЧЕНИЯ (Вт/М^2)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_6",
+        "name":  "ОБЪЕМ.ПЛОТ-СТЬ ЭНЕРГИИ(Дж/М^3)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_7",
+        "name":  "ПОТОК ИЗЛУЧЕНИЯ (Вт)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_8",
+        "name":  "ЯРКОСТЬ (Кд/М^2)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_FIZVEL_9",
+        "name":  "УГОЛ ПАДЕНИЯ (Градус)",
+        "parent":  "VOZ9_FIZVEL",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_PROS",
+        "name":  "Пространственные характеристики",
+        "parent":  "VOZ9",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_PROS1",
+        "name":  "ПЛОСКИЕ ВОЛНЫ",
+        "parent":  "VOZ9_PROS9",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_PROS10",
+        "name":  "ПОЛЯРИЗОВАННОСТЬ",
+        "parent":  "VOZ9_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_PROS2",
+        "name":  "СФЕРИЧЕСК.ВОЛНЫ",
+        "parent":  "VOZ9_PROS9",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_PROS3",
+        "name":  "ЛИНЕЙНО ПОЛЯРИЗ",
+        "parent":  "VOZ9_PROS10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_PROS4",
+        "name":  "ЭЛЛИПТ.ПОЛЯРИЗ.",
+        "parent":  "VOZ9_PROS10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_PROS5",
+        "name":  "ЦИРКУЛ.ПОЛЯРИЗ.",
+        "parent":  "VOZ9_PROS10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_PROS6",
+        "name":  "ЧАСТИЧН.ПОЛЯРИЗ",
+        "parent":  "VOZ9_PROS10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_PROS7",
+        "name":  "ЕСТЕСТВЕН.СВЕТ",
+        "parent":  "VOZ9_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_PROS8",
+        "name":  "СФОКУСИРОВАННОЕ",
+        "parent":  "VOZ9_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_PROS9",
+        "name":  "ГЕОМЕТРИЯ",
+        "parent":  "VOZ9_PROS",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_SPEC",
+        "name":  "Специальные характеристики",
+        "parent":  "VOZ9",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_SPEC1",
+        "name":  "ВИДИМОЕ (СВЕТ)",
+        "parent":  "VOZ9_SPEC10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_SPEC10",
+        "name":  "ЧАСТОТА",
+        "parent":  "VOZ8_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_SPEC2",
+        "name":  "УЛЬТРАФИОЛЕТОВ.",
+        "parent":  "VOZ9_SPEC10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_SPEC3",
+        "name":  "ИНФРАКРАСНОЕ",
+        "parent":  "VOZ9_SPEC10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_SPEC4",
+        "name":  "РЕНТГЕНОВСКОЕ",
+        "parent":  "VOZ9_SPEC10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_SPEC5",
+        "name":  "ГАММА-ИЗЛУЧЕНИЕ",
+        "parent":  "VOZ9_SPEC10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_SPEC6",
+        "name":  "РАДИОВОЛНЫ",
+        "parent":  "VOZ9_SPEC10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_SPEC7",
+        "name":  "ЛАЗЕРНОЕ",
+        "parent":  "VOZ9_SPEC8",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_SPEC8",
+        "name":  "МОНОХРОМАТИЧ.",
+        "parent":  "VOZ9_SPEC",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_SPEC9",
+        "name":  "СПЕКТР",
+        "parent":  "VOZ9_SPEC10",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_VREM",
+        "name":  "Временные характеристики",
+        "parent":  "VOZ9",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "VOZ9_VREM1",
+        "name":  "ИМПУЛЬСНОЕ",
+        "parent":  "VOZ9_VREM",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "X",
+        "name":  "Химический состав",
+        "parent":  "DESCOBJECT",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "X1",
+        "name":  "ОДНОКОМПОНЕНТНЫЙ",
+        "parent":  "X",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "X2",
+        "name":  "МНОГОКОМПОНЕНТНЫЙ",
+        "parent":  "X",
+        "compatible":  null,
+        "path":  null
+    },
+    {
+        "id":  "X3",
+        "name":  "С ПРИМЕСЬЮ/ЛЕГ.ДОБ",
+        "parent":  "X",
+        "compatible":  null,
+        "path":  null
+    }
+]

@@ -1,0 +1,174 @@
+{
+  "IDFE": "659",
+  "name": "Измерение температуры на основе использования флуоресценциилюминофоров",
+  "query": "Измерение температуры на основе использования флуоресценциилюминофоров",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s3034564225020164",
+      "title": "ИЗМЕРЕНИЕ ТЕМПЕРАТУРЫ ПО СДВИГУ ПОЛОС ИНТЕРФЕРЕНЦИИ В МИКРОИНТЕРФЕРОМЕТРЕ ФАБРИ–ПЕРО НА ОСНОВЕ КРЕМНИЕВОЙ ПЛАСТИНЫ",
+      "authors": [
+        "V.T. Potapov",
+        "N.M. Zamaletdinov",
+        "V.V. Moiseev"
+      ],
+      "journal": "Приборы и техника эксперимента / Instruments and Experimental Techniques",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034564225020164",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "измерен",
+        "основе",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2079562916050171",
+      "title": "Измерение профилей температуры и плотности плазмы на установке ПР-2",
+      "authors": [
+        "И. А. Сорокин",
+        "К. М. Гуторов",
+        "М. Д. Болотов"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562916050171",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "измерен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37903/sma.2025.1.44",
+      "title": "ЭДЬЮТЕЙНМЕНТ НА ОСНОВЕ ИСПОЛЬЗОВАНИЯ КОМИКСОВ В ОБУЧЕНИИ",
+      "authors": [
+        "Н. М. Тимофеева"
+      ],
+      "journal": "Смоленский медицинский альманах",
+      "published": [
+        [
+          2025,
+          4,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.37903/sma.2025.1.44",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "использ",
+        "основе"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18334/ce.16.11.116517",
+      "title": "Направления использования древесных отходов на основе экотехнологий",
+      "authors": [
+        "О.А. Полянская",
+        "Е.Е. Моисеева",
+        "А.В. Шишмарёва"
+      ],
+      "journal": "Creative Economy",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.18334/ce.16.11.116517",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "использ",
+        "основе"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18334/rp.16.14.525",
+      "title": "Управление сбытом продукции на основе использования контроллинга",
+      "authors": [
+        "М.Н. Павленков",
+        "Т.В. Ухина"
+      ],
+      "journal": "Russian Journal of Entrepreneurship",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.18334/rp.16.14.525",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://journals.creativeconomy.ru/index.php/rp/article/viewFile/525/582",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2015-01-01T00:00:00Z",
+            "timestamp": 1420070400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "использ",
+        "основе"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

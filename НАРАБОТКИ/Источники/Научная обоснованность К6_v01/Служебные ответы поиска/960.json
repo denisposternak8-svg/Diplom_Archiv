@@ -1,0 +1,155 @@
+{
+  "IDFE": "960",
+  "name": "Увеличение твердости нанокристаллических материалов при горячем прессовании",
+  "query": "Увеличение твердости нанокристаллических материалов при горячем прессовании",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftp.2021.12.51691.03",
+      "title": "Исследование фазового состава интерфейсного слоя, полученного при горячем прессовании Cr и Si",
+      "authors": [
+        "Ф.Ю. Соломкин",
+        "А.Ю. Самунин",
+        "Н.В. Зайцева",
+        "Н.В. Шаренкова",
+        "Г.Н. Исаченко",
+        "С.В. Новиков"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2021.12.51691.03",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горячем",
+        "прессов"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s2686953520050088",
+      "title": "Формирование структуры порошковых материалов на основе карбида кремния при взрывном прессовании",
+      "authors": [
+        "А. В. Крохалев",
+        "В. О. Харламов",
+        "С. В. Кузьмин",
+        "В. И. Лысак"
+      ],
+      "journal": "Доклады Российской академии наук. Химия, науки о материалах",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2686953520050088",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "прессов"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s2686953520020168",
+      "title": "ВОЛНОВОЙ РЕЖИМ УПЛОТНЕНИЯ ПОРОШКОВЫХ МАТЕРИАЛОВ ПРИ ОДНОСТОРОННЕМ ПРЕССОВАНИИ В УСЛОВИЯХ СУХОГО ТРЕНИЯ",
+      "authors": [
+        "С. В. Карпов",
+        "А. М. Столин",
+        "Л. С. Стельмах",
+        "М. И. Алымов"
+      ],
+      "journal": "Доклады Российской академии наук. Химия, науки о материалах",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2686953520020168",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "прессов"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044185618030038",
+      "title": "ФОРМИРОВАНИЕ НАНОКРИСТАЛЛИЧЕСКИХ СТРУКТУР  ПРИ ЭЛЕКТРООСАЖДЕНИИ ГЕРМАНИЯ И ИНДИЯ, \"Физикохимия поверхности и защита материалов\"",
+      "authors": [
+        "В. И. Баканов",
+        "Н. В. Нестерова"
+      ],
+      "journal": "Физикохимия поверхности и защита материалов",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044185618030038",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "нанокри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25729/esi.2024.36.4.007",
+      "title": "Моделирование теплообмена при непрерывном прессовании",
+      "authors": [
+        "И.В. Солопко",
+        "А.Ш. Любанова",
+        "Д.В. Капулин"
+      ],
+      "journal": "Информационные и математические технологии в науке и управлении",
+      "published": [
+        [
+          2024,
+          12,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25729/esi.2024.36.4.007",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "прессов"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

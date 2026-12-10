@@ -1,0 +1,143 @@
+{
+  "IDFE": "548",
+  "name": "Влияние величины зерен на коэффициент диффузии в твердомтеле",
+  "query": "Влияние величины зерен на коэффициент диффузии в твердомтеле",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0453881116050117",
+      "title": "Влияние микропор на эффективный коэффициент диффузии",
+      "authors": [
+        "В. М. Ханаев",
+        "Е. С. Борисова",
+        "П. Н. Калинкин",
+        "О. Н. Коваленко"
+      ],
+      "journal": "Кинетика и катализ",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0453881116050117",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи",
+        "коэффиц"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36684/114-1-2023-115-119",
+      "title": "ВЛИЯНИЕ LÁURUS NÓBILIS НА КОЭФФИЦИЕНТ АТЕРОГЕННОСТИ",
+      "authors": [
+        "Х.С. Музакаева",
+        "М.З. Дускаев"
+      ],
+      "journal": "Ежегодная Всероссийская научно-практическая конференция «Фундаментальные и прикладные проблемы биологии и химии»",
+      "published": [
+        [
+          2023,
+          12,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.36684/114-1-2023-115-119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "коэффиц"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2020.04.49087.250-19",
+      "title": "Влияние границ зерен на электропроводность медных сплавов",
+      "authors": [
+        "Р.Г. Чембарисова"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2020.04.49087.250-19",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "зерен"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14451/1.208.119",
+      "title": "Влияние цифровой экономики на процессы диффузии инноваций",
+      "authors": [],
+      "journal": "Экономические науки",
+      "published": [
+        [
+          2022,
+          3,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.14451/1.208.119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2019.03.47273.17579",
+      "title": "Влияние границ зерен на устойчивость нанокластеров алюминия",
+      "authors": [
+        "А.В. Векман",
+        "Б.Ф. Демьянов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.03.47273.17579",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "зерен"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

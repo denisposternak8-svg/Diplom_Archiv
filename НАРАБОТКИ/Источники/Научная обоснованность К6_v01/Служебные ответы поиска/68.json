@@ -1,0 +1,215 @@
+{
+  "IDFE": "68",
+  "name": "Термоэлектронная эмиссия",
+  "query": "thermionic emission",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/revmodphys.21.185",
+      "title": "Thermionic Emission",
+      "authors": [
+        "Conyers Herring",
+        "M. H. Nichols"
+      ],
+      "journal": "Reviews of Modern Physics",
+      "published": [
+        [
+          1949,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/revmodphys.21.185",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1949,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1949-04-01T00:00:00Z",
+            "timestamp": -654912000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "emissio",
+        "thermio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/revmodphys.2.381",
+      "title": "Thermionic Emission",
+      "authors": [
+        "Saul Dushman"
+      ],
+      "journal": "Reviews of Modern Physics",
+      "published": [
+        [
+          1930,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/revmodphys.2.381",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1930,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1930-10-01T00:00:00Z",
+            "timestamp": -1238716800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "emissio",
+        "thermio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/revmodphys.3.190.2",
+      "title": "Thermionic Emission",
+      "authors": [
+        "Saul Dushman"
+      ],
+      "journal": "Reviews of Modern Physics",
+      "published": [
+        [
+          1931,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/revmodphys.3.190.2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1931,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1931-01-01T00:00:00Z",
+            "timestamp": -1230768000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "emissio",
+        "thermio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1049/sqj.1934.0087",
+      "title": "Thermionic Emission",
+      "authors": [],
+      "journal": "Students Quarterly Journal",
+      "published": [
+        [
+          1934
+        ]
+      ],
+      "url": "https://doi.org/10.1049/sqj.1934.0087",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "emissio",
+        "thermio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/revmodphys.7.95",
+      "title": "Thermionic Electron Emission and Adsorption Part I. Thermionic Emission",
+      "authors": [
+        "J. A. Becker"
+      ],
+      "journal": "Reviews of Modern Physics",
+      "published": [
+        [
+          1935,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/revmodphys.7.95",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1935,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1935-04-01T00:00:00Z",
+            "timestamp": -1096761600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "emissio",
+        "thermio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

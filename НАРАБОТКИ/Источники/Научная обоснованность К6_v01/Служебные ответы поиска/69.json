@@ -1,0 +1,192 @@
+{
+  "IDFE": "69",
+  "name": "Инфракрасный нагрев",
+  "query": "infrared heating",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1021/ie50391a002",
+      "title": "Infrared Radiant Heating",
+      "authors": [
+        "F. M. Tiller",
+        "H. J. Garber"
+      ],
+      "journal": "Industrial &amp; Engineering Chemistry",
+      "published": [
+        [
+          1942,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ie50391a002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "infrare"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0026-0576(00)80562-0",
+      "title": "Infrared heating equipment",
+      "authors": [],
+      "journal": "Metal Finishing",
+      "published": [
+        [
+          2000,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0026-0576(00)80562-0",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2000-01-01T00:00:00Z",
+            "timestamp": 946684800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "infrare"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0026-0576(00)80972-1",
+      "title": "Infrared heating systems",
+      "authors": [],
+      "journal": "Metal Finishing",
+      "published": [
+        [
+          1999,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0026-0576(00)80972-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1999,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1999-10-01T00:00:00Z",
+            "timestamp": 938736000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "infrare"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0026-0576(98)80935-5",
+      "title": "Electric infrared heating",
+      "authors": [],
+      "journal": "Metal Finishing",
+      "published": [
+        [
+          1998,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0026-0576(98)80935-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1998,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1998-11-01T00:00:00Z",
+            "timestamp": 909878400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "infrare"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ie50483a019",
+      "title": "Infrared Radiant Heating",
+      "authors": [
+        "Harold J. Garber",
+        "F. M. Tiller"
+      ],
+      "journal": "Industrial &amp; Engineering Chemistry",
+      "published": [
+        [
+          1950,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ie50483a019",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "heating",
+        "infrare"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "IDFE": "518",
+  "name": "Ядерно-магнитный резонанс в движущейся жидкости (ядерно-ма гнитный расходомер)",
+  "query": "Ядерно-магнитный резонанс в движущейся жидкости (ядерно-ма гнитный расходомер)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0032816215020068",
+      "title": "Ядерно-магнитный релаксометр для экспресс-контроля состояния конденсированных сред",
+      "authors": [
+        "В. В. Давыдов",
+        "Е. Н. Величко",
+        "В. И. Дудкин",
+        "А. Ю. Карсеев"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032816215020068",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "ядерно"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32876/applastron.74.37-41",
+      "title": "Двухфотонный электронно-ядерный резонанс как мост к ядерно-оптическим часам",
+      "authors": [
+        "Ф. Ф. Карпешин",
+        "Л. Ф. Витушкин"
+      ],
+      "journal": "Труды Института прикладной астрономии РАН",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.32876/applastron.74.37-41",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан",
+        "ядерно"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0111.197311r.0563",
+      "title": "Магнитный резонанс в металлах",
+      "authors": [
+        "G.V. Skrotskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1973
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0111.197311r.0563",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "резонан"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2020.22.50309.18043",
+      "title": "Определение времени продольной релаксации текущей жидкости ядерно-магнитным спектрометром дифференциального типа",
+      "authors": [
+        "В.В. Давыдов",
+        "Н.С. Мязин",
+        "В.И. Дудкин",
+        "Р.В. Давыдов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2020.22.50309.18043",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидкост",
+        "магнитн",
+        "ядерно"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0083.196406d.0299",
+      "title": "Ядерный магнитный резонанс",
+      "authors": [
+        "R. Richards"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1964
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0083.196406d.0299",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "резонан"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

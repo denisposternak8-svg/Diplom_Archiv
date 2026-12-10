@@ -1,0 +1,153 @@
+{
+  "IDFE": "570",
+  "name": "Влияние толщины слоя сверхпроводника, контактирующего с нормальным металлом, на температуру перехода в сверхпровод.сост",
+  "query": "Влияние толщины слоя сверхпроводника, контактирующего с нормальным металлом, на температуру перехода в сверхпровод.сост",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0040357113050114",
+      "title": "Влияние толщины слоя жидкости на неустойчивость процесса абсорбции",
+      "authors": [
+        "Т. А. Поройко",
+        "Е. Ф. Скурыгин"
+      ],
+      "journal": "Теоретические основы химической технологии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040357113050114",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "слоя",
+        "толщины"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0424857019020166",
+      "title": "Влияние толщины активного слоя на характеристики электродов из феррофосфата лития",
+      "authors": [
+        "Е. К. Тусеева",
+        "Т. Л. Кулова",
+        "А. М. Скундин",
+        "А. К. Галеева",
+        "А. П. Курбатов"
+      ],
+      "journal": "Электрохимия",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0424857019020166",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "слоя",
+        "толщины"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37972/chgpu.2025.66.4.014",
+      "title": "Влияние толщины упругопластического адгезионного слоя композита на значение J-интеграла",
+      "authors": [
+        "В.Э. Богачева",
+        "И.М. Лавит",
+        "О.С. Перова"
+      ],
+      "journal": "Вестник Чувашского государственного педагогического университета им. И.Я. Яковлева. Серия: Механика предельного состояния",
+      "published": [
+        [
+          2025,
+          12,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.37972/chgpu.2025.66.4.014",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "слоя",
+        "толщины"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.56304/s0040363625701085",
+      "title": "Влияние толщины слоя перовскита на эффективность преобразования энергии солнечным элементом",
+      "authors": [
+        "А. З. Агоев",
+        "А. М. Кармоков",
+        "Е. Н. Козырев",
+        "О. А. Молоканов",
+        "Р. Ю. Кармокова"
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s0040363625701085",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "слоя",
+        "толщины"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2022.11.53335.422",
+      "title": "Влияние степени размытия фазового перехода на температуру деполяризации в релаксорах разного типа",
+      "authors": [
+        "Л.С. Камзина"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2022.11.53335.422",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

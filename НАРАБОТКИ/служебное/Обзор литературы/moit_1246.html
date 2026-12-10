@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  
+    <meta charset="UTF-8">
+    <!--    <meta name="viewport" content="user-scalable=no, width=device-width, initial-scale=1, maximum-scale=1, minimal-ui" />-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="copyright" content="moitvivt.ru">
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(87351421, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/87351421" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+    <title>Извлечение морфологических признаков технических систем из русскоязычных патентов по деревьям зависимостей</title>
+
+    <link href="/assets/caa37650/css/bootstrap.css" rel="stylesheet">
+<link href="/css/style.css?v1.34" rel="stylesheet">
+<link href="/css/plugins/font-awesome.min.css?v=0.22" rel="stylesheet">
+</head>
+
+<body>
+                         <div class="dangen-lable"  style="background: #f9fbc1;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="dangen-lable__container">
+                            <span class="dangen-lable__icon">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M14 25.6667C7.55672 25.6667 2.33337 20.4434 2.33337 14C2.33337 7.55672 7.55672 2.33337 14 2.33337C20.4434 2.33337 25.6667 7.55672 25.6667 14C25.6667 20.4434 20.4434 25.6667 14 25.6667ZM12.8334 8.16671V15.1667H15.1667V8.16671H12.8334ZM14 19.8334C13.1946 19.8334 12.5417 19.1805 12.5417 18.375C12.5417 17.5696 13.1946 16.9167 14 16.9167C14.8055 16.9167 15.4584 17.5696 15.4584 18.375C15.4584 19.1805 14.8055 19.8334 14 19.8334Z"
+                                    fill="#721C24" />
+                                </svg>
+                            </span>
+                            <span class="dangen-lable__content">Работая с сайтом, я даю свое согласие на использование файлов cookie. Это необходимо для
+            нормального функционирования сайта, показа целевой рекламы и анализа трафика.
+            Статистика использования сайта обрабатывается системой Яндекс.Метрика</span>
+                            <div class="dangen-lable__btn btn-small btn-green mt-2 mr-2" id="btn_cookie" style="cursor: pointer">Принять</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+                 
+    
+    <header class="header">
+        <div class="container">
+            <div class="row align-items-end">
+                <div class="col-xl-10 col-lg-9 col-md-12">
+                    <div class="header__left">
+                        <a class="header__left-logo" href="http://moitvivt.ru/"><img src="/images/logo.svg" alt="" /></a>
+                        <div class="header__left-name"><span class="name-top">Научный журнал Моделирование, оптимизация и информационные технологии</span><span class="name-bottom">The scientific journal Modeling, Optimization and Information Technology</span></div>
+                        <div class="header__menu-mobile">
+                                             <a href="/en/journal/article?id=1246&amp;class=country-mobile"><img src="/images/icon/uk.svg" alt="" /></a>             
+                            <a class="lk-mobile" href="/lk"> <img src="/images/icon/user.svg" alt="" /></a>
+                                                          
+                            <div class="burger-mobile article-card" data-order="2">
+                                <div class="burger-mobile__item"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-2 col-lg-3">
+                    <div class="header__right">
+                        <div class="header__right-title">cетевое издание <br /> issn 2310-6018</div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-xl-10 col-lg-12 col-md-12">
+                    <div class="header__nav">
+                        <!-- <div class="header__nav-menu article-card" data-order="2">
+                            <div class="burger"> </div>
+                        </div> -->
+                        <a class="header__nav-item" href="http://moitvivt.ru/">Главная</a>
+                        <a class="header__nav-item" href="/about">О журнале                        <a class="header__nav-item" href="/journal">Текущий выпуск </a>
+                        <a class="header__nav-item" href="/archive">Архив</a>
+                        <a class="header__nav-item" href="/authors-guide">Авторам</a>
+                        <a class="header__nav-item" href="/editorial-board">Редакционная коллегия</a>
+                         
+                            <div class="header__nav-left"><span class="age">12+</span>
+                                <a href="/en/journal/article?id=1246&amp;class=country"><img src="/images/icon/uk.svg" alt="" /></a>                                
+                                <a class="lk" href="/lk" tooltip="Войти в личный кабинет" flow="down"> <img src="/images/icon/user.svg" alt="" /></a>
+                          
+                     
+                                
+                                
+                            </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-xl-10 col-lg-9">
+                    <div class="header__search">
+                        <form id="w0" class="" action="/journal/search" method="get" style="">                        <button class="icon-search" type="submit"> <img src="/images/icon/search.svg" alt="" /></button>
+                                                 <input type="text" class="form-control" name="text" required="required">
+                        
+                        </form>
+                    </div>
+                </div>
+                <div class="col-xl-2 col-lg-3">
+                                        <div class="header__article"><a class="btn-header" href="/lk/articles">отправить<br />статью 
+                             </a></div>
+                                    </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="popup" data-order="2">
+        <div class="popup-inner">
+            <div class="popup-content">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="menu-header">
+                                <div class="menu-header__logo"><img src="/images/logo.svg" alt="http://moitvivt.ru/" /></div>
+                                <div class="menu-header__close">
+                                    <div class="popup-cross"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-list">
+                        <div class="row">
+                            <div class="col-xl-6 col-lg-6 col-md-12">
+                                <a class="menu-list__item" href="/editorial-board/editor-in-chief">Главный редактор</a>
+                                <a class="menu-list__item" href="/about">О журнале</a>
+                                <a class="menu-list__item" href="/authors-guide">Авторам</a></div>
+                            <div class="col-xl-6 col-lg-6 col-md-12"><a class="menu-list__item" href="/journal">Текущий выпуск </a>
+                                <a class="menu-list__item" href="/editorial-board">Редакционная коллегия</a>
+                                <a class="menu-list__item" href="/archive">Архив</a></div>
+<!--                                <a class="menu-list__item" href="/journal/metadata">Метаданные статей за 2 года</a>-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+                    </div>
+    
+<div class="wrapper">
+    <section class="article">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-xl-9 col-lg-9">
+
+
+
+                    <h1 class="article-caption"><strong>
+                                                            <h3><strong>Извлечение морфологических признаков технических систем из русскоязычных патентов по деревьям зависимостей</strong></h3>
+                                                    </strong></h1>
+                    <div class="article__id">
+                                                            <a class="article__id-item" href="https://orcid.org/0000-0001-5044-9787"> <span class="id"> <span class="id-name">id</span></span><span class="name">Васильев С.С., </span></a>
+                                                                    <a class="article__id-item" href="https://orcid.org/0000-0002-4684-1011"> <span class="id"> <span class="id-name">id</span></span><span class="name">Коробкин Д.М., </span></a>
+                                                                    <span class="name"> Фоменков С.А.&nbsp; </span> 
+                                    
+                    </div>
+                    <div class="article__udk">
+                        <p><strong>УДК 004.853<br/>DOI: 10.26102/2310-6018/2022.39.4.006</strong></p>
+                    </div>
+                                             
+                    <div class="article__tabs">
+                        <ul class="tabs">
+                            <li class="active" rel="tab1">Аннотация</li>
+                            <li rel="tab2">Список литературы</li>
+                            <li rel="tab3">Об авторах</li>
+                        </ul>
+                        <div class="tab_container">
+                            <div class="d_active tab_drawer_heading" rel="tab1"></div>
+                            <div class="tab_content" id="tab1">
+                                                                <p style="text-align: justify">В статье представлена методология извлечения морфологических признаков технических систем в виде компонентов устройства и связей между ними. Объектом анализа для извлечения данных выступает главный пункт формулы изобретения в текстах русскоязычных патентов. Информация о компонентах устройства является наиболее фундаментальной и важной и может использоваться во множестве задач анализа патентного массива, а поиск эффективных подходов по извлечению такой информации все еще продолжается. В настоящем исследовании областью применения указанных данных рассматривается направление автоматизированного изобретательства. Целью работы являлся анализ качества извлечения данных по деревьям зависимостей для русского языка. Деревья зависимостей являются результатом работы систем синтаксической разметки естественного языка. Для сравнения были выбраны следующие синтаксические анализаторы: UdPipe, Stanza, DeepPavlov и spaCy. Выходные данные представлены в виде семантических структур SAO (Subject-Action-Object). Дана оценка качества извлечения данных с помощью метрик точности (precision), полноты (recall) и F1-меры. Для этого вручную было размечено 20 патентных формул с 252 структурами SAO. При текущих методологических ограничениях из тестовой выборки в лучшем случае удалось извлечь 79 % связок SAO в терминах метрики recall при нестрогой оценке данных, т. е. без учета полноты именных групп субъекта и объекта. Значение F1-меры по инструментам несколько ниже и находится в пределах от 48 % до 66 % в зависимости от типа оценки. Сделаны общие выводы по текущему уровню работы синтаксических анализаторов в рамках исследуемой области применения. Материалы статьи представляют практическую ценность при проработке эффективных подходов извлечения структурированных данных из русскоязычного патентного массива.</p>
+                                
+                            </div>
+                            <div class="tab_drawer_heading" rel="tab2"> </div>
+                            <div class="tab_content" id="tab2" style="word-wrap: break-word;" >
+                                                                            <p>1. Li X., Song H., Zhang X., Xu Q. Fine-grained Construction of Semantic Technology Network for Technology Evolution Analysis. Proc. of the 3rd International Conference on Computer Science and Application Engineering. 2019:1–7. DOI: 10.1145/3331453.3361638.</p>
+                                        
+                                                                                    <p>2. You H., Li M., Hipel K.W. et al. Development trend forecasting for coherent light generator technology based on patent citation network analysis. Scientometrics. 2017;111:297–315. DOI: 10.1007/s11192-017-2252-y.</p>
+                                        
+                                                                                    <p>3. Kim S., Yoon B. Patent infringement analysis using a text mining technique based on SAO structure. Computers in Industry. 2021;125:103379. DOI: 10.1016/j.compind.2020.103379.</p>
+                                        
+                                                                                    <p>4. Feng L., Niu Y., Wang J. Development of Morphology Analysis-Based Technology Roadmap Considering Layer Expansion Paths: Application of TRIZ and Text Mining. Applied Sciences. 2020;10(23):8498. DOI: 10.3390/app10238498.</p>
+                                        
+                                                                                    <p>5. Liu L., Li Y., Xiong Y., Cavallucci, D. A new function-based patent knowledge retrieval tool for conceptual design of innovative products. Computers in Industry. 2020;115:103154. DOI: 10.1016/j.compind.2019.103154.</p>
+                                        
+                                                                                    <p>6. Зарипова В.М., Петрова И.Ю., Цырульников Е.С. Классификация автоматизированных систем поддержки инновационных процессов на предприятии (Computer Aided Innovation – CAI). Прикаспийский журнал: управление и высокие технологии. 2012;1(17):26–35. Доступно по: https://elibrary.ru/download/elibrary_17708904_61173989.pdf (дата обращения: 20.10.2022).</p>
+                                        
+                                                                                    <p>7. Васильев С.С., Коробкин Д.М., Фоменков С.А. Метод формирования информационного обеспечения синтеза новых технических решений на основе анализа патентного массива. Часть 1. Вестник компьютерных и информационных технологий. 2021;18(11):3–12. DOI: 10.14489/vkit.2021.11.pp.003-012.</p>
+                                        
+                                                                                    <p>8. Boting G., Wenqing W. Open Relation Extraction in Patent Claims with a Hybrid Network. Wireless Communications and Mobile Computing. 2021;2021(1):1–7. DOI: 10.1155/2021/5547281.</p>
+                                        
+                                                                                    <p>9. Yang S.-Y., Soo V.-W. Extract conceptual graphs from plain texts in patent claims. Engineering Applications of Artificial Intelligence. 2012;25(4):874–887. DOI: 10.1016/j.engappai.2011.11.006</p>
+                                        
+                                                                                    <p>10. Lyashevskaya O.N., Shavrina T.O., Trofimov I.V., Vlasova N.A. Grameval 2020 Shared Task: Russian Full Morphology And Universal Dependencies Parsing. Proc. of the International Conference «Dialogue 2020». 2020:553–569. DOI: 10.28995/2075-7182-2020-19-553-569.</p>
+                                        
+                                                                                    <p>11. Ki W., Kim K. Generating Information Relation Matrix Using Semantic Patent Mining for Technology Planning: A Case of Nano-Sensor. IEEE Access. 2017;5:26783–26797. DOI: 10.1109/access.2017.2771371.</p>
+                                        
+                                                                                    <p>12. Lin W., Liu X., Xiao R. Research on Product Core Component Acquisition Based on Patent Semantic Network. Entropy (Basel). 2022;24(4):549. DOI: 10.3390/e24040549.</p>
+                                        
+                                                                                    <p>13. Honnibal M., Montani I. spaCy 2: Natural language understanding with Bloom embeddings, convolutional neural networks and incremental parsing. To appear. 2017.</p>
+                                        
+                                                                                    <p>14. Yindi S., Wei L., Guozhong C., Qingjin P., Jianjie G., Jiaming F. Effective design knowledge abstraction from Chinese patents based on a meta-model of the patent design knowledge graph. Computers in Industry. 2022;142:103749. DOI: 10.1016/j.compind.2022.103749.</p>
+                                        
+                                                                                    <p>15. Krestel R., Chikkamath R., Hewel C., Risch J. A survey on deep learning for patent analysis. World Patent Information. 2021;65:102035. DOI: 10.1016/j.wpi.2021.102035.</p>
+                                        
+                                                                                    <p>16. Chen L., Xu S., Zhu L., Zhang J., Lei X., Yang G. A deep learning based method for extracting semantic information from patent documents. Scientometrics. 2020;125:289–312. DOI: 10.1007/s11192-020-03634-y.</p>
+                                        
+                                                                                    <p>17. Xueqiang L., Xiangru L., Xindong Y., Zhian D., Junmei H. Relation Extraction Toward Patent Domain Based on Keyword Strategy and Attention+BiLSTM Model (Short Paper). Proc. of the 15th EAI International Conference, CollaborateCom. 2019. DOI: 10.1007/978-3-030-30146-0_28.</p>
+                                        
+                                                                                    <p>18. Kolesnikova V., Korobkin D., Fomenkov S., Rayushkin E., Glushkin V. The Analysis of Technology Development Trends Based on the Network Semantic Structure «Subject-Action-Object». Cyber-Physical Systems: Intelligent Models and Algorithms. Studies in Systems, Decision and Control. 2022;417:43–53. DOI: 10.1007/978-3-030-95116-0_4.</p>
+                                        
+                                                                                    <p>19. Straka M., Hajič J., Straková J. UDPipe: Trainable Pipeline for Processing CoNLL-U Files Performing Tokenization, Morphological Analysis, POS Tagging and Parsing. Proc. of the Tenth International Conference on Language Resources and Evaluation (LREC&#039;16). 2016:4290–4297. Доступно по: https://aclanthology.org/L16-1680.pdf (дата обращения: 20.10.2022).</p>
+                                        
+                                                                                    <p>20. Qi P., Zhang Y., Zhang Y., Bolton J., Manning C.D. Stanza: A Python Natural Language Processing Toolkit for Many Human Languages. Association for Computational Linguistics (ACL) System Demonstrations. 2020. Доступно по: https://nlp.stanford.edu/pubs/qi2020stanza.pdf (дата обращения: 20.10.2022).</p>
+                                        
+                                                                                    <p>21. Burtsev M. et al. DeepPavlov: Open-Source Library for Dialogue Systems. Proc. of ACL 2018, System Demonstrations. 2018:122–127. DOI: 10.18653/v1/P18-4021.</p>
+                                        
+                                        
+                            </div>
+                            <div class="tab_drawer_heading" rel="tab3"></div>
+                            <div class="tab_content" id="tab3">
+                                                                            <div class="tab-item-author">
+                                                <p> <strong>Васильев Сергей Сергеевич</strong><br/>                                                                                                     </p>
+                                                <p>
+                                                                                                                                                            <a href="https://orcid.org/0000-0001-5044-9787">ORCID | </a>                                                                                                    </p>
+                                                <p>Волгоградский государственный технический университет <br></p>
+                                                Волгоград, Российская Федерация</p>
+                                            </div>
+
+                                            <p> 
+
+                                            
+                                                                                        <div class="tab-item-author">
+                                                <p> <strong>Коробкин Дмитрий Михайлович</strong><br/>кандидат технических наук, доцент                                                                                                    </p>
+                                                <p>
+                                                                                                                                                            <a href="https://orcid.org/0000-0002-4684-1011">ORCID | </a>                                                                                                    </p>
+                                                <p>Волгоградский государственный технический университет <br></p>
+                                                Волгоград, Российская Федерация</p>
+                                            </div>
+
+                                            <p> 
+
+                                            
+                                                                                        <div class="tab-item-author">
+                                                <p> <strong>Фоменков Сергей Алексеевич</strong><br/>доктор технических наук, профессор                                                                                                    </p>
+                                                <p>
+                                                                                                                                                                                                                                                                </p>
+                                                <p>Волгоградский государственный технический университет <br></p>
+                                                Волгоград, Российская Федерация</p>
+                                            </div>
+
+                                            <p> 
+
+                                            
+                                                                        </div>
+                        </div>
+                    </div>
+
+
+
+
+
+<div class="article__article">
+                        <article>
+                            <p style="text-align: justify"><strong> Ключевые слова:</strong> 
+                                патент, извлечение данных, компоненты устройств, деревья зависимостей, SAO                          
+                        </p>
+                        
+                                                          <p style="text-align: justify"><strong>Источники финансирования: </strong> Исследование выполнено за счет гранта Российского научного фонда № 22-21-20125, https://rscf.ru/project/22-21-20125/, и Администрации Волгоградской области.</p>                                    
+                                                        
+                     
+                        
+                        </article>
+                    </div>
+
+                    <div class="article__article">
+                        <article>
+                            <p style="text-align: justify"><strong> Для цитирования:</strong> 
+                                                            Васильев С.С., Коробкин Д.М., Фоменков С.А. Извлечение морфологических признаков технических систем из русскоязычных патентов по деревьям зависимостей. Моделирование, оптимизация и информационные технологии. 2022;10(4). URL: https://moitvivt.ru/ru/journal/article?id=1246 DOI: 10.26102/2310-6018/2022.39.4.006                                     
+                                                        </p>
+                       
+                          <span class="name"> © Васильев С.С., Коробкин Д.М., Фоменков С.А.   Статья опубликована на условиях лицензии <a href="https://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NS 4.0)</a></span> 
+                        </article>
+                    </div>
+                    <div class="article__icon"><span class="article__icon-eye"><svg width="30" height="22" viewBox="0 0 30 22" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.198692 10.1294C3.46035 3.3911 8.39068 0 15 0C21.6128 0 26.5397 3.3911 29.8013 10.1328C29.9321 10.4045 30 10.7012 30 11.0017C30 11.3021 29.9321 11.5989 29.8013 11.8706C26.5397 18.6089 21.6093 22 15 22C8.38724 22 3.46035 18.6089 0.198692 11.8672C-0.0662308 11.3206 -0.0662308 10.6862 0.198692 10.1294ZM15 19.5706C20.5496 19.5706 24.6129 16.8104 27.4789 11C24.6129 5.18957 20.5496 2.42945 15 2.42945C9.45038 2.42945 5.38707 5.18957 2.52107 11C5.38363 16.8104 9.44694 19.5706 15 19.5706ZM15.1376 5.06135C18.4819 5.06135 21.193 7.72025 21.193 11C21.193 14.2798 18.4819 16.9387 15.1376 16.9387C11.7934 16.9387 9.08224 14.2798 9.08224 11C9.08224 7.72025 11.7934 5.06135 15.1376 5.06135ZM15.1376 14.7791C17.2673 14.7791 18.9911 13.0887 18.9911 11C18.9911 8.91135 17.2673 7.22086 15.1376 7.22086C13.0079 7.22086 11.2842 8.91135 11.2842 11C11.2842 13.0887 13.0079 14.7791 15.1376 14.7791Z" fill="#0047FF"></path></svg>
+                            <span class="number">1501</span></span>
+                    </div>
+                                            <div class="article__next">
+                            <p><a href="/journal/pdf?id=1246" >Полный текст статьи в PDF</a></p>
+                           <p> <a href="/journal/jats?id=1246">Скачать JATS XML</a></p>
+
+                        </div>
+                                                                   <p>Поступила в редакцию 20.10.2022</p>                       <p>Поступила после рецензирования 15.11.2022</p>                       <p>Принята к публикации 25.11.2022</p>                       <p>Опубликована 31.12.2022</p>
+                       
+                                             
+                </div>
+                <div class="col-xl-3 col-lg-3">
+                    <div class="sidebar-nav">
+
+                        <div class="sidebar-nav">
+                            <a class="sidebar-nav__item" href="/journal">Текущий выпуск</a>
+                            <a class="sidebar-nav__item" href="/archive">предыдущие выпуски</a>
+                            <a class="sidebar-nav__item" href="/journal/all">все публикации</a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+</div>
+
+
+
+    <footer class="footer">
+        <div class="footer__top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-3 col-lg-5 col-md-6 col-sm-6 col-xs-12">
+                        <div class="footer__top-logo"><img src="/images/logo-footer.svg" alt="" /></div>
+                        <div class="footer__top-adress">
+                                                     <span class="info-adress">394043, г. Воронеж, <br /> ул. Ленина, 73а</span>
+                                                    
+                        
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-7 col-md-6 col-sm-6 col-xs-12">
+                        <div class="flex-order">
+                            <div class="footer__top-icon">
+                                
+                            </div>
+                            <div class="footer__top-phone"><a class="email" href="">moit@vivt.ru</a><a class="phone" href="">8 (473) 20-20-420, доб. 6131</a></div>
+                        </div>
+                    </div>
+                    <div class="col-xl-6 col-gl-12">
+                        <div class="footer__top-logo-partner">
+                            <div class="logo-partner__top">
+                                <div class="logo-partner__top-item"><img src="/images/logo/1.png" alt="" /></div>
+                                <div class="logo-partner__top-item"><img src="/images/logo/7.png" alt="" width="100px" /></div>
+                                <div class="logo-partner__top-item"><img src="/images/logo/3.png" alt="" /></div>
+                            </div>
+                            <div class="logo-partner__bottom">
+                                <div class="logo-partner__bottom-item"><img src="/images/logo/4.png" alt="" /></div>
+                                <div class="logo-partner__bottom-item"><img src="/images/logo/5.png" alt="" /></div>
+                                <div class="logo-partner__bottom-item"><img src="/images/logo/6.png" alt="" /></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row" style = "margin-top:30px;">
+                    <div class="col-md-12">
+                                                    <p><a href="/downloads/politika_pers_moit.pdf" style = "margin-top:200px; color: #ffffff">Политика в отношении обработки персональных данных научного журнала «Моделирование, оптимизация и информационные технологии»</a></p>
+                                                 
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-12 col-gl-12">
+                                                 <div class="footer__bottom-copirate">Все права защищены. © 2013-2026 Научный журнал "Моделирование, оптимизация и информационные технологии" - Сетевое издание</div>
+                                                      
+                             
+
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/assets/2f14cac2/jquery.js"></script>
+<script src="/assets/2b078493/yii.js"></script>
+<script src="/js/main.js?v0.52"></script>
+<script src="/js/plugins/slick/slick.js?v0.01"></script>
+<script src="/js/plugins/jquery.waterwheelCarousel.min.js?v0.01"></script>
+<script src="/js/plugins/jquery.cookie.js"></script>
+<script src="/assets/2b078493/yii.activeForm.js"></script>
+<script>jQuery(function ($) {
+                
+
+            $("#btn_cookie").click(function() {
+         $.cookie("moit_cookie","moit_cookie", { expires: 365 });
+   
+            $(".dangen-lable").hide();
+        });
+jQuery('#w0').yiiActiveForm([], []);
+});</script>
+</body>
+
+</html>

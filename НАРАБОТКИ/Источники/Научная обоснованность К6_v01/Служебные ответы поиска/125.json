@@ -1,0 +1,231 @@
+{
+  "IDFE": "125",
+  "name": "Закон Дюлонга-Пти",
+  "query": "Dulong Petit law",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1021/ed037p545",
+      "title": "The law of Dulong and Petit",
+      "authors": [
+        "Robert K. Fitzgerel",
+        "Frank H. Verhoek"
+      ],
+      "journal": "Journal of Chemical Education",
+      "published": [
+        [
+          1960,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ed037p545",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dulong",
+        "petit"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/ardp.18772110313",
+      "title": "Zum Gesetze von Dulong und Petit",
+      "authors": [],
+      "journal": "Archiv der Pharmazie",
+      "published": [
+        [
+          1877,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1002/ardp.18772110313",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                9,
+                18
+              ]
+            ],
+            "date-time": "2006-09-18T00:00:00Z",
+            "timestamp": 1158537600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 47376,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dulong",
+        "petit"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.55767/2451.6007.v35.n2.43738",
+      "title": "A prova teórica de Boltzmann da lei de Dulong-Petit: “Uma perspectiva histórica”; Boltzmann theoretical proof of Dulong-Petit law: “A historical perspective”",
+      "authors": [
+        "Pedro S. Rosa",
+        "Aguinaldo R. de Souza"
+      ],
+      "journal": "Revista de Enseñanza de la Física",
+      "published": [
+        [
+          2023,
+          12,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.55767/2451.6007.v35.n2.43738",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://revistas.unc.edu.ar/index.php/revistaEF/article/download/43738/43884",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                12,
+                19
+              ]
+            ],
+            "date-time": "2023-12-19T00:00:00Z",
+            "timestamp": 1702944000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "dulong",
+        "petit"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0021364010200087",
+      "title": "Second wind of the Dulong-Petit law at a quantum critical point",
+      "authors": [
+        "V. A. Khodel",
+        "J. W. Clark",
+        "V. R. Shaginyan",
+        "M. V. Zverev"
+      ],
+      "journal": "JETP Letters",
+      "published": [
+        [
+          2010,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0021364010200087",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1134/S0021364010200087.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2010-10-01T00:00:00Z",
+            "timestamp": 1285891200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dulong",
+        "petit"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/andp.18932840410",
+      "title": "Ueber das Gesetz von Dulong und Petit",
+      "authors": [
+        "F. Richarz"
+      ],
+      "journal": "Annalen der Physik",
+      "published": [
+        [
+          1893,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1002/andp.18932840410",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                3,
+                16
+              ]
+            ],
+            "date-time": "2006-03-16T00:00:00Z",
+            "timestamp": 1142467200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 41346,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dulong",
+        "petit"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

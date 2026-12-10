@@ -1,0 +1,214 @@
+{
+  "IDFE": "277",
+  "name": "Электролюминесценция",
+  "query": "electroluminescence",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0038-1101(63)90091-1",
+      "title": "Electroluminescence",
+      "authors": [
+        "J.R. Drabble"
+      ],
+      "journal": "Solid-State Electronics",
+      "published": [
+        [
+          1963,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0038-1101(63)90091-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1963,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1963-05-01T00:00:00Z",
+            "timestamp": -210556800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1126/science.129.3348.544",
+      "title": "Electroluminescence",
+      "authors": [
+        "K. H. Butler"
+      ],
+      "journal": "Science",
+      "published": [
+        [
+          1959,
+          2,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.1126/science.129.3348.544",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3061329",
+      "title": "Electroluminescence",
+      "authors": [
+        "Erwin F. Lowry"
+      ],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1953,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3061329",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/6/7/4/7491689/4_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/mspec.1964.6500465",
+      "title": "Electroluminescence",
+      "authors": [
+        "Lester W. Strock"
+      ],
+      "journal": "IEEE Spectrum",
+      "published": [
+        [
+          1964,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1109/mspec.1964.6500465",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1964,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1964-11-01T00:00:00Z",
+            "timestamp": -163036800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1964,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1964-11-01T00:00:00Z",
+            "timestamp": -163036800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1964,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1964-11-01T00:00:00Z",
+            "timestamp": -163036800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0075.196110g.0259",
+      "title": "ELECTROLUMINESCENCE",
+      "authors": [
+        "M.V. Fok"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1961
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0075.196110g.0259",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

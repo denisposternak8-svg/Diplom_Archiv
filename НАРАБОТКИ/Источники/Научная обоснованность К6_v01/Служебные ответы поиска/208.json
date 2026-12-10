@@ -1,0 +1,215 @@
+{
+  "IDFE": "208",
+  "name": "Обратный закон Гука",
+  "query": "elastic deformation Hooke law",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1029/jb084ib13p07510",
+      "title": "An effective stress law for anisotropic elastic deformation",
+      "authors": [
+        "M. M. Carroll"
+      ],
+      "journal": "Journal of Geophysical Research: Solid Earth",
+      "published": [
+        [
+          1979,
+          12,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1029/jb084ib13p07510",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1029%2FJB084iB13p07510",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                12,
+                7
+              ]
+            ],
+            "date-time": "2012-12-07T00:00:00Z",
+            "timestamp": 1354838400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 12051,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "deforma",
+        "elastic"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1142/s0217732312500666",
+      "title": "TWIST DEFORMATION OF DOUBLY ENLARGED NEWTON–HOOKE HOPF ALGEBRA",
+      "authors": [
+        "MARCIN DASZKIEWICZ"
+      ],
+      "journal": "Modern Physics Letters A",
+      "published": [
+        [
+          2012,
+          4,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.1142/s0217732312500666",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "deforma",
+        "hooke"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01448387",
+      "title": "Elastic plastic deformation",
+      "authors": [
+        "Robert Hardt",
+        "David Kinderlehrer"
+      ],
+      "journal": "Applied Mathematics &amp; Optimization",
+      "published": [
+        [
+          1983,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01448387",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01448387.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1983,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1983-06-01T00:00:00Z",
+            "timestamp": 423273600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "deforma",
+        "elastic"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9120/6/3/316",
+      "title": "Hooke",
+      "authors": [
+        "E Deeson"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1971,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/6/3/316",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "hooke"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1029/jb076i026p06414",
+      "title": "An exact effective stress law for elastic deformation of rock with fluids",
+      "authors": [
+        "Amos Nur",
+        "J. D. Byerlee"
+      ],
+      "journal": "Journal of Geophysical Research",
+      "published": [
+        [
+          1971,
+          9,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1029/jb076i026p06414",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2015-09-01T00:00:00Z",
+            "timestamp": 1441065600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 16062,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "deforma",
+        "elastic"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

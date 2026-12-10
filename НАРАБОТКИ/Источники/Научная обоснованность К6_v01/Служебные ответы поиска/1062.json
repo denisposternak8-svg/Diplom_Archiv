@@ -1,0 +1,156 @@
+{
+  "IDFE": "1062",
+  "name": "Разгрузка горного массива многократным гидроотжимом",
+  "query": "Разгрузка горного массива многократным гидроотжимом",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25635/2313-1586.2019.02.035",
+      "title": "АЛГОРИТМИЧЕСКОЕ ОБЕСПЕЧЕНИЕ ВЫДЕЛЕНИЯ ОПАСНЫХ УЧАСТКОВ ГОРНОГО МАССИВА",
+      "authors": [
+        "А.В. Гладырь",
+        "А.В. Сидляр"
+      ],
+      "journal": "Проблемы недропользования",
+      "published": [
+        [
+          2019,
+          7,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.25635/2313-1586.2019.02.035",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горного",
+        "массива"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26516/2541-9641.2022.4.122",
+      "title": "Высокогорные формы рельефа горного массива Мунку-Сардык",
+      "authors": [
+        "",
+        "S.N. Kovalenko",
+        "I.I. Gergenov",
+        ""
+      ],
+      "journal": "Geology and Environment",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.26516/2541-9641.2022.4.122",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горного",
+        "массива"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2023.45.78.001",
+      "title": "МЕТОД ЗОНИРОВАНИЯ ГОРНОГО МАССИВА ПО ФАКТОРУ ГЕОЛОГИЧЕСКИХ УСЛОВИЙ",
+      "authors": [
+        "Ю.М. ИГНАТОВ",
+        "Г.Н. Роут",
+        "И.Л. Харитонов",
+        "М.Ю. Игнатов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2023,
+          12,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2023.45.78.001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горного",
+        "массива"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31241/fns.2019.16.127",
+      "title": "К исследованию годичной динамики температуры почв хибинского горного массива",
+      "authors": [
+        "",
+        "И.М. Штабровская",
+        "И.В. Зенкова"
+      ],
+      "journal": "Труды Ферсмановской научной сессии ГИ КНЦ РАН",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.31241/fns.2019.16.127",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горного",
+        "массива"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25635/2313-1586.2025.03.084",
+      "title": "ГЕОДИНАМИЧЕСКАЯ ДИАГНОСТИКА ПОДРАБОТАННОГО ГОРНОГО МАССИВА С ИСПОЛЬЗОВАНИЕМ РАДОНОМЕТРИИ",
+      "authors": [
+        "Т.Ш. Далатказин",
+        "П.И. Зуев"
+      ],
+      "journal": "Проблемы недропользования",
+      "published": [
+        [
+          2025,
+          10,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.25635/2313-1586.2025.03.084",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горного",
+        "массива"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

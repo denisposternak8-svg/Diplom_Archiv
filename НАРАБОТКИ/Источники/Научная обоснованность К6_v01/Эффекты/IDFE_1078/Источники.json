@@ -1,0 +1,171 @@
+{
+  "IDFE": "1078",
+  "name": "Разрушение твердого материала замораживанием воды и нагреванием стержней",
+  "text": "В твердом материале (блоке) по направлению проектируемого раскола бурят отверстия (шпуры) и заполняют их водой. Размещают в воде предварительно охлажденные (например, в среде жидкого азота) стержни, выполненные с возможностью увеличения поперечного сечения при нагревании выше темперетуры охлаждения. Вода охлаждается и замерзает, одновременно нагревается стержень. Увеличиваясь в объеме, лед и стержень оказывают распорное воздействие на стенки отверстия, разрушая материал.",
+  "textInp": "Коэффициент теплового расширения стержня (К**-1).",
+  "textObj": "Твердое тело в контакте с водой и предварительно охлажденными стержнями.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Увеличение выше предела прочности твердого тела.",
+  "query": "Разрушение твердого материала замораживанием воды и нагреванием стержней",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0235711924020025",
+      "title": "Квазихрупкое разрушение ферромагнитного материала в магнитном поле",
+      "authors": [
+        "А. Н. Болотов",
+        "Л. Е. Афанасьева",
+        "В. И. Гультяев",
+        "А. А. Алексеев"
+      ],
+      "journal": "Problemy mašinostroeniâ i nadežnosti mašin",
+      "published": [
+        [
+          2024,
+          9,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0235711924020025",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0235-7119/article/viewFile/264624/243486",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.46573/2658-5030-2024-2-15-22",
+      "title": "ВЛИЯНИЕ МАГНИТНОГО ПОЛЯ НА ХРУПКОЕ РАЗРУШЕНИЕ ФЕРРОМАГНИТНОГО МАТЕРИАЛА",
+      "authors": [
+        "А.Н. БОЛОТОВ"
+      ],
+      "journal": "Вестник Тверского государственного технического университета. Серия Технические науки",
+      "published": [
+        [
+          2024,
+          5,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.46573/2658-5030-2024-2-15-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s004036362007005x",
+      "title": "Выбор фильтрующего материала механического фильтра для очистки воды после известкования",
+      "authors": [
+        "А. А. Пантелеев",
+        "С. В. Аладушкин",
+        "А. С. Касаточкин",
+        "М. М. Шилов",
+        "Ю. В. Чудова"
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s004036362007005x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "воды",
+        "материа"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0320791919020102",
+      "title": "Пространственное разрешение акустической микроскопии при визуализации границ раздела в объеме твердого материала",
+      "authors": [
+        "Е. С. Мороков",
+        "В. М. Левин"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0320791919020102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "твердог"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0015323021030141",
+      "title": "Синтез и свойства композиционного материала на основе твердого раствора (V,Cr)AlC",
+      "authors": [
+        "А. Е. Сычёв",
+        "В. А. Горшков",
+        "А. В. Карпов",
+        "Н. В. Сачкова",
+        "И. Д. Ковалёв",
+        "А. Ф. Беликова"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0015323021030141",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "твердог"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

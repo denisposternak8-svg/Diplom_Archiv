@@ -1,0 +1,167 @@
+{
+  "IDFE": "1195",
+  "name": "Изменение температуры кристаллизации аморфных сплавов приоблучении",
+  "query": "Изменение температуры кристаллизации аморфных сплавов приоблучении",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0044453724030139",
+      "title": "Особенности кристаллизации аморфных сплавов Al–Ni–Co – редкоземельные металлы",
+      "authors": [
+        "Б. А. Русанов",
+        "В. Е. Сидоров"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2024,
+          10,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044453724030139",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0044-4537/article/viewFile/265507/244418",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2020.06.49332.31m",
+      "title": "Особенности кристаллизации аморфных сплавов TiNiCu с высоким содержанием меди",
+      "authors": [
+        "А.В. Шеляков",
+        "Н.Н. Ситников",
+        "И.А. Хабибуллина",
+        "Р.В. Сундеев",
+        "О.Н. Севрюков"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.06.49332.31m",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.11.45066.142",
+      "title": "Изменение структуры аморфных сплавов под действием высокого давления",
+      "authors": [
+        "Г.Е. Абросимова",
+        "А.С. Аронин"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.11.45066.142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аморфны",
+        "изменен",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323014020119",
+      "title": "О зависимости точки Кюри аморфных сплавов от температуры отжига",
+      "authors": [
+        "Б. А. Корниенков",
+        "М. А. Либман",
+        "Э. И. Эстрин"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014020119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0002337x1912011x",
+      "title": "Особенности кристаллизации и электросопротивление аморфных сплавов Al–Ni–Co–Nd(Sm)",
+      "authors": [
+        "Б. А. Русанов",
+        "В. Е. Сидоров",
+        "П. Швец",
+        "П. Швец ст.",
+        "Д. Яничкович",
+        "С. А. Петрова"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002337x1912011x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

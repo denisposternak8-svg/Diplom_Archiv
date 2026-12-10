@@ -1,0 +1,278 @@
+{
+  "IDFE": "117",
+  "name": "Первый закон Фика",
+  "text": "Если в многокомпонентной системе (растворе) установлен градиент концентрации компонента \"к\" (вещественных частиц сорта \"к\"), то этот градиент со временем в отсутствии внешних сил стремится уменьшиться, т.е. возникает поток частиц \"к\"того сорта (диффузионный поток) от области с высокой концентрацией к области с низкой концентрацией. Согласно первому закону Фика, плотность потока частиц \"к\"-того сорта J(к) пропорциональна их градиенту концентрации grad[N(к)]: J(к) = -D(к)*grad[N(к)]. Коэффициент D(к) называется коэффициентом диффузии частиц сорта \"к\". Он зависит от температуры и в некоторых случаях от концентрации N(к). Первый закон Фика выполняется только для идеальных растворов (бесконечно разбавленных или совершенных). В более общем случае движущая сила, вызывающая пенос вещества \"к\"-того сорта в многокомпонентной системе, определяется градиентом не концентрации, а химического потенциала \"к\"-того компонента. Если вместо концентрации ввести активность а(к) = y(к)*N(к), где y(к) - коэффициент активности, то анализ в рамках термодинамики необратимых процессов приводит к следующему выражению для диффузионного потока: J(к)= -D(к)*[1 + dln{y(к)}/dln{N(к)}]*grad[N(к)]. Множитель в скобках может приводить к диффузии против градиента концентрации, если dln{y(к)}/dln{N(к)} < -1. Это так называемая \"восходящая диффузия\", которая наблюдается, например, в образцах, подвергнутым неоднородным механическим напряжениям.",
+  "textInp": "Градиент концентрации (м**-4). Увеличение.",
+  "textObj": "Идеальный раствор (твердый, жидкий), смесь газов.",
+  "textOut": "Поток микрочастиц. Плотность потока частиц (с**-1*м**-2).Увеличение.",
+  "query": "Fick first law diffusion",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/s10955-018-2187-6",
+      "title": "Fick and Fokker–Planck Diffusion Law in Inhomogeneous Media",
+      "authors": [
+        "D. Andreucci",
+        "E. N. M. Cirillo",
+        "M. Colangeli",
+        "D. Gabrielli"
+      ],
+      "journal": "Journal of Statistical Physics",
+      "published": [
+        [
+          2018,
+          10,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s10955-018-2187-6",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s10955-018-2187-6.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s10955-018-2187-6.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                10,
+                30
+              ]
+            ],
+            "date-time": "2018-10-30T00:00:00Z",
+            "timestamp": 1540857600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffusi",
+        "fick"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/pssb.2221560142",
+      "title": "Generalized Fick Law, Its Microscopic Derivation, and Dispersive Diffusion",
+      "authors": [
+        "Hui‐Fang Deng"
+      ],
+      "journal": "physica status solidi (b)",
+      "published": [
+        [
+          1989,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1002/pssb.2221560142",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                2,
+                19
+              ]
+            ],
+            "date-time": "2006-02-19T00:00:00Z",
+            "timestamp": 1140307200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 5954,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffusi",
+        "fick"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s1359-6462(03)00353-1",
+      "title": "On the ?rationalisation? of Fick?s first law",
+      "authors": [
+        "Z ERDELYI"
+      ],
+      "journal": "Scripta Materialia",
+      "published": [
+        [
+          2003,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s1359-6462(03)00353-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2003-09-01T00:00:00Z",
+            "timestamp": 1062374400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "fick",
+        "first"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0021364007200039",
+      "title": "Generalized Fick law for anomalous diffusion in the multidimensional comb model",
+      "authors": [
+        "V. E. Arkhincheev"
+      ],
+      "journal": "JETP Letters",
+      "published": [
+        [
+          2007,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0021364007200039",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1134/S0021364007200039.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2007,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2007-12-01T00:00:00Z",
+            "timestamp": 1196467200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffusi",
+        "fick"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4028/www.scientific.net/ddf.249.1",
+      "title": "Adolf Fick and Diffusion Equations",
+      "authors": [
+        "Jean Philibert"
+      ],
+      "journal": "Defect and Diffusion Forum",
+      "published": [
+        [
+          2006,
+          1,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.4028/www.scientific.net/ddf.249.1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                1,
+                15
+              ]
+            ],
+            "date-time": "2006-01-15T00:00:00Z",
+            "timestamp": 1137283200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.scientific.net/PolicyAndEthics/PublishingPolicies"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                1,
+                15
+              ]
+            ],
+            "date-time": "2006-01-15T00:00:00Z",
+            "timestamp": 1137283200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.scientific.net/license/TDM_Licenser.pdf"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "diffusi",
+        "fick"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,224 @@
+{
+  "IDFE": "108",
+  "name": "Зависимость силы трения скольжения от силы нормальногодавления",
+  "query": "sliding friction normal force",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.2493/jjspe1933.45.781",
+      "title": "Effective Friction of Sliding Body under Dynamic Normal Force",
+      "authors": [
+        "Kunio KOIZUMI",
+        "Yasuo YOKOYAMA"
+      ],
+      "journal": "Journal of the Japan Society of Precision Engineering",
+      "published": [
+        [
+          1979
+        ]
+      ],
+      "url": "https://doi.org/10.2493/jjspe1933.45.781",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "frictio",
+        "normal",
+        "sliding"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1557/proc-543-51",
+      "title": "Sliding Friction by Atomic Force Microscopy",
+      "authors": [
+        "V. Pasquier",
+        "J. M. Drake"
+      ],
+      "journal": "MRS Proceedings",
+      "published": [
+        [
+          1998
+        ]
+      ],
+      "url": "https://doi.org/10.1557/proc-543-51",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                2,
+                10
+              ]
+            ],
+            "date-time": "2011-02-10T00:00:00Z",
+            "timestamp": 1297296000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 4788,
+          "URL": "https://www.cambridge.org/core/terms"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "force",
+        "frictio",
+        "sliding"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3103/s106836661704002x",
+      "title": "Relative statistic fluctuation of sliding friction force",
+      "authors": [
+        "S. B. Bulgarevich",
+        "M. V. Boiko",
+        "V. A. Feizova"
+      ],
+      "journal": "Journal of Friction and Wear",
+      "published": [
+        [
+          2017,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.3103/s106836661704002x",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.3103/S106836661704002X.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.3103/S106836661704002X.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2017-07-01T00:00:00Z",
+            "timestamp": 1498867200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2017-07-01T00:00:00Z",
+            "timestamp": 1498867200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "frictio",
+        "sliding"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1891174",
+      "title": "Increase in friction force with sliding speed",
+      "authors": [
+        "Rod Cross"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          2005,
+          8,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1891174",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/73/9/812/13111862/812_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "force",
+        "frictio",
+        "sliding"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2320/materia1962.32.435",
+      "title": "Friction Force-Time Map in Repeated Sliding Test.",
+      "authors": [
+        "Kanao Fukuda",
+        "Masanori Ueki"
+      ],
+      "journal": "Bulletin of the Japan Institute of Metals",
+      "published": [
+        [
+          1993
+        ]
+      ],
+      "url": "https://doi.org/10.2320/materia1962.32.435",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "frictio",
+        "sliding"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

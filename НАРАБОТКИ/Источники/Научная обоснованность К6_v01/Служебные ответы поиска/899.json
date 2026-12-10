@@ -1,0 +1,156 @@
+{
+  "IDFE": "899",
+  "name": "Релаксационный магнитоэлектрический эффект в парамагнетике",
+  "query": "Релаксационный магнитоэлектрический эффект в парамагнетике",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s1234567820220085",
+      "title": "МАГНИТОЭЛЕКТРИЧЕСКИЙ ЭФФЕКТ В ПЛЕНКАХ CE3FE5O12",
+      "authors": [
+        "С. С. АПЛЕСНИН",
+        "А. Н. МАСЮГИН",
+        "М. Н. СИТНИКОВ",
+        "В. А. КЕЦКО",
+        "М. Н. СМИРНОВА",
+        "К. И. ЯНУШКЕВИЧ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567820220085",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнито"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2017.06.44406.16488",
+      "title": "Магнитоэлектрический эффект в структуре никель--арсенид галлия--никель",
+      "authors": [
+        "Д.А. Филиппов",
+        "Т.О. Фирсова",
+        "В.М. Лалетин",
+        "Н.Н. Поддубная"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2017.06.44406.16488",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнито"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1234567820120058",
+      "title": "МАГНИТОЭЛЕКТРИЧЕСКИЙ ЭФФЕКТ В ТУННЕЛЬНЫХ МАГНИТОРЕЗИСТИВНЫХ КОНТАКТАХ COFEB/MGO/COFEB",
+      "authors": [
+        "И. Ю. ПАШЕНЬКИН",
+        "М. В. САПОЖНИКОВ",
+        "Н. С. ГУСЕВ",
+        "В. В. РОГОВ",
+        "Д. А. ТАТАРСКИЙ",
+        "А. А. ФРАЕРМАН",
+        "М. Н. ВОЛОЧАЕВ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567820120058",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнито"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2020.11.50109.132",
+      "title": "Магнитоэлектрический эффект в двухслойных композитах с градиентной магнитной фазой",
+      "authors": [
+        "В.Н. Шут",
+        "В.Л. Трубловский",
+        "В.М. Лалетин",
+        "И. Ядройцев"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.11.50109.132",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнито"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2018.02.45407.2391",
+      "title": "Магнитоэлектрический эффект в многослойных структурах арсенид галлия никель-олово-никель",
+      "authors": [
+        "Д.А. Филиппов",
+        "А.А. Тихонов",
+        "В.М. Лалетин",
+        "Т.О. Фирсова",
+        "И.Н. Маничева"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2018.02.45407.2391",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнито"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

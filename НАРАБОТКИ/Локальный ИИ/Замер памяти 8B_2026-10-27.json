@@ -1,0 +1,73 @@
+{
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"input\": \"Электрический ток проходит через проводник\",\n  \"object\": \"проводник\",\n  \"output\": \"нагревается\"\n}"
+        }
+      }
+    ],
+    "created": 1793118037,
+    "model": "C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\НАРАБОТКИ\\Локальный ИИ\\Модели\\Bonsai-8B-Q1_0.gguf",
+    "system_fingerprint": "b10787-73bfe6cc4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 42,
+      "prompt_tokens": 84,
+      "total_tokens": 126,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-RpQ5B4zOhQBdTLJ4nS3SlY9OzhK8Fgrg",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 84,
+      "prompt_ms": 9165.382,
+      "prompt_per_token_ms": 109.11169047619047,
+      "prompt_per_second": 9.164920785625739,
+      "predicted_n": 42,
+      "predicted_ms": 27663.476,
+      "predicted_per_token_ms": 674.7189268292683,
+      "predicted_per_second": 1.482098634314791
+    }
+  },
+  "date": "2026-10-27",
+  "request": {
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "temperature": 0.2,
+    "model": "Bonsai-8B",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Отвечай кратко на русском языке."
+      },
+      {
+        "role": "user",
+        "content": "Из текста «Электрический ток проходит через проводник, и проводник нагревается» выдели входное воздействие, объект и результат. Верни только JSON с ключами input, object, output."
+      }
+    ],
+    "max_tokens": 160,
+    "seed": 42
+  },
+  "before": {
+    "working_set": 2722537472,
+    "peak_working_set_since_start": 2722537472,
+    "private_committed": 1829605376
+  },
+  "after": {
+    "working_set": 2652962816,
+    "peak_working_set_since_start": 2741657600,
+    "private_committed": 1831264256
+  },
+  "sampled_peak_working_set": 2741657600,
+  "sampled_peak_private_committed": 1831264256,
+  "elapsed_seconds": 36.99943060000078,
+  "samples": 299,
+  "scope": "llama-server process only; short conductor-heating query; CPU 6 threads, context 4096"
+}

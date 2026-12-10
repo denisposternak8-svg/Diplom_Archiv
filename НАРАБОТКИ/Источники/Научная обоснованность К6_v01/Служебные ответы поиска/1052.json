@@ -1,0 +1,154 @@
+{
+  "IDFE": "1052",
+  "name": "Разгрузка горной выработки при помощи разгрузочных скважин",
+  "query": "Разгрузка горной выработки при помощи разгрузочных скважин",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.34828/udsu.2020.79.47.001",
+      "title": "ОПТИМИЗАЦИЯ ОСВОЕНИЯ СКВАЖИН ПРИ ПОМОЩИ МЕТОДА МГНОВЕННОЙ ДЕПРЕССИИ",
+      "authors": [
+        "Барданова О.Н.",
+        "Красноперова С.А."
+      ],
+      "journal": "Управление техносферой",
+      "published": [
+        [
+          2021,
+          1,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.34828/udsu.2020.79.47.001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "помощи",
+        "скважин"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25689/np.2025.4.266-283",
+      "title": "Прогнозирование обводнения газовых скважин при помощи моделей машинного обучения (ML-моделей)",
+      "authors": [
+        "А.Ю. Юшков",
+        "Н.П. Лычагин",
+        "Р.Ю. Шумейко",
+        "Н.М. Огуречников",
+        "В.С. Шумалкин"
+      ],
+      "journal": "Нефтяная провинция",
+      "published": [
+        [
+          2025,
+          12,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.25689/np.2025.4.266-283",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "помощи",
+        "скважин"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33764/2618-981x-2023-2-1-25-34",
+      "title": "Моделирование работы георадара при поиске арматуры в бетонной обделке горной выработки посредством программного обеспечения GprMax",
+      "authors": [
+        "А. П. Хмелинин",
+        "Е. В. Денисова",
+        "А. И. Конурин",
+        "Д. В. Орлов"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2023,
+          5,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2023-2-1-25-34",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выработ",
+        "горной"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37101/ftpgp21.01.012",
+      "title": "Синергетика взаимодействия горной выработки с массивом пород",
+      "authors": [
+        "О.Е. Хоменко О.Е. Хоменко"
+      ],
+      "journal": "Fiziko-tehničeskie problemy gornogo proizvodstva",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.37101/ftpgp21.01.012",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выработ",
+        "горной"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2022.2.19",
+      "title": "ИССЛЕДОВАНИЕ КАЧЕСТВЕННОГО СОСТАВА РУДНИЧНОЙ АТМОСФЕРЫ ТУПИКОВОЙ ГОРНОЙ ВЫРАБОТКИ ПРИ ОТГРУЗКЕ РУДЫ ТЕХНИКОЙ С ДВИГАТЕЛЕМ ВНУТРЕННЕГО СГОРАНИЯ",
+      "authors": [
+        "Е.В. Накаряков"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2022.2.19",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выработ",
+        "горной"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

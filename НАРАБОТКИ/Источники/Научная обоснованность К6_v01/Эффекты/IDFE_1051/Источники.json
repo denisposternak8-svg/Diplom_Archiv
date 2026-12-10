@@ -1,0 +1,185 @@
+{
+  "IDFE": "1051",
+  "name": "Взрывная разгрузка с последующим упрочнением пород почвы",
+  "text": "В горной выработке с пучащей почвой одновременно бурят разгрузочные и тампонажные шпуры чередующимися сечениями по длине выработки.Тампонажные шпуры бурят глубиной больше длины предполагаемой герметизации и вставляют ограничительные штанги.В разгрузочные шпуры досылают камуфлетные заряды ВВ и взрывают их,создавая в почве зону разгрузки с интенсивной трещиноватостью.После этого из тампонажных шпуров извлекают ограничительные штанги и через инжекторы нагнетают в них скрепляющий раствор.В результате в почве выработки образуют упрочненную зону в виде мощной грузонесущей конструкции обратного свода из разгруженных от напряжения и упрочненных пород.",
+  "textInp": "Вход1. Силовое (механическое) воздействие. Взрыв. Давление (Па).Вход2. Поток вещества. Жидкость (скрепляющий раствор). Дав ление (Па).",
+  "textObj": "Массив горной породы с выработкой.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Уменьшение.",
+  "query": "Взрывная разгрузка с последующим упрочнением пород почвы",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.67048/qxju2026ai127iss6m921",
+      "title": "НОВЫЕ ПЕРСПЕКТИВНЫЕ ИННОВАЦИОННЫЕ ТЕХНОЛОГИИ ПОЛУЧЕНИЯ ЛИТЫХ ДЕТАЛЕЙ ПОЧВООБРАБАТЫВАЮЩИХ МАШИН С ИЗНОСОСТОЙКИМ ПОКРЫТИЕМ И ПОСЛЕДУЮЩИМ УПРОЧНЕНИЕМ",
+      "authors": [
+        "Баходир Тилабов"
+      ],
+      "journal": "Agro ilm",
+      "published": [
+        [
+          2026,
+          8,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.67048/qxju2026ai127iss6m921",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://qxjurnal.uz/index.php/ai/article/download/921/831",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                24
+              ]
+            ],
+            "date-time": "2026-08-24T00:00:00Z",
+            "timestamp": 1787529600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "последу",
+        "упрочне"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0032180x14050037",
+      "title": "Почвы на отвалах вскрышных пород в лесостепной и горно-таежной зонах Кузбасса",
+      "authors": [
+        "П. С. Брагина",
+        "А. С. Цибарт",
+        "М. П. Завадская",
+        "А. В. Шарапова"
+      ],
+      "journal": "Почвоведение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032180x14050037",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "пород",
+        "почвы"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2022.1.21",
+      "title": "ОЦЕНКА ВОЗМОЖНОСТИ РАЗВИТИЯ ГАЗОДИНАМИЧЕСКИХ ЯВЛЕНИЙ ИЗ ПОРОД ПОЧВЫ ГОРНЫХ ВЫРАБОТОК IV КАЛИЙНОГО ГОРИЗОНТА",
+      "authors": [
+        "Н.А. Литвиновская"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2022.1.21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "пород",
+        "почвы"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25695/agrph.2025.03.08",
+      "title": "СПОСОБ ОПТИМИЗАЦИИ ВОДНОГО РЕЖИМА ПОЧВЫ В ПОСАДОЧНЫХ ЯМАХ ДЛЯ ВЫРАЩИВАНИЯ ДРЕВЕСНЫХ ПОРОД БЕЗ ПРИМЕНЕНИЯ ОРОШЕНИЯ В УСЛОВИЯХ ПОЛУПУСТЫНИ",
+      "authors": [
+        "Г.Н. Гасанов",
+        "Р.З. Усманов",
+        "К.М. Гаджиев",
+        "Т.А. Асварова",
+        "Р.Р. Баширов",
+        "А.С. Абдулаева",
+        "Ш.К. Салихов"
+      ],
+      "journal": "Агрофизика",
+      "published": [
+        [
+          2025,
+          9,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.25695/agrph.2025.03.08",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "пород",
+        "почвы"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s086958731502022x",
+      "title": "Эффективная взрывная подготовка при освоении пластовых месторождений",
+      "authors": [
+        "С. Д. Викторов",
+        "В. М. Закалинский",
+        "А. А. Осокин"
+      ],
+      "journal": "Вестник Российской академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s086958731502022x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "взрывна"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

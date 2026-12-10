@@ -1,0 +1,270 @@
+{
+  "IDFE": "252",
+  "name": "Эффект Барнетта",
+  "text": "Эффект Барнетта-намагничивание ферромагнетиков при их вращении в отсутствии магнитного поля. При быстром вращении образца создается гироскопический момент, стремящийся повернуть механические моменты атомов (орбитальные и собственные) по направлению оси вращения. Между моментами (механическими и магнитными) существует связь, поэтому при вращении ферромагнетика появляется составляющая магнитного момента (намагни-Н\nченность) вдоль оси вращения. Hамагниченность равна магнит-Н\nному моменту единицы объема магнетика и имеет направление противоположное механическому моменту. Обратным эффектом является эффект Эйнштейна де Хааза- воз-Н\nникновение вращения ферромагнетика при его намагничивании.",
+  "textInp": "Угловая скорость стержня (рад/с). Увеличение.",
+  "textObj": "Стержень из ферромагнитного материала (Fe,Co,Ni) или сплава этих соединений.",
+  "textOut": "Намагниченность (А/м). Увеличение.",
+  "query": "Barnett effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/physrevb.102.094417",
+      "title": "Optomagnonic Barnett effect",
+      "authors": [
+        "Kouki Nakata",
+        "Shintaro Takayoshi"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2020,
+          9,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.102.094417",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                9,
+                14
+              ]
+            ],
+            "date-time": "2020-09-14T00:00:00Z",
+            "timestamp": 1600041600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "barnett"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.92.174424",
+      "title": "Barnett effect in paramagnetic states",
+      "authors": [
+        "Masao Ono",
+        "Hiroyuki Chudo",
+        "Kazuya Harii",
+        "Satoru Okayasu",
+        "Mamoru Matsuo",
+        "Jun'ichi Ieda",
+        "Ryo Takahashi",
+        "Sadamichi Maekawa",
+        "Eiji Saitoh"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2015,
+          11,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.92.174424",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                11,
+                30
+              ]
+            ],
+            "date-time": "2015-11-30T00:00:00Z",
+            "timestamp": 1448841600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "barnett"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0375-9601(80)90814-2",
+      "title": "The Barnett effect in superfluid 3He",
+      "authors": [
+        "R. Combescot"
+      ],
+      "journal": "Physics Letters A",
+      "published": [
+        [
+          1980,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0375-9601(80)90814-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1980,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1980-07-01T00:00:00Z",
+            "timestamp": 331257600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "barnett"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.122.177202",
+      "title": "Observation of the Nuclear Barnett Effect",
+      "authors": [
+        "Mohsen Arabgol",
+        "Tycho Sleator"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          2019,
+          5,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.122.177202",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                5,
+                2
+              ]
+            ],
+            "date-time": "2019-05-02T00:00:00Z",
+            "timestamp": 1556755200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "barnett"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/91b2-863d",
+      "title": "Giant Barnett effect from moving dislocations",
+      "authors": [
+        "Eugene M. Chudnovsky",
+        "Jorge F. Soriano"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2025,
+          7,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.1103/91b2-863d",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.aps.org/accepted/10.1103/91b2-863d",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "unspecified"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                14
+              ]
+            ],
+            "date-time": "2025-07-14T00:00:00Z",
+            "timestamp": 1752451200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                7,
+                14
+              ]
+            ],
+            "date-time": "2026-07-14T00:00:00Z",
+            "timestamp": 1783987200000
+          },
+          "content-version": "am",
+          "delay-in-days": 365,
+          "URL": "https://link.aps.org/licenses/aps-default-accepted-manuscript-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "barnett"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

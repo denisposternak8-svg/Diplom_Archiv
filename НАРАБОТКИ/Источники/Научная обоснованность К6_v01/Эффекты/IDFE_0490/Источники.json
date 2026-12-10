@@ -1,0 +1,214 @@
+{
+  "IDFE": "490",
+  "name": "Изменение предела прочности металлов после облучения нейт ронами",
+  "text": "Предел прочности, характеризующий напряжение в материа ле, соответствующее максимальному ( до разрушения) значению нагрузки, при облучении металлов нейтронами несколько повы шается.",
+  "textInp": "Поток нейтронов (м**-2).",
+  "textObj": "Металлы.",
+  "textOut": "Предел прочности (Па).Увеличение.",
+  "query": "Изменение предела прочности металлов после облучения нейт ронами",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0869803115010117",
+      "title": "Изменение радиочувствительности после облучения в малых дозах, возможные механизмы и закономерности",
+      "authors": [
+        "И. И. Пелевина",
+        "А. В. Алещенко",
+        "М. М. Антощина",
+        "В. А. Бирюков",
+        "Е. В. Рева",
+        "Н. Г. Минаева"
+      ],
+      "journal": "Радиационная биология. Радиоэкология",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869803115010117",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "облучен",
+        "после"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869803116050106",
+      "title": "Изменение относительного количества клеток SP меланомы линии в16 после облучения<i>in vivo</i>",
+      "authors": [
+        "О. Н. Матчук",
+        "Н. В. Орлова",
+        "И. А. Замулаева"
+      ],
+      "journal": "Радиационная биология. Радиоэкология",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869803116050106",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "облучен",
+        "после"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52575/2687-0959-2022-54-2-131-136",
+      "title": "СТАТИСТИЧЕСКИЙ ПОДХОД ОПРЕДЕЛЕНИЯ ПРЕДЕЛА ПРОЧНОСТИ ТВЕРДОТЕЛЬНОГО ПОРИСТОГО МАТЕРИАЛА",
+      "authors": [
+        "Юрий Петрович Вирченко",
+        "Ирина Михайловна Шаполова"
+      ],
+      "journal": "Прикладная математика &amp; Физика",
+      "published": [
+        [
+          2022,
+          6,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.52575/2687-0959-2022-54-2-131-136",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://pmph.bsu.edu.ru/index.php/journal/article/download/118/104",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                6,
+                29
+              ]
+            ],
+            "date-time": "2022-06-29T00:00:00Z",
+            "timestamp": 1656460800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "предела",
+        "прочнос"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/biol.1973.1.10",
+      "title": "ИЗМЕНЕНИЕ СОДЕРЖАНИЯ КАЛИЯ И НАТРИЯ В ЭРИТРОЦИТАХ И ПЛАЗМЕ КРОВИ ПОСЛЕ ОБЩЕГО γ-ОБЛУЧЕНИЯ КРОЛИКОВ",
+      "authors": [
+        "Helgi Harlamova"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Biology",
+      "published": [
+        [
+          1973,
+          4,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.3176/biol.1973.1.10",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/biol-1-1973-80-82_20230421152249.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                4,
+                8
+              ]
+            ],
+            "date-time": "1973-04-08T00:00:00Z",
+            "timestamp": 103075200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "облучен",
+        "после"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34755/irok.2022.13.18.010",
+      "title": "ЭПР-спектрометрия сушеных яблок после облучения",
+      "authors": [
+        "И.М. Меджидов",
+        "В.А. Харламов",
+        "И.В. Полякова"
+      ],
+      "journal": "Вопросы устойчивого развития общества",
+      "published": [
+        [
+          2022,
+          9,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.34755/irok.2022.13.18.010",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "облучен",
+        "после"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

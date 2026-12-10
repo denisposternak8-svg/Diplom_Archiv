@@ -1,0 +1,238 @@
+{
+  "IDFE": "33",
+  "name": "Зависимость электрической емкости плоского конденсатора отплощади пластин",
+  "text": "Электрическая емкость плоского конденсатора прямо пропорциональна площади пластин.",
+  "textInp": "Площадь пластин (м**2). Увеличение.",
+  "textObj": "Система двух параллельных металлических пластин с прослойкой из диэлектрика.",
+  "textOut": "Электрическая емкость (Ф). Увеличение.",
+  "query": "parallel plate capacitor area capacitance",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/0031-9120/13/7/414",
+      "title": "Fringe capacitance of a parallel-plate capacitor",
+      "authors": [
+        "D P Hale"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1978,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/13/7/414",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "paralle",
+        "plate"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9120/17/2/412",
+      "title": "Fringe capacitance of a parallel-plate capacitor",
+      "authors": [
+        "F Thompson",
+        "J K Gagon"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1982,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/17/2/412",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "paralle",
+        "plate"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/ee.1937.6540485",
+      "title": "The capacitance of a parallel-plate capacitor by the Schwartz-Christoffel transformation",
+      "authors": [
+        "Harlan B. Palmer"
+      ],
+      "journal": "Electrical Engineering",
+      "published": [
+        [
+          1937,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1109/ee.1937.6540485",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1937,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1937-03-01T00:00:00Z",
+            "timestamp": -1036281600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1937,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1937-03-01T00:00:00Z",
+            "timestamp": -1036281600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1937,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1937-03-01T00:00:00Z",
+            "timestamp": -1036281600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "paralle",
+        "plate"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/t-aiee.1937.5057547",
+      "title": "The Capacitance of a Parallel-Plate Capacitor by the Schwartz-Christoffel Transformation",
+      "authors": [
+        "Harlan B. Palmer"
+      ],
+      "journal": "Transactions of the American Institute of Electrical Engineers",
+      "published": [
+        [
+          1937,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1109/t-aiee.1937.5057547",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1937,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1937-03-01T00:00:00Z",
+            "timestamp": -1036281600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "capacit",
+        "paralle",
+        "plate"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3122927",
+      "title": "Frequency dependent capacitance and plasmon excitations in a coherent parallel-plate capacitor",
+      "authors": [
+        "Jun Quan",
+        "Yabin Yu",
+        "T. C. Au Yeung"
+      ],
+      "journal": "Applied Physics Letters",
+      "published": [
+        [
+          2009,
+          4,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3122927",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/apl/article-pdf/doi/10.1063/1.3122927/13874559/163116_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "capacit",
+        "paralle",
+        "plate"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

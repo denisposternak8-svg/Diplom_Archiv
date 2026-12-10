@@ -1,0 +1,193 @@
+{
+  "IDFE": "574",
+  "name": "Зависимость температуры перехода в сверхпроводящее состояниеот нестехиометрии соединений",
+  "text": "С увеличением степени нестехиометрии сверхпроводящих сплавов критическая температура возрастает. Для соединения Nb(3+x)Sn максимум критической температуры наблюдается при содержании Nb - 77 ат.%, что является границей области гомогенности.",
+  "textInp": "Степень нестехиометрии X(безразмерная величина). Увеличение",
+  "textObj": "Heстехиометрический сверхпроводник типа Nb(3+x)Sn. Н",
+  "textOut": "Критическая температура (К). Увеличение порядка 0.1 К.",
+  "query": "Зависимость температуры перехода в сверхпроводящее состояниеот нестехиометрии соединений",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0132665124010058",
+      "title": "Зависимость микротвердости стекол от температуры",
+      "authors": [
+        "Юрий Станиславович Тверьянович"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665124010058",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0132-6651/article/viewFile/261831/240593",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v25i2.418",
+      "title": "Зависимость характеристик фотоэлемента от температуры",
+      "authors": [
+        "Г. Гулямов",
+        "Г.Н. Мажидова",
+        "Ф.Р. Мухитдинова",
+        "Б.Т. Абдулазизов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2023,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v25i2.418",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25744/vestnik.2025.71.4.004",
+      "title": "РАЗМЕРНАЯ ЗАВИСИМОСТЬ ТЕМПЕРАТУРЫ КОНТАКТНОГО ПЛАВЛЕНИЯ",
+      "authors": [
+        "А.М. БАГОВ",
+        "А.И. ХАСАНОВ"
+      ],
+      "journal": "Вестник Академии наук Чеченской Республики",
+      "published": [
+        [
+          2026,
+          1,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.25744/vestnik.2025.71.4.004",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676514010177",
+      "title": "Нелинейная проводимость пленок в области перехода в сверхпроводящее состояние",
+      "authors": [
+        "С. В. Постолова",
+        "А. Ю. Миронов",
+        "Т. И. Батурина"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514010177",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход",
+        "сверхпр",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22353/physics.v29i518.1180",
+      "title": "Зависимость газодинамического явления от температуры и давления",
+      "authors": [
+        "Г. Шилагарди",
+        "П Түвшинтур",
+        "Т Отгончимэг",
+        "Д Улам-Оргих",
+        "С Мөнхцэцэг"
+      ],
+      "journal": "Физик сэтгүүл",
+      "published": [
+        [
+          2022,
+          10,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.22353/physics.v29i518.1180",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journal.num.edu.mn/physics/article/download/1180/1086",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                10,
+                13
+              ]
+            ],
+            "date-time": "2022-10-13T00:00:00Z",
+            "timestamp": 1665619200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,175 @@
+{
+  "IDFE": "850",
+  "name": "Явление люминесценции связанных экситонов в неактивированных конденсированных средах",
+  "query": "Явление люминесценции связанных экситонов в неактивированных конденсированных средах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0177.200710c.1107",
+      "title": "Ядерный магнитный резонанс в конденсированных средах",
+      "authors": [
+        "А.Г. Лундин",
+        "В.Е. Зорин"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          2007
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0177.200710c.1107",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "конденс",
+        "средах"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044457x16010165",
+      "title": "Изменение люминесцентных характеристик гидроксибензоатов тербия в конденсированных средах",
+      "authors": [
+        "С. Б. Мешкова",
+        "П. Г. Дога",
+        "А. В. Кирияк",
+        "А. А. Кучер"
+      ],
+      "journal": "Журнал неорганической химии",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044457x16010165",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "конденс",
+        "люминес",
+        "средах"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403414020020",
+      "title": "Влияние затухания экситонов на спектры поляритонной люминесценции кристалла CdTe",
+      "authors": [
+        "Б. Ж. Ахмадалиев",
+        "Б. З. Полвонов",
+        "Н. Х. Юлдашев"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403414020020",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "люминес",
+        "экситон"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214210051",
+      "title": "Явление буферности и хаос в кольцевых цепочках однонаправленно связанных генераторов",
+      "authors": [
+        "С. Д. Глызин",
+        "А. Ю. Колесов",
+        "Н. Х. Розов"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214210051",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "связанн",
+        "явление"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1975.2.13",
+      "title": "К ТЕОРИИ ОДНОФОНОННЫХ ПОЛОС В СПЕКТРАХ ПОГЛОЩЕНИЯ И ЛЮМИНЕСЦЕНЦИИ ЭКСИТОНОВ ВАНЬЕ-МОТТА",
+      "authors": [
+        "V. Fedossejev"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1975,
+          1,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1975.2.13",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-2-1975-220-229_20230428171238.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                1,
+                13
+              ]
+            ],
+            "date-time": "1975-01-13T00:00:00Z",
+            "timestamp": 158803200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "люминес",
+        "экситон"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "IDFE": "749",
+  "name": "Изменение характера внутризеренной и межзеренной деформации твердых тел при высоком давлении",
+  "text": "Высокое давление изменяет характер внутризеренной и межзеренной деформаций, зернограничного скольжения и разрушения. Деформирование твердого тела под высоким давлением приводит к образованию слоистой структуры, к переизмельчению зерен и образованию сверхтонкой субструктуры, что связано с особенностями физических процессов в кристаллах при их деформации в условиях высокого давления (снижение скорости перемещения одиночных дислокаций, значительное усиление взаимодействия дислокаций и др.). Деформация под высоким давлением кардинально изменяет микроскопическую и дислокационную структуру в кристаллических материалах. Это препятствует развитию в них разрушения и увеличивает предельную деформацию. Более глубокое деформирование (5-10 ГПа и выше) вызывает потерю дальнего порядка в кристаллической структуре, образование специфических кластеров, разложение химических соединений, образование новых фаз и другие процессы на атомно-молекулярном уровне.",
+  "textInp": "Силовое (механическое) воздействие. Давление (Па). Статическое. Высокое. Увеличение.",
+  "textObj": "Кристаллическое твердое тело.",
+  "textOut": "Размер зерна (м). Уменьшение.",
+  "query": "Изменение характера внутризеренной и межзеренной деформации твердых тел при высоком давлении",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.32935/0023-1169-2022-634-6-54-56",
+      "title": "Теплопроводность нефтей при высоком давлении",
+      "authors": [
+        "",
+        "V. G. Kutcherov",
+        ""
+      ],
+      "journal": "Chemistry and Technology of Fuels and Oils",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.32935/0023-1169-2022-634-6-54-56",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "высоком",
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565215360098",
+      "title": "Микромеханика перехода от межзеренной к внутризеренной деформации в наноматериалах",
+      "authors": [
+        "С. В. Бобылев",
+        "Н. Ф. Морозов",
+        "И. А. Овидько"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565215360098",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "внутриз",
+        "деформа",
+        "межзере"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0370274x19210069",
+      "title": "РАЗУПОРЯДОЧЕНИЕ В ПИРИДИНЕ ПРИ ВЫСОКОМ ДАВЛЕНИИ",
+      "authors": [
+        "Е. Л. ГРОМНИЦКАЯ",
+        "И. В. ДАНИЛОВ",
+        "М. В. КОНДРИН",
+        "В. В. БРАЖКИН"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x19210069",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "высоком",
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31618/esu.2413-9335.2020.7.80.1144",
+      "title": "ФИЗИЧЕСКОЕ ОБОСНОВАНИЕ СТРУКТУРНЫХ УРОВНЕЙ ДЕФОРМАЦИИ ТВЕРДЫХ ТЕЛ",
+      "authors": [
+        "V. Shabunevich",
+        "A. Shabunevich"
+      ],
+      "journal": "EurasianUnionScientists",
+      "published": [
+        [
+          2020,
+          12,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.31618/esu.2413-9335.2020.7.80.1144",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://archive.euroasia-science.ru/index.php/Euroasia/article/download/311/269",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформа",
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36684/42-2021-1-50-56",
+      "title": "ОТРИЦАТЕЛЬНОЕ МАГНИТОСОПРОТИВЛЕНИЕ В CdAs2 ПРИ ВЫСОКОМ ДАВЛЕНИИ",
+      "authors": [
+        "Л.А. Сайпулаева",
+        "Н.В. Мельникова",
+        "А.В. Тебеньков",
+        "А.Н. Бабушкин",
+        "А.И. Риль",
+        "С.Ф. Маренкин",
+        "В.С. Захвалинский"
+      ],
+      "journal": "Материалы Международной научно-практической конференции «Современные методы исследования и диагностики поверхности»",
+      "published": [
+        [
+          2021,
+          5,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.36684/42-2021-1-50-56",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "высоком",
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

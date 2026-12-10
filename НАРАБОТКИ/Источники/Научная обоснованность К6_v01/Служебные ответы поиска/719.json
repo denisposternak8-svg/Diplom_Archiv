@@ -1,0 +1,189 @@
+{
+  "IDFE": "719",
+  "name": "Определение активности раствора по концентрационному мембранному потенциалу",
+  "query": "Определение активности раствора по концентрационному мембранному потенциалу",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0032816215030064",
+      "title": "Определение активности радиоактивных источников по измерениям непрерывного спектра γ-излучения",
+      "authors": [
+        "В. В. Горбачев",
+        "Ю. М. Малышкин"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032816215030064",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "активно",
+        "определ"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s055510991605010x",
+      "title": "Определение антибактериальной активности хитозана",
+      "authors": [
+        "С. Н. Куликов",
+        "Л. Т. Баязитова",
+        "О. Ф. Тюпкина",
+        "П. В. Зеленихин",
+        "М. М. Сальникова",
+        "Е. А. Безродных",
+        "В. Е. Тихонов"
+      ],
+      "journal": "Прикладная биохимия и микробиология",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s055510991605010x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "активно",
+        "определ"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.70413/ejmns-v06-i04-s48910",
+      "title": "ОПРЕДЕЛЕНИЕ ФАРМАКОЛОГИЧЕСКОЙ АКТИВНОСТИ ФЛУОРОКУРАРИН БРОМИДА",
+      "authors": [
+        "Мадина Мирзаева"
+      ],
+      "journal": "Eurasian Journal of Medical and Natural Sciences",
+      "published": [
+        [
+          2026,
+          4,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.70413/ejmns-v06-i04-s48910",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                29
+              ]
+            ],
+            "date-time": "2026-04-29T00:00:00Z",
+            "timestamp": 1777420800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "активно",
+        "определ"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.70413/ejmns-v04-i05-s10346",
+      "title": "ОПРЕДЕЛЕНИЕ СПЕЦИФИЧЕСКОЙ АКТИВНОСТИ ПРЕПАРАТА «АЗИТРОГЕЛЬ»",
+      "authors": [
+        "Д.Б. Касимова",
+        "Г.У. Тиллаева",
+        "Д.Т. Гаибназарова"
+      ],
+      "journal": "Eurasian Journal of Medical and Natural Sciences",
+      "published": [
+        [
+          2024,
+          5,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.70413/ejmns-v04-i05-s10346",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                5,
+                13
+              ]
+            ],
+            "date-time": "2024-05-13T00:00:00Z",
+            "timestamp": 1715558400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "активно",
+        "определ"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0023476116030127",
+      "title": "Устойчивость фронта кристаллизации твердого раствора Pb<sub>1 – </sub>Cd<sub/>F<sub>2</sub>по отношению к концентрационному переохлаждению",
+      "authors": [
+        "П. П. Федоров",
+        "И. И. Бучинская",
+        "Е. В. Чернова"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023476116030127",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "концент",
+        "раствор"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

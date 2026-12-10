@@ -1,0 +1,151 @@
+{
+  "IDFE": "347",
+  "name": "Термоизоляция плазмы магнитным полем",
+  "query": "Термоизоляция плазмы магнитным полем",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0367292122700196",
+      "title": "АКСИАЛЬНАЯ ЗАВИСИМОСТЬ ПРОДОЛЬНОГО ВЫСОКОЧАСТОТНОГО МАГНИТНОГО ПОЛЯ И ПАРАМЕТРОВ ПЛАЗМЫ В ИНДУКТИВНОМ ИСТОЧНИКЕ ПЛАЗМЫ С ВНЕШНИМ МАГНИТНЫМ ПОЛЕМ",
+      "authors": [],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2022,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367292122700196",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "плазмы",
+        "полем"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367292119010104",
+      "title": "МГД-модель взаимодействия потока плазмы в КСПУ с магнитным полем кольцевого проводника с током",
+      "authors": [
+        "А. Н. Козлов"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367292119010104",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "плазмы",
+        "полем"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2019.03.47172.10-18",
+      "title": "Расчет и анализ электрофизических процессов в мощном импульсном ускорителе плазмы с собственным магнитным полем",
+      "authors": [
+        "А.М. Жукешов",
+        "А.У. Амренова",
+        "А.Т. Габдуллина",
+        "Ж.М. Молдабеков",
+        "Б.М. Усеинов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2019.03.47172.10-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн",
+        "плазмы",
+        "полем"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0061.195704e.0613",
+      "title": "Сильнофокусирующие ускорители с постоянным магнитным полем",
+      "authors": [
+        "K.R. Symon",
+        "D.W. Kerst",
+        "L.V. Jones",
+        "L.J. Laslett",
+        "K.M. Terwilliger"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0061.195704e.0613",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "полем"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044457x22020039",
+      "title": "Взаимодействие хиральных золотых нанотрубок с переменным магнитным полем",
+      "authors": [
+        "П. Н. Дьячков",
+        "Е. П. Дьячков"
+      ],
+      "journal": "Журнал неорганической химии",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044457x22020039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "полем"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

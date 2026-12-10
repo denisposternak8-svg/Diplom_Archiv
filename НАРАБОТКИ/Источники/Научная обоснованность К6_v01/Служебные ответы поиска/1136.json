@@ -1,0 +1,161 @@
+{
+  "IDFE": "1136",
+  "name": "Разрушение монолитных объектов одновременным воздействиемувеличивающегося давления и нагнетанием жидкости",
+  "query": "Разрушение монолитных объектов одновременным воздействиемувеличивающегося давления и нагнетанием жидкости",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044453713110137",
+      "title": "Эффективность монолитных капиллярных колонок в газовой хроматографии высокого давления",
+      "authors": [
+        "А. Ю. Канатьева",
+        "А. А. Королев",
+        "М. Е. Дианов",
+        "А. А. Курганов"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453713110137",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени",
+        "монолит"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0040364423050101",
+      "title": "Динамика пузырьков в сферическом кластере при повышении давления жидкости",
+      "authors": [
+        "Р. И. Нигматулин",
+        "А. А. Аганин",
+        "И. А. Аганин",
+        "А. И. Давлетшин"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2023,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364423050101",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0040-3644/article/viewFile/252368/230528",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2020.03.48989.17970",
+      "title": "Влияние поверхностного натяжения на разрушение макрообъема жидкости при его свободном падении",
+      "authors": [
+        "В.А. Архипов",
+        "С.А. Басалаев",
+        "Н.Н. Золоторёв",
+        "К.Г. Перфильева",
+        "А.С. Усанина"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2020.03.48989.17970",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидкост",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.54708/siit-2026-no2-p59",
+      "title": "Определение гидравлического трения жидкости по фактическим данным давления гидроудара",
+      "authors": [
+        "Григорий Анатольевич МАКЕЕВ"
+      ],
+      "journal": "Systems Engineering and Information Technologies",
+      "published": [
+        [
+          2026
+        ]
+      ],
+      "url": "https://doi.org/10.54708/siit-2026-no2-p59",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "давлени",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352815090218",
+      "title": "Препарирование объектов для РЭМ-исследований с помощью ионной жидкости",
+      "authors": [
+        "О. E. Журавлев",
+        "А. И. Иванова",
+        "Р. М. Гречишкин"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352815090218",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "объекто"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

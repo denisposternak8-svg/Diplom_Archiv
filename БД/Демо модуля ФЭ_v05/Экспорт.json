@@ -1,0 +1,37 @@
+{
+  "schema": "fe-demo-8-thesaurus-v05",
+  "thesaurus": {
+    "version": "thesaurus-integrated-v01",
+    "alias_version": "curated-terminology-v01",
+    "nodes": 549,
+    "parent_edges": 548,
+    "allowed_child_edges": 1056,
+    "roots": [
+      "ROOT"
+    ],
+    "xml_sha256": "21119457dba38394fc76b32f6dde8506eed279b5b8136e1442095eb505dc71a0",
+    "links_sha256": "3891471e461be06b243174dd472f80f11f8ebc8326346b1c1e25d5c966c7615c",
+    "xml_file": "C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\БД\\Материалы руководителя\\2026-11-09\\Thes (1).xml",
+    "links_file": "C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\БД\\Исходные базы и выгрузки\\sofi_ThesChild.json",
+    "curated_aliases": 41,
+    "matching": "full_lemmas_and_explicit_aliases; no automatic sibling expansion",
+    "warnings": [
+      "Единицы исходного тезауруса сохраняются как написаны; они могут содержать ошибки. Проверка размерностей использует отдельные правила.",
+      "Связи ThesChild задают допустимые вложенные признаки и не считаются синонимами или связями равенства."
+    ]
+  },
+  "weights": {
+    "K1": 0.12,
+    "K2": 0.08,
+    "K3": 0.1,
+    "K4": 0.2,
+    "K5": 0.15,
+    "K6": 0.15,
+    "K7": 0.1,
+    "K8": 0.1
+  },
+  "findings": [],
+  "fact_reviews": [],
+  "evaluations": [],
+  "updated_at": "2026-12-01 13:25:22"
+}

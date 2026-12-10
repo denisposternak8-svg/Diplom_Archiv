@@ -1,0 +1,211 @@
+{
+  "IDFE": "129",
+  "name": "Магнитный скин-эффект",
+  "text": "При проникновении переменного магнитного поля от повер хности вглубь проводящего ферромагнетика напряженность поля по сечению образца распределяется неравномерно, а преимуще ственно в поверхностном поле, который носит название скин слоя.Глубина скин-слоя зависит от электрической проводимос ти и магнитной проницаемости ферромагнетика, а также от частоты магнитного поля.",
+  "textInp": "Магнитное поле.Однородное.Переменное.Напряженность магнит ного поля (А/м).",
+  "textObj": "Проводящий ферромагнетик. Н",
+  "textOut": "Магнитное поле.Неоднородное.Напряженность магнитного поля (А/м).",
+  "query": "magnetic skin effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1143/jjap.15.1857",
+      "title": "Skin Effect in a Magnetic Field",
+      "authors": [
+        "Hiromasa Hirakawa",
+        "Takao Kato"
+      ],
+      "journal": "Japanese Journal of Applied Physics",
+      "published": [
+        [
+          1976,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1143/jjap.15.1857",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "skin"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1299/jsmedmc.2010._521-1_",
+      "title": "521 Influence of Magnetic Skin Effect on Magnetic Damper",
+      "authors": [
+        "Yoshihisa TAKAYAMA",
+        "Takahiro KONDOU",
+        "Kazuki MATUMOTO",
+        "Shinya KIJIMOTO"
+      ],
+      "journal": "The Proceedings of the Dynamics &amp; Design Conference",
+      "published": [
+        [
+          2010
+        ]
+      ],
+      "url": "https://doi.org/10.1299/jsmedmc.2010._521-1_",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "skin"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3169/itej1954.22.881",
+      "title": "On the “Skin Effect” in Magnetic Head",
+      "authors": [
+        "Yukihiro Yanagiuchi",
+        "Takashi Tanaka"
+      ],
+      "journal": "The Journal of the Institute of Television Engineers of Japan",
+      "published": [
+        [
+          1968
+        ]
+      ],
+      "url": "https://doi.org/10.3169/itej1954.22.881",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "skin"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrev.111.403",
+      "title": "Anomalous Skin Effect in a Magnetic Field",
+      "authors": [
+        "Daniel Charles Mattis",
+        "G. Dresselhaus"
+      ],
+      "journal": "Physical Review",
+      "published": [
+        [
+          1958,
+          7,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrev.111.403",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1958,
+                7,
+                15
+              ]
+            ],
+            "date-time": "1958-07-15T00:00:00Z",
+            "timestamp": -361843200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "skin"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.105.l180406",
+      "title": "Non-Hermitian skin effect in magnetic systems",
+      "authors": [
+        "Kuangyin Deng",
+        "Benedetta Flebus"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2022,
+          5,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.105.l180406",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.aps.org/accepted/10.1103/PhysRevB.105.L180406",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "unspecified"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                5,
+                10
+              ]
+            ],
+            "date-time": "2022-05-10T00:00:00Z",
+            "timestamp": 1652140800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                5,
+                10
+              ]
+            ],
+            "date-time": "2023-05-10T00:00:00Z",
+            "timestamp": 1683676800000
+          },
+          "content-version": "am",
+          "delay-in-days": 365,
+          "URL": "https://link.aps.org/licenses/aps-default-accepted-manuscript-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "skin"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

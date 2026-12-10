@@ -1,0 +1,175 @@
+{
+  "IDFE": "693",
+  "name": "Зависимость капиллярного впитывания от вязкости жидкости",
+  "text": "Характеристикой капиллярного впитывания жидкости является скорость впитывания, которая определяется величиной капиллярного давления и коэффициентом вязкости жидкости. Величина скорости изменяется со временем и зависит от расположения капилляра: скорость впитывания в горизонтальный капилляр больше, чем в вертикальный. При скорости впитывания больше 10**-5 м/с следует учитывать возможную зависимость краевого угла от скорости, а в некоторых случаях и вязкое сопротивление вытесненного из капилляра воздуха или другой жидкости.",
+  "textInp": "Динамическая вязкость (Па*с). Увеличение.",
+  "textObj": "Контакт пористого тела с жидкостью.",
+  "textOut": "Скорость впитывания жидкости (м/с). Уменьшение.",
+  "query": "Зависимость капиллярного впитывания от вязкости жидкости",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.18101/2306-2363-2016-2-3-35-39",
+      "title": "ЗАВИСИМОСТЬ ВЯЗКОСТИ ОТ КОНЦЕНТРАЦИИ НАНОЧАСТИЦ В ПОЛИМЕРНО-ДИСПЕРСНЫХ ЖИДКИХ КРИСТАЛЛАХ",
+      "authors": [
+        "",
+        "Номоев А. В.",
+        "Романов Н. А.",
+        "Демин А. С.",
+        "Цыренова М. А.",
+        "Дамдинов Б. Б."
+      ],
+      "journal": "Chemistry Physics",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.18101/2306-2363-2016-2-3-35-39",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вязкост"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33622/0869-7019.2024.04.75-82",
+      "title": "Зависимость гидравлического сопротивления трубопроводной арматуры от физических свойств жидкости",
+      "authors": [
+        "Сергей Михайлович УСИКОВ",
+        "Дмитрий Юрьевич ЖЕЛДАКОВ"
+      ],
+      "journal": "Promyshlennoe i Grazhdanskoe Stroitel'stvo",
+      "published": [
+        [
+          2024,
+          4,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.33622/0869-7019.2024.04.75-82",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0023.194002b.0131",
+      "title": "Современные теории вязкости жидкости",
+      "authors": [
+        "A.A. Leont'eva"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1940
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0023.194002b.0131",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вязкост",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17308/sait/1995-5499/2023/2/31-39",
+      "title": "Анализ и построение экспоненциально-степенной модели зависимости вязкости жидкости от температуры",
+      "authors": [
+        "Николай Владимирович Малай",
+        "Андрей Иванович Штифанов",
+        "Иван Николаевич Малай"
+      ],
+      "journal": "Вестник ВГУ. Серия: Системный анализ и информационные технологии",
+      "published": [
+        [
+          2023,
+          9,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.17308/sait/1995-5499/2023/2/31-39",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                9,
+                29
+              ]
+            ],
+            "date-time": "2023-09-29T00:00:00Z",
+            "timestamp": 1695945600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "вязкост",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676516060211",
+      "title": "Теоретическое определение скорости капиллярного впитывания для нанокапилляра",
+      "authors": [
+        "В. Н. Лесев",
+        "В. А. Созаев"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676516060211",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "впитыва",
+        "капилля"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

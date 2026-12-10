@@ -1,0 +1,175 @@
+{
+  "IDFE": "940",
+  "name": "Дрейф и размножение электронов в пористых диэлектриках вэлектрическом поле",
+  "query": "Дрейф и размножение электронов в пористых диэлектриках вэлектрическом поле",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676513100360",
+      "title": "Дрейф доменных границ в гармоническом магнитном поле",
+      "authors": [
+        "Л. А. Памятных",
+        "А. В. Дружинин",
+        "М. С. Лысов",
+        "С. Е. Памятных",
+        "Г. А. Шматов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513100360",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "дрейф",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2079562916060105",
+      "title": "Движение электронов в трехмерном поле ондулятора",
+      "authors": [
+        "Н. В. Смоляков",
+        "М. А. Галченкова"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562916060105",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поле",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2021.07.51019.9640",
+      "title": "Баллистическое течение двумерных электронов в магнитном поле",
+      "authors": [
+        "А.Н. Афанасьев",
+        "П.С. Алексеев",
+        "А.А. Грешнов",
+        "М.А. Семина"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2021.07.51019.9640",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поле",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20535/s002134700506004x",
+      "title": "Нелинейная динамика электронов во вращающемся электромагнитном поле",
+      "authors": [
+        "Юрий Васильевич Кириченко"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          2005,
+          6,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s002134700506004x",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://radio.kpi.ua/article/download/S002134700506004X/66051",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2005,
+                6,
+                14
+              ]
+            ],
+            "date-time": "2005-06-14T00:00:00Z",
+            "timestamp": 1118707200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://radio.kpi.ua/about/subscriptionsLicence"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "поле",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2023.02.55022.3359-22",
+      "title": "Многомодовая динамика электронов дираковского кристалла в поле монохроматического излучения",
+      "authors": [
+        "С.В. Крючков",
+        "Е.И. Кухарь"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2023.02.55022.3359-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поле",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

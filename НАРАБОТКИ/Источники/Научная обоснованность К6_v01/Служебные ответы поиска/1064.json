@@ -1,0 +1,195 @@
+{
+  "IDFE": "1064",
+  "name": "Разгрузка напряженно-деформированного состояния при проходкевыбросоопасных пластов способом разгрузочных врубов и щелей",
+  "query": "Разгрузка напряженно-деформированного состояния при проходкевыбросоопасных пластов способом разгрузочных врубов и щелей",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.15372/ftprpi20230606",
+      "title": "ЧИСЛЕННОЕ МОДЕЛИРОВАНИЕ НАПРЯЖЕННО-ДЕФОРМИРОВАННОГО СОСТОЯНИЯ МАССИВА ГОРНЫХ ПОРОД ПРИ ОТРАБОТКЕ НИЖНИХ ПЛАСТОВ СВИТЫ",
+      "authors": [
+        "РИБ С.В.",
+        "ПЕТРОВА О.А.",
+        "НИКИТИНА А.М.",
+        "ВОЛОШИН В.А.",
+        "ФРЯНОВ В.Н."
+      ],
+      "journal": "Физико-технические проблемы разработки полезных ископаемых",
+      "published": [
+        [
+          2023,
+          12,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.15372/ftprpi20230606",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформи",
+        "напряже",
+        "пластов",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33622/0869-7019.2026.03.29-35",
+      "title": "Проблематика аналитических методов при оценке напряженно-деформированного состояния оболочечных конструкций",
+      "authors": [
+        "Павел Анатольевич БАКУСОВ",
+        "Людмила Павловна МОСКАЛЕНКО",
+        "Александр Матвеевич МАСЛЕННИКОВ"
+      ],
+      "journal": "Promyshlennoe i Grazhdanskoe Stroitel'stvo",
+      "published": [
+        [
+          2026,
+          3,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.33622/0869-7019.2026.03.29-35",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформи",
+        "напряже",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37988/1811-153x_2024_3_84",
+      "title": "Анализ напряженно-деформированного состояния при восстановлении отсутствующей клинической коронки",
+      "authors": [
+        "Трунин Д.А.",
+        "Нестеров А.М.",
+        "Садыков М.И.",
+        "Сагиров М.Р.",
+        "Дмитриев Д.И.",
+        "Мусаев Н.Ш."
+      ],
+      "journal": "Clinical Dentistry (Russia)",
+      "published": [
+        [
+          2024,
+          10,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.37988/1811-153x_2024_3_84",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформи",
+        "напряже",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22227/1997-0935.2024.6.991-1005",
+      "title": "Аналитическое определение напряженно-деформированного состояния грунтового массива при проходке",
+      "authors": [
+        "А. З. Тер-Мартиросян",
+        "В. В. Рудь"
+      ],
+      "journal": "Vestnik MGSU",
+      "published": [
+        [
+          2024,
+          7,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.22227/1997-0935.2024.6.991-1005",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.vestnikmgsu.ru/jour/article/viewFile/295/143",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                7,
+                11
+              ]
+            ],
+            "date-time": "2024-07-11T00:00:00Z",
+            "timestamp": 1720656000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.vestnikmgsu.ru/jour/about/editorialPolicies#openAccessPolicy"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформи",
+        "напряже",
+        "проходк",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.24025/2306-4412.4.2018.162766",
+      "title": "ТЕОРЕТИЧЕСКИЕ ИССЛЕДОВАНИЯ НАПРЯЖЕННО-ДЕФОРМИРОВАННОГО СОСТОЯНИЯ БЕТОНОВ ПРИ ДЛИТЕЛЬНОМ ЦЕНТРАЛЬНОМ СЖАТИИ",
+      "authors": [
+        "Н. М. Битько",
+        "О. В. Кузнецова",
+        "В. В. Бойко"
+      ],
+      "journal": "Вісник Черкаського державного технологічного університету. Серія: Технічні науки",
+      "published": [
+        [
+          2018,
+          11,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.24025/2306-4412.4.2018.162766",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформи",
+        "напряже",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

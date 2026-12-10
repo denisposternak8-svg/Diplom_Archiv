@@ -1,0 +1,42 @@
+[
+    {
+        "VVO":  2,
+        "RoleType":  "O"
+    },
+    {
+        "VVO":  2,
+        "RoleType":  "O0"
+    },
+    {
+        "VVO":  0,
+        "RoleType":  "V0"
+    },
+    {
+        "VVO":  0,
+        "RoleType":  "VR"
+    },
+    {
+        "VVO":  0,
+        "RoleType":  "VF"
+    },
+    {
+        "VVO":  0,
+        "RoleType":  "C"
+    },
+    {
+        "VVO":  1,
+        "RoleType":  "V0"
+    },
+    {
+        "VVO":  1,
+        "RoleType":  "VR"
+    },
+    {
+        "VVO":  1,
+        "RoleType":  "VF"
+    },
+    {
+        "VVO":  1,
+        "RoleType":  "C"
+    }
+]

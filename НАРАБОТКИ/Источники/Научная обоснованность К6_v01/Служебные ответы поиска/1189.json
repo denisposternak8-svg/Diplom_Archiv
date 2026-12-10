@@ -1,0 +1,189 @@
+{
+  "IDFE": "1189",
+  "name": "Зависимость температуры компенсации от концентрации железав аморфных ферримагнитных сплавах",
+  "query": "Зависимость температуры компенсации от концентрации железав аморфных ферримагнитных сплавах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2021.09.51308.28h",
+      "title": "Магнитокалорический эффект в окрестности температуры магнитной компенсации аморфных ферримагнитных пленок Gd-Co",
+      "authors": [
+        "А.В. Свалов",
+        "А.В. Архипов",
+        "В.Н. Лепаловский",
+        "Е.А. Степанова",
+        "В.О. Васьковский",
+        "Г.В. Курляндская"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.09.51308.28h",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аморфны",
+        "компенс",
+        "темпера",
+        "феррима"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453717100417",
+      "title": "Зависимость коэффициентов активности электролитов от температуры и концентрации, \"Журнал физической химии\"",
+      "authors": [
+        "Н. А. Тихонов",
+        "Г. Б. Сидельников"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453717100417",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "концент",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665124010058",
+      "title": "Зависимость микротвердости стекол от температуры",
+      "authors": [
+        "Юрий Станиславович Тверьянович"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665124010058",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0132-6651/article/viewFile/261831/240593",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v25i2.418",
+      "title": "Зависимость характеристик фотоэлемента от температуры",
+      "authors": [
+        "Г. Гулямов",
+        "Г.Н. Мажидова",
+        "Ф.Р. Мухитдинова",
+        "Б.Т. Абдулазизов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2023,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v25i2.418",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22353/physics.v29i518.1180",
+      "title": "Зависимость газодинамического явления от температуры и давления",
+      "authors": [
+        "Г. Шилагарди",
+        "П Түвшинтур",
+        "Т Отгончимэг",
+        "Д Улам-Оргих",
+        "С Мөнхцэцэг"
+      ],
+      "journal": "Физик сэтгүүл",
+      "published": [
+        [
+          2022,
+          10,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.22353/physics.v29i518.1180",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journal.num.edu.mn/physics/article/download/1180/1086",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                10,
+                13
+              ]
+            ],
+            "date-time": "2022-10-13T00:00:00Z",
+            "timestamp": 1665619200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

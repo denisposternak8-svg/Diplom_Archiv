@@ -1,0 +1,22 @@
+[
+    {
+        "name":  "IdChild",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "IdParent",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "IdType",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "IdUrl",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "WaitRank",
+        "type":  "System.Decimal"
+    }
+]

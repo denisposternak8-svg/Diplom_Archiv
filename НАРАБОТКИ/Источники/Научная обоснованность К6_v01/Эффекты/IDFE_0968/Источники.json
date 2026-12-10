@@ -1,0 +1,179 @@
+{
+  "IDFE": "968",
+  "name": "Зависимость теплоемкости нанокристаллических металлов отразмера зерна",
+  "text": "Hанокристаллический материал представляет особое состояние конденсированного вещества - макроскопические ансамбли ультрамалых частиц с размерами до нескольких нанометров. Структура и свойства наноматериалов (металл, сплав, керамика) отличаются от свойств обычных поликристаллов и зависят от способа получения. Теплоемкость нанокристаллических металлов при уменьшении размера зерна d, как правило, увеличивается. Hапример, молярная теплоемкость nc-Pd (d = 6 нм) и nc-Cu (d = 8 нм), полученных методом компактирования нанокластеров (Т = 150-350 K), больше, чем теплоемкость крупнозернистых Pd и Cu. nc-Ni с размером частиц до 70 нм (T <= 600 K) имеет более высокую молярную теплоемкость, чем крупнозернистый Ni, а при Т <= 22 K теплоемкость nc-Ni с размером зерна 10 нм в 1.5-2.0 раза больше теплоемкости поликристаллического никеля. В области низких температур (T = 0.06-10 K) теплоемкость нанокристаллической меди с размером зерна 6.0 и 8.5 нм соответственно в 10-5 раз больше теплоемкости крупнозернистой меди (наибольшее увеличение наблюдается на образцах с меньшим размером зерна).",
+  "textInp": "Размер зерна (м). Уменьшение.",
+  "textObj": "Hанокристаллический компактированный металл, например nc-Cu, nc-Pd, nc-Ni",
+  "textOut": "Молярная теплоемкость (Дж / (моль*К)). Увеличение.",
+  "query": "Зависимость теплоемкости нанокристаллических металлов отразмера зерна",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0044453719020298",
+      "title": "Температурная зависимость теплоемкости моноэтаноламина",
+      "authors": [
+        "А. В. Тюрин",
+        "И. А. Солонина",
+        "М. Н. Родникова"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044453719020298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "теплоем"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453714030212",
+      "title": "Сегрегации на границах зерна в нанокристаллических сплавах",
+      "authors": [
+        "И. К. Разумов"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453714030212",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зерна",
+        "нанокри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1969.3.13",
+      "title": "ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ ТЕПЛОЕМКОСТИ ПРИ ВИБРОННОМ ФАЗОВОМ ПЕРЕХОДЕ",
+      "authors": [
+        "P. Konsin",
+        "Nikolai Kristoffel"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1969,
+          1,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1969.3.13",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1969-344-346_20230508175509.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                1,
+                4
+              ]
+            ],
+            "date-time": "1969-01-04T00:00:00Z",
+            "timestamp": -31276800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "теплоем"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676513100219",
+      "title": "Зависимость коэрцитивной силы от размера зерна в лентах нанокристаллических сплавов Fe<sub>64</sub>Co<sub>21</sub>B<sub>15</sub>",
+      "authors": [
+        "С. В. Комогорцев",
+        "Р. С. Исхаков",
+        "А. Д. Балаев",
+        "А. А. Гаврилюк"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513100219",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зерна",
+        "нанокри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0040364419010095",
+      "title": "Температурная зависимость теплоемкости и изменение термодинамических функций сплава AК1, легированного стронцием",
+      "authors": [
+        "И. Н. Ганиев",
+        "С. Э. Отаджонов",
+        "Н. Ф. Иброхимов",
+        "М. Махмудов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040364419010095",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "теплоем"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

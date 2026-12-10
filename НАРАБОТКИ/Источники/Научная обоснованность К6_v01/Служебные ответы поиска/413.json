@@ -1,0 +1,151 @@
+{
+  "IDFE": "413",
+  "name": "Поглощение лазерного излучения металлами, полупроводникамии диэлектриками",
+  "query": "Поглощение лазерного излучения металлами, полупроводникамии диэлектриками",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2021.02.50539.18531",
+      "title": "Поглощение электромагнитного излучения аморфным углеродом, модифицированным металлами",
+      "authors": [
+        "С.Г. Ястребов",
+        "И.Е. Истомин",
+        "M. Singh"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2021.02.50539.18531",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "металла",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044451021080125",
+      "title": "НЕЛИНЕЙНОЕ ПОГЛОЩЕНИЕ ЛАЗЕРНОГО ИЗЛУЧЕНИЯ ПРИ РЕЛЯТИВИСТСКОМ ПЛАЗМЕННОМ РЕЗОНАНСЕ В НЕОДНОРОДНОЙ ПЛАЗМЕ",
+      "authors": [
+        "И. И. МЕТЕЛЬСКИЙ",
+        "В. Ф. КОВАЛЕВ",
+        "В. Ю. БЫЧЕНКОВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044451021080125",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "лазерно",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0126.197809i.0154",
+      "title": "Отрицательное поглощение излучения",
+      "authors": [
+        "C.V. Raman",
+        "K.S. Krishnan"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1978
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0126.197809i.0154",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403415080097",
+      "title": "ВЛИЯНИЕ УЛЬТРАФИОЛЕТОВОГО ЛАЗЕРНОГО ИЗЛУЧЕНИЯ НА ПОГЛОЩЕНИЕ И ЛЮМИНЕСЦЕНЦИЮ ФОТОТЕРМОРЕФРАКТИВНЫХ СТЕКОЛ С ИОНАМИ СЕРЕБРА",
+      "authors": [
+        "А. И. Игнатьев",
+        "Д. А. Игнатьев",
+        "Н. В. Никоноров",
+        "А. И. Сидоров"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403415080097",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "лазерно",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0110.197305d.0101",
+      "title": "Давление лазерного излучения",
+      "authors": [
+        "Arthur Ashkin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1973
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0110.197305d.0101",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

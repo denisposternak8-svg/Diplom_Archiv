@@ -1,0 +1,175 @@
+{
+  "IDFE": "1048",
+  "name": "Укрепление горной выработки с помощью быстротвердеющейсаморасширяющейся смеси",
+  "text": "Бурят веером направленные к контуру горной выработки(ГВ) шпуры (Ш) на глубину толщины зоны упрочнения.По контуру ГВ шпуры распределяют равномерно,а угол между ними определяют из выражения:альфа=2*arcsin(b*h*l**2/2*p*d),где d-диаметр, l-расстояние между соседними Ш,h-толщина зоны упрочнения,pl-расстояние между соседними Ш,h-толщина зоны упрочнения,pрасширяющейся смесью(СРС),b-средняя плотность горных пород.В пробуренные Ш размещают СРС и вводят анкеры.В результате реакции гидратации СРС она расширяется и в скважине развиваются большие продольно-распорные усилия(до 1000кг/см**2),действующие на стенки Ш и закрепляюие анкер с породами ГВ.",
+  "textInp": "Поток вещества. Быстротвердеющая саморасширяющаяся смесь.Давление (Па).",
+  "textObj": "Массив горной породы с горной выработкой.",
+  "textOut": "Предел прочности (Па). Увеличение.",
+  "query": "Укрепление горной выработки с помощью быстротвердеющейсаморасширяющейся смеси",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7242/echo.2022.3.8",
+      "title": "ОЦЕНКА ВЛИЯНИЯ ГОРНОЙ ВЫРАБОТКИ НА РЕЗУЛЬТАТЫ РЕГИСТРАЦИИ ОТРАЖЕННЫХ ВОЛН ПРОДОЛЬНОГО ТИПА С ПОМОЩЬЮ ПОЛНОВОЛНОВОГО СЕЙСМОМОДЕЛИРОВАНИЯ",
+      "authors": [
+        "А.Г. Ярославцев"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2022.3.8",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выработ",
+        "горной",
+        "помощью"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37101/ftpgp21.01.012",
+      "title": "Синергетика взаимодействия горной выработки с массивом пород",
+      "authors": [
+        "О.Е. Хоменко О.Е. Хоменко"
+      ],
+      "journal": "Fiziko-tehničeskie problemy gornogo proizvodstva",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.37101/ftpgp21.01.012",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выработ",
+        "горной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2025.92.37.004",
+      "title": "ТЕЧЕНИЕ СВЕРХЗВУКОВОГО ГАЗОВОЗДУШНОГО ПОТОКА В ОКРЕСТНОСТИ ПОВОРОТА ГОРНОЙ ВЫРАБОТКИ",
+      "authors": [
+        "С.В. Черданцев",
+        "П.А. Шлапаков",
+        "Е.А. Шлапаков",
+        "В.В. Колыхалов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2025,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2025.92.37.004",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "горной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2023.3.20",
+      "title": "ВЛИЯНИЕ ТЕПЛОВЫХ ФАКТОРОВ НА ВЕЛИЧИНУ АЭРОДИНАМИЧЕСКОГО СОПРОТИВЛЕНИЯ ГОРНОЙ ВЫРАБОТКИ",
+      "authors": [
+        "А.В. Шалимов",
+        "М.Д. Попов"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2023.3.20",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выработ",
+        "горной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.70413/cajei-v03-i06-s24070",
+      "title": "АНАЛИЗ ПРОЦЕССА ВЫРАБОТКИ ЭЛЕКТРОЭНЕРГИИ С ПОМОЩЬЮ СОЛНЕЧНЫХ БАТАРЕЙ",
+      "authors": [
+        "Т.К. Алламуратов",
+        "Т.К. Алламуратов",
+        "Д.К. Абдуллаева"
+      ],
+      "journal": "Central Asian Journal of Education and Innovation",
+      "published": [
+        [
+          2024,
+          6,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.70413/cajei-v03-i06-s24070",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                6,
+                12
+              ]
+            ],
+            "date-time": "2024-06-12T00:00:00Z",
+            "timestamp": 1718150400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "помощью"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

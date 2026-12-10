@@ -1,0 +1,177 @@
+{
+  "IDFE": "834",
+  "name": "Поверхностно-барьерная неустойчивость тока",
+  "query": "Поверхностно-барьерная неустойчивость тока",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/jtf.2017.09.44925.2151",
+      "title": "Влияние поверхностно-активных связей углеродных структур на разрядно-зарядные процессы источника тока",
+      "authors": [
+        "А.П. Кузьменко",
+        "Е.А. Гречушников",
+        "В.А. Харсеев"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2017.09.44925.2151",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поверхн",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30888/2415-7538.2020-19-01-043",
+      "title": "ШУМОВОЙ ИЗМЕРИТЕЛЬ ТОКА САМОРАЗРЯДА ХИМИЧЕСКИХ ИСТОЧНИКОВ ТОКА",
+      "authors": [
+        "Владислав Хомич"
+      ],
+      "journal": "Научный взгляд в будущее",
+      "published": [
+        [
+          2018,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.30888/2415-7538.2020-19-01-043",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.scilook.eu/index.php/slif/article/download/slif19-01-043/2674",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2018-01-01T00:00:00Z",
+            "timestamp": 1514764800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "тока"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31472/ihe.1.2017.02",
+      "title": "НЕУСТОЙЧИВОСТЬ ПОТОКА В ПОРИСТОМ МИКРОКАНАЛЕ",
+      "authors": [
+        "A.А. Avramenko",
+        "N.P. Dmytrenko",
+        "U.U. Kovetskaya"
+      ],
+      "journal": "Industrial Heat Engineering",
+      "published": [
+        [
+          2017,
+          2,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.31472/ihe.1.2017.02",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://ihe.nas.gov.ua/index.php/journal/article/download/4/2",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "неустой"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565215210082",
+      "title": "Линейная неустойчивость течения Хагена–Пуазейля",
+      "authors": [
+        "С. Г. Чефранов",
+        "А. Г. Чефранов"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565215210082",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "неустой"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf02527285",
+      "title": "Конвекционная неустойчивость разреженной плазмы",
+      "authors": [
+        "Ю. А. Церковников"
+      ],
+      "journal": "Ukrainian Mathematical Journal",
+      "published": [
+        [
+          1961,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02527285",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "неустой"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "IDFE": "41",
+  "name": "Образование магнитного поля изменяющимся во времени электрическим полем (током смещения)",
+  "query": "displacement current magnetic field",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/1361-6404/ac8705",
+      "title": "Maxwell’s displacement current and the magnetic field between capacitor electrodes",
+      "authors": [
+        "Toshio Hyodo"
+      ],
+      "journal": "European Journal of Physics",
+      "published": [
+        [
+          2022,
+          9,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1361-6404/ac8705",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6404/ac8705/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6404/ac8705/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6404/ac8705/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6404/ac8705/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6404/ac8705/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6404/ac8705/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                9,
+                23
+              ]
+            ],
+            "date-time": "2022-09-23T00:00:00Z",
+            "timestamp": 1663891200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                9,
+                23
+              ]
+            ],
+            "date-time": "2022-09-23T00:00:00Z",
+            "timestamp": 1663891200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "current",
+        "displac"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0377-0427(03)00560-0",
+      "title": "Finite element computation of magnetic field problems with the displacement current",
+      "authors": [
+        "H. Kanayama",
+        "D. Tagami",
+        "K. Imoto",
+        "S. Sugimoto"
+      ],
+      "journal": "Journal of Computational and Applied Mathematics",
+      "published": [
+        [
+          2003,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0377-0427(03)00560-0",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2003-10-01T00:00:00Z",
+            "timestamp": 1064966400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                8,
+                22
+              ]
+            ],
+            "date-time": "2013-08-22T00:00:00Z",
+            "timestamp": 1377129600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 3613,
+          "URL": "https://www.elsevier.com/open-access/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "current",
+        "displac"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.10273",
+      "title": "Does the displacement current in empty space produce a magnetic field?",
+      "authors": [
+        "W. G. V. Rosser"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1976,
+          12,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.10273",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/44/12/1221/11888893/1221_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "current",
+        "displac"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.4895357",
+      "title": "Magnetic Field Due to a Finite Length Current-Carrying Wire Using the Concept of Displacement Current",
+      "authors": [
+        "Robert Buschauer"
+      ],
+      "journal": "The Physics Teacher",
+      "published": [
+        [
+          2014,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.4895357",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/52/7/413/9862855/413_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "current",
+        "displac"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/20.312499",
+      "title": "Displacement eddy current computation in magnetic laminates",
+      "authors": [
+        "A. Geri",
+        "A. Salvini",
+        "G.M. Veca"
+      ],
+      "journal": "IEEE Transactions on Magnetics",
+      "published": [
+        [
+          1994,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1109/20.312499",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "current",
+        "displac"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

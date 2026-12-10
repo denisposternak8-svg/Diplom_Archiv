@@ -1,0 +1,155 @@
+{
+  "IDFE": "112",
+  "name": "Эффект ослабления электрического поля в диэлектриках",
+  "text": "Hапряженность электрического поля в диэлектрике уменьшается в число раз, равное его диэлектрической проницаемости, по сравнению с напряженностью поля в вакууме. Ослабление внешнего поля обусловлено тем, что поле связанных зарядов, образующихся в результате поляризации среды, всегда направлено против внешнего. Диэлектрическая проницаемость является основной электрической характеристикой диэлектрика; ее значения зависят от природы диэлектрика и колеблются от величин, близких к единице (у газов) до нескольких тысяч (у некоторых керамик).",
+  "textInp": "Электрическое поле. Напряженность электрического поля (В/м).",
+  "textObj": "Диэлектрик.",
+  "textOut": "Электрическое поле. Напряженность электрического поля (В/м).Уменьшение.",
+  "query": "Эффект ослабления электрического поля в диэлектриках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0207401x1606011x",
+      "title": "Возникновение электрического поля в мелкодисперсных диэлектриках при их взаимодействии с водородом",
+      "authors": [
+        "В. Ф. Харламов",
+        "В. О. Сергеев",
+        "А. А. Соколов"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x1606011x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект",
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0370274x19110110",
+      "title": "ЭФФЕКТ ЭЛЕКТРИЧЕСКОГО ПОЛЯ В ПЕРЕДАЧЕ ТЕПЛА МЕЖДУ МЕТАЛЛАМИ В ЭКСТРЕМАЛЬНОМ БЛИЖНЕМ ПОЛЕ",
+      "authors": [
+        "А. И. ВОЛОКИТИН"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x19110110",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/tmf1945",
+      "title": "Эффект Казимира и квантовая теория поля в диэлектриках; Casimir Effect and Quantum Field Theory in Dielectrics",
+      "authors": [
+        "В Н Марачевский",
+        "B N Marachevsky"
+      ],
+      "journal": "Теоретическая и математическая физика; Teoreticheskaya i Matematicheskaya Fizika",
+      "published": [
+        [
+          2002
+        ]
+      ],
+      "url": "https://doi.org/10.4213/tmf1945",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0370274x1914008x",
+      "title": "ЭКРАНИРОВАНИЕ ЭЛЕКТРИЧЕСКОГО ПОЛЯ В ВОДЕ",
+      "authors": [
+        "М. И. РЫЖКИН",
+        "И. А. РЫЖКИН",
+        "А. В. КЛЮЕВ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x1914008x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0033849421040070",
+      "title": "Вращающийся электрод в датчике электрического поля",
+      "authors": [
+        "В. Г. Максименко"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0033849421040070",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

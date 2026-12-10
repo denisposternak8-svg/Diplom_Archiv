@@ -1,0 +1,169 @@
+{
+  "IDFE": "730",
+  "name": "Полупроводниковый лазер с электронной накачкой",
+  "text": "К полупроводниковым лазерам относятся лазеры, в которых используются оптические переходы с участком свободных носителей тока в кристаллах. В лазерах с электронной накачкой используются потоки электронов с энергией порядка 10**-15 10**-14 Дж (как правило меньше порога образования радиационных дефектов в кристалле). Для них выходная мощность пропорциональна энергии электронов.",
+  "textInp": "Поток микрочастиц. Быстрые электроны. 1.Энергия частицы (Дж)Увеличение. 2. Плотность потока частиц (с**-1*м**-2).",
+  "textObj": "Рабочее вещество лазера - полупроводник, например, (Al,Ga)Sb, PbS, (Al,Ga)(P,As), (Al,Ga)As, InSb, InSe, (Pb,Ge)Te и др.",
+  "textOut": "Электромагнитное излучение. Лазерное. 1. Поток (мощность)излучения (Вт). Увеличение. 2. Круговая (циклическая) частота (с**-1).",
+  "query": "Полупроводниковый лазер с электронной накачкой",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s3034576625080148",
+      "title": "Полупроводниковый дисковый лазер на гетероструктуре GanP/AlGanP с внутрирезонаторной накачкой в квантовые ямы",
+      "authors": [
+        "A.A. Elserbini"
+      ],
+      "journal": "Письма в Журнал экспериментальной и теоретической физики / JETP Letters (Journal of Experimental and Theoretical Physics Letters)",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034576625080148",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "лазер",
+        "накачко",
+        "полупро"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676521020204",
+      "title": "Инжекционный полупроводниковый лазер с циркулярно-поляризованным излучением",
+      "authors": [
+        "А. А. Максимов",
+        "Е. В. Филатов",
+        "И. И. Тартаковский"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676521020204",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазер",
+        "полупро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0033849415010131",
+      "title": "Магнито-управляемый вертикально-излучающий лазер с анизотропной накачкой",
+      "authors": [
+        "А. А. Зябловский",
+        "А. В. Дорофеенко",
+        "А. А. Пухов",
+        "А. П. Виноградов",
+        "Е. С. Андрианов",
+        "А. Б. Грановский",
+        "А. А. Лисянский"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0033849415010131",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазер",
+        "накачко"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676519030104",
+      "title": "Yb:KYW-лазер с накачкой мощным одномодовым коническим диодным лазером",
+      "authors": [
+        "С. А. Кузнецов",
+        "В. С. Пивцов",
+        "А. В. Семенко"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519030104",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазер",
+        "накачко"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0032816214020013",
+      "title": "Двухволновый 1064/532 нм импульсно-периодический YAG:Nd-лазер с диодной накачкой",
+      "authors": [
+        "А. А. Абышев",
+        "Ю. Д. Арапов",
+        "А. В. Березин",
+        "Р. А. Бызов",
+        "А. А. Гладилин",
+        "Д. А. Горюшкин",
+        "А. Ф. Иванов",
+        "Н. В. Корепанов",
+        "А. В. Лукин",
+        "Г. В. Орехов",
+        "С. А. Поляков",
+        "М. Ю. Янусов"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032816214020013",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазер",
+        "накачко"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

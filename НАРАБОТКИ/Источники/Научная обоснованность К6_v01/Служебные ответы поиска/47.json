@@ -1,0 +1,150 @@
+{
+  "IDFE": "47",
+  "name": "Тихий разряд",
+  "query": "Тихий разряд",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.17213/2075-2067-2022-6-303-310",
+      "title": "«ТИХИЙ КРИЗИС ПЛАНЕТЫ»",
+      "authors": [
+        "Елена Александровна Дергачева"
+      ],
+      "journal": "Bulletin of the South-Russian state technical University (NPI) Series Socio-economic Sciences",
+      "published": [
+        [
+          2022,
+          12,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.17213/2075-2067-2022-6-303-310",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://vestnik.npi-tu.ru/index.php/vestnikSRSTU/article/download/2336/2299",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "тихий"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26086/nk.2026.81.2.005",
+      "title": "Иштван Зеленка — тихий новатор",
+      "authors": [
+        "И.А. Богомолов"
+      ],
+      "journal": "АКТУАЛЬНЫЕ ПРОБЛЕМЫ ВЫСШЕГО МУЗЫКАЛЬНОГО ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2026,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.26086/nk.2026.81.2.005",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "тихий"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0065.195805b.0039",
+      "title": "Газовый разряд на сверхвысоких частотах",
+      "authors": [
+        "V.E. Golant"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1958
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0065.195805b.0039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "разряд"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367292122010061",
+      "title": "Высокочастотный разряд со струйным электролитическим электродом",
+      "authors": [
+        "Ал. Ф. Гайсин",
+        "Ф. М. Гайсин",
+        "В. С. Желтухин",
+        "Э. Е. Сон"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367292122010061",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "разряд"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00806767808600739",
+      "title": "<i>Проблема авторствавромане</i>\n                    Тихий Дон",
+      "authors": [
+        "ΓeЙp Xetco"
+      ],
+      "journal": "Scando-Slavica",
+      "published": [
+        [
+          1978,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00806767808600739",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "тихий"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

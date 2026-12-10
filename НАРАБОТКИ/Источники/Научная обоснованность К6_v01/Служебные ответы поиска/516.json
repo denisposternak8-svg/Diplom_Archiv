@@ -1,0 +1,153 @@
+{
+  "IDFE": "516",
+  "name": "Управляемая электрическим полем дифракция света",
+  "query": "Управляемая электрическим полем дифракция света",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2018.04.45633.17039",
+      "title": "Управляемая электрическим полем адсорбция микрокапсул при создании планарных структур",
+      "authors": [
+        "И.В. Маляр",
+        "О.И. Гуслякова",
+        "Д.М. Митин",
+        "С.В. Стецюра"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.04.45633.17039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "полем",
+        "управля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2021.09.51253.14h",
+      "title": "Управляемая электрическим полем спин-волновая связь в латеральных ансамблях магнитных микроструктур",
+      "authors": [
+        "А.А. Грачев",
+        "Е.Н. Бегинин",
+        "С.Е. Шешукова",
+        "А.В. Садовников"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.09.51253.14h",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "полем",
+        "управля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0027.194502c.0199",
+      "title": "Вырывание электронов электрическим полем",
+      "authors": [
+        "P.I. Lukirskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1945
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0027.194502c.0199",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полем",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0093.196709j.0180",
+      "title": "Кванты света, дифракция и интерференция",
+      "authors": [
+        "Louis Broglie"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1967,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0093.196709j.0180",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "дифракц",
+        "света"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.59251/2181-1296.v5.1292.864",
+      "title": "ИОНИЗАЦИЯ ВЫСОКОВОЗБУЖДЁННЫХ АТОМОВ ЭЛЕКТРИЧЕСКИМ ПОЛЕМ",
+      "authors": [
+        "",
+        "Н Б Эшкабилов",
+        "Ш Р Хайдаров"
+      ],
+      "journal": "2022-yil, 3-son (133/1) ANIQ FANLAR SERIYASI",
+      "published": [
+        [
+          2021,
+          6,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.59251/2181-1296.v5.1292.864",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "полем",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "IDFE": "838",
+  "name": "Явление запасания световой энергии твердым телом (люминофором) при взаимодействии с парами воды",
+  "query": "Явление запасания световой энергии твердым телом (люминофором) при взаимодействии с парами воды",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.17308/kcmf.2019.21/725",
+      "title": "Изменение сорбционных свойств дисперсной меди, содержащей в поверхностном слое аммониевых соединений при взаимодействии с парами воды",
+      "authors": [
+        "Andrey G. Syrkov",
+        "Igor’ V. Pleskunov",
+        "Vladimir V. Taraban",
+        "Vitalii S. Kavun",
+        "Aleksei N. Kushchenko"
+      ],
+      "journal": "Kondensirovannye sredy i mezhfaznye granitsy = Condensed Matter and Interphases",
+      "published": [
+        [
+          2019,
+          3,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.17308/kcmf.2019.21/725",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.vsu.ru/kcmf/article/download/725/778",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "взаимод",
+        "воды",
+        "парами"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2025.17.293",
+      "title": "Адсорбционная деформация Na-монтмориллонита при взаимодействии с парами метанола",
+      "authors": [
+        "А.В.  Твардовский"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2025,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2025.17.293",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "взаимод",
+        "парами"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s000523102004008x",
+      "title": "УПРАВЛЯЕМЫЙ ДИНАМИЧЕСКИЙ ПОИСК ПОДВИЖНОГО ОБЪЕКТА ПРИ МИНИМАЛЬНЫХ ЗАТРАТАХ СВЕТОВОЙ ЭНЕРГИИ",
+      "authors": [],
+      "journal": "Автоматика и телемеханика",
+      "published": [
+        [
+          2020,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s000523102004008x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "светово",
+        "энергии"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040357115010091",
+      "title": "Массоперенос в системе с твердым телом",
+      "authors": [
+        "С. В. Натареев",
+        "Н. Р. Кокина",
+        "О. С. Натареев",
+        "Е. А. Дубкова"
+      ],
+      "journal": "Теоретические основы химической технологии",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040357115010091",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердым",
+        "телом"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0572329921020033",
+      "title": "О ПРОБИВАНИИ СЛОИСТЫХ СТРУКТУР ТВЕРДЫМ СФЕРИЧЕСКИМ ТЕЛОМ",
+      "authors": [
+        "Н. В. Баничук",
+        "С. Ю. Иванова",
+        "К. Ю. Осипенко"
+      ],
+      "journal": "Известия Российской академии наук. Механика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0572329921020033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердым",
+        "телом"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

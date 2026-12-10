@@ -1,0 +1,172 @@
+{
+  "IDFE": "515",
+  "name": "Самофокусировка света",
+  "text": "Под действием светового лазерного пучка нелинейная среда станосится оптически неоднородной, и в ней возникает искривление лучей.Если показатель преломления среды увели чивается с ростом напряженности электрического поля свето вой волны, то лучи, изгибаясь, концентрируются в области большей интенсивности - среда становится объемной собираю щей линзой, фокус которой находится на некотором расстоянии от входа пучка в среду.С увеличением мощности лазерного из лучения может возникнуть многофокусная самофокусировка.",
+  "textInp": "Электромагнитное излучение.Лазерное.Видимое (свет).Поток излучения (Вт).Порядка 100 кВт.",
+  "textObj": "Heлинейный диэлектрик.",
+  "textOut": "Электромагнитное излучение.Лазерное.Видимое (свет).Сфокуси рованное.",
+  "query": "Самофокусировка света",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.26456/pcascnn/2025.17.059",
+      "title": "Самофокусировка излучения в прозрачной наносуспензии",
+      "authors": [
+        "В.И.  Иванов",
+        "А.В.  Мяготин"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2025,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2025.17.059",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "самофок"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0059.195607d.0543",
+      "title": "Гетеродинирование света",
+      "authors": [
+        "S.I. Borovitskii",
+        "G.S. Gorelik"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1956
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0059.195607d.0543",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "света"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-07-2023-411",
+      "title": "Качество света",
+      "authors": [
+        "В.А. Александрова"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-07-2023-411",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "света"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7251/sin2101133k",
+      "title": "Историја средњовековног света",
+      "authors": [
+        "Александра Костадиновић-Рачић"
+      ],
+      "journal": "СИНЕЗА",
+      "published": [
+        [
+          2021,
+          6,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.7251/sin2101133k",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://sineza.ff.unibl.org/index.php/sineza/article/download/30/33",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                6,
+                3
+              ]
+            ],
+            "date-time": "2021-06-03T00:00:00Z",
+            "timestamp": 1622678400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "света"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0015.193504d.0522",
+      "title": "Экономичные источники света",
+      "authors": [
+        "D.V. Zernov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1935
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0015.193504d.0522",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "света"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

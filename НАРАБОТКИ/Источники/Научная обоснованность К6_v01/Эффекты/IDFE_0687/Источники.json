@@ -1,0 +1,162 @@
+{
+  "IDFE": "687",
+  "name": "Циклотронный резонанс",
+  "text": "Циклотронный резонанс(ЦР) - избирательное поглощение или отражение электромагнитных волн проводниками, помещенными в постоянное магнитное поле, на частотах равных или кратных циклотронной частоте носителей заряда. В плоскости, перпендикулярной вектору напряженности магнитного поля, движение носителей заряда в проводниках является периодическим с частотой, которая прямо пропорциональна напряженности поля (циклотронная частота). В металлах ЦР наблюдается при частотах больше 10**9 c**-1; в полупроводниках на частотах 10**10 10**12 c**-1 в полях с напряженностью: 1/4п*(10**6 - 10**8) А/м.",
+  "textInp": "Вход1. Магнитное поле. Постоянное. Напряженность магнитного поля (А/м). Увеличение, уменьшение.Вход2. Электромагнитное излучение. Круговая (циклическая) частота (с**-1). Больше 10**9 с**-1.",
+  "textObj": "Металл, например, олово, свинец и др.; полупроводник.",
+  "textOut": "Коэффициент поглощения (безразмерная величина). Скачкообразное изменение на резонансной частоте.",
+  "query": "Циклотронный резонанс",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0059.195607e.0553",
+      "title": "Циклотронный резонанс",
+      "authors": [
+        "V.N. Lazukin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1956
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0059.195607e.0553",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан",
+        "циклотр"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0074.196106f.0353",
+      "title": "Циклотронный резонанс в твердых телах",
+      "authors": [
+        "A. Kip"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1961
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0074.196106f.0353",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан",
+        "циклотр"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0061.195701j.0133",
+      "title": "По поводу термина «циклотронный резонанс»",
+      "authors": [
+        "Ya.G. Dorfman"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0061.195701j.0133",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан",
+        "циклотр"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0061.195701k.0134",
+      "title": "По поводу термина «циклотронный резонанс»",
+      "authors": [
+        "V.N. Lazukin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0061.195701k.0134",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан",
+        "циклотр"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2017.01.43993.8244",
+      "title": "Циклотронный резонанс дираковских фермионов в квантовых ямах InAs/GaSb/InAs",
+      "authors": [
+        "С.С. Криштопенко",
+        "А.В. Иконников",
+        "К.В. Маремьянин",
+        "Л.С. Бовкун",
+        "К.Е. Спирин",
+        "А.М. Кадыков",
+        "M. Marcinkiewicz",
+        "S. Ruffenach",
+        "C. Consejo",
+        "F. Teppe",
+        "W. Knap",
+        "Б.Р. Семягин",
+        "М.А. Путято",
+        "Е.А. Емельянов",
+        "В.В. Преображенский",
+        "В.И. Гавриленко"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2017.01.43993.8244",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "резонан",
+        "циклотр"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

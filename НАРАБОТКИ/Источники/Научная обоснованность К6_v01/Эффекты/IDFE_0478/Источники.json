@@ -1,0 +1,154 @@
+{
+  "IDFE": "478",
+  "name": "Дисперсия электромагнитных волн в газовой плазме",
+  "text": "Электромагнитные волны светового диапазона или радиово лны, проходя через плазму, испытывают дисперсию, отличную от дисперсии в вакууме.В плазме на частоту волны оказывают влияние колебания электронов с характерной для каждой плаз мы плазменной частотой.Частота волны увеличивается с увели чением волнового числа до некоторого предельного значения, выше которого в плазме быть не может.",
+  "textInp": "Электромагнитные волны.Плоские.Волновое число (м**-1).Уве личение от 0.8*10**7 до 2*10**7 м**-1.",
+  "textObj": "Классическая идеальная газовая плазма.Однородная.",
+  "textOut": "Электромагнитные волны.Плоские.Частота (с**-1).Увеличение до 10**14 с**-1.",
+  "query": "Дисперсия электромагнитных волн в газовой плазме",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0061.195704d.0561",
+      "title": "Распространение электромагнитных волн в плазме (ионосфере)",
+      "authors": [
+        "B.N. Gershman",
+        "Vitalii L. Ginzburg",
+        "N.G. Denisov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0061.195704d.0561",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "плазме",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2020.08.49311.18143",
+      "title": "Нелинейное взаимодействие электромагнитных волн в плотной плазме",
+      "authors": [
+        "Г.А. Павлов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2020.08.49311.18143",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волн",
+        "плазме",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367292120040046",
+      "title": "Дифракция электромагнитных волн на конечной пластине с условиями Неймана в холодной плазме",
+      "authors": [
+        "S. Hussain",
+        "M. Ayub"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367292120040046",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "плазме",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0100.197001i.0172",
+      "title": "Теории электромагнитных волн",
+      "authors": [
+        "N.N. Malov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1970
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0100.197001i.0172",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292118050098",
+      "title": "К ТЕОРИИ ЭЛЕКТРОМАГНИТНЫХ ПОВЕРХНОСТНЫХ ВОЛН В ПРОСТРАНСТВЕННО ОГРАНИЧЕННОЙ ПЛАЗМЕ С ПЛАВНЫМИ ГРАНИЦАМИ, \"Физика плазмы\"",
+      "authors": [
+        "М.В. Кузелев"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292118050098",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "плазме",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

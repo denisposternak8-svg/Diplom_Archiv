@@ -1,0 +1,169 @@
+{
+  "IDFE": "357",
+  "name": "Возникновение колебаний давления при вращательнопоступательном движении жидкости (вихревой расходомер)",
+  "text": "Жидкости или газу, протекающим по трубопроводу, с помощью преобразователя придают вращательно-поступательное движение. При выходе потока из суженной части трубы в расширенную возникают пульсация, сопровождающаяся локальными колебаниями давления и скорости. Частота пульсаций давления практически линейно зависит от объемного расхода.",
+  "textInp": "Поток жидкости (газа). Объемный расход (м**3/с). Изменение.",
+  "textObj": "Жидкость или газ, предварительно закрученные в трубопроводе.",
+  "textOut": "Силовое (механическое) воздействие. Давление (Па). Пульсирующее. Частота пульсаций давления (Гц).",
+  "query": "Возникновение колебаний давления при вращательнопоступательном движении жидкости (вихревой расходомер)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0032823521020028",
+      "title": "Оптимальное демпфирование колебаний при поступательном движении панели в потоке жидкости",
+      "authors": [
+        "Н. В. Баничук",
+        "С. Ю. Иванова"
+      ],
+      "journal": "Прикладная математика и механика",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0032823521020028",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "движени",
+        "жидкост",
+        "колебан"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15827/0236-235x.110.130-134",
+      "title": "Моделирование поверхностных возмущений при движении объекта в жидкости",
+      "authors": [
+        "А.В. Барулин",
+        "А.V. Barulin",
+        "И.С. Кулаков",
+        "I.S. Kulakov"
+      ],
+      "journal": "Международный журнал \"Программные продукты и системы\"; International journal \"Programmnye produkty i sistemy\"",
+      "published": [
+        [
+          2015,
+          6,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.15827/0236-235x.110.130-134",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "движени",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565216280057",
+      "title": "К ВОПРОСУ О ДВИЖЕНИИ В ИДЕАЛЬНОЙ ЖИДКОСТИ КРУГОВОГО ЦИЛИНДРА И ВИХРЕВОЙ ПАРЫ В ПОЛЕ ТЯЖЕСТИ",
+      "authors": [
+        "С. В. Соколов"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565216280057",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вихрево",
+        "движени",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0568528121020018",
+      "title": "КАСАТЕЛЬНОЕ НАПРЯЖЕНИЕ ПРИ ПЕРИОДИЧЕСКОМ ДВИЖЕНИИ ВЯЗКОУПРУГОЙ ЖИДКОСТИ В ЦИЛИНДРИЧЕСКОЙ ТРУБЕ",
+      "authors": [
+        "Ж. А. Акилов",
+        "М. С. Джаббаров",
+        "Б. Х. Хужаёров"
+      ],
+      "journal": "Известия Российской академии наук. Механика жидкости и газа",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0568528121020018",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "движени",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0040364423050101",
+      "title": "Динамика пузырьков в сферическом кластере при повышении давления жидкости",
+      "authors": [
+        "Р. И. Нигматулин",
+        "А. А. Аганин",
+        "И. А. Аганин",
+        "А. И. Давлетшин"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2023,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364423050101",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0040-3644/article/viewFile/252368/230528",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

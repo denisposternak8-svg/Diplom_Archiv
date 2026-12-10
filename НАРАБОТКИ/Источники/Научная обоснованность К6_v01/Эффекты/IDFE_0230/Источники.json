@@ -1,0 +1,244 @@
+{
+  "IDFE": "230",
+  "name": "Стационарный эффект Джозефсона",
+  "text": "Стационарный эффект Джозефсона - протекание постоянногоН\nсверхпроводящего тока через изолирующую прослойку между двумя сверхпроводниками в отсутствии какого-либо электрического или магнитного поля (напряжение на контакте равно нулю).Ток через контакт обусловлен туннелированием электронных (куперовских пар) через диэлектрик. Поскольку два сверхпроводника довольно слабо связаны между собой, типичные значения токов, текущих через туннельный переход, значительно меньше типичных критических токов в каждом из сверхпроводников. Эффект Джозефсона указывает на существование в сверхпроводниках электронной упорядоченности, которая мо-Н\nжет быть описана с помощью определенного параметра порядка (волновой функции электронной пары). Разность фаз параметраН\nпорядка по обе стороны прослойки F определяет величину тока через контакт I = I(к)*sin (F). Ток I(к) (критический ток) является максимальным значением тока при нулевом внешнем напряжении, который может течь через контакт. Величина туннельного тока очень чувствительна к наличию любого магнитного поля в области перехода. Аналогичный эффект наблюдается, когда сверхпроводники соединены тонкой перемычкой (мостиком или точечным контактом), а также если между ними находится тонкий слой металла в нормальном состоянии или полупроводника. Такие системы вместе с контактами Джозефсона называются слабосвязанными сверхпроводниками.",
+  "textInp": "Электрический ток. Сила электрического тока (А). Меньшекритического тока.",
+  "textObj": "Контакт Джозефсона: два одинаковых или различных сверхпро-Н\nводника, разделенных тонким слоем диэлектрика, например,Н\nSn-Sn с прослойкой оксида олова.",
+  "textOut": "Электрическое поле. Постоянное. Разность потенциалов (В).Равна 0.",
+  "query": "Josephson effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1109/t-ed.1969.16866",
+      "title": "The Josephson effect",
+      "authors": [
+        "R.A. Kamper"
+      ],
+      "journal": "IEEE Transactions on Electron Devices",
+      "published": [
+        [
+          1969,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1109/t-ed.1969.16866",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1969-10-01T00:00:00Z",
+            "timestamp": -7948800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1969-10-01T00:00:00Z",
+            "timestamp": -7948800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1969-10-01T00:00:00Z",
+            "timestamp": -7948800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "josephs"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9112/30/5/022",
+      "title": "Josephson Effect Devices",
+      "authors": [
+        "John Clarke"
+      ],
+      "journal": "Physics Bulletin",
+      "published": [
+        [
+          1979,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9112/30/5/022",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "josephs"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevx.10.031051",
+      "title": "Multiterminal Josephson Effect",
+      "authors": [
+        "Natalia Pankratova",
+        "Hanho Lee",
+        "Roman Kuzmin",
+        "Kaushini Wickramasinghe",
+        "William Mayer",
+        "Joseph Yuan",
+        "Maxim G. Vavilov",
+        "Javad Shabani",
+        "Vladimir E. Manucharyan"
+      ],
+      "journal": "Physical Review X",
+      "published": [
+        [
+          2020,
+          9,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevx.10.031051",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                9,
+                2
+              ]
+            ],
+            "date-time": "2020-09-02T00:00:00Z",
+            "timestamp": 1599004800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "josephs"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1006/spmi.1999.0739",
+      "title": "Mesoscopic Josephson effect",
+      "authors": [
+        "Hermann Grabert",
+        "Gert-Ludwig Ingold"
+      ],
+      "journal": "Superlattices and Microstructures",
+      "published": [
+        [
+          1999,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1006/spmi.1999.0739",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1999,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1999-05-01T00:00:00Z",
+            "timestamp": 925516800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "josephs"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.crhy.2013.10.008",
+      "title": "Ac Josephson effect in topological Josephson junctions",
+      "authors": [
+        "Driss M. Badiane",
+        "Leonid I. Glazman",
+        "Manuel Houzet",
+        "Julia S. Meyer"
+      ],
+      "journal": "Comptes Rendus. Physique",
+      "published": [
+        [
+          2013,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.crhy.2013.10.008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "josephs"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

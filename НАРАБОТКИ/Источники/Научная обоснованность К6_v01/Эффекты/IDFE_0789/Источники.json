@@ -1,0 +1,159 @@
+{
+  "IDFE": "789",
+  "name": "Измельчение в порошок охрупченных аморфных сплавов",
+  "text": "Исходным материалом для порошка является лента,полученная закалкой из расплава.Если она не обладает достаточной хруп- Н\nкостью непосредственно после получения,ее охрупчивают путем отжига в инертном газе или в водороде,если последний необходимо ввести в сплав.Охрупченная лента может быть превращена в порошок путем измельчения в шаровой мельнице,например,та ким способом обычно получают порошок с размером частиц менее 10**-5м. Форма частиц измельченного порошка представляет неправильные многогранники. Ввиду хрупкости такой порошок неудобен для компактирования с сохранением аморфной фазы и применяется для других целей.",
+  "textInp": "Силовое (механическое) воздействие. Напряжение (Па). Увеличение до значений больше предела прочности.",
+  "textObj": "Лента из аморфного металлического сплава.",
+  "textOut": "Отношение площади поверхности металла в порошке к объему(м**-1). Увеличение.",
+  "query": "Измельчение в порошок охрупченных аморфных сплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0367676519100211",
+      "title": "Эффекты травления аморфных сплавов",
+      "authors": [
+        "И. Е. Пермякова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519100211",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0015323020070104",
+      "title": "Моно- и мультистадийная кристаллизация аморфных сплавов",
+      "authors": [
+        "С. В. Терехов"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0015323020070104",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14498/vsgtu298",
+      "title": "Влияние микролегирования на механические свойства аморфных сплавов",
+      "authors": [
+        "А П Семин",
+        "A P Semin",
+        "Александр Маркович Глезер",
+        "Aleksandr Markovich Glezer",
+        "В Е Громов",
+        "V E Gromov",
+        "С В Коновалов",
+        "S V Konovalov"
+      ],
+      "journal": "Вестник Самарского государственного технического университета. Серия Физико-математические науки; Vestnik Samarskogo Gosudarstvennogo Tekhnicheskogo Universiteta. Seriya \"Fiziko-Matematicheskie Nauki\"",
+      "published": [
+        [
+          2004
+        ]
+      ],
+      "url": "https://doi.org/10.14498/vsgtu298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1028096021110169",
+      "title": "Поверхность и структура аморфных сплавов после барической обработки",
+      "authors": [
+        "Е. Ю. Постнова",
+        "Г. Е. Абросимова",
+        "А. С. Аронин"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1028096021110169",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0235010622020050",
+      "title": "Характеристики мембранных аморфных, нано- и кристаллических сплавов",
+      "authors": [
+        "В. А. Полухин",
+        "Н. И. Сидоров",
+        "Э. Д. Курбанова",
+        "Р. М. Белякова"
+      ],
+      "journal": "Расплавы",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0235010622020050",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

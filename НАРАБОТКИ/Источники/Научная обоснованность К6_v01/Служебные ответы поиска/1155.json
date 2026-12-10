@@ -1,0 +1,156 @@
+{
+  "IDFE": "1155",
+  "name": "Диспергирование трудноизмельчаемых материалов чередованиемультразвуковой дезинтеграции суспензии и механ-го измель-ния",
+  "query": "Диспергирование трудноизмельчаемых материалов чередованиемультразвуковой дезинтеграции суспензии и механ-го измель-ния",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25699/sssb.2024.58.6.007",
+      "title": "распыление и диспергирование суспензий с использованием энергонасыщенных материалов",
+      "authors": [
+        "Е.В. Муравлев",
+        "С.С. Титов",
+        "А.А. Антонникова",
+        "О.И. Гаенко",
+        "И.Е. Конюхов",
+        "И.С. Глушко",
+        "О.Н. Морозова"
+      ],
+      "journal": "Южно-Сибирский научный вестник",
+      "published": [
+        [
+          2024,
+          12,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.25699/sssb.2024.58.6.007",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "дисперг",
+        "материа",
+        "суспенз"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0002337x21060026",
+      "title": "Диспергирование литых материалов, полученных методом СВС в системе Mn–Cr–Al–C",
+      "authors": [
+        "В. А. Горшков",
+        "Н. Ю. Хоменко",
+        "Н. В. Сачкова"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002337x21060026",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "дисперг",
+        "материа"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/ftprpi20230417",
+      "title": "ИССЛЕДОВАНИЕ ОСОБЕННОСТЕЙ ДЕЗИНТЕГРАЦИИ РУДНЫХ МАТЕРИАЛОВ ПРИ СУХОМ ИЗМЕЛЬЧЕНИИ В ЦЕНТРОБЕЖНОМ АППАРАТЕ НОВОЙ КОНСТРУКЦИИ",
+      "authors": [
+        "МАТВЕЕВ А.И.",
+        "ВИНОКУРОВ В.Р."
+      ],
+      "journal": "Физико-технические проблемы разработки полезных ископаемых",
+      "published": [
+        [
+          2023,
+          9,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.15372/ftprpi20230417",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "дезинте",
+        "материа"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33917/es-1.205.2026.4-5",
+      "title": "БЛИЦКРИГ КАК МЕТОД ДЕЗИНТЕГРАЦИИ",
+      "authors": [
+        "Александр Иванович Агеев"
+      ],
+      "journal": "Economic Strategies",
+      "published": [
+        [
+          2026,
+          2,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.33917/es-1.205.2026.4-5",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "дезинте"
+      ],
+      "title_overlap_ratio": 0.111,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51905/2073-3038_2022_3_22",
+      "title": "ИНТЕГРАЦИЯ VS ДЕЗИНТЕГРАЦИИ: ЧТО СИЛЬНЕЕ?",
+      "authors": [
+        "В.Б. Ольга"
+      ],
+      "journal": "Мир перемен",
+      "published": [
+        [
+          2022,
+          2,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.51905/2073-3038_2022_3_22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "дезинте"
+      ],
+      "title_overlap_ratio": 0.111,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

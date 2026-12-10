@@ -1,0 +1,774 @@
+[
+  {
+    "key": "S01",
+    "IDFE": [
+      "1"
+    ],
+    "title": "Compensation of the Skin Effect in Low-Frequency Potential Drop Measurements",
+    "year": 2016,
+    "doi": "10.1007/s10921-016-0374-4",
+    "url": "https://link.springer.com/article/10.1007/s10921-016-0374-4",
+    "pdf_urls": [
+      "https://link.springer.com/content/pdf/10.1007/s10921-016-0374-4.pdf"
+    ],
+    "kind": "theory_and_experiment",
+    "basis": "Разбирается ограничение переменного тока приповерхностным слоем проводника и экспериментальная компенсация влияния скин-эффекта на измерение падения потенциала.",
+    "locator": "Abstract; Introduction; experimental correction",
+    "limits": "Подтверждение относится к измерительным условиям статьи. Не переносить результат на неэрмитовый скин-эффект.",
+    "verification": "topic_checked_from_publisher_or_repository_abstract",
+    "full_critical_review": false,
+    "accessed_at": "2026-12-01",
+    "download_attempts": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s10921-016-0374-4.pdf",
+        "http_status": 200,
+        "final_url": "https://link.springer.com/content/pdf/10.1007/s10921-016-0374-4.pdf",
+        "content_type": "text/html; charset=utf-8"
+      }
+    ],
+    "access_status": "link_only_download_failed",
+    "relation_status": "topic_relation_checked_limited_depth",
+    "authors": [
+      "J. Corcoran",
+      "P. B. Nagy"
+    ],
+    "journal": "Journal of Nondestructive Evaluation"
+  },
+  {
+    "key": "S02",
+    "IDFE": [
+      "8"
+    ],
+    "title": "Thought experiments in electromagnetic theory and the ordinary Hall effect",
+    "year": 2023,
+    "doi": "10.1140/epjs/s11734-023-00978-3",
+    "url": "https://link.springer.com/article/10.1140/epjs/s11734-023-00978-3",
+    "pdf_urls": [
+      "https://link.springer.com/content/pdf/10.1140/epjs/s11734-023-00978-3.pdf"
+    ],
+    "kind": "theoretical_analysis",
+    "basis": "Обсуждаются обычный эффект Холла, поперечное электрическое поле при токе и магнитном поле, а также электродинамические модели.",
+    "locator": "Section 4 Phenomenology of the ordinary Hall effect; Appendix A",
+    "limits": "Не считать эту теоретическую статью самостоятельной экспериментальной репликацией или подтверждением аномального/квантового эффекта Холла.",
+    "verification": "topic_checked_from_publisher_or_repository_abstract",
+    "full_critical_review": false,
+    "accessed_at": "2026-12-01",
+    "download_attempts": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1140/epjs/s11734-023-00978-3.pdf",
+        "http_status": 200,
+        "final_url": "https://link.springer.com/content/pdf/10.1140/epjs/s11734-023-00978-3.pdf",
+        "content_type": "text/html; charset=utf-8"
+      }
+    ],
+    "access_status": "link_only_download_failed",
+    "relation_status": "topic_relation_checked_limited_depth",
+    "authors": [
+      "Jiří J. Mareš",
+      "Václav Špička",
+      "Pavel Hubík"
+    ],
+    "journal": "The European Physical Journal Special Topics"
+  },
+  {
+    "key": "S03",
+    "IDFE": [
+      "244"
+    ],
+    "title": "Electrically induced cancellation and inversion of piezoelectricity in ferroelectric Hf0.5Zr0.5O2",
+    "year": 2024,
+    "doi": "10.1038/s41467-024-44690-9",
+    "url": "https://www.nature.com/articles/s41467-024-44690-9",
+    "pdf_urls": [
+      "https://www.nature.com/articles/s41467-024-44690-9.pdf"
+    ],
+    "kind": "experimental_study",
+    "basis": "Исследуется электромеханический отклик сегнетоэлектрических плёнок и изменение знака пьезоэлектрического отклика под электрическим воздействием.",
+    "locator": "Abstract; piezoelectric response discussion",
+    "limits": "Специальный материал и геометрия плёнки. Не считать универсальной характеристикой всех пьезоэлементов; связь с направлением электрическое воздействие → деформация требует проверки конкретных измерений.",
+    "verification": "title_abstract_and_initial_pages_checked_in_pdf",
+    "full_critical_review": false,
+    "accessed_at": "2026-12-01",
+    "download_attempts": [
+      {
+        "url": "https://www.nature.com/articles/s41467-024-44690-9.pdf",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41467-024-44690-9.pdf",
+        "content_type": "application/pdf"
+      }
+    ],
+    "local_pdf": "Статьи/S03.pdf",
+    "sha256": "d1f0bb7cbb4527a701e67e42c8b16f359f19d633d58b59647a537ff2dfc0e6b4",
+    "access_status": "pdf_downloaded",
+    "checked_pdf_pages": [
+      1,
+      2
+    ],
+    "relation_status": "topic_relation_checked_limited_depth",
+    "authors": [
+      "Haidong Lu",
+      "Dong-Jik Kim",
+      "Hugo Aramberri",
+      "Marco Holzer",
+      "Pratyush Buragohain",
+      "Sangita Dutta",
+      "Uwe Schroeder",
+      "Veeresh Deshpande",
+      "Jorge Íñiguez",
+      "Alexei Gruverman",
+      "Catherine Dubourdieu"
+    ],
+    "journal": "Nature Communications"
+  },
+  {
+    "key": "S04",
+    "IDFE": [
+      "16"
+    ],
+    "title": "Formulation of energy loss due to magnetostriction to design ultraefficient soft magnets",
+    "year": 2024,
+    "doi": "10.1038/s41427-024-00538-8",
+    "url": "https://www.nature.com/articles/s41427-024-00538-8",
+    "pdf_urls": [
+      "https://www.nature.com/articles/s41427-024-00538-8.pdf"
+    ],
+    "kind": "theory_and_experiment",
+    "basis": "Предложено аналитическое описание потерь, связанных с магнитострикционной деформацией, и выполнена экспериментальная проверка модели.",
+    "locator": "Abstract; analytical formulation and experimental validation",
+    "limits": "Потери в мягких магнитных материалах. Источник не доказывает доступность любого магнитострикционного устройства.",
+    "verification": "title_abstract_and_initial_pages_checked_in_pdf",
+    "full_critical_review": false,
+    "accessed_at": "2026-12-01",
+    "download_attempts": [
+      {
+        "url": "https://www.nature.com/articles/s41427-024-00538-8.pdf",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41427-024-00538-8.pdf",
+        "content_type": "application/pdf"
+      }
+    ],
+    "local_pdf": "Статьи/S04.pdf",
+    "sha256": "22a9796f025471d341624685486a210831222b74c0171d2112d961817a2c1795",
+    "access_status": "pdf_downloaded",
+    "checked_pdf_pages": [
+      1,
+      2
+    ],
+    "relation_status": "topic_relation_checked_limited_depth",
+    "authors": [
+      "Hiroshi Tsukahara",
+      "Haodong Huang",
+      "Kiyonori Suzuki",
+      "Kanta Ono"
+    ],
+    "journal": "NPG Asia Materials"
+  },
+  {
+    "key": "S05",
+    "IDFE": [
+      "16"
+    ],
+    "title": "Experimental characterization and modeling of a new bulk multi-mode magnetostrictive actuator",
+    "year": 2025,
+    "doi": "10.1038/s41598-025-11582-x",
+    "url": "https://www.nature.com/articles/s41598-025-11582-x",
+    "pdf_urls": [
+      "https://www.nature.com/articles/s41598-025-11582-x.pdf"
+    ],
+    "kind": "theory_and_experiment",
+    "basis": "Модель и экспериментальная характеристика объёмного магнитострикционного привода в продольном, изгибном и крутильном режимах.",
+    "locator": "Abstract; actuator characterization",
+    "limits": "Режимы относятся к рассмотренному приводу и материалу vanadium permendur. Это отдельная группа авторов от S04, но независимость подтверждения одного и того же измеряемого результата ещё не оценена.",
+    "verification": "title_abstract_and_initial_pages_checked_in_pdf",
+    "full_critical_review": false,
+    "accessed_at": "2026-12-01",
+    "download_attempts": [
+      {
+        "url": "https://www.nature.com/articles/s41598-025-11582-x.pdf",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41598-025-11582-x.pdf",
+        "content_type": "application/pdf"
+      }
+    ],
+    "local_pdf": "Статьи/S05.pdf",
+    "sha256": "f5ef38582e8b975582c3267cf5c51af4a35c1ad236d9cf575fe7c4ff947b67d7",
+    "access_status": "pdf_downloaded",
+    "checked_pdf_pages": [
+      1,
+      2
+    ],
+    "relation_status": "topic_relation_checked_limited_depth",
+    "authors": [
+      "Saeed Ansari",
+      "Mohammad Reza Karafi"
+    ],
+    "journal": "Scientific Reports"
+  },
+  {
+    "key": "S06",
+    "IDFE": [
+      "197"
+    ],
+    "title": "Experimental evidences of radicals production by hydrodynamic cavitation: a short review",
+    "year": 2023,
+    "doi": "10.5802/crchim.244",
+    "url": "https://comptes-rendus.academie-sciences.fr/chimie/item/10.5802/crchim.244/",
+    "pdf_urls": [
+      "https://comptes-rendus.academie-sciences.fr/chimie/item/10.5802/crchim.244.pdf"
+    ],
+    "kind": "review",
+    "basis": "Обзор экспериментальных свидетельств образования радикалов при гидродинамической кавитации; различаются понижение давления в потоке и акустическое возбуждение.",
+    "locator": "Introduction; experimental evidence and dosimetry discussion",
+    "limits": "Обзор не равен одному новому независимому эксперименту. Для количественного К6 надо раскрыть первичные работы и исключить повторный учёт.",
+    "verification": "title_abstract_and_initial_pages_checked_in_pdf",
+    "full_critical_review": false,
+    "accessed_at": "2026-12-01",
+    "download_attempts": [
+      {
+        "url": "https://comptes-rendus.academie-sciences.fr/chimie/item/10.5802/crchim.244.pdf",
+        "http_status": 200,
+        "final_url": "https://comptes-rendus.academie-sciences.fr/chimie/item/10.5802/crchim.244.pdf",
+        "content_type": "application/pdf"
+      }
+    ],
+    "local_pdf": "Статьи/S06.pdf",
+    "sha256": "5ab43adebac9e6da5305d0cdedbe3fc47f8ded40c78c513b13f6696ae7d85808",
+    "access_status": "pdf_downloaded",
+    "checked_pdf_pages": [
+      1,
+      2
+    ],
+    "relation_status": "topic_relation_checked_limited_depth",
+    "authors": [
+      "Julius-Alexander Nöpel",
+      "Frédéric Ayela"
+    ],
+    "journal": "Comptes Rendus Chimie"
+  },
+  {
+    "key": "S07",
+    "IDFE": [
+      "199"
+    ],
+    "title": "Modeling and experimental analysis of acoustic cavitation bubbles for Burst Wave Lithotripsy",
+    "year": 2015,
+    "doi": "10.1088/1742-6596/656/1/012027",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4831575/",
+    "pdf_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4831575/pdf/"
+    ],
+    "kind": "theory_and_experiment",
+    "basis": "Совместное моделирование и эксперимент: фокусированный ультразвук инициирует кавитационные пузырьки, эволюция облака наблюдается высокоскоростной съёмкой.",
+    "locator": "PDF p. 2: Abstract; experimental design",
+    "limits": "Конференционная статья, не журнальная репликация другого исследования. Год публикации нужно отличать от даты помещения в PMC; параметры относятся к среде и установке статьи.",
+    "verification": "title_and_abstract_checked_in_pdf",
+    "full_critical_review": false,
+    "accessed_at": "2026-12-01",
+    "download_attempts": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4831575/pdf/",
+        "http_status": 200,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4831575/pdf/",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/656/1/012027/pdf",
+        "http_status": 200,
+        "content_type": "application/pdf"
+      }
+    ],
+    "access_status": "pdf_downloaded",
+    "relation_status": "topic_relation_checked_limited_depth",
+    "authors": [
+      "Kazuki Maeda",
+      "Wayne Kreider",
+      "Adam Maxwell",
+      "Bryan Cunitz",
+      "Tim Colonius",
+      "Michael Bailey"
+    ],
+    "journal": "Journal of Physics: Conference Series",
+    "local_pdf": "Статьи/S07.pdf",
+    "checked_pdf_pages": [
+      1,
+      2
+    ],
+    "sha256": "8f195111ed90c11548640e2eaac61d95514133f7f8cfc2910cca70ca3f8dfea2"
+  },
+  {
+    "key": "S08",
+    "IDFE": [
+      "297",
+      "307"
+    ],
+    "title": "Thermoelectric effects and applications: An advanced physics laboratory experiment",
+    "year": 2022,
+    "doi": "10.1088/1361-6404/ac72d3",
+    "url": "https://fada.birzeit.edu/jspui/handle/20.500.11889/7883",
+    "pdf_urls": [
+      "https://fada.birzeit.edu/bitstream/20.500.11889/7883/1/Thermoelectric%20effects%20and%20applications%20An%20advanced%20physics%20laboratory%20experiment.pdf"
+    ],
+    "kind": "laboratory_experiment",
+    "basis": "Лабораторные опыты с коммерческими термоэлектрическими пластинами: получение электричества при разности температур и нагрев/охлаждение при питании током.",
+    "locator": "Abstract; laboratory activities and thermoelectric modules",
+    "limits": "Два направления преобразования отмечены отдельно: К6 Зеебека и Пельтье нельзя обосновывать одной неразличённой меткой «термоэлектричество». Одна публикация не означает два независимых исследования.",
+    "verification": "topic_checked_from_publisher_or_repository_abstract",
+    "full_critical_review": false,
+    "accessed_at": "2026-12-01",
+    "download_attempts": [
+      {
+        "url": "https://fada.birzeit.edu/bitstream/20.500.11889/7883/1/Thermoelectric%20effects%20and%20applications%20An%20advanced%20physics%20laboratory%20experiment.pdf",
+        "http_status": 403,
+        "final_url": "https://fada.birzeit.edu/bitstream/20.500.11889/7883/1/Thermoelectric%20effects%20and%20applications%20An%20advanced%20physics%20laboratory%20experiment.pdf",
+        "content_type": "text/html; charset=UTF-8"
+      }
+    ],
+    "access_status": "link_only_download_failed",
+    "relation_status": "topic_relation_checked_limited_depth",
+    "authors": [
+      "R. Aqra",
+      "K. AbualRob",
+      "H. Jaeger",
+      "K. F. Eid"
+    ],
+    "journal": "European Journal of Physics"
+  },
+  {
+    "key": "S09",
+    "IDFE": [
+      "13",
+      "84",
+      "85"
+    ],
+    "title": "Insights into Induction Heating Processes for Polymeric Materials: An Overview of the Mechanisms and Current Applications",
+    "year": 2023,
+    "doi": "10.3390/en16114535",
+    "url": "https://www.mdpi.com/1996-1073/16/11/4535",
+    "pdf_urls": [
+      "https://www.mdpi.com/1996-1073/16/11/4535/pdf",
+      "https://iris.uniss.it/retrieve/bafc1dba-10ae-4f5e-946b-ff5b6056731c/2023_Energies.pdf"
+    ],
+    "kind": "review",
+    "basis": "Объясняет индукционный нагрев композитов в переменном поле через вихревые токи и/или магнитные гистерезисные потери в наполнителе.",
+    "locator": "Abstract; mechanisms of induction heating",
+    "limits": "Наличие разных механизмов в обзоре не означает, что все они действуют в каждом образце. Для IDFE 84 и 85 источник даёт теоретический контекст, экспериментальную поддержку надо привязать к конкретному материалу.",
+    "verification": "title_abstract_and_initial_pages_checked_in_pdf",
+    "full_critical_review": false,
+    "accessed_at": "2026-12-01",
+    "download_attempts": [
+      {
+        "url": "https://www.mdpi.com/1996-1073/16/11/4535/pdf",
+        "http_status": 200,
+        "final_url": "https://www.mdpi.com/1996-1073/16/11/4535/pdf",
+        "content_type": "application/octet-stream"
+      }
+    ],
+    "local_pdf": "Статьи/S09.pdf",
+    "sha256": "5c60d1e0ce5eff58e30563bc08ffd8456c15bc5c915c26f4a547fd8c0dab68b1",
+    "access_status": "pdf_downloaded",
+    "checked_pdf_pages": [
+      1,
+      2
+    ],
+    "relation_status": "topic_relation_checked_limited_depth",
+    "authors": [
+      "Alberto Mariani",
+      "Giulio Malucelli"
+    ],
+    "journal": "Energies"
+  },
+  {
+    "key": "S10",
+    "IDFE": [
+      "21"
+    ],
+    "title": "Transparent integrated pyroelectric-photovoltaic structure for photo-thermo hybrid power generation",
+    "year": 2024,
+    "doi": "10.1038/s41467-024-47483-2",
+    "url": "https://www.nature.com/articles/s41467-024-47483-2",
+    "pdf_urls": [
+      "https://www.nature.com/articles/s41467-024-47483-2.pdf"
+    ],
+    "kind": "experimental_study",
+    "basis": "Рассматривается выработка электричества за счёт изменений спонтанной поляризации при тепловых изменениях в гибридной структуре.",
+    "locator": "Abstract; pyroelectric absorber and pulsed thermal response",
+    "limits": "Гибридный прибор содержит несколько механизмов. Для оценки пироэффекта следует отделить тепловой отклик от фотоэлектрического.",
+    "verification": "title_abstract_and_initial_pages_checked_in_pdf",
+    "full_critical_review": false,
+    "accessed_at": "2026-12-01",
+    "download_attempts": [
+      {
+        "url": "https://www.nature.com/articles/s41467-024-47483-2.pdf",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41467-024-47483-2.pdf",
+        "content_type": "application/pdf"
+      }
+    ],
+    "local_pdf": "Статьи/S10.pdf",
+    "sha256": "72bf09c8826812a828959e38b5ea64880ba0aa531fe1bd0ffad80886e0a58b49",
+    "access_status": "pdf_downloaded",
+    "checked_pdf_pages": [
+      1,
+      2
+    ],
+    "relation_status": "topic_relation_checked_limited_depth",
+    "authors": [
+      "Malkeshkumar Patel",
+      "Hyeong-Ho Park",
+      "Priyanka Bhatnagar",
+      "Naveen Kumar",
+      "Junsik Lee",
+      "Joondong Kim"
+    ],
+    "journal": "Nature Communications"
+  },
+  {
+    "key": "S11",
+    "IDFE": [
+      "1"
+    ],
+    "title": "Measuring and Modeling the Skin Effect for Harmonic Power Flow Studies",
+    "year": 2023,
+    "doi": "10.3390/en16237913",
+    "url": "https://www.mdpi.com/1996-1073/16/23/7913",
+    "pdf_urls": [
+      "https://www.mdpi.com/1996-1073/16/23/7913/pdf"
+    ],
+    "kind": "theory_and_experiment",
+    "basis": "Лабораторные измерения частотной зависимости сопротивления проводников и построение математических выражений для расчётов гармонических потоков мощности.",
+    "locator": "Abstract; laboratory measurements and mathematical expressions",
+    "limits": "Изучены определённые проводники и частоты; температурное изменение сопротивления рассматривается отдельно от скин-эффекта. Другие авторы и установка по сравнению с S01, но независимую репликацию конкретного результата нужно устанавливать отдельно.",
+    "verification": "title_abstract_and_initial_pages_checked_in_pdf",
+    "full_critical_review": false,
+    "accessed_at": "2026-12-01",
+    "download_attempts": [
+      {
+        "url": "https://www.mdpi.com/1996-1073/16/23/7913/pdf",
+        "http_status": 200,
+        "final_url": "https://www.mdpi.com/1996-1073/16/23/7913/pdf",
+        "content_type": "application/octet-stream"
+      }
+    ],
+    "local_pdf": "Статьи/S11.pdf",
+    "sha256": "46a972ca6d6e5afaba18d851057a81aa2f3e0b16d3beef77aaf70d755e3a8952",
+    "access_status": "pdf_downloaded",
+    "checked_pdf_pages": [
+      1,
+      2
+    ],
+    "relation_status": "topic_relation_checked_limited_depth",
+    "authors": [
+      "Eduardo Tavares Silvério",
+      "Jose Rubens Macedo Junior"
+    ],
+    "journal": "Energies"
+  },
+  {
+    "key": "S12",
+    "IDFE": [
+      "199"
+    ],
+    "title": "Quantifying the chemical activity of cavitation bubbles in a cluster",
+    "year": 2024,
+    "doi": "10.1038/s41598-024-56906-5",
+    "url": "https://www.nature.com/articles/s41598-024-56906-5",
+    "pdf_urls": [
+      "https://www.nature.com/articles/s41598-024-56906-5.pdf"
+    ],
+    "kind": "experimental_study",
+    "basis": "В опыте первичный пузырёк создаётся лазерным пробоем. Его ударные волны порождают вторичные пузырьки у отражателя; измеряются химическая активность и динамика кластеров.",
+    "locator": "Abstract; bubble cluster activity measurements",
+    "limits": "Нельзя автоматически считать опытом по ультразвуковому возбуждению из карточки 199: стартовый механизм лазерный, вторичные пузырьки возникают под действием ударных волн. Связь с IDFE 199 требует отдельной проверки.",
+    "verification": "title_abstract_and_initial_pages_checked_in_pdf",
+    "full_critical_review": false,
+    "accessed_at": "2026-12-01",
+    "download_attempts": [
+      {
+        "url": "https://www.nature.com/articles/s41598-024-56906-5.pdf",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41598-024-56906-5.pdf",
+        "content_type": "application/pdf"
+      }
+    ],
+    "local_pdf": "Статьи/S12.pdf",
+    "sha256": "88267fbbef1227f911726783705a3a4dfc5af9aef81381e7bc18f8171003c7a2",
+    "access_status": "pdf_downloaded",
+    "checked_pdf_pages": [
+      1,
+      2
+    ],
+    "relation_status": "needs_mechanism_review",
+    "authors": [
+      "Kobra Fattahi",
+      "Daria C. Boffito",
+      "Etienne Robert"
+    ],
+    "journal": "Scientific Reports"
+  },
+  {
+    "key": "T01",
+    "IDFE": [
+      "3",
+      "8",
+      "11",
+      "13",
+      "14",
+      "19",
+      "24",
+      "25",
+      "29",
+      "32",
+      "33",
+      "37",
+      "40",
+      "41",
+      "42",
+      "53",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "72",
+      "75",
+      "82",
+      "84",
+      "85",
+      "87",
+      "90",
+      "91",
+      "92",
+      "97",
+      "112",
+      "113",
+      "120",
+      "121",
+      "122",
+      "123",
+      "125",
+      "136",
+      "147",
+      "156",
+      "160",
+      "161",
+      "166",
+      "172",
+      "175",
+      "202"
+    ],
+    "idfe_sections": {
+      "3": "16.4",
+      "8": "11.6",
+      "11": "5.2",
+      "13": "13.5",
+      "14": "13.1–13.2",
+      "19": "1.3",
+      "24": "1.5",
+      "25": "1.4",
+      "29": "1.3",
+      "32": "14.2",
+      "33": "8.1",
+      "37": "9.4",
+      "40": "8.4",
+      "41": "16.1",
+      "42": "12.2",
+      "53": "1.6",
+      "55": "2.1",
+      "56": "2.1",
+      "57": "3.4",
+      "58": "3.6",
+      "59": "3.6",
+      "62": "3.6",
+      "63": "3.5",
+      "64": "3.5",
+      "65": "9.6",
+      "66": "9.5",
+      "67": "5.3",
+      "72": "11.5",
+      "75": "5.4",
+      "82": "8.1",
+      "84": "13.5",
+      "85": "12.7",
+      "87": "12.7",
+      "90": "1.6",
+      "91": "8.5",
+      "92": "11.4",
+      "97": "9.3",
+      "112": "8.4–8.5",
+      "113": "12.7",
+      "120": "14.2",
+      "121": "14.2",
+      "122": "14.2",
+      "123": "14.1",
+      "125": "2.3",
+      "136": "1.6",
+      "147": "8.1",
+      "156": "2.1",
+      "160": "12.7",
+      "161": "12.7",
+      "166": "12.7",
+      "172": "8.1",
+      "175": "8.1",
+      "202": "15.5"
+    },
+    "title": "University Physics Volume 2",
+    "authors": [
+      "Samuel J. Ling",
+      "Jeff Sanny",
+      "William Moebs"
+    ],
+    "journal": "OpenStax, Rice University; university textbook",
+    "year": 2016,
+    "edition_note": "Original publication 2016; downloaded edition carries ©2021 Rice University",
+    "doi": null,
+    "url": "https://openstax.org/details/books/university-physics-volume-2",
+    "pdf_urls": [
+      "https://assets.openstax.org/oscms-prodcms/media/documents/UniversityPhysicsVolume2-WEB.pdf"
+    ],
+    "kind": "university_textbook_theory",
+    "basis": "Теоретическое описание базовых закономерностей в термодинамике и электродинамике. Для каждой связанной карточки указан раздел. Это учебный источник, а не серия новых независимых экспериментов.",
+    "locator": "Contents and relevant sections; see idfe_sections",
+    "limits": "Использовать для теоретического основания. Для проверки условий применимости и независимых экспериментальных подтверждений нужны дополнительные исследования. Для IDFE 202 рассматривается электрический резонанс, для тепловых зависимостей газов — указанные в книге приближения идеального газа.",
+    "relation_status": "theoretical_reference_section_mapped",
+    "verification": "contents_and_selected_section_openings_checked_in_pdf",
+    "full_critical_review": false,
+    "local_pdf": "Теоретические источники/OpenStax_University_Physics_Volume_2.pdf",
+    "access_status": "pdf_downloaded",
+    "accessed_at": "2026-12-01",
+    "license": "CC BY 4.0 in downloaded PDF; original publisher attribution preserved",
+    "sha256": "32b49efd2fd1fa225ea3d1743d59a53bd7a86cca3d77055ca99525bdca1d1f46"
+  },
+  {
+    "key": "S13",
+    "IDFE": [
+      "26",
+      "244"
+    ],
+    "title": "Inverse procedure for measuring piezoelectric material parameters using a single multi-electrode sample",
+    "authors": [
+      "Leander Claes",
+      "Nadine Feldmann",
+      "Veronika Schulze",
+      "Lars Meihost",
+      "Henrik Kuhlmann",
+      "Benjamin Jurgelucks",
+      "Andrea Walther",
+      "Bernd Henning"
+    ],
+    "journal": "Journal of Sensors and Sensor Systems",
+    "year": 2023,
+    "doi": "10.5194/jsss-12-163-2023",
+    "url": "https://jsss.copernicus.org/articles/12/163/2023/",
+    "pdf_urls": [
+      "https://jsss.copernicus.org/articles/12/163/2023/jsss-12-163-2023.pdf"
+    ],
+    "kind": "constitutive_theory_and_parameter_measurement",
+    "basis": "Приведены связанные уравнения пьезокерамики для механических и электрических величин. Материальные параметры определяются по измеренному импедансу и численной модели.",
+    "locator": "Section 1, equations (1)–(2); inverse measurement procedure and results",
+    "limits": "Слово inverse в названии означает обратную задачу идентификации параметров, а не само по себе обратный пьезоэффект. Связь с IDFE 26 и 244 основана на уравнениях сопряжения; измерение импеданса не считать двумя независимыми опытами по двум направлениям преобразования.",
+    "relation_status": "topic_relation_checked_limited_depth",
+    "verification": "publisher_abstract_and_constitutive_equations_checked",
+    "full_critical_review": false,
+    "accessed_at": "2026-12-01",
+    "download_attempts": [
+      {
+        "url": "https://jsss.copernicus.org/articles/12/163/2023/jsss-12-163-2023.pdf",
+        "http_status": 200
+      }
+    ],
+    "local_pdf": "Статьи/S13.pdf",
+    "access_status": "pdf_downloaded",
+    "sha256": "d27281b68b8a78ff64bd42f8457c85370439c0632a8c089a4fe249f36c181b3e"
+  },
+  {
+    "key": "T02",
+    "IDFE": [
+      "7",
+      "17",
+      "23",
+      "76",
+      "78",
+      "83",
+      "88",
+      "108",
+      "119",
+      "127",
+      "128",
+      "169",
+      "171",
+      "179",
+      "188",
+      "190",
+      "195",
+      "198",
+      "200",
+      "201",
+      "202",
+      "203",
+      "208",
+      "210",
+      "275",
+      "316"
+    ],
+    "idfe_sections": {
+      "7": "13.1",
+      "17": "14.1–14.2",
+      "23": "12.3; 15.1",
+      "76": "10.7",
+      "78": "17.7",
+      "83": "14.4",
+      "88": "5.3",
+      "108": "6.2",
+      "119": "11.4",
+      "127": "6.3, non-inertial frames",
+      "128": "6.3, Coriolis force discussion",
+      "169": "9.2; 9.4",
+      "171": "15.4",
+      "179": "14.6",
+      "188": "14.1",
+      "190": "15.4",
+      "195": "17.4",
+      "198": "12.1–12.2",
+      "200": "15.1",
+      "201": "9.7",
+      "202": "15.6; 16.6",
+      "203": "14.1",
+      "208": "12.3; 15.1",
+      "210": "14.6",
+      "275": "14.7",
+      "316": "14.6"
+    },
+    "title": "University Physics Volume 1",
+    "authors": [
+      "Samuel J. Ling",
+      "Jeff Sanny",
+      "William Moebs"
+    ],
+    "journal": "OpenStax, Rice University; university textbook",
+    "year": 2016,
+    "edition_note": "Original publication 2016; downloaded revision ©2018 Rice University",
+    "doi": null,
+    "url": "https://openstax.org/details/books/university-physics-volume-1",
+    "pdf_urls": [
+      "https://d3bxy9euw4e147.cloudfront.net/oscms-prodcms/media/documents/UniversityPhysicsVolume1-OP_gUzvYbP.pdf"
+    ],
+    "kind": "university_textbook_theory",
+    "basis": "Теоретический источник по механике, гидростатике, гидродинамике, колебаниям и акустике. Для каждой карточки указан подходящий раздел.",
+    "locator": "Contents and mapped sections; idfe_sections",
+    "limits": "Учебное объяснение, а не новое экспериментальное исследование. Для конкретных материалов и рабочих режимов нужны отдельные источники. Силы инерции рассматриваются в неинерциальной системе отсчёта; условия Бернулли и Пуазейля нельзя переносить на произвольный реальный поток.",
+    "relation_status": "theoretical_reference_section_mapped",
+    "verification": "contents_and_selected_section_openings_checked_in_pdf",
+    "full_critical_review": false,
+    "local_pdf": "Теоретические источники/OpenStax_University_Physics_Volume_1.pdf",
+    "access_status": "pdf_downloaded",
+    "accessed_at": "2026-12-01",
+    "license": "CC BY 4.0 in downloaded PDF; publisher attribution preserved",
+    "sha256": "7af02da26527897a6a396d5853f1ea470aec28417779dd274ccbfc602cdd13d7"
+  }
+]

@@ -1,0 +1,172 @@
+{
+  "IDFE": "116",
+  "name": "Зависимость упругой деформации кручения от закручивающегомомента",
+  "query": "Зависимость упругой деформации кручения от закручивающегомомента",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0030403416120114",
+      "title": "Зависимость интенсивности лазерного излучения от упругой деформации вращающегося оптического диска с отражающим покрытием",
+      "authors": [
+        "В. О. Гладышев",
+        "Д. И. Портнов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403416120114",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа",
+        "упругой"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2079562919050257",
+      "title": "Зависимость деформации экзотических ядер от периода полураспада",
+      "authors": [
+        "Ю. А. Зарипова",
+        "В. В. Дьячков",
+        "А. В. Юшков"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562919050257",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.11.45073.121",
+      "title": "Влияние дислокаций на структурный параметр порядка в кристалле при упругой деформации кручения",
+      "authors": [
+        "Ю.Д. Заворотнев",
+        "А.Ю. Захаров",
+        "Л.С. Метлов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.11.45073.121",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформа",
+        "кручени",
+        "упругой"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01697590",
+      "title": "ЗАВИСИМОСТЬ КОЭРЦИТ ИВНОЙ СИЛЫ ОТ ПЛАСТИЧ ЕСКОЙ ДЕФОРМАЦИИ",
+      "authors": [
+        "Zdeněk Málek"
+      ],
+      "journal": "Czechoslovak Journal of Physics",
+      "published": [
+        [
+          1957,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01697590",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01697590.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1957,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1957-03-01T00:00:00Z",
+            "timestamp": -405129600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15593/rzhbiomeh/2024.4.05",
+      "title": "Зависимость деформации роговицы от параметров системы при быстром нестационарном нагружении",
+      "authors": [
+        "",
+        "Ирина Моисеева",
+        "Александр Штейн"
+      ],
+      "journal": "Российский журнал биомеханики",
+      "published": [
+        [
+          2024,
+          12,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.15593/rzhbiomeh/2024.4.05",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформа"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

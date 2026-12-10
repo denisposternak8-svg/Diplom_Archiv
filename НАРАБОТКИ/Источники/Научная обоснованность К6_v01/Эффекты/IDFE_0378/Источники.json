@@ -1,0 +1,329 @@
+{
+  "IDFE": "378",
+  "name": "Ультразвуковая дегазация жидкостей и расплавов металлов",
+  "text": "Уменьшение содержания газа в жидкости, находящегося в ней, как в растворенном состоянии, так и в виде пузырьков, под воздействием акустических колебаний ультразвукового диапазона.",
+  "textInp": "Упругие (акустические) волны. Ультразвук. Частота колебаний(Гц).",
+  "textObj": "Жидкость или сплав металла, например, вода, расплав чугуна, алюминия и др., содержащие газ.",
+  "textOut": "Скорость колебаний массовой концентрации газа (кг/м**3*с).",
+  "query": "ultrasonic degassing",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.4028/www.scientific.net/msf.783-786.155",
+      "title": "Ultrasonic Degassing of Aluminum Alloys",
+      "authors": [
+        "Qin You Han"
+      ],
+      "journal": "Materials Science Forum",
+      "published": [
+        [
+          2014,
+          5,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.4028/www.scientific.net/msf.783-786.155",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2014,
+                5,
+                23
+              ]
+            ],
+            "date-time": "2014-05-23T00:00:00Z",
+            "timestamp": 1400803200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.scientific.net/PolicyAndEthics/PublishingPolicies"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2014,
+                5,
+                23
+              ]
+            ],
+            "date-time": "2014-05-23T00:00:00Z",
+            "timestamp": 1400803200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.scientific.net/license/TDM_Licenser.pdf"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "degassi",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1715910",
+      "title": "Ultrasonic Degassing of Liquid Scintillators",
+      "authors": [
+        "D. J. Chleck",
+        "C. A. Ziegler"
+      ],
+      "journal": "Review of Scientific Instruments",
+      "published": [
+        [
+          1957,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1715910",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/rsi/article-pdf/28/6/466/19314848/466_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "degassi",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/1350-4177(95)00020-7",
+      "title": "Cavitation mechanism of ultrasonic melt degassing",
+      "authors": [
+        "G.I Eskin"
+      ],
+      "journal": "Ultrasonics Sonochemistry",
+      "published": [
+        [
+          1995
+        ]
+      ],
+      "url": "https://doi.org/10.1016/1350-4177(95)00020-7",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1995,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1995-01-01T00:00:00Z",
+            "timestamp": 788918400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1995,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1995-01-01T00:00:00Z",
+            "timestamp": 788918400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "degassi",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.ultsonch.2021.105890",
+      "title": "Frequency and power dependence of ultrasonic degassing",
+      "authors": [
+        "Yoshiyuki Asakura",
+        "Keiji Yasuda"
+      ],
+      "journal": "Ultrasonics Sonochemistry",
+      "published": [
+        [
+          2022,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.ultsonch.2021.105890",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2022-01-01T00:00:00Z",
+            "timestamp": 1640995200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2022-01-01T00:00:00Z",
+            "timestamp": 1640995200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                12,
+                21
+              ]
+            ],
+            "date-time": "2021-12-21T00:00:00Z",
+            "timestamp": 1640044800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "degassi",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/1757-899x/389/1/012025",
+      "title": "Degassing of Pure Copper Melt by Ultrasonic Cavitation",
+      "authors": [
+        "J W Li",
+        "X Ma",
+        "L L Yang",
+        "Y L Teng",
+        "F Li",
+        "L H Meng"
+      ],
+      "journal": "IOP Conference Series: Materials Science and Engineering",
+      "published": [
+        [
+          2018,
+          7,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1757-899x/389/1/012025",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://stacks.iop.org/1757-899X/389/i=1/a=012025/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://stacks.iop.org/1757-899X/389/i=1/a=012025/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                7,
+                19
+              ]
+            ],
+            "date-time": "2018-07-19T00:00:00Z",
+            "timestamp": 1531958400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://iopscience.iop.org/info/page/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                7,
+                19
+              ]
+            ],
+            "date-time": "2018-07-19T00:00:00Z",
+            "timestamp": 1531958400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "degassi",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

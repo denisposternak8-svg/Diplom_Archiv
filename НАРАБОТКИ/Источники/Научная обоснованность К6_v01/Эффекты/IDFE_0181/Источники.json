@@ -1,0 +1,300 @@
+{
+  "IDFE": "181",
+  "name": "Магнитное давление",
+  "text": "Магнитное давление - действие, оказываемое \"вмороженным\" магнитным полем на плазму или проводящую жидкость, направленное перпендикулярно силовым линиям. личие внешнего магнитного поля приводит к появлению изотропного магнитного давления Р = В**2/(8*п) (В - магнитная индукция), которое добавляется к обычному газогидродинамическому давлению проводящей среды.",
+  "textInp": "Магнитное поле. Индукция магнитного поля (Тл). Увеличение.",
+  "textObj": "Плазма, жидкие металлы, электролиты (магнитная жидкость).",
+  "textOut": "Давление (Па). Увеличение.",
+  "query": "magnetic pressure",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/444832a",
+      "title": "Up the magnetic pressure",
+      "authors": [
+        "Shaun Fisher",
+        "George Pickett"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          2006,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1038/444832a",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/444832a.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/444832a.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2006-12-01T00:00:00Z",
+            "timestamp": 1164931200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0304-8853(93)91118-q",
+      "title": "Magnetic fluid pressure sensor",
+      "authors": [
+        "J.-C. Bacri",
+        "J. Lenglet",
+        "R. Perzynski",
+        "J. Servais"
+      ],
+      "journal": "Journal of Magnetism and Magnetic Materials",
+      "published": [
+        [
+          1993,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0304-8853(93)91118-q",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1993,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1993-04-01T00:00:00Z",
+            "timestamp": 733622400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/1361-6382/aac07f",
+      "title": "Relativistic magnetised perturbations: magnetic pressure versus magnetic tension",
+      "authors": [
+        "Dimitra Tseneklidou",
+        "Christos G Tsagas",
+        "John D Barrow"
+      ],
+      "journal": "Classical and Quantum Gravity",
+      "published": [
+        [
+          2018,
+          5,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1361-6382/aac07f",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6382/aac07f/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6382/aac07f/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6382/aac07f/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6382/aac07f/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6382/aac07f/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6382/aac07f/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6382/aac07f/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6382/aac07f/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                5,
+                16
+              ]
+            ],
+            "date-time": "2018-05-16T00:00:00Z",
+            "timestamp": 1526428800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://publishingsupport.iopscience.iop.org/iop-standard/v1"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                5,
+                16
+              ]
+            ],
+            "date-time": "2018-05-16T00:00:00Z",
+            "timestamp": 1526428800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0029-5582(64)90365-7",
+      "title": "Magnetic resonance at high pressure",
+      "authors": [
+        "L.R."
+      ],
+      "journal": "Nuclear Physics",
+      "published": [
+        [
+          1964,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0029-5582(64)90365-7",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1964,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1964-01-01T00:00:00Z",
+            "timestamp": -189388800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/scientificamerican0165-102",
+      "title": "Magnetic Resonance at High Pressure",
+      "authors": [
+        "George B. Benedek"
+      ],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1965,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican0165-102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

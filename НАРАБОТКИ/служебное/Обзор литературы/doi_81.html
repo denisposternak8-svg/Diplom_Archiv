@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="ru" xml:lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>
+		Разработка нового экспериментального метода оценки OCR инструментов для задачи классификации цифровых документов
+							| Вестник ВГУ. Серия: Системный анализ и информационные технологии
+			</title>
+
+	
+<meta name="csrf-token" content="wfePEQbuI6iFYXJDrmokiiW5fzXPEpihQqzsJSU8" />
+<meta name="generator" content="Open Journal Systems 3.5.0.3" />
+<link rel='alternate' hreflang='en' href='https://journals.vsu.ru/sait/en/article/view/12443' />
+<link rel='alternate' hreflang='ru' href='https://journals.vsu.ru/sait/ru/article/view/12443' />
+<link rel='alternate' hreflang='x-default' href='https://journals.vsu.ru/sait/article/view/12443' />
+<meta name="gs_meta_revision" content="1.1"/>
+<meta name="citation_journal_title" content="Вестник ВГУ. Серия: Системный анализ и информационные технологии"/>
+<meta name="citation_journal_abbrev" content="sait"/>
+<meta name="citation_issn" content="1995-5499"/> 
+<meta name="citation_author" content="Алла Григорьевна Кравец"/>
+<meta name="citation_author_institution" content="Федеральное государственное бюджетное образовательное учреждение высшего образования Волгоградский государственный технический университет"/>
+<meta name="citation_author" content="Дмитрий Олегович Семёночкин"/>
+<meta name="citation_author_institution" content="Федеральное государственное бюджетное образовательное учреждение высшего образования Волгоградский государственный технический университет"/>
+<meta name="citation_author" content="Андрей Константинович Марков"/>
+<meta name="citation_author_institution" content="Федеральное государственное бюджетное образовательное учреждение высшего образования Волгоградский государственный технический университет"/>
+<meta name="citation_title" content="Разработка нового экспериментального метода оценки OCR инструментов для задачи классификации цифровых документов"/>
+<meta name="citation_language" content="ru"/>
+<meta name="citation_date" content="2024/11/14"/>
+<meta name="citation_issue" content="3"/>
+<meta name="citation_firstpage" content="114"/>
+<meta name="citation_lastpage" content="126"/>
+<meta name="citation_doi" content="10.17308/sait/1995-5499/2024/3/114-126"/>
+<meta name="citation_abstract_html_url" content="https://journals.vsu.ru/sait/article/view/12443"/>
+<meta name="citation_abstract" xml:lang="ru" content="В статье приводится описание разработанного экспериментального метода оценки существующих OCR инструментов для решения проблемы присутствия сканированных документов в наборах данных, использующихся для задач классификации текста. Для классификации документов сканированные документы и документы, в которых невозможно получить текст с помощью программных средств извлечения текста, необходимо преобразовать в машиночитаемый текст, и для этой задачи используется технология оптического распознавания символов (OCR). Цель данной статьи заключается в том, чтобы экспериментально сравнить существующие OCR инструменты, а именно качество перевода сканированных документов в текст. Основными критериями для выбора инструмента OCR были: OCR инструмент должен быть свободно распространяемым, иметь встроенную поддержку русского языка и быть активно развивающимся проектом. Под эти критерии подходили три инструмента: Tesseract, EasyOCR и PaddleOCR. Для данной задачи был составлен корпус цифровых документов, половина из которых являлась отсканированными документами. Документы были взяты из открытых источников: 4 из 6 представленных классов являлись документами, связанными с процессом обучения в высших учебных заведениях Российской Федерации, остальные 2 представляли документы с государственных закупок: договоры и технические задания. Экспериментальная схема включала в себя обучение классификатора Longformer, трансформера для обработки длинных документов, на наборах данных, созданных тремя различными инструментами OCR. Оценка OCR-инструментов производилась по качеству классификации текста, достигнутому Longformer. Результаты эксперимента показали, что Tesseract OCR демонстрирует превосходство в точности распознавания текста, что и повиляло на результирующую точность классификации извлеченного из документов текста."/>
+<meta name="citation_keywords" xml:lang="en" content="OCR tools"/>
+<meta name="citation_keywords" xml:lang="en" content="text recognition"/>
+<meta name="citation_keywords" xml:lang="en" content="text classification"/>
+<meta name="citation_keywords" xml:lang="en" content="experimental evaluation"/>
+<meta name="citation_keywords" xml:lang="en" content="digital documents"/>
+<link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" />
+<meta name="DC.Creator.PersonalName" content="Алла Григорьевна Кравец"/>
+<meta name="DC.Creator.PersonalName" content="Дмитрий Олегович Семёночкин"/>
+<meta name="DC.Creator.PersonalName" content="Андрей Константинович Марков"/>
+<meta name="DC.Date.created" scheme="ISO8601" content="2024-11-14"/>
+<meta name="DC.Date.dateSubmitted" scheme="ISO8601" content="2024-11-14"/>
+<meta name="DC.Date.issued" scheme="ISO8601" content="2024-11-14"/>
+<meta name="DC.Date.modified" scheme="ISO8601" content="2025-06-23"/>
+<meta name="DC.Description" xml:lang="en" content="The paper describes a developed experimental method for evaluating existing OCR tools to address the presence of scanned documents in datasets used for text classification tasks. For document classification, scanned documents and documents in which text cannot be retrieved by text extraction software tools need to be converted into machine-readable text, and optical character recognition (OCR) technology is used for this task. The purpose of this paper is to experimentally compare existing OCR tools, namely the quality of conversion of scanned documents into text. The main criteria for choosing an OCR tool were: the OCR tool should be freely distributable, have built-in support for the Russian language and be an actively developing project. Three tools fit these criteria: Tesseract, EasyOCR and PaddleOCR. For this task, a corpus of digital documents was compiled, half of which were scanned documents. The documents were taken from open sources: 4 out of 6 presented classes were documents related to the process of studying in higher education institutions of the Russian Federation, the other 2 were documents from public procurement: contracts and technical specifications. The experimental design included training the Longformer classifier, a transformer for processing long documents, on datasets created by three different OCR tools. The OCR tools were evaluated on the quality of text classification achieved by Longformer. The results of the experiment showed that Tesseract OCR demonstrates superiority in text recognition accuracy, which influenced the resulting classification accuracy of the text extracted from the documents."/>
+<meta name="DC.Description" xml:lang="ru" content="В статье приводится описание разработанного экспериментального метода оценки существующих OCR инструментов для решения проблемы присутствия сканированных документов в наборах данных, использующихся для задач классификации текста. Для классификации документов сканированные документы и документы, в которых невозможно получить текст с помощью программных средств извлечения текста, необходимо преобразовать в машиночитаемый текст, и для этой задачи используется технология оптического распознавания символов (OCR). Цель данной статьи заключается в том, чтобы экспериментально сравнить существующие OCR инструменты, а именно качество перевода сканированных документов в текст. Основными критериями для выбора инструмента OCR были: OCR инструмент должен быть свободно распространяемым, иметь встроенную поддержку русского языка и быть активно развивающимся проектом. Под эти критерии подходили три инструмента: Tesseract, EasyOCR и PaddleOCR. Для данной задачи был составлен корпус цифровых документов, половина из которых являлась отсканированными документами. Документы были взяты из открытых источников: 4 из 6 представленных классов являлись документами, связанными с процессом обучения в высших учебных заведениях Российской Федерации, остальные 2 представляли документы с государственных закупок: договоры и технические задания. Экспериментальная схема включала в себя обучение классификатора Longformer, трансформера для обработки длинных документов, на наборах данных, созданных тремя различными инструментами OCR. Оценка OCR-инструментов производилась по качеству классификации текста, достигнутому Longformer. Результаты эксперимента показали, что Tesseract OCR демонстрирует превосходство в точности распознавания текста, что и повиляло на результирующую точность классификации извлеченного из документов текста."/>
+<meta name="DC.Identifier" content="12443"/>
+<meta name="DC.Identifier.pageNumber" content="114-126"/>
+<meta name="DC.Identifier.DOI" content="10.17308/sait/1995-5499/2024/3/114-126"/>
+<meta name="DC.Identifier.URI" content="https://journals.vsu.ru/sait/article/view/12443"/>
+<meta name="DC.Language" scheme="rfc5646" content="ru"/>
+<meta name="DC.Source" content="Вестник ВГУ. Серия: Системный анализ и информационные технологии"/>
+<meta name="DC.Source.ISSN" content="1995-5499"/>
+<meta name="DC.Source.Issue" content="3"/>
+<meta name="DC.Source.URI" content="https://journals.vsu.ru/sait/sait"/>
+<meta name="DC.Subject" xml:lang="ru" content="OCR инструменты"/>
+<meta name="DC.Subject" xml:lang="ru" content="распознавание текста"/>
+<meta name="DC.Subject" xml:lang="ru" content="классификация текста"/>
+<meta name="DC.Subject" xml:lang="ru" content="экспериментальная оценка"/>
+<meta name="DC.Subject" xml:lang="ru" content="цифровые документы"/>
+<meta name="DC.Subject" xml:lang="en" content="OCR tools"/>
+<meta name="DC.Subject" xml:lang="en" content="text recognition"/>
+<meta name="DC.Subject" xml:lang="en" content="text classification"/>
+<meta name="DC.Subject" xml:lang="en" content="experimental evaluation"/>
+<meta name="DC.Subject" xml:lang="en" content="digital documents"/>
+<meta name="DC.Title" content="Разработка нового экспериментального метода оценки OCR инструментов для задачи классификации цифровых документов"/>
+<meta name="DC.Title.Alternative" xml:lang="en" content="Development of a new experimental method for evaluating ocr tools for the task of digital document classification"/>
+<meta name="DC.Type" content="Text.Serial.Journal"/>
+<meta name="DC.Type.articleType" content="Интеллектуальные системы, анализ данных и машинное обучение"/>
+<!--script src="https://kit.fontawesome.com/9388c4f91e.js" crossorigin="anonymous"></script-->
+<link href="https://fonts.googleapis.com/css?family=PT+Sans:400,700&display=swap&subset=cyrillic-ext" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=PT+Sans+Caption:400,700&display=swap&subset=cyrillic-ext" rel="stylesheet">
+<link rel="stylesheet" href="/bootstrap/maxcdn/bootstrap.min.css" crossorigin="anonymous">
+<link href="/fontawesome/css/fontawesome.css" rel="stylesheet" />
+<link href="/fontawesome/css/brands.css" rel="stylesheet" />
+<link href="/fontawesome/css/solid.css" rel="stylesheet" />
+
+<!--link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous"-->
+	<link rel="stylesheet" href="https://journals.vsu.ru/sait/$$$call$$$/page/page/css?name=stylesheet" type="text/css" /><link rel="stylesheet" href="https://journals.vsu.ru/lib/pkp/styles/fontawesome/fontawesome.css?v=3.5.0.3" type="text/css" /><link rel="stylesheet" href="https://journals.vsu.ru/plugins/themes/default/js/lib/swiper/swiper-bundle.min.css?v=3.5.0.3" type="text/css" /><link rel="stylesheet" href="https://journals.vsu.ru/public/journals/4/styleSheet.css?d=2026-03-24+20%3A36%3A14" type="text/css" /><link rel="stylesheet" href="https://journals.vsu.ru/public/site/styleSheet.css?v=3.5.0.3" type="text/css" /><link rel="stylesheet" href="https://journals.vsu.ru/plugins/generic/citationStyleLanguage/css/citationStyleLanguagePlugin.css?v=3.5.0.3" type="text/css" />
+</head>
+<body class="pkp_page_article pkp_op_view" dir="ltr">
+
+	<div class="pkp_structure_page">
+
+				<header class="pkp_structure_head" id="headerNavigationContainer" role="banner">
+						 <nav class="cmp_skip_to_content" aria-label="Переходы к ссылкам на контент">
+	<a href="#pkp_content_main">Перейти к основному контенту</a>
+	<a href="#siteNav">Перейти к главному меню навигации</a>
+		<a href="#pkp_content_footer">Перейти к нижнему колонтитулу сайта</a>
+</nav>
+
+			<div class="pkp_head_wrapper">
+
+				<div class="pkp_site_name_wrapper">
+					<button class="pkp_site_nav_toggle">
+						<span>Open Menu</span>
+					</button>
+										<div class="pkp_site_name">
+																<a href="						https://journals.vsu.ru/sait/ru/index
+					" class="is_text">Вестник ВГУ. Серия: Системный анализ и информационные технологии</a>
+										</div>
+				</div>
+
+				
+				<nav class="pkp_site_nav_menu" aria-label="Навигация сайта">
+					<a id="siteNav"></a>
+					<div class="pkp_navigation_primary_row">
+						<div class="pkp_navigation_primary_wrapper">
+																				<ul id="navigationPrimary" class="pkp_navigation_primary pkp_nav_list">
+								<li class="">
+				<a href="https://journals.vsu.ru/sait/ru/issue/current">
+					Текущий выпуск
+				</a>
+							</li>
+								<li class="">
+				<a href="https://journals.vsu.ru/sait/ru/issue/archive">
+					Архивы
+				</a>
+									<ul>
+																					<li class="">
+									<a href="https://journals.vsu.ru/sait/ru/issue/archive">
+										Архив (с 2018) 
+									</a>
+								</li>
+																												<li class="">
+									<a href="http://www.vestnik.vsu.ru/content/analiz/archive_ru.asp">
+										Архив (2006-2017)
+									</a>
+								</li>
+																		</ul>
+							</li>
+								<li class="">
+				<a href="https://journals.vsu.ru/sait/ru/announcement">
+					Объявления
+				</a>
+							</li>
+								<li class="">
+				<a href="https://journals.vsu.ru/sait/ru/about">
+					О нас
+				</a>
+									<ul>
+																					<li class="">
+									<a href="https://journals.vsu.ru/sait/ru/about">
+										О журнале
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journals.vsu.ru/sait/ru/editorialTeam">
+										Редакционная коллегия
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journals.vsu.ru/sait/peer-review">
+										Рецензирование
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journals.vsu.ru/sait/subscribe">
+										Подписка
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journals.vsu.ru/sait/ru/about/contact">
+										Контакты
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://journals.vsu.ru/sait/ethics">
+										Этика
+									</a>
+								</li>
+																		</ul>
+							</li>
+								<li class="">
+				<a href="https://journals.vsu.ru/sait/ru/about/submissions">
+					Авторам
+				</a>
+							</li>
+			</ul>
+
+				
+
+																						<div class="pkp_navigation_search_wrapper">
+									<a href="https://journals.vsu.ru/sait/ru/search" class="pkp_search pkp_search_desktop">
+										<span class="fa fa-search" aria-hidden="true"></span>
+										Поиск
+									</a>
+								</div>
+													</div>
+					</div>
+					<div class="pkp_navigation_user_wrapper" id="navigationUserWrapper">
+							<ul id="navigationUser" class="pkp_navigation_user pkp_nav_list">
+								<li class="profile">
+				<a href="https://journals.vsu.ru/sait/ru/login">
+					Вход
+				</a>
+							</li>
+										</ul>
+
+					</div>
+				</nav>
+			</div><!-- .pkp_head_wrapper -->
+		</header><!-- .pkp_structure_head -->
+
+						<div class="pkp_structure_content has_sidebar">
+			<div class="pkp_structure_main" role="main">
+				<a id="pkp_content_main"></a>
+
+<div class="page page_article">
+			<nav class="cmp_breadcrumbs" role="navigation" aria-label="Вы здесь:">
+	<ol>
+		<li>
+			<a href="https://journals.vsu.ru/sait/ru/index">
+				Главная
+			</a>
+			<span class="separator">/</span>
+		</li>
+		<li>
+			<a href="https://journals.vsu.ru/sait/ru/issue/archive">
+				Архивы
+			</a>
+			<span class="separator">/</span>
+		</li>
+					<li>
+				<a href="https://journals.vsu.ru/sait/ru/issue/view/821">
+					№ 3 (2024): Июль-Сентябрь
+				</a>
+				<span class="separator">/</span>
+			</li>
+				<li class="current" aria-current="page">
+			<span aria-current="page">
+									Интеллектуальные системы, анализ данных и машинное обучение
+							</span>
+		</li>
+	</ol>
+</nav>
+	
+		  	 <article class="obj_article_details">
+
+		
+	<h1 class="page_title">
+		Разработка нового экспериментального метода оценки OCR инструментов для задачи классификации цифровых документов
+	</h1>
+
+	
+	<div class="row">
+		<div class="main_entry">
+
+							<section class="item authors">
+					<h2 class="pkp_screen_reader">Авторы</h2>
+					<ul class="authors">
+											<li>
+							<span class="name">
+								Алла Григорьевна Кравец
+							</span>
+															<span class="affiliation">
+																			<span>Федеральное государственное бюджетное образовательное учреждение высшего образования Волгоградский государственный технический университет</span>
+										<a href="https://ror.org/041szz343"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Generator: Adobe Illustrator 23.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+
+<svg
+   xmlns:i="&amp;ns_ai;"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   id="Layer_1"
+   x="0px"
+   y="0px"
+   viewBox="0 0 23.4225 16.696501"
+   xml:space="preserve"
+   sodipodi:docname="rorId.svg"
+   inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)"
+   width="23.422501"
+   height="16.696501"><metadata
+   id="metadata93"><rdf:RDF><cc:Work
+       rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
+         rdf:resource="http://purl.org/dc/dcmitype/StillImage" /></cc:Work></rdf:RDF></metadata><defs
+   id="defs91" /><sodipodi:namedview
+   pagecolor="#ffffff"
+   bordercolor="#666666"
+   borderopacity="1"
+   objecttolerance="10"
+   gridtolerance="10"
+   guidetolerance="10"
+   inkscape:pageopacity="0"
+   inkscape:pageshadow="2"
+   inkscape:window-width="1880"
+   inkscape:window-height="1016"
+   id="namedview89"
+   showgrid="true"
+   showguides="false"
+   inkscape:zoom="1"
+   inkscape:cx="-177.76975"
+   inkscape:cy="13.962506"
+   inkscape:window-x="40"
+   inkscape:window-y="27"
+   inkscape:window-maximized="1"
+   inkscape:current-layer="Layer_1" />
+<switch
+   id="switch86"
+   transform="matrix(0.15,0,0,0.15,-0.7305,-0.624)">
+	<foreignObject
+   requiredExtensions="http://ns.adobe.com/AdobeIllustrator/10.0/"
+   x="0"
+   y="0"
+   width="1"
+   height="1">
+
+	</foreignObject>
+	<g
+   i:extraneous="self"
+   id="g84">
+		<polygon
+   class="strorId0"
+   points="68.65,4.16 56.52,22.74 44.38,4.16 "
+   id="polygon72"
+   style="fill:#53baa1" />
+		<polygon
+   class="strorId0"
+   points="119.41,4.16 107.28,22.74 95.14,4.16 "
+   id="polygon74"
+   style="fill:#53baa1" />
+		<polygon
+   class="strorId0"
+   points="44.38,115.47 56.52,96.88 68.65,115.47 "
+   id="polygon76"
+   style="fill:#53baa1" />
+		<polygon
+   class="strorId0"
+   points="95.14,115.47 107.28,96.88 119.41,115.47 "
+   id="polygon78"
+   style="fill:#53baa1" />
+		<g
+   id="g82">
+			<path
+   class="st1"
+   d="m 145.53,63.71 c 4.3,-0.8 7.57,-2.71 9.8,-5.72 2.24,-3.01 3.35,-6.67 3.35,-10.96 0,-3.56 -0.62,-6.52 -1.85,-8.9 -1.23,-2.38 -2.9,-4.27 -4.99,-5.68 -2.09,-1.4 -4.53,-2.41 -7.31,-3.01 -2.78,-0.6 -5.72,-0.9 -8.81,-0.9 h -23.56 v 18.83 c -0.19,-0.55 -0.39,-1.09 -0.61,-1.63 -1.63,-3.95 -3.91,-7.32 -6.84,-10.1 -2.93,-2.78 -6.39,-4.92 -10.41,-6.41 -4.01,-1.49 -8.4,-2.24 -13.16,-2.24 -4.76,0 -9.14,0.75 -13.16,2.24 -4.01,1.49 -7.48,3.63 -10.41,6.41 -2.62,2.49 -4.72,5.46 -6.3,8.9 -0.23,-2.47 -0.81,-4.61 -1.74,-6.41 -1.23,-2.38 -2.9,-4.27 -4.99,-5.68 -2.09,-1.4 -4.53,-2.41 -7.31,-3.01 -2.78,-0.6 -5.72,-0.9 -8.81,-0.9 H 4.87 V 89.42 H 18.28 V 65.08 H 24.9 L 37.63,89.42 H 53.71 L 38.24,63.71 c 4.3,-0.8 7.57,-2.71 9.8,-5.72 0.1,-0.14 0.19,-0.29 0.29,-0.43 -0.02,0.47 -0.03,0.94 -0.03,1.42 0,4.87 0.82,9.29 2.45,13.24 1.63,3.95 3.91,7.32 6.84,10.1 2.92,2.78 6.39,4.92 10.41,6.41 4.01,1.49 8.4,2.24 13.16,2.24 4.76,0 9.14,-0.75 13.16,-2.24 4.01,-1.49 7.48,-3.63 10.41,-6.41 2.92,-2.78 5.2,-6.15 6.84,-10.1 0.22,-0.53 0.42,-1.08 0.61,-1.63 v 18.83 h 13.41 V 65.08 h 6.62 l 12.73,24.34 h 16.08 z M 36.39,50.81 c -0.72,0.92 -1.62,1.59 -2.71,2.02 -1.09,0.43 -2.31,0.69 -3.65,0.77 -1.35,0.09 -2.62,0.13 -3.83,0.13 H 18.29 V 39.89 h 8.77 c 1.2,0 2.44,0.09 3.7,0.26 1.26,0.17 2.38,0.5 3.35,0.99 0.97,0.49 1.78,1.19 2.41,2.11 0.63,0.92 0.95,2.15 0.95,3.7 0,1.65 -0.36,2.94 -1.08,3.86 z m 62.35,16.04 c -0.89,2.38 -2.16,4.44 -3.83,6.19 -1.66,1.75 -3.65,3.11 -5.98,4.09 -2.32,0.98 -4.92,1.46 -7.78,1.46 -2.87,0 -5.46,-0.49 -7.78,-1.46 -2.32,-0.97 -4.31,-2.34 -5.98,-4.09 -1.66,-1.75 -2.94,-3.81 -3.83,-6.19 -0.89,-2.38 -1.33,-5 -1.33,-7.87 0,-2.81 0.44,-5.42 1.33,-7.83 0.89,-2.41 2.16,-4.48 3.83,-6.23 1.66,-1.75 3.65,-3.11 5.98,-4.09 2.32,-0.97 4.91,-1.46 7.78,-1.46 2.87,0 5.46,0.49 7.78,1.46 2.32,0.97 4.31,2.34 5.98,4.09 1.66,1.75 2.94,3.83 3.83,6.23 0.89,2.41 1.33,5.02 1.33,7.83 0,2.87 -0.44,5.49 -1.33,7.87 z m 44.94,-16.04 c -0.72,0.92 -1.62,1.59 -2.71,2.02 -1.09,0.43 -2.31,0.69 -3.65,0.77 -1.35,0.09 -2.62,0.13 -3.83,0.13 h -7.91 V 39.89 h 8.77 c 1.2,0 2.44,0.09 3.7,0.26 1.26,0.17 2.38,0.5 3.35,0.99 0.97,0.49 1.78,1.19 2.41,2.11 0.63,0.92 0.95,2.15 0.95,3.7 0,1.65 -0.36,2.94 -1.08,3.86 z"
+   id="path80"
+   inkscape:connector-curvature="0"
+   style="fill:#202826" />
+		</g>
+	</g>
+</switch>
+</svg>
+</a>																											</span>
+																																				<span class="orcid">
+																			<svg class="orcid_icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M29.474 16c0 7.442-6.032 13.474-13.474 13.474S2.526 23.442 2.526 16 8.558 2.526 16 2.526 29.474 8.558 29.474 16Z" fill="#fff"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M32 16c0 8.837-7.163 16-16 16S0 24.837 0 16 7.163 0 16 0s16 7.163 16 16ZM16 29.474c7.442 0 13.474-6.032 13.474-13.474S23.442 2.526 16 2.526 2.526 8.558 2.526 16 8.558 29.474 16 29.474Z" fill="#7FAA26"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M18.22 10.973h-4.547v11.6h4.569c3.8 0 6.133-2.82 6.133-5.8 0-1.365-.469-2.815-1.478-3.925-1.013-1.115-2.557-1.875-4.676-1.875Zm-.177 9.732h-2.347v-7.864h2.264c1.521 0 2.603.46 3.304 1.167.703.709 1.046 1.688 1.046 2.765 0 .654-.2 1.641-.83 2.46-.621.808-1.677 1.473-3.437 1.473Zm-.083-8.073c3.13 0 4.558 1.898 4.558 4.141 0-2.243-1.429-4.141-4.558-4.141h-2.472 2.472Zm6.205 4.017.001.124c0 2.869-2.242 5.591-5.924 5.591h-4.36V11.182v11.182h4.36c3.682 0 5.924-2.722 5.924-5.591l-.001-.124ZM9.5 11.005v11.588h2.024V11.005H9.5Zm1.815.208v11.172-11.172H9.71h1.606ZM10.512 10.15c.7 0 1.262-.575 1.262-1.263 0-.687-.561-1.262-1.262-1.262-.7 0-1.262.563-1.262 1.262 0 .688.561 1.262 1.262 1.262Zm.614-.408a1.044 1.044 0 0 0 0 0Z" fill="#7FAA26"/>
+</svg>
+
+																		<a href="https://orcid.org/0000-0003-1675-8652" target="_blank">
+										https://orcid.org/0000-0003-1675-8652 (unauthenticated)
+									</a>
+								</span>
+													</li>
+											<li>
+							<span class="name">
+								Дмитрий Олегович Семёночкин
+							</span>
+															<span class="affiliation">
+																			<span>Федеральное государственное бюджетное образовательное учреждение высшего образования Волгоградский государственный технический университет</span>
+										<a href="https://ror.org/041szz343"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Generator: Adobe Illustrator 23.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+
+<svg
+   xmlns:i="&amp;ns_ai;"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   id="Layer_1"
+   x="0px"
+   y="0px"
+   viewBox="0 0 23.4225 16.696501"
+   xml:space="preserve"
+   sodipodi:docname="rorId.svg"
+   inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)"
+   width="23.422501"
+   height="16.696501"><metadata
+   id="metadata93"><rdf:RDF><cc:Work
+       rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
+         rdf:resource="http://purl.org/dc/dcmitype/StillImage" /></cc:Work></rdf:RDF></metadata><defs
+   id="defs91" /><sodipodi:namedview
+   pagecolor="#ffffff"
+   bordercolor="#666666"
+   borderopacity="1"
+   objecttolerance="10"
+   gridtolerance="10"
+   guidetolerance="10"
+   inkscape:pageopacity="0"
+   inkscape:pageshadow="2"
+   inkscape:window-width="1880"
+   inkscape:window-height="1016"
+   id="namedview89"
+   showgrid="true"
+   showguides="false"
+   inkscape:zoom="1"
+   inkscape:cx="-177.76975"
+   inkscape:cy="13.962506"
+   inkscape:window-x="40"
+   inkscape:window-y="27"
+   inkscape:window-maximized="1"
+   inkscape:current-layer="Layer_1" />
+<switch
+   id="switch86"
+   transform="matrix(0.15,0,0,0.15,-0.7305,-0.624)">
+	<foreignObject
+   requiredExtensions="http://ns.adobe.com/AdobeIllustrator/10.0/"
+   x="0"
+   y="0"
+   width="1"
+   height="1">
+
+	</foreignObject>
+	<g
+   i:extraneous="self"
+   id="g84">
+		<polygon
+   class="strorId0"
+   points="68.65,4.16 56.52,22.74 44.38,4.16 "
+   id="polygon72"
+   style="fill:#53baa1" />
+		<polygon
+   class="strorId0"
+   points="119.41,4.16 107.28,22.74 95.14,4.16 "
+   id="polygon74"
+   style="fill:#53baa1" />
+		<polygon
+   class="strorId0"
+   points="44.38,115.47 56.52,96.88 68.65,115.47 "
+   id="polygon76"
+   style="fill:#53baa1" />
+		<polygon
+   class="strorId0"
+   points="95.14,115.47 107.28,96.88 119.41,115.47 "
+   id="polygon78"
+   style="fill:#53baa1" />
+		<g
+   id="g82">
+			<path
+   class="st1"
+   d="m 145.53,63.71 c 4.3,-0.8 7.57,-2.71 9.8,-5.72 2.24,-3.01 3.35,-6.67 3.35,-10.96 0,-3.56 -0.62,-6.52 -1.85,-8.9 -1.23,-2.38 -2.9,-4.27 -4.99,-5.68 -2.09,-1.4 -4.53,-2.41 -7.31,-3.01 -2.78,-0.6 -5.72,-0.9 -8.81,-0.9 h -23.56 v 18.83 c -0.19,-0.55 -0.39,-1.09 -0.61,-1.63 -1.63,-3.95 -3.91,-7.32 -6.84,-10.1 -2.93,-2.78 -6.39,-4.92 -10.41,-6.41 -4.01,-1.49 -8.4,-2.24 -13.16,-2.24 -4.76,0 -9.14,0.75 -13.16,2.24 -4.01,1.49 -7.48,3.63 -10.41,6.41 -2.62,2.49 -4.72,5.46 -6.3,8.9 -0.23,-2.47 -0.81,-4.61 -1.74,-6.41 -1.23,-2.38 -2.9,-4.27 -4.99,-5.68 -2.09,-1.4 -4.53,-2.41 -7.31,-3.01 -2.78,-0.6 -5.72,-0.9 -8.81,-0.9 H 4.87 V 89.42 H 18.28 V 65.08 H 24.9 L 37.63,89.42 H 53.71 L 38.24,63.71 c 4.3,-0.8 7.57,-2.71 9.8,-5.72 0.1,-0.14 0.19,-0.29 0.29,-0.43 -0.02,0.47 -0.03,0.94 -0.03,1.42 0,4.87 0.82,9.29 2.45,13.24 1.63,3.95 3.91,7.32 6.84,10.1 2.92,2.78 6.39,4.92 10.41,6.41 4.01,1.49 8.4,2.24 13.16,2.24 4.76,0 9.14,-0.75 13.16,-2.24 4.01,-1.49 7.48,-3.63 10.41,-6.41 2.92,-2.78 5.2,-6.15 6.84,-10.1 0.22,-0.53 0.42,-1.08 0.61,-1.63 v 18.83 h 13.41 V 65.08 h 6.62 l 12.73,24.34 h 16.08 z M 36.39,50.81 c -0.72,0.92 -1.62,1.59 -2.71,2.02 -1.09,0.43 -2.31,0.69 -3.65,0.77 -1.35,0.09 -2.62,0.13 -3.83,0.13 H 18.29 V 39.89 h 8.77 c 1.2,0 2.44,0.09 3.7,0.26 1.26,0.17 2.38,0.5 3.35,0.99 0.97,0.49 1.78,1.19 2.41,2.11 0.63,0.92 0.95,2.15 0.95,3.7 0,1.65 -0.36,2.94 -1.08,3.86 z m 62.35,16.04 c -0.89,2.38 -2.16,4.44 -3.83,6.19 -1.66,1.75 -3.65,3.11 -5.98,4.09 -2.32,0.98 -4.92,1.46 -7.78,1.46 -2.87,0 -5.46,-0.49 -7.78,-1.46 -2.32,-0.97 -4.31,-2.34 -5.98,-4.09 -1.66,-1.75 -2.94,-3.81 -3.83,-6.19 -0.89,-2.38 -1.33,-5 -1.33,-7.87 0,-2.81 0.44,-5.42 1.33,-7.83 0.89,-2.41 2.16,-4.48 3.83,-6.23 1.66,-1.75 3.65,-3.11 5.98,-4.09 2.32,-0.97 4.91,-1.46 7.78,-1.46 2.87,0 5.46,0.49 7.78,1.46 2.32,0.97 4.31,2.34 5.98,4.09 1.66,1.75 2.94,3.83 3.83,6.23 0.89,2.41 1.33,5.02 1.33,7.83 0,2.87 -0.44,5.49 -1.33,7.87 z m 44.94,-16.04 c -0.72,0.92 -1.62,1.59 -2.71,2.02 -1.09,0.43 -2.31,0.69 -3.65,0.77 -1.35,0.09 -2.62,0.13 -3.83,0.13 h -7.91 V 39.89 h 8.77 c 1.2,0 2.44,0.09 3.7,0.26 1.26,0.17 2.38,0.5 3.35,0.99 0.97,0.49 1.78,1.19 2.41,2.11 0.63,0.92 0.95,2.15 0.95,3.7 0,1.65 -0.36,2.94 -1.08,3.86 z"
+   id="path80"
+   inkscape:connector-curvature="0"
+   style="fill:#202826" />
+		</g>
+	</g>
+</switch>
+</svg>
+</a>																											</span>
+																																				<span class="orcid">
+																			<svg class="orcid_icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M29.474 16c0 7.442-6.032 13.474-13.474 13.474S2.526 23.442 2.526 16 8.558 2.526 16 2.526 29.474 8.558 29.474 16Z" fill="#fff"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M32 16c0 8.837-7.163 16-16 16S0 24.837 0 16 7.163 0 16 0s16 7.163 16 16ZM16 29.474c7.442 0 13.474-6.032 13.474-13.474S23.442 2.526 16 2.526 2.526 8.558 2.526 16 8.558 29.474 16 29.474Z" fill="#7FAA26"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M18.22 10.973h-4.547v11.6h4.569c3.8 0 6.133-2.82 6.133-5.8 0-1.365-.469-2.815-1.478-3.925-1.013-1.115-2.557-1.875-4.676-1.875Zm-.177 9.732h-2.347v-7.864h2.264c1.521 0 2.603.46 3.304 1.167.703.709 1.046 1.688 1.046 2.765 0 .654-.2 1.641-.83 2.46-.621.808-1.677 1.473-3.437 1.473Zm-.083-8.073c3.13 0 4.558 1.898 4.558 4.141 0-2.243-1.429-4.141-4.558-4.141h-2.472 2.472Zm6.205 4.017.001.124c0 2.869-2.242 5.591-5.924 5.591h-4.36V11.182v11.182h4.36c3.682 0 5.924-2.722 5.924-5.591l-.001-.124ZM9.5 11.005v11.588h2.024V11.005H9.5Zm1.815.208v11.172-11.172H9.71h1.606ZM10.512 10.15c.7 0 1.262-.575 1.262-1.263 0-.687-.561-1.262-1.262-1.262-.7 0-1.262.563-1.262 1.262 0 .688.561 1.262 1.262 1.262Zm.614-.408a1.044 1.044 0 0 0 0 0Z" fill="#7FAA26"/>
+</svg>
+
+																		<a href="https://orcid.org/0009-0008-2352-4313" target="_blank">
+										https://orcid.org/0009-0008-2352-4313 (unauthenticated)
+									</a>
+								</span>
+													</li>
+											<li>
+							<span class="name">
+								Андрей Константинович Марков
+							</span>
+															<span class="affiliation">
+																			<span>Федеральное государственное бюджетное образовательное учреждение высшего образования Волгоградский государственный технический университет</span>
+										<a href="https://ror.org/041szz343"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Generator: Adobe Illustrator 23.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+
+<svg
+   xmlns:i="&amp;ns_ai;"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   id="Layer_1"
+   x="0px"
+   y="0px"
+   viewBox="0 0 23.4225 16.696501"
+   xml:space="preserve"
+   sodipodi:docname="rorId.svg"
+   inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)"
+   width="23.422501"
+   height="16.696501"><metadata
+   id="metadata93"><rdf:RDF><cc:Work
+       rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
+         rdf:resource="http://purl.org/dc/dcmitype/StillImage" /></cc:Work></rdf:RDF></metadata><defs
+   id="defs91" /><sodipodi:namedview
+   pagecolor="#ffffff"
+   bordercolor="#666666"
+   borderopacity="1"
+   objecttolerance="10"
+   gridtolerance="10"
+   guidetolerance="10"
+   inkscape:pageopacity="0"
+   inkscape:pageshadow="2"
+   inkscape:window-width="1880"
+   inkscape:window-height="1016"
+   id="namedview89"
+   showgrid="true"
+   showguides="false"
+   inkscape:zoom="1"
+   inkscape:cx="-177.76975"
+   inkscape:cy="13.962506"
+   inkscape:window-x="40"
+   inkscape:window-y="27"
+   inkscape:window-maximized="1"
+   inkscape:current-layer="Layer_1" />
+<switch
+   id="switch86"
+   transform="matrix(0.15,0,0,0.15,-0.7305,-0.624)">
+	<foreignObject
+   requiredExtensions="http://ns.adobe.com/AdobeIllustrator/10.0/"
+   x="0"
+   y="0"
+   width="1"
+   height="1">
+
+	</foreignObject>
+	<g
+   i:extraneous="self"
+   id="g84">
+		<polygon
+   class="strorId0"
+   points="68.65,4.16 56.52,22.74 44.38,4.16 "
+   id="polygon72"
+   style="fill:#53baa1" />
+		<polygon
+   class="strorId0"
+   points="119.41,4.16 107.28,22.74 95.14,4.16 "
+   id="polygon74"
+   style="fill:#53baa1" />
+		<polygon
+   class="strorId0"
+   points="44.38,115.47 56.52,96.88 68.65,115.47 "
+   id="polygon76"
+   style="fill:#53baa1" />
+		<polygon
+   class="strorId0"
+   points="95.14,115.47 107.28,96.88 119.41,115.47 "
+   id="polygon78"
+   style="fill:#53baa1" />
+		<g
+   id="g82">
+			<path
+   class="st1"
+   d="m 145.53,63.71 c 4.3,-0.8 7.57,-2.71 9.8,-5.72 2.24,-3.01 3.35,-6.67 3.35,-10.96 0,-3.56 -0.62,-6.52 -1.85,-8.9 -1.23,-2.38 -2.9,-4.27 -4.99,-5.68 -2.09,-1.4 -4.53,-2.41 -7.31,-3.01 -2.78,-0.6 -5.72,-0.9 -8.81,-0.9 h -23.56 v 18.83 c -0.19,-0.55 -0.39,-1.09 -0.61,-1.63 -1.63,-3.95 -3.91,-7.32 -6.84,-10.1 -2.93,-2.78 -6.39,-4.92 -10.41,-6.41 -4.01,-1.49 -8.4,-2.24 -13.16,-2.24 -4.76,0 -9.14,0.75 -13.16,2.24 -4.01,1.49 -7.48,3.63 -10.41,6.41 -2.62,2.49 -4.72,5.46 -6.3,8.9 -0.23,-2.47 -0.81,-4.61 -1.74,-6.41 -1.23,-2.38 -2.9,-4.27 -4.99,-5.68 -2.09,-1.4 -4.53,-2.41 -7.31,-3.01 -2.78,-0.6 -5.72,-0.9 -8.81,-0.9 H 4.87 V 89.42 H 18.28 V 65.08 H 24.9 L 37.63,89.42 H 53.71 L 38.24,63.71 c 4.3,-0.8 7.57,-2.71 9.8,-5.72 0.1,-0.14 0.19,-0.29 0.29,-0.43 -0.02,0.47 -0.03,0.94 -0.03,1.42 0,4.87 0.82,9.29 2.45,13.24 1.63,3.95 3.91,7.32 6.84,10.1 2.92,2.78 6.39,4.92 10.41,6.41 4.01,1.49 8.4,2.24 13.16,2.24 4.76,0 9.14,-0.75 13.16,-2.24 4.01,-1.49 7.48,-3.63 10.41,-6.41 2.92,-2.78 5.2,-6.15 6.84,-10.1 0.22,-0.53 0.42,-1.08 0.61,-1.63 v 18.83 h 13.41 V 65.08 h 6.62 l 12.73,24.34 h 16.08 z M 36.39,50.81 c -0.72,0.92 -1.62,1.59 -2.71,2.02 -1.09,0.43 -2.31,0.69 -3.65,0.77 -1.35,0.09 -2.62,0.13 -3.83,0.13 H 18.29 V 39.89 h 8.77 c 1.2,0 2.44,0.09 3.7,0.26 1.26,0.17 2.38,0.5 3.35,0.99 0.97,0.49 1.78,1.19 2.41,2.11 0.63,0.92 0.95,2.15 0.95,3.7 0,1.65 -0.36,2.94 -1.08,3.86 z m 62.35,16.04 c -0.89,2.38 -2.16,4.44 -3.83,6.19 -1.66,1.75 -3.65,3.11 -5.98,4.09 -2.32,0.98 -4.92,1.46 -7.78,1.46 -2.87,0 -5.46,-0.49 -7.78,-1.46 -2.32,-0.97 -4.31,-2.34 -5.98,-4.09 -1.66,-1.75 -2.94,-3.81 -3.83,-6.19 -0.89,-2.38 -1.33,-5 -1.33,-7.87 0,-2.81 0.44,-5.42 1.33,-7.83 0.89,-2.41 2.16,-4.48 3.83,-6.23 1.66,-1.75 3.65,-3.11 5.98,-4.09 2.32,-0.97 4.91,-1.46 7.78,-1.46 2.87,0 5.46,0.49 7.78,1.46 2.32,0.97 4.31,2.34 5.98,4.09 1.66,1.75 2.94,3.83 3.83,6.23 0.89,2.41 1.33,5.02 1.33,7.83 0,2.87 -0.44,5.49 -1.33,7.87 z m 44.94,-16.04 c -0.72,0.92 -1.62,1.59 -2.71,2.02 -1.09,0.43 -2.31,0.69 -3.65,0.77 -1.35,0.09 -2.62,0.13 -3.83,0.13 h -7.91 V 39.89 h 8.77 c 1.2,0 2.44,0.09 3.7,0.26 1.26,0.17 2.38,0.5 3.35,0.99 0.97,0.49 1.78,1.19 2.41,2.11 0.63,0.92 0.95,2.15 0.95,3.7 0,1.65 -0.36,2.94 -1.08,3.86 z"
+   id="path80"
+   inkscape:connector-curvature="0"
+   style="fill:#202826" />
+		</g>
+	</g>
+</switch>
+</svg>
+</a>																											</span>
+																																				<span class="orcid">
+																			<svg class="orcid_icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M29.474 16c0 7.442-6.032 13.474-13.474 13.474S2.526 23.442 2.526 16 8.558 2.526 16 2.526 29.474 8.558 29.474 16Z" fill="#fff"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M32 16c0 8.837-7.163 16-16 16S0 24.837 0 16 7.163 0 16 0s16 7.163 16 16ZM16 29.474c7.442 0 13.474-6.032 13.474-13.474S23.442 2.526 16 2.526 2.526 8.558 2.526 16 8.558 29.474 16 29.474Z" fill="#7FAA26"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M18.22 10.973h-4.547v11.6h4.569c3.8 0 6.133-2.82 6.133-5.8 0-1.365-.469-2.815-1.478-3.925-1.013-1.115-2.557-1.875-4.676-1.875Zm-.177 9.732h-2.347v-7.864h2.264c1.521 0 2.603.46 3.304 1.167.703.709 1.046 1.688 1.046 2.765 0 .654-.2 1.641-.83 2.46-.621.808-1.677 1.473-3.437 1.473Zm-.083-8.073c3.13 0 4.558 1.898 4.558 4.141 0-2.243-1.429-4.141-4.558-4.141h-2.472 2.472Zm6.205 4.017.001.124c0 2.869-2.242 5.591-5.924 5.591h-4.36V11.182v11.182h4.36c3.682 0 5.924-2.722 5.924-5.591l-.001-.124ZM9.5 11.005v11.588h2.024V11.005H9.5Zm1.815.208v11.172-11.172H9.71h1.606ZM10.512 10.15c.7 0 1.262-.575 1.262-1.263 0-.687-.561-1.262-1.262-1.262-.7 0-1.262.563-1.262 1.262 0 .688.561 1.262 1.262 1.262Zm.614-.408a1.044 1.044 0 0 0 0 0Z" fill="#7FAA26"/>
+</svg>
+
+																		<a href="https://orcid.org/0009-0001-6452-0502" target="_blank">
+										https://orcid.org/0009-0001-6452-0502 (unauthenticated)
+									</a>
+								</span>
+													</li>
+										</ul>
+				</section>
+			
+																	<section class="item doi">
+					<h2 class="label">
+												DOI:
+					</h2>
+					<span class="value">
+						<a href="https://doi.org/10.17308/sait/1995-5499/2024/3/114-126">
+							https://doi.org/10.17308/sait/1995-5499/2024/3/114-126
+						</a>
+					</span>
+				</section>
+			
+
+									<section class="item keywords">
+				<h2 class="label">
+										Ключевые слова:
+				</h2>
+				<span class="value">
+											OCR инструменты, 											распознавание текста, 											классификация текста, 											экспериментальная оценка, 											цифровые документы									</span>
+			</section>
+			
+										<section class="item abstract">
+					<h2 class="label">Аннотация</h2>
+					<p>В статье приводится описание разработанного экспериментального метода оценки существующих OCR инструментов для решения проблемы присутствия сканированных документов в наборах данных, использующихся для задач классификации текста. Для классификации документов сканированные документы и документы, в которых невозможно получить текст с помощью программных средств извлечения текста, необходимо преобразовать в машиночитаемый текст, и для этой задачи используется технология оптического распознавания символов (OCR). Цель данной статьи заключается в том, чтобы экспериментально сравнить существующие OCR инструменты, а именно качество перевода сканированных документов в текст. Основными критериями для выбора инструмента OCR были: OCR инструмент должен быть свободно распространяемым, иметь встроенную поддержку русского языка и быть активно развивающимся проектом. Под эти критерии подходили три инструмента: Tesseract, EasyOCR и PaddleOCR. Для данной задачи был составлен корпус цифровых документов, половина из которых являлась отсканированными документами. Документы были взяты из открытых источников: 4 из 6 представленных классов являлись документами, связанными с процессом обучения в высших учебных заведениях Российской Федерации, остальные 2 представляли документы с государственных закупок: договоры и технические задания. Экспериментальная схема включала в себя обучение классификатора Longformer, трансформера для обработки длинных документов, на наборах данных, созданных тремя различными инструментами OCR. Оценка OCR-инструментов производилась по качеству классификации текста, достигнутому Longformer. Результаты эксперимента показали, что Tesseract OCR демонстрирует превосходство в точности распознавания текста, что и повиляло на результирующую точность классификации извлеченного из документов текста.</p>
+				</section>
+			
+			
+
+						
+																																																																<section class="item author_bios">
+					<h2 class="label">
+													Биографии авторов
+											</h2>
+					<ul class="authors">
+																		<li class="sub_item">
+								<div class="label">
+																																							Алла Григорьевна Кравец,  Федеральное государственное бюджетное образовательное учреждение высшего образования Волгоградский государственный технический университет 
+																	</div>
+								<div class="value">
+									<p>д-р тех. наук, проф., профессор кафедры «Системы автоматизированного проектирования и поискового конструирования» Волгоградского государственного технического университета</p>
+								</div>
+							</li>
+																								<li class="sub_item">
+								<div class="label">
+																																							Дмитрий Олегович Семёночкин,  Федеральное государственное бюджетное образовательное учреждение высшего образования Волгоградский государственный технический университет 
+																	</div>
+								<div class="value">
+									<p>магистрант 2-го года обучения кафедры «Системы автоматизированного проектирования и поискового конструирования» Волгоградского государственного технического университета</p>
+								</div>
+							</li>
+																								<li class="sub_item">
+								<div class="label">
+																																							Андрей Константинович Марков,  Федеральное государственное бюджетное образовательное учреждение высшего образования Волгоградский государственный технический университет 
+																	</div>
+								<div class="value">
+									<p>аспирант кафедры «Системы автоматизированного проектирования и поискового конструирования» Волгоградского государственного технического университета</p>
+								</div>
+							</li>
+																</ul>
+				</section>
+			
+										<section class="item references">
+					<h2 class="label">
+						Библиографические ссылки
+					</h2>
+					<div class="value">
+																								</div>
+				</section>
+			
+		</div><!-- .main_entry -->
+
+		<div class="entry_details">
+
+						
+										<div class="item galleys">
+					<h2 class="pkp_screen_reader">
+						Загрузки
+					</h2>
+					        				<a href="/trap" rel="nofollow" tabindex="-1" aria-hidden="true" style="position:absolute; left:-9999px; top:-9999px; opacity:0; pointer-events:none;">&nbsp;</a>
+					<ul class="value galleys_links">
+													<li>
+								
+	
+													
+
+<a class="obj_galley_link file" href="https://journals.vsu.ru/sait/ru/article/view/12443/12524">
+		
+	elibrary.ru
+
+	</a>
+							</li>
+											</ul>
+				</div>
+						
+						<div class="item published">
+				<section class="sub_item">
+					<h2 class="label">
+						Опубликован
+					</h2>
+					<div class="value">
+																			<span>2024-11-14</span>
+																	</div>
+				</section>
+							</div>
+			
+						
+										<div class="item issue">
+
+											<section class="sub_item">
+							<h2 class="label">
+								Выпуск
+							</h2>
+							<div class="value">
+								<a class="title" href="https://journals.vsu.ru/sait/ru/issue/view/821">
+									№ 3 (2024): Июль-Сентябрь
+								</a>
+							</div>
+						</section>
+					
+											<section class="sub_item">
+							<h2 class="label">
+								Раздел
+							</h2>
+							<div class="value">
+								Интеллектуальные системы, анализ данных и машинное обучение
+							</div>
+						</section>
+					
+									</div>
+			
+						
+										<div class="item copyright">
+					<h2 class="label">
+						Лицензия
+					</h2>
+										<ol start="1">
+<li>Авторы сохраняют за собой авторские права и предоставляют журналу право первой публикации работы, которая по истечении 6 месяцев после публикации автоматически лицензируется на условиях&nbsp;<a href="http://creativecommons.org/licenses/by/3.0/" target="_new">Creative Commons Attribution License</a>&nbsp;, которая позволяет другим распространять данную работу с обязательным сохранением ссылок на авторов оригинальной работы и оригинальную публикацию в этом журнале.</li>
+<li>Авторы имеют право размещать их работу в сети Интернет (например в институтском хранилище или персональном сайте) до и во время процесса рассмотрения ее данным журналом, так как это может привести к продуктивному обсуждению и большему количеству ссылок на данную работу (См.&nbsp;<a href="http://opcit.eprints.org/oacitation-biblio.html" target="_new">The Effect of Open Access</a>).</li>
+</ol>
+				</div>
+			
+				<div class="item citation">
+		<section class="sub_item citation_display">
+			<h2 class="label">
+				Как цитировать
+			</h2>
+			<div class="value">
+				<div id="citationOutput" role="region" aria-live="polite">
+					<div class="csl-bib-body">
+  <div class="csl-entry">Кравец, А. Г., Семёночкин, Д. О., &#38; Марков, А. К. (2024). Разработка нового экспериментального метода оценки OCR инструментов для задачи классификации цифровых документов. <i>Вестник ВГУ. Серия: Системный анализ и информационные технологии</i>, <i>3</i>, 114-126. <a href="https://doi.org/10.17308/sait/1995-5499/2024/3/114-126">https://doi.org/10.17308/sait/1995-5499/2024/3/114-126</a></div>
+</div>
+				</div>
+				<div class="citation_formats">
+					<button class="citation_formats_button label" aria-controls="cslCitationFormats" aria-expanded="false" data-csl-dropdown="true">
+						Другие форматы библиографических ссылок
+					</button>
+					<div id="cslCitationFormats" class="citation_formats_list" aria-hidden="true">
+						<ul class="citation_formats_styles">
+													</ul>
+													<div class="label">
+								Скачать ссылку
+							</div>
+							<ul class="citation_formats_styles">
+																	<li>
+										<a href="https://journals.vsu.ru/sait/ru/citationstylelanguage/download/ris?submissionId=12443&amp;publicationId=4539&amp;issueId=821">
+											<span class="fa fa-download"></span>
+											Endnote/Zotero/Mendeley (RIS)
+										</a>
+									</li>
+																	<li>
+										<a href="https://journals.vsu.ru/sait/ru/citationstylelanguage/download/bibtex?submissionId=12443&amp;publicationId=4539&amp;issueId=821">
+											<span class="fa fa-download"></span>
+											BibTeX
+										</a>
+									</li>
+															</ul>
+											</div>
+				</div>
+			</div>
+		</section>
+	</div>
+
+
+		</div><!-- .entry_details -->
+	</div><!-- .row -->
+
+</article>
+
+	
+
+</div><!-- .page -->
+
+	</div><!-- pkp_structure_main -->
+
+									<div class="pkp_structure_sidebar left" role="complementary">
+				<div class="pkp_block block_language">
+	<h2 class="title">
+		Язык
+	</h2>
+
+	<div class="content">
+		<ul>
+							<li class="locale_en" lang="en">
+					<a href="https://journals.vsu.ru/sait/ru/user/setLocale/en?source=journals.vsu.ru%2Fsait%2Fru%2Farticle%2Fview%2F12443">
+						English
+					</a>
+				</li>
+							<li class="locale_ru current" lang="ru">
+					<a href="https://journals.vsu.ru/sait/ru/user/setLocale/ru?source=journals.vsu.ru%2Fsait%2Fru%2Farticle%2Fview%2F12443">
+						русский
+					</a>
+				</li>
+					</ul>
+	</div>
+</div><!-- .block_language -->
+<div class="pkp_block block_custom" id="customblock-issn">
+	<h2 class="title pkp_screen_reader">issn</h2>
+	<div class="content">
+		<p><img class="sidebar_title mb-2" src="https://journals.vsu.ru/uploads/site/sait_title_sidebar.png" alt="sait_title_sidebar" border="0"></p>
+<p><strong><a href="https://portal.issn.org/resource/ISSN/1995-5499" target="_blank" rel="noopener">ISSN:</a></strong> 1995-5499</p>
+<p><strong><a href="https://journals.vsu.ru/sait/issue/archive" target="_blank" rel="noopener">Выпусков в год:</a></strong> 4</p>
+<p><strong><a href="https://www.elibrary.ru/title_about.asp?id=25693" target="_blank" rel="noopener">Импакт-фактор РИНЦ 2025:</a></strong> 0,867</p>
+	</div>
+</div>
+<div class="pkp_block block_custom" id="customblock-founder">
+	<h2 class="title pkp_screen_reader">founder</h2>
+	<div class="content">
+		<p><span class="title">Учредитель</span></p>
+<p><a href="https://www.vsu.ru"> <img style="width: 170px; margin: 0 35px;" src="https://www.vsu.ru/ru/university/general/images/vsu_gerb170x200.png" alt="vsu_logo" border="0"></a></p>
+<p class="fou">Воронежский</p>
+<p class="fou">государственный</p>
+<p class="fou">университет</p>
+	</div>
+</div>
+<div class="pkp_block block_custom" id="customblock-editor-in-chief">
+	<h2 class="title pkp_screen_reader">editor-in-chief</h2>
+	<div class="content">
+		<p><span class="title"> Главный редактор </span></p>
+<p><a href="https://www.vsu.ru/ru/persons/?person=4652" target="_blank" rel="noopener"> <img class="rounded-coner sidebar_title" style="width: 170px; margin: 0 35px;" src="/public/journals/4/editor-in-chief.png" alt="editor-in-chief" border="0"></a></p>
+<p class="fou">А.А. Сирота</p>
+	</div>
+</div>
+<div class="pkp_block block_custom" id="customblock-indexed">
+	<h2 class="title pkp_screen_reader">indexed</h2>
+	<div class="content">
+		<p><span class="title">Индексирование</span></p>
+<div class="row">
+<p><a href="https://search.crossref.org/?q=+1995-5499"> <img style="width: 240px;" src="/uploads/site/crossref.png" alt="partner_logo" border="0"></a></p>
+<p><a href="https://www.crossref.org"> <img style="width: 240px;" src="/uploads/site/doi.png" alt="partner_logo" border="0"></a></p>
+<p><a href="https://www.ebsco.com"> <img style="width: 240px;" src="/uploads/site/ebsco.png" alt="partner_logo" border="0"></a></p>
+<p><a href="https://vak.minobrnauki.gov.ru/uploader/loader?type=19&amp;name=3344114001&amp;f=2738"> <img style="width: 240px;" src="/uploads/site/vak.png" alt="partner_logo" border="0"></a></p>
+<p><a href="https://www.elibrary.ru/projects/rsci/rsci.pdf"> <img style="width: 240px;" src="/uploads/site/thomson.png" alt="partner_logo" border="0"></a></p>
+<p><a href="https://elibrary.ru/title_about.asp?id=25693"> <img style="width: 240px;" src="/uploads/site/elibrary.png" alt="partner_logo" border="0"></a></p>
+<p><a href="https://scholar.google.ru/scholar?hl=ru&amp;as_sdt=0%2C5&amp;q=1995-5499&amp;btnG="> <img style="width: 240px;" src="/uploads/site/google_scholar.png" alt="partner_logo" border="0"></a></p>
+<p><a href="https://antiplagiat.ru"> <img style="width: 240px;" src="/uploads/site/antipl.png" alt="partner_logo" border="0"></a></p>
+<p><a href="https://journalrank.rcsi.science/ru/record-sources/details/29529/"> <img style="background-color: #234395; height: 44px;" src="/uploads/site/rsci.svg" alt="partner_logo" border="0"></a></p>
+<p><a href="https://www.budapestopenaccessinitiative.org/read"> <img style="width: 240px;" src="/uploads/site/open.png" alt="partner_logo" border="0"></a></p>
+<p><a href="#"> <img style="width: 240px;" src="/uploads/site/RSCI.png" alt="partner_logo" border="0"></a></p>
+</div>
+	</div>
+</div>
+<div class="pkp_block block_custom" id="customblock-licence">
+	<h2 class="title pkp_screen_reader">licence</h2>
+	<div class="content">
+		<p><span class="title">Авторские права</span></p>
+<p>Контент доступен под лицензией <a href="http://creativecommons.org/licenses/by/4.0/" rel="license">Creative Commons Attribution 4.0 International License</a>.</p>
+<p><a href="http://creativecommons.org/licenses/by/4.0/" rel="license"> <img src="//i.creativecommons.org/l/by/4.0/88x31.png" alt="Creative Commons License"> </a></p>
+	</div>
+</div>
+
+			</div><!-- pkp_sidebar.left -->
+			</div><!-- pkp_structure_content -->
+
+<div class="pkp_structure_footer_wrapper" role="contentinfo">
+	<a id="pkp_content_footer"></a>
+
+	<div class="pkp_structure_footer">
+
+					<div class="pkp_footer_content">
+				<div class="row">
+<div class="col-md-3 text-center"><img class="mb-1" style="opacity: 0.75;" src="https://journals.vsu.ru/uploads/site/VSU.png"></div>
+<div class="col my-auto">
+<p class="mb-0">394018 Университетская пл., 1, <br>Воронежский государственный университет,<br>Факультет компьютерных наук,<br>Редакция журнала «Вестник ВГУ. Серия: Системный анализ и информационные технологии»<br>+7 (473) 220-84-70 <br><a href="mailto:cs-it@cs.vsu.ru">cs-it@cs.vsu.ru</a></p>
+</div>
+</div>
+			</div>
+		
+		<div class="pkp_brand_footer">
+			<a href="https://journals.vsu.ru/sait/ru/about/aboutThisPublishingSystem">
+				<img alt="Больше информации об этой издательской системе, платформе и рабочем процессе от OJS/PKP." src="https://journals.vsu.ru/templates/images/ojs_brand.png">
+			</a>
+		</div>
+	</div>
+</div><!-- pkp_structure_footer_wrapper -->
+
+</div><!-- pkp_structure_page -->
+
+<script src="https://journals.vsu.ru/js/build/jquery/jquery.min.js?v=3.5.0.3" type="text/javascript"></script><script src="https://journals.vsu.ru/js/build/jquery-ui/jquery-ui.min.js?v=3.5.0.3" type="text/javascript"></script><script src="https://journals.vsu.ru/plugins/themes/default/js/lib/popper/popper.js?v=3.5.0.3" type="text/javascript"></script><script src="https://journals.vsu.ru/plugins/themes/default/js/lib/bootstrap/util.js?v=3.5.0.3" type="text/javascript"></script><script src="https://journals.vsu.ru/plugins/themes/default/js/lib/bootstrap/dropdown.js?v=3.5.0.3" type="text/javascript"></script><script src="https://journals.vsu.ru/plugins/themes/default/js/lib/swiper/swiper-bundle.min.js?v=3.5.0.3" type="text/javascript"></script><script type="text/javascript">var pkpDefaultThemeI18N = {"nextSlide":"\u0421\u043b\u0435\u0434\u0443\u044e\u0449\u0438\u0439 \u0441\u043b\u0430\u0439\u0434","prevSlide":"\u041f\u0440\u0435\u0434\u044b\u0434\u0443\u0449\u0438\u0439 \u0441\u043b\u0430\u0439\u0434"}</script><script src="https://journals.vsu.ru/plugins/themes/default/js/main.js?v=3.5.0.3" type="text/javascript"></script><script src="https://journals.vsu.ru/plugins/generic/citationStyleLanguage/js/articleCitation.js?v=3.5.0.3" type="text/javascript"></script>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+<!--script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script-->
+</body>
+</html>

@@ -1,0 +1,145 @@
+{
+  "IDFE": "640",
+  "name": "Зависимость числа Рейнольдса от вязкости",
+  "query": "Зависимость числа Рейнольдса от вязкости",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s2686954321060096",
+      "title": "ЗАВИСИМОСТЬ ДИНАМИКИ МОДЕЛИ СВЯЗАННЫХ ОСЦИЛЛЯТОРОВ ОТ ЧИСЛА ОСЦИЛЛЯТОРОВ",
+      "authors": [
+        "А. А. Кащенко"
+      ],
+      "journal": "Доклады Российской академии наук. Математика, информатика, процессы управления",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2686954321060096",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "числа"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18101/2306-2363-2016-2-3-35-39",
+      "title": "ЗАВИСИМОСТЬ ВЯЗКОСТИ ОТ КОНЦЕНТРАЦИИ НАНОЧАСТИЦ В ПОЛИМЕРНО-ДИСПЕРСНЫХ ЖИДКИХ КРИСТАЛЛАХ",
+      "authors": [
+        "",
+        "Номоев А. В.",
+        "Романов Н. А.",
+        "Демин А. С.",
+        "Цыренова М. А.",
+        "Дамдинов Б. Б."
+      ],
+      "journal": "Chemistry Physics",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.18101/2306-2363-2016-2-3-35-39",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вязкост"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.09.44834.046",
+      "title": "Зависимость энергии связи кристаллической решетки металлов от среднего числа электронов проводимости",
+      "authors": [
+        "К.М. Ерохин",
+        "Н.П. Калашников"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.09.44834.046",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "числа"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453716060169",
+      "title": "Зависимость частотной дисперсии коэффициента объемной вязкости растворов электролитов от природы затухания релаксирующих потоков",
+      "authors": [
+        "С. Одинаев",
+        "Д. М. Акдодов"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453716060169",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вязкост"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132347421030043",
+      "title": "ЗАВИСИМОСТЬ ШУМА ОТ ЧИСЛА ЛУЧЕЙ В ДВУНАПРАВЛЕННОЙ СТОХАСТИЧЕСКОЙ ТРАССИРОВКЕ ЛУЧЕЙ С ФОТОННЫМИ КАРТАМИ",
+      "authors": [
+        "С. В. Ершов",
+        "Е. Д. Бирюков",
+        "А. Г. Волобой",
+        "В. А. Галактионов"
+      ],
+      "journal": "Программирование",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132347421030043",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "числа"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "IDFE": "1031",
+  "name": "Зависимость коэффициента теплопроводности алмазной керамики от пористости",
+  "text": "Пористость алмазной керамики влияет на ее теплопроводность: с увеличением показателя общей пористости коэффициент теплопроводности уменьшается. Пористость в различных образцах поликристаллического алмаза ОКМАЛ колеблется от 2 до 8%. Коэффициент теплопроводности образцов ОКМАЛ, полученных из алмазного порошка марки АСМ 10/7 в одном и том же технологическом режиме, например, в зависимости от условий спекания, имеет значения от 30 до 240 Вт/(м*К) [30-60 Вт/(м*К) около 7.6% образцов; 60-90 Вт/(м*К) - 19%; 90-120 Вт/(м*К) - 14.6 %; 120-150 Вт/(м*К) - 13.4%; 150-180 Вт/(м*К) -17.6%; 180-210 Вт/(м*К) - 13.4%; 210-240 Вт/(м*К) - около 9%; 240-270 Вт/(м*К) - 5.4%].",
+  "textInp": "Показатель общей пористости (безразм.). Увеличение.",
+  "textObj": "Алмазная керамика ОКМАЛ.",
+  "textOut": "Коэффициент теплопроводности керамики (Вт/(м*К)). Уменьшение.",
+  "query": "Зависимость коэффициента теплопроводности алмазной керамики от пористости",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.32683/0536-1052-2026-805-1-33-44",
+      "title": "ОЦЕНКА ЗАВИСИМОСТИ СВОЙСТВ КЕРАМИКИ ОТ ХАРАКТЕРА ПОРИСТОСТИ",
+      "authors": [
+        "А. БОГДАНОВ",
+        "Е. НУРИЕВА",
+        "Р. КАДЫРОВ",
+        "Е. СТАЦЕНКО",
+        "Л. АБДРАХМАНОВА"
+      ],
+      "journal": "News of higher educational institutions. Construction",
+      "published": [
+        [
+          2026,
+          2,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.32683/0536-1052-2026-805-1-33-44",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.elibrary.ru/download/elibrary_88875691_81921670.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "керамик",
+        "пористо"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040364415010093",
+      "title": "Экспериментальное определение зависимости коэффициента теплопроводности стали от температуры",
+      "authors": [
+        "М. В. Ильичев",
+        "В. Б. Мордынский",
+        "Д. В. Терешонок",
+        "А. С. Тюфтяев",
+        "С. Е. Чикунов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364415010093",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэффиц",
+        "теплопр"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0040364424020051",
+      "title": "Зависимость эффективной теплопроводности гранитов от давления и температуры",
+      "authors": [
+        "А. А. Аливердиев",
+        "Р. М. Алиев",
+        "А. А. Амирова",
+        "В. Д. Бейбалаев",
+        "Б. А. Григорьев",
+        "Ю. П. Заричняк",
+        "М. Р. Эфендиева"
+      ],
+      "journal": "Teplofizika vysokih temperatur",
+      "published": [
+        [
+          2024,
+          12,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364424020051",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0040-3644/article/viewFile/273116/252102",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "теплопр"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2022.05.52369.2-22",
+      "title": "Зависимость коэффициента распыления от угла падения ионов на поверхность мишени",
+      "authors": [
+        "А.И. Толмачев",
+        "Л. Форлано"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2022.05.52369.2-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "коэффиц"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0207401x19080089",
+      "title": "Зависимость детонационной способности эмульсионного взрывчатого вещества на основе нитрата аммония от пористости",
+      "authors": [
+        "В. В. Лавров",
+        "А. Н. Зубарева",
+        "П. В. Комиссаров"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0207401x19080089",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "пористо"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

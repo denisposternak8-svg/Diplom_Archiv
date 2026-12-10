@@ -1,0 +1,151 @@
+{
+  "IDFE": "779",
+  "name": "Термостимулированные токи в системе металл-диэлектрик-металл(динамический пироэффект)",
+  "query": "Термостимулированные токи в системе металл-диэлектрик-металл(динамический пироэффект)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0367676518080069",
+      "title": "Характеристики поверхностных спиновых волн в структуре металл–диэлектрик–феррит–диэлектрик–металл",
+      "authors": [
+        "А. Ю. Анненков",
+        "С. В. Герус",
+        "Э. Г. Локк"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676518080069",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект",
+        "металл"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s003384941408018x",
+      "title": "Электродинамические характеристики слоистой структуры металл–диэлектрик–сегнетоэлектрик–диэлектрик–металл конечной ширины",
+      "authors": [
+        "А. В. Садовников",
+        "К. В. Бубликов",
+        "Е. Н. Бегинин",
+        "С. А. Никитов"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s003384941408018x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект",
+        "металл"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676520050051",
+      "title": "Свойства поверхностных спиновых волн в симметричной структуре металл–диэлектрик–феррит–диэлектрик–металл",
+      "authors": [
+        "А. Ю. Анненков",
+        "С. В. Герус",
+        "Э. Г. Локк"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676520050051",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект",
+        "металл"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0033849418100133",
+      "title": "Характеристики поверхностных спиновых волн в касательно намагниченной структуре металл–диэлектрик–феррит–диэлектрик–металл",
+      "authors": [
+        "Э. Г. Локк",
+        "С. В. Герус",
+        "А. Ю. Анненков"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0033849418100133",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект",
+        "металл"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676521010300",
+      "title": "Моделирование структур типа металл–диэлектрик–металл для детектирования терагерцового излучения",
+      "authors": [
+        "К. Т. Ч. Ву",
+        "Г. М. Казарян",
+        "В. Л. Саввин"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676521010300",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект",
+        "металл"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "IDFE": "885",
+  "name": "Влияние пластической деформации на модуль Юнга металлических материалов",
+  "query": "Влияние пластической деформации на модуль Юнга металлических материалов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0040364419010137",
+      "title": "Влияние пластической деформации на теплоемкость кремния",
+      "authors": [
+        "Ш. М. Исмаилов",
+        "З. М. Омаров",
+        "А. Р. Велиханов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040364419010137",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа",
+        "пластич"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0015323020110030",
+      "title": "Моделирование эволюции микроструктуры металлических материалов в процессе горячей пластической деформации и термической обработки",
+      "authors": [
+        "А. Ю. Чурюмов",
+        "А. В. Поздняков"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0015323020110030",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа",
+        "материа",
+        "металли",
+        "пластич"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.1811-1416.2019.03.016",
+      "title": "ВЛИЯНИЕ МАГНИТНЫХ ПОЛЕЙ НА ПРОЦЕСС ПЛАСТИЧЕСКОЙ ДЕФОРМАЦИИ ЦВЕТНЫХ МЕТАЛЛОВ",
+      "authors": [
+        "В.В. Шляров",
+        "Д.В. Загуляев"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2019,
+          10,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2019.03.016",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформа",
+        "пластич"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30906/mitom.2022.11.3-10",
+      "title": "Влияние пластической деформации на структуру и магнитные свойства корпусной стали",
+      "authors": [
+        "А. Н. Мушников",
+        "Е. А. Путилова",
+        "А. М. Поволоцкая",
+        "Л. С. Горулева"
+      ],
+      "journal": "Металловедение и термическая обработка металлов",
+      "published": [
+        [
+          2022,
+          11,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.30906/mitom.2022.11.3-10",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://mitom.folium.ru/index.php/mitom/article/viewFile/1071/618",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформа",
+        "пластич"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323014070031",
+      "title": "Влияние малых возмущений на эволюцию структуры поликристалла при пластической деформации",
+      "authors": [
+        "Е. А. Корзникова",
+        "Ю. А. Баимова",
+        "А. А. Кистанов",
+        "С. В. Дмитриев"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014070031",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа",
+        "пластич"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

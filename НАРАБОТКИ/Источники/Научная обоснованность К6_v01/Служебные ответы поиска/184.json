@@ -1,0 +1,231 @@
+{
+  "IDFE": "184",
+  "name": "Дифракция нейтронов",
+  "query": "neutron diffraction",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/204005b0",
+      "title": "Neutron Diffraction",
+      "authors": [
+        "G. L. SQUIRES"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1964,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1038/204005b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/204005b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/204005b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1964,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1964-10-01T00:00:00Z",
+            "timestamp": -165715200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "neutron"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1146/annurev.ns.11.120161.001511",
+      "title": "Neutron Diffraction",
+      "authors": [
+        "M K Wilkinson",
+        "E O Wollan",
+        "W C Koehler"
+      ],
+      "journal": "Annual Review of Nuclear Science",
+      "published": [
+        [
+          1961,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1146/annurev.ns.11.120161.001511",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "neutron"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3059934",
+      "title": "Neutron Diffraction",
+      "authors": [
+        "Bernard T. Feld"
+      ],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1956,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3059934",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/9/4/24/8326598/24_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "neutron"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/236291b0",
+      "title": "Neutron Diffraction",
+      "authors": [
+        "G. E. BACON"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1972,
+          4,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1038/236291b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/236291b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/236291b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                4,
+                7
+              ]
+            ],
+            "date-time": "1972-04-07T00:00:00Z",
+            "timestamp": 71452800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                4,
+                7
+              ]
+            ],
+            "date-time": "1972-04-07T00:00:00Z",
+            "timestamp": 71452800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "neutron"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3769/radioisotopes.44.256",
+      "title": "Neutron Diffraction.",
+      "authors": [
+        "Mamoru MEKATA"
+      ],
+      "journal": "RADIOISOTOPES",
+      "published": [
+        [
+          1995
+        ]
+      ],
+      "url": "https://doi.org/10.3769/radioisotopes.44.256",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "neutron"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

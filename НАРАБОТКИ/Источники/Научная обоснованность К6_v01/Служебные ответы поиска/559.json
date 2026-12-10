@@ -1,0 +1,203 @@
+{
+  "IDFE": "559",
+  "name": "Увеличение силы сопротивления в потоке жидкого металла поддействием магнитного поля (эффект Гартмана)",
+  "query": "Увеличение силы сопротивления в потоке жидкого металла поддействием магнитного поля (эффект Гартмана)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0093.196710j.0340",
+      "title": "Увеличение сопротивления монокристаллов висмута под действием магнитного поля при низких температурах",
+      "authors": [
+        "L.V. Shubnikov",
+        "V.D. Gaaz"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1967,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0093.196710j.0340",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля",
+        "сопроти",
+        "увеличе"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22353/physics.v8i159.411",
+      "title": "Комплексное исследование магнитного поля и Холловский эффект",
+      "authors": [
+        "Мягмарсүрэн С",
+        "Davaasambuu J",
+        "Цэзэн B"
+      ],
+      "journal": "Физик сэтгүүл",
+      "published": [
+        [
+          2022,
+          3,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.22353/physics.v8i159.411",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journal.num.edu.mn/physics/article/download/411/370",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                3,
+                12
+              ]
+            ],
+            "date-time": "2022-03-12T00:00:00Z",
+            "timestamp": 1647043200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0424857012120109",
+      "title": "Ионный перенос в потоке электролита при воздействии магнитного поля",
+      "authors": [
+        "С. А. Некрасов"
+      ],
+      "journal": "Электрохимия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0424857012120109",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля",
+        "потоке"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf03156721",
+      "title": "Влияние флуктуации внутреннего магнитного поля на эффект мессБауэра",
+      "authors": [
+        "Л. Пал"
+      ],
+      "journal": "Acta Physica Academiae Scientiarum Hungaricae",
+      "published": [
+        [
+          1967,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf03156721",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF03156721.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1967,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1967-06-01T00:00:00Z",
+            "timestamp": -81648000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s004036441505004x",
+      "title": "Пульсации температуры в МГД-потоке жидкого металла в горизонтальной неоднородно обогреваемой трубе",
+      "authors": [
+        "И. А. Беляев",
+        "Ю. П. Ивочкин",
+        "Я. И. Листратов",
+        "Н. Г. Разуванов",
+        "В. Г. Свиридов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s004036441505004x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкого",
+        "металла",
+        "потоке"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

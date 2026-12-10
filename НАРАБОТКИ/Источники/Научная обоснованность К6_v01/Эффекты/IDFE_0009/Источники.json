@@ -1,0 +1,155 @@
+{
+  "IDFE": "9",
+  "name": "Диэлектрический нагрев",
+  "text": "Haгрев диэлектриков в электрическом поле высокой частоты. Чем выше частота поля, тем большее количество тепла выделяется в диэлектрике в единицу времени. Высокочастотный нагрев обеспечивает одновременное и равномерное повышение температуры по всему сечению материала.",
+  "textInp": "Электрическое поле. Высокочастотное. 1. Напряженность электрического поля (В/м). 2. Частота колебаний (Гц). От 3*10**5до 3*10**8 Гц.",
+  "textObj": "Диэлектрик.",
+  "textOut": "Температура (К). Увеличение.",
+  "query": "dielectric heating",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1615/atoz.d.diehea",
+      "title": "DIELECTRIC HEATING",
+      "authors": [],
+      "journal": "A-to-Z Guide to Thermodynamics, Heat and Mass Transfer, and Fluids Engineering",
+      "published": [
+        [
+          2006
+        ]
+      ],
+      "url": "https://doi.org/10.1615/atoz.d.diehea",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dielect",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0950-7671/23/8/301",
+      "title": "Dielectric Heating",
+      "authors": [
+        "A J Maddock"
+      ],
+      "journal": "Journal of Scientific Instruments",
+      "published": [
+        [
+          1946,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0950-7671/23/8/301",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dielect",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ie50423a019",
+      "title": "Dielectric Heating.",
+      "authors": [
+        "Thomas W. Dakin",
+        "R. W. Auxier"
+      ],
+      "journal": "Industrial &amp; Engineering Chemistry",
+      "published": [
+        [
+          1945,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ie50423a019",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dielect",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.331421",
+      "title": "Dielectric heating",
+      "authors": [
+        "David Ross"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1982,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.331421",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/53/8/5823/18398276/5823_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "dielect",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1299/jsmemag.50.348_246_3",
+      "title": "Induction and Dielectric Heating",
+      "authors": [],
+      "journal": "Journal of the Society of Mechanical Engineers",
+      "published": [
+        [
+          1947
+        ]
+      ],
+      "url": "https://doi.org/10.1299/jsmemag.50.348_246_3",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dielect",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

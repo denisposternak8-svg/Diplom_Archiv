@@ -1,0 +1,206 @@
+{
+  "IDFE": "170",
+  "name": "Ударные волны в твердых телах",
+  "text": "При распространении ударной волны в твердом теле происходит деформация (сжатие) вещества. При сильном сжатии твердого тела развиваются огромные давления за счет сил межмолекулярного отталкивания атомов друг от друга. Внутренняя энергия, приобретенная веществом, затрачивается на преодоление сил отталкивания при сжатии. Зависимость относительной деформации от развиваемого ударной волной давления носит монотонный характер и может быть описана степенной функцией. Hапример, для сжатия алюминия в 1,1 раза требуемое давление составит 9*10**3 Па, для железа 2*10**10 Па.",
+  "textInp": "Силовое (механическое) воздействие. Импульсное. Давлениесжатия, создаваемое ударной волной (Па). Резкое увеличениедо 10**11 Па.",
+  "textObj": "Твердое тело.",
+  "textOut": "Относительный объем (безразмерная величина). Увеличение отнуля до 0,4.",
+  "query": "shock waves solids",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/scientificamerican0569-82",
+      "title": "Shock Waves in Solids",
+      "authors": [
+        "Ronald K. Linde",
+        "Richard C. Crewdson"
+      ],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1969,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican0569-82",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "shock",
+        "solids",
+        "waves"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3934/dcdsb.2007.7.573",
+      "title": "On shock waves in solids",
+      "authors": [
+        "James K. Knowles"
+      ],
+      "journal": "Discrete and Continuous Dynamical Systems - B",
+      "published": [
+        [
+          2007
+        ]
+      ],
+      "url": "https://doi.org/10.3934/dcdsb.2007.7.573",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "shock",
+        "solids",
+        "waves"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-3697(78)90129-4",
+      "title": "Simulations of shock waves in solids",
+      "authors": [
+        "Arthur Paskin",
+        "A. Gohar",
+        "G.J. Dienes"
+      ],
+      "journal": "Journal of Physics and Chemistry of Solids",
+      "published": [
+        [
+          1978
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-3697(78)90129-4",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1978,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1978-01-01T00:00:00Z",
+            "timestamp": 252460800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "shock",
+        "solids",
+        "waves"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0022-3719/10/19/002",
+      "title": "Simulations of shock waves in solids",
+      "authors": [
+        "A Paskin",
+        "A Gohar",
+        "G J Dienes"
+      ],
+      "journal": "Journal of Physics C: Solid State Physics",
+      "published": [
+        [
+          1977,
+          10,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0022-3719/10/19/002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "shock",
+        "solids",
+        "waves"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/228612b0",
+      "title": "Solids: X-rays and Shock Waves",
+      "authors": [],
+      "journal": "Nature",
+      "published": [
+        [
+          1970,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1038/228612b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/228612b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/228612b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1970,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1970-11-01T00:00:00Z",
+            "timestamp": 26265600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "shock",
+        "solids",
+        "waves"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

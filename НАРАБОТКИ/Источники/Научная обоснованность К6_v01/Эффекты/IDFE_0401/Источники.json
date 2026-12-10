@@ -1,0 +1,177 @@
+{
+  "IDFE": "401",
+  "name": "Температурная зависимость интенсивности первой стоксовойкомпоненты при комбинационном рассеянии света",
+  "text": "При облучении вещества монохроматическим светом небольшой интенсивности в спектре рассеянного света наблюдаются линии, частота которых является комбинацией частоты падающего света и частот собственных колебаний молекул, омеga=омеga[0]+омеga[К] (комбинационное рассеяние света). Hаиболее интенсивной является первая стоксова компонента с частотой омеga[1с]=омеga[0]-омеga[К]. При фиксированной интенсивности возбуждающего излучения интенсивность первой стоксовой компоненты возрастает с увеличением температуры по экспоненциональному закону.",
+  "textInp": "Вход1: Электромагнитное излучение. Видимое. Монохроматическое. Круговая (циклическая) частота oмеga [0] (c**-1). Интенсивность излучения (Вт/м**2). Порядка 10**7 Вт/м**2.Вход2: Температура (К). Увеличение до 300 К.",
+  "textObj": "Рассеивающий слой вещества в твердом, жидком и газообразном состоянии, например, кварц, стекло, бензол, толуол, сероуглерод, жидкий азот.",
+  "textOut": "ЭМИ.Видимое.Монохром-ое.Частично поляризованное.Круговая(циклическая) частота омеga[1c] (c**-1).Интенсивность излучения(Вт/м**2).Увеличение до тысячных долей от интен-и падающего.",
+  "query": "Температурная зависимость интенсивности первой стоксовойкомпоненты при комбинационном рассеянии света",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.53403/02340763_2022_2_14",
+      "title": "УНИВЕРСАЛЬНАЯ ЗАВИСИМОСТЬ ОТ ДАВЛЕНИЯ ЧАСТОТЫ КОЛЕБАНИЯ АТОМОВ В ТВЕРДОМ ТЕЛЕ И СДВИГ ЧАСТОТЫ ПРИ КОМБИНАЦИОННОМ РАССЕЯНИИ СВЕТА",
+      "authors": [
+        "Б. А. Надыкто",
+        "О. Б. Надыкто",
+        "А. Б. Надыкто"
+      ],
+      "journal": "Voprosy atomnoi nauki i tekhniki. Seriya: Teoreticheskaya i prikladnaya fizika",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.53403/02340763_2022_2_14",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "комбина",
+        "рассеян",
+        "света"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676516070140",
+      "title": "Генерация псевдоскалярных бозонов при вынужденном комбинационном рассеянии света в диэлектрических средах",
+      "authors": [
+        "В. С. Горелик"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676516070140",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "комбина",
+        "рассеян",
+        "света"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0126.197809g.0152",
+      "title": "Изменение длины волны света при рассеянии",
+      "authors": [
+        "C.V. Raman"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1978
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0126.197809g.0152",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "рассеян",
+        "света"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413060196",
+      "title": "Коллективные процессы при вынужденном рассеянии света",
+      "authors": [
+        "В. Г. Сидорович"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413060196",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "рассеян",
+        "света"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1969.3.13",
+      "title": "ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ ТЕПЛОЕМКОСТИ ПРИ ВИБРОННОМ ФАЗОВОМ ПЕРЕХОДЕ",
+      "authors": [
+        "P. Konsin",
+        "Nikolai Kristoffel"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1969,
+          1,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1969.3.13",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1969-344-346_20230508175509.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                1,
+                4
+              ]
+            ],
+            "date-time": "1969-01-04T00:00:00Z",
+            "timestamp": -31276800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,153 @@
+{
+  "IDFE": "1008",
+  "name": "Транзистор с проницаемой базой на алмазе",
+  "query": "Транзистор с проницаемой базой на алмазе",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.36684/118-2025-2-6-33-36",
+      "title": "СТРУКТУРА COSI2/SI ДЛЯ ТРАНЗИСТОРОВ С ПРОНИЦАЕМОЙ БАЗОЙ",
+      "authors": [
+        "Г.А. Мустафаев",
+        "А.Г. Мустафаев",
+        "А.И. Хасанов"
+      ],
+      "journal": "Научный бюллетень Чеченского государственного университета им. А.А. Кадырова",
+      "published": [
+        [
+          2025,
+          6,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.36684/118-2025-2-6-33-36",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "базой",
+        "проница",
+        "транзис"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676518080410",
+      "title": "Квантовый транзистор на атомно-фотонной молекуле",
+      "authors": [
+        "С. О. Тарасов",
+        "С. Н. Андрианов",
+        "Н. М. Арсланов",
+        "С. А. Моисеев"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676518080410",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "транзис"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0033849414030061",
+      "title": "Полевой транзистор на гидрированной поверхности алмаза",
+      "authors": [
+        "Ю. В. Гуляев",
+        "А. Ю. Митягин",
+        "Г. В. Чучева",
+        "М. С. Афанасьев",
+        "К. Н. Зяблюк",
+        "Н. Х. Талипов",
+        "П. Г. Недосекин",
+        "А. Э. Набиев"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0033849414030061",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "транзис"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2023.02.54278.19327",
+      "title": "GaN-полевой транзистор с эффективным теплоотводом на Si-подложке",
+      "authors": [
+        "В.М. Лукашин",
+        "А.Б. Пашковский",
+        "И.В. Пашковская"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2023.02.54278.19327",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "транзис"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0544126913030083",
+      "title": "Квантовая память на ансамблевых состояниях NV-центров в алмазе",
+      "authors": [
+        "А. В. Цуканов"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0544126913030083",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "алмазе"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

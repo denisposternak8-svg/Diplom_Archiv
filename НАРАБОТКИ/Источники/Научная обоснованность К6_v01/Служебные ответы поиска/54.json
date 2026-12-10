@@ -1,0 +1,322 @@
+{
+  "IDFE": "54",
+  "name": "Зависимость температуры от объема в политропном процессе",
+  "query": "polytropic process temperature volume",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1108/ec-08-2015-0224",
+      "title": "Simulation on polytropic process of air springs",
+      "authors": [
+        "Xuebing Li",
+        "Yintao Wei",
+        "Yuan He"
+      ],
+      "journal": "Engineering Computations",
+      "published": [
+        [
+          2016,
+          10,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1108/ec-08-2015-0224",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                10,
+                3
+              ]
+            ],
+            "date-time": "2016-10-03T00:00:00Z",
+            "timestamp": 1475452800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.emerald.com/insight/site-policies"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "polytro",
+        "process"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0016-0032(55)90829-2",
+      "title": "The equation of polytropic process of real gases",
+      "authors": [
+        "Dragomir Malic"
+      ],
+      "journal": "Journal of the Franklin Institute",
+      "published": [
+        [
+          1955,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0016-0032(55)90829-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1955,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1955-03-01T00:00:00Z",
+            "timestamp": -468288000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1955,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1955-03-01T00:00:00Z",
+            "timestamp": -468288000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "polytro",
+        "process"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1108/09615530810839723",
+      "title": "Computer simulation of a pressure‐volume‐temperature process",
+      "authors": [
+        "J. Horta‐Rangel",
+        "J. Hernández‐Zaragoza",
+        "L. Pérez‐Rea",
+        "T. López‐Lara",
+        "C. López‐Cajun",
+        "V.M. Castano"
+      ],
+      "journal": "International Journal of Numerical Methods for Heat &amp; Fluid Flow",
+      "published": [
+        [
+          2008,
+          1,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1108/09615530810839723",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                1,
+                11
+              ]
+            ],
+            "date-time": "2008-01-11T00:00:00Z",
+            "timestamp": 1200009600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.emerald.com/insight/site-policies"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "process",
+        "volume"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3847/1538-4357/abda44",
+      "title": "Relationship between Polytropic Index and Temperature Anisotropy in Space Plasmas",
+      "authors": [
+        "G. Livadiotis",
+        "G. Nicolaou"
+      ],
+      "journal": "The Astrophysical Journal",
+      "published": [
+        [
+          2021,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.3847/1538-4357/abda44",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.3847/1538-4357/abda44/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.3847/1538-4357/abda44/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.3847/1538-4357/abda44/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                3,
+                11
+              ]
+            ],
+            "date-time": "2021-03-11T00:00:00Z",
+            "timestamp": 1615420800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 10,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                3,
+                11
+              ]
+            ],
+            "date-time": "2021-03-11T00:00:00Z",
+            "timestamp": 1615420800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 10,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "polytro"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s12648-023-02857-y",
+      "title": "Core-envelope polytropic star with distinct polytropic indexes",
+      "authors": [
+        "R. N. Nasheeha",
+        "S. Thirukkanesh",
+        "F. C. Ragel"
+      ],
+      "journal": "Indian Journal of Physics",
+      "published": [
+        [
+          2023,
+          8,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s12648-023-02857-y",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s12648-023-02857-y.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s12648-023-02857-y.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                8,
+                22
+              ]
+            ],
+            "date-time": "2023-08-22T00:00:00Z",
+            "timestamp": 1692662400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                8,
+                22
+              ]
+            ],
+            "date-time": "2023-08-22T00:00:00Z",
+            "timestamp": 1692662400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "polytro"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

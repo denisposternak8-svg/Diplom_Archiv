@@ -1,0 +1,163 @@
+{
+  "IDFE": "1162",
+  "name": "Снижение выбросоопасности горных пород путем образованиясистемы трещин",
+  "query": "Снижение выбросоопасности горных пород путем образованиясистемы трещин",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.18799/24131830/2023/6/4067",
+      "title": "ОПРЕДЕЛЕНИЕ ВЛИЯНИЯ ЖИДКОСТИ ГЛУШЕНИЯ НА СНИЖЕНИЕ ФИЛЬТРАЦИОННЫХ ХАРАКТЕРИСТИК КАРБОНАТНЫХ ГОРНЫХ ПОРОД ПРИ ОСВОЕНИИ СКВАЖИН",
+      "authors": [
+        "Андрей Алексеевич Сентемов",
+        "Михаил Борисович Дорфман"
+      ],
+      "journal": "Bulletin of the Tomsk Polytechnic University Geo Assets Engineering",
+      "published": [
+        [
+          2023,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.18799/24131830/2023/6/4067",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya.tpu.ru/archive/article/download/4067/2972",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "снижени"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/ftprpi20250102",
+      "title": "ОПРЕДЕЛЕНИЕ НАПРЯЖЕНИЙ В МАССИВЕ ГОРНЫХ ПОРОД ПО ДАВЛЕНИЮ РАСПРОСТРАНЕНИЯ ТРЕЩИН ГИДРОРАЗРЫВА В ОКРЕСТНОСТИ ЦИЛИНДРИЧЕСКОЙ ВЫРАБОТКИ",
+      "authors": [
+        "А.В. АЗАРОВ",
+        "С.В. СЕРДЮКОВ"
+      ],
+      "journal": "Физико-технические проблемы разработки полезных ископаемых",
+      "published": [
+        [
+          2025,
+          3,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.15372/ftprpi20250102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "трещин"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214070202",
+      "title": "Электрические свойства влажных горных пород",
+      "authors": [
+        "В. К. Сидоров",
+        "М. В. Тарантин"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214070202",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17072/psu.geol.27.17",
+      "title": "Комплексная методика исследования нефтесодержащих горных пород",
+      "authors": [
+        "K. P. Kazymov",
+        "A. N. Bagaev",
+        "V. M. Zhdanov"
+      ],
+      "journal": "Вестник Пермского университета. Геология",
+      "published": [
+        [
+          2015,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.17072/psu.geol.27.17",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/ftprpi20250308",
+      "title": "СПОСОБЫ ОЦЕНКИ ДИНАМИЧЕСКОЙ ПРОЧНОСТИ ГОРНЫХ ПОРОД",
+      "authors": [
+        "Ю.Н. ЛИННИК",
+        "В.Ю. ЛИННИК"
+      ],
+      "journal": "Физико-технические проблемы разработки полезных ископаемых",
+      "published": [
+        [
+          2025,
+          7,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.15372/ftprpi20250308",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

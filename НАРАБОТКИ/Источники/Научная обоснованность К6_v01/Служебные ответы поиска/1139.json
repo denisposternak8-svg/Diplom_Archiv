@@ -1,0 +1,195 @@
+{
+  "IDFE": "1139",
+  "name": "Разрушение твердых материалов распирающими усилиями при замораживании воды",
+  "query": "Разрушение твердых материалов распирающими усилиями при замораживании воды",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22227/1997-0935.2012.6.88-91",
+      "title": "РАЗРУШЕНИЕ ВЛАЖНЫХ МАТЕРИАЛОВ УДАРОМ",
+      "authors": [
+        "N. M. Ladaev",
+        "P. P. Guyumdzhyan",
+        "E. V. Zhbanova"
+      ],
+      "journal": "Vestnik MGSU",
+      "published": [
+        [
+          2012,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.22227/1997-0935.2012.6.88-91",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34987/vestnik.sibpsa.2021.20.1.002",
+      "title": "О высоте факела пламени при горении твердых горючих веществ и материалов",
+      "authors": [
+        "Мальчиков К.Б.",
+        "Кожевин Д.Ф.",
+        "Коробейникова Е.Г."
+      ],
+      "journal": "Сибирский пожарно-спасательный вестник",
+      "published": [
+        [
+          2021,
+          3,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.34987/vestnik.sibpsa.2021.20.1.002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0006302921050021",
+      "title": "ВЛИЯНИЕ ГАЗОВ НА ЦЕЛОСТНОСТЬ СТРУКТУРЫ ЛЬДА, ФОРМИРУЮЩЕГОСЯ ПРИ ЗАМОРАЖИВАНИИ ВОДЫ И КРИОЗАЩИТНЫХ РАСТВОРОВ: ОПТИКО-МИКРОСКОПИЧЕСКОЕ ИССЛЕДОВАНИЕ",
+      "authors": [
+        "",
+        "А.В. Кобелев",
+        "Н.В. Шишова",
+        "",
+        "С.В. Уграицкая",
+        "",
+        "Л.В. Заломова",
+        "",
+        "В.А. Яшин",
+        "",
+        "Н.В. Пеньков",
+        "",
+        "Е.Е. Фесенко мл.",
+        ""
+      ],
+      "journal": "Биофизика",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0006302921050021",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воды",
+        "замораж"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18321/cpc360",
+      "title": "НЕЙТРАЛИЗАЦИЯ СОЕДИНЕНИЙ СЕРЫ ПРИ ФИЛЬТРАЦИОННОМ ГОРЕНИИ СЕРНИСТЫХ УГЛЕЙ ПУТЕМ ДОБАВКИ ТВЕРДЫХ КАЛЬЦИЙСОДЕРЖАЩИХ МАТЕРИАЛОВ",
+      "authors": [
+        "В.М. Кислов",
+        "Ю.Ю. Цветкова",
+        "М.В. Цветков",
+        "Е.Н. Пилипенко",
+        "М.В. Салганская"
+      ],
+      "journal": "Горение и Плазмохимия",
+      "published": [
+        [
+          2020,
+          10,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.18321/cpc360",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://cpc-journal.kz/index.php/cpcj/article/download/140/178",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                10,
+                10
+              ]
+            ],
+            "date-time": "2020-10-10T00:00:00Z",
+            "timestamp": 1602288000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51452/kazatu.2022.1(112).842",
+      "title": "СНИЖЕНИЕ УРОВНЯ ТВЕРДЫХ ОТЛОЖЕНИЙ НА ТЕПЛООБМЕННЫХ ПОВЕРХНОСТЯХ КОТЕЛЬНЫХ АГРЕГАТОВ ПРИ ПОМОЩИ ЭЛЕКТРОГИДРОДИНАМИЧЕСКОГО АКТИВАТОРА ВОДЫ",
+      "authors": [
+        "Мехтиев А.Д",
+        "Сарсикеев Е.Ж",
+        "Жумажанов С.К",
+        "Герасименко Т.С"
+      ],
+      "journal": "HERALD OF SCIENCE OF S SEIFULLIN KAZAKH AGRO TECHNICAL UNIVERSITY",
+      "published": [
+        [
+          2022,
+          2,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.51452/kazatu.2022.1(112).842",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воды",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

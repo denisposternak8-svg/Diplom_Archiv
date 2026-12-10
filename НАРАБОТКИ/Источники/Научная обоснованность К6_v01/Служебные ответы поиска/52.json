@@ -1,0 +1,226 @@
+{
+  "IDFE": "52",
+  "name": "Получение тормозного рентгеновского излучения",
+  "query": "bremsstrahlung",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1615/atoz.b.brem",
+      "title": "BREMSSTRAHLUNG",
+      "authors": [
+        "T.D MacMahon"
+      ],
+      "journal": "A-to-Z Guide to Thermodynamics, Heat and Mass Transfer, and Fluids Engineering",
+      "published": [
+        [
+          2006
+        ]
+      ],
+      "url": "https://doi.org/10.1615/atoz.b.brem",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "bremsst"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physreva.5.1660",
+      "title": "Nonlinear Bremsstrahlung",
+      "authors": [
+        "R. K. Osborn"
+      ],
+      "journal": "Physical Review A",
+      "published": [
+        [
+          1972,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physreva.5.1660",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1972-04-01T00:00:00Z",
+            "timestamp": 70934400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bremsst"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrev.99.686",
+      "title": "Proton Bremsstrahlung",
+      "authors": [
+        "S. D. Drell",
+        "Kerson Huang"
+      ],
+      "journal": "Physical Review",
+      "published": [
+        [
+          1955,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrev.99.686",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1955,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1955-08-01T00:00:00Z",
+            "timestamp": -455068800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bremsst"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/140108b0",
+      "title": "On Bremsstrahlung",
+      "authors": [
+        "J. C. JAEGER"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1937,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1038/140108b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/140108b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/140108b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1937,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1937-07-01T00:00:00Z",
+            "timestamp": -1025740800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bremsst"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physreva.24.1358",
+      "title": "Positron bremsstrahlung",
+      "authors": [
+        "I. J. Feng",
+        "R. H. Pratt",
+        "H. K. Tseng"
+      ],
+      "journal": "Physical Review A",
+      "published": [
+        [
+          1981,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physreva.24.1358",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1981,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1981-09-01T00:00:00Z",
+            "timestamp": 368150400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bremsst"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

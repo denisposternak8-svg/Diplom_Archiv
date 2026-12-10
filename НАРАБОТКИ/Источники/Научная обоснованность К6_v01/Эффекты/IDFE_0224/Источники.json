@@ -1,0 +1,219 @@
+{
+  "IDFE": "224",
+  "name": "Акустоэлектрический эффект",
+  "text": "Акустоэлектрический эффект - появление в замкнутой цепи постоянного электрического тока или электрического напряжения на концах разомкнутого проводника (акустоэдс) при распространении в нем акустической волны. Плотность акустоэлектрического тока эависит от интенсивности звука, коэффициента электронного поглощения, подвижности электронов и скорости звука. Акустоэлектрический эффект в пьезополупроводниках на 5-6 порядков больше, чеи в Ge; он мал в металлах и центросимметричных полупроводниках (Ge, Si). Особый характер эффект носит в полупроводниках, помещенных в сильное электрическое поле.",
+  "textInp": "Упругие (акустические волны). Ультразвук. Интенсивностьзвука (Вт/м**2). Увеличение.",
+  "textObj": "Пьезополупроводник, например CdS, CdSe, ZnO, InSb, CaAs и др., полупроводник, металл.",
+  "textOut": "Электрическое поле. Постоянное. Акустоэдс (В). Увеличение.",
+  "query": "acoustoelectric effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/physrev.113.102",
+      "title": "Acoustoelectric Effect",
+      "authors": [
+        "R. H. Parmenter"
+      ],
+      "journal": "Physical Review",
+      "published": [
+        [
+          1959,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrev.113.102",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1959,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1959-01-01T00:00:00Z",
+            "timestamp": -347155200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1713826",
+      "title": "Acoustoelectric Effect",
+      "authors": [
+        "S. G. Eckstein"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1964,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1713826",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/35/9/2702/18332891/2702_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "acousto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.122.256801",
+      "title": "Valley Acoustoelectric Effect",
+      "authors": [
+        "A. V. Kalameitsev",
+        "V. M. Kovalev",
+        "I. G. Savenko"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          2019,
+          6,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.122.256801",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                6,
+                26
+              ]
+            ],
+            "date-time": "2019-06-26T00:00:00Z",
+            "timestamp": 1561507200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1143/jpsj.14.1691",
+      "title": "Acoustoelectric Effect in Metals",
+      "authors": [
+        "Nobuo Mikoshiba"
+      ],
+      "journal": "Journal of the Physical Society of Japan",
+      "published": [
+        [
+          1959,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1143/jpsj.14.1691",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf00912515",
+      "title": "Photostimulated even acoustoelectric effect",
+      "authors": [
+        "G. M. Shmelev",
+        "Nguen Khong Shon",
+        "G. I. Tsurkan"
+      ],
+      "journal": "Soviet Physics Journal",
+      "published": [
+        [
+          1985,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00912515",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00912515.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1985-02-01T00:00:00Z",
+            "timestamp": 476064000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

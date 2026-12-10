@@ -1,0 +1,254 @@
+{
+  "IDFE": "294",
+  "name": "Эффект Виллари (магнитоупругий эффект)",
+  "text": "Влияние механических деформаций (растяжения, кручения, изгиба и т.д.) на намагниченность ферромагнетика.При посто янном упругом напряжении, наложенном на образец (Fe), изме нение намагниченности с ростом магнитного поля сначала уве личивается, затем проходит через максимум и в пределе убы вает до 0.Ферромагнетики, которые при намагничивании сокра щаются в размерах, при растяжении уменьшают свою намагничен ность.Растяжение ферромагнетиков с положительной магнитост рикцией (железо-никелевый сплав) приводит к увеличинию их намагниченности.",
+  "textInp": "Относительная деформация (величина безразмерная).",
+  "textObj": "Ферромагнетик, например, Fe,Ni, сплав Ni(65%)-Fe(35%).",
+  "textOut": "Намагниченность (А/м).Изменение.",
+  "query": "Villari effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/s12034-019-1926-x",
+      "title": "Villari effect in silicone/FeGa composites",
+      "authors": [
+        "G Riesgo",
+        "L Elbaile",
+        "J Carrizo",
+        "G García",
+        "R D Crespo",
+        "M A García",
+        "Y Torres",
+        "J A García"
+      ],
+      "journal": "Bulletin of Materials Science",
+      "published": [
+        [
+          2019,
+          7,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s12034-019-1926-x",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s12034-019-1926-x.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s12034-019-1926-x.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                7,
+                23
+              ]
+            ],
+            "date-time": "2019-07-23T00:00:00Z",
+            "timestamp": 1563840000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                7,
+                23
+              ]
+            ],
+            "date-time": "2019-07-23T00:00:00Z",
+            "timestamp": 1563840000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "villari"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/ehr/xxxiii.cxxx.197",
+      "title": "Pasquale Villari",
+      "authors": [
+        "E. ARMSTRONG"
+      ],
+      "journal": "The English Historical Review",
+      "published": [
+        [
+          1918
+        ]
+      ],
+      "url": "https://doi.org/10.1093/ehr/xxxiii.cxxx.197",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "villari"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0304-8853(00)00124-4",
+      "title": "Magnetoelastic Villari effect in Mn–Zn ferrites",
+      "authors": [
+        "Adam Bieńkowski"
+      ],
+      "journal": "Journal of Magnetism and Magnetic Materials",
+      "published": [
+        [
+          2000,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0304-8853(00)00124-4",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2000-06-01T00:00:00Z",
+            "timestamp": 959817600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "villari"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/1521-396x(200202)189:3<821::aid-pssa821>3.0.co;2-n",
+      "title": "Magnetoelastic Villari Effect in Nanocrystalline Fe73.5Nb3Cu1Si13.5B9 Alloy",
+      "authors": [
+        "A. Bie?kowski",
+        "R. Szewczyk",
+        "R. Kolano"
+      ],
+      "journal": "physica status solidi (a)",
+      "published": [
+        [
+          2002,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1002/1521-396x(200202)189:3<821::aid-pssa821>3.0.co;2-n",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2015-09-01T00:00:00Z",
+            "timestamp": 1441065600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 4960,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "villari"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0304-8853(80)90570-3",
+      "title": "The magneto-elastic Villari effect in ferrites",
+      "authors": [
+        "A. Bieńkowski",
+        "J. Kulikowski"
+      ],
+      "journal": "Journal of Magnetism and Magnetic Materials",
+      "published": [
+        [
+          1980,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0304-8853(80)90570-3",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1980,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1980-04-01T00:00:00Z",
+            "timestamp": 323395200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "villari"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

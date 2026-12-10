@@ -1,0 +1,160 @@
+{
+  "IDFE": "1228",
+  "name": "Лазерная закалка",
+  "text": "При лазерной закалке поверхностный слой сплава толщиной около 10**-6 м подвергается нагреву, плавится, а затем охлаждается за счет теплообмена с остальным объемом образца. При малых размерах зоны расплава и отсутствии плохо проводящей тепло поверхности раздела тепловой поток за время процесса охлаждения приобретает большую величину, что обеспечивает высокую скорость охлаждения расплава (до 10**10 К/с). Для закалки необходим правильный подбор образца и параметров лазера (длина волны, интенсивность, длительность импульса). Для получения металлических стекол из чистых металлов скорость охлаждения должна быть больше, чем у сплавов.",
+  "textInp": "Электромагнитное излучение. Лазерное. 1).Интенсивность излучения (Вт/м**2). 2).Длительность импульса (с).",
+  "textObj": "Кристаллический сплав, например, Au-Si, Pt-Si, Au-Te, Co-Ti, Cr-Ti, чистый металл, превращающийся в аморфный.",
+  "textOut": "Скорость охлаждения расплава (К/с). Увеличение до 10**10 К/с",
+  "query": "Лазерная закалка",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22184/1993-7296.fros.2020.14.6.492.506",
+      "title": "Лазерная сварка разнородных металлов",
+      "authors": [
+        "С.В. Курынцев",
+        "И.Н. Шиганов"
+      ],
+      "journal": "PHOTONICS Russia",
+      "published": [
+        [
+          2020,
+          10,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-7296.fros.2020.14.6.492.506",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "лазерна"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0040364421050197",
+      "title": "Фемтосекундная лазерная абляция железа",
+      "authors": [
+        "Е. В. Струлева",
+        "П. С. Комаров",
+        "С. А. Ромашевский",
+        "С. А. Евлашин",
+        "С. И. Ашитков"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364421050197",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазерна"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-7296.fros.2019.13.3.252.261",
+      "title": "Ультрафиолетовая лазерная резка",
+      "authors": [
+        "С.Н. Шелыгина",
+        "А.А. Акимов",
+        "Н.В. Буров",
+        "Д.С. Шаймадиева",
+        "Карри Рао"
+      ],
+      "journal": "PHOTONICS Russia",
+      "published": [
+        [
+          2019,
+          5,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-7296.fros.2019.13.3.252.261",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "лазерна"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.68367/33607",
+      "title": "ИНДУКЦИОННАЯ ПОВЕРХНОСТНАЯ ЗАКАЛКА КОНСТРУКЦИОННЫХ ЛЕГИРОВАННЫХ СТАЛЕЙ",
+      "authors": [
+        "А.В. Садофьев"
+      ],
+      "journal": "Вестник науки; Vestnik nauki",
+      "published": [
+        [
+          2026,
+          10,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.68367/33607",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "закалка"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.46573/2658-5030-2024-2-29-35",
+      "title": "ПОРОШКОВАЯ ЛАЗЕРНАЯ НАПЛАВКА БЫСТРОРЕЖУЩЕЙ СТАЛИ",
+      "authors": [
+        "Л.Е. АФАНАСЬЕВА",
+        "И.А. СМОЛЯКОВА"
+      ],
+      "journal": "Вестник Тверского государственного технического университета. Серия Технические науки",
+      "published": [
+        [
+          2024,
+          5,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.46573/2658-5030-2024-2-29-35",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазерна"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

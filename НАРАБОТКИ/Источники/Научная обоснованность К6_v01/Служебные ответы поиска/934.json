@@ -1,0 +1,179 @@
+{
+  "IDFE": "934",
+  "name": "Переходное излучение при пересечении резкой границы раздеда (2)",
+  "query": "Переходное излучение при пересечении резкой границы раздеда (2)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044451014100071",
+      "title": "ДИФРАГИРОВАННОЕ ПЕРЕХОДНОЕ ИЗЛУЧЕНИЕ РЕЛЯТИВИСТСКОГО ЭЛЕКТРОНА В ТРЕХСЛОЙНОЙ СТРУКТУРЕ",
+      "authors": [
+        "С. В. Блажевич",
+        "Р. А. Загороднюк",
+        "А. В. Носков"
+      ],
+      "journal": "Журнал Экспериментальной и Теоретической Физики",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044451014100071",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "переход"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044002713060068",
+      "title": "Переходное излучение больших частот от поверхности сложного профиля",
+      "authors": [
+        "В. М. Дубовик",
+        "М. И. Рязанов"
+      ],
+      "journal": "Ядерная физика",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044002713060068",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "переход"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52575/2687-0959-2023-55-2-183-192",
+      "title": "О влиянии многократного рассеяния на переходное излучение в монокристалле",
+      "authors": [
+        "Антон Валерьевич Носков",
+        "Виктория Александровна Бондаренко",
+        "Сергей Владимирович Блажевич",
+        "Алина Александровна Юрьева",
+        "Андрей Эдуардович Федосеев"
+      ],
+      "journal": "Прикладная математика &amp; Физика",
+      "published": [
+        [
+          2023,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.52575/2687-0959-2023-55-2-183-192",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://maths-physics-journal.ru/index.php/journal/article/download/167/140",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                30
+              ]
+            ],
+            "date-time": "2023-06-30T00:00:00Z",
+            "timestamp": 1688083200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "переход"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2079562917060239",
+      "title": "Рентгеновское переходное излучение от полипропиленового радиатора: эксперимент и Geant4",
+      "authors": [
+        "А. А. Савченко",
+        "А. А. Тищенко",
+        "Е. А. Шульга",
+        "А. С. Романюк",
+        "Ю. С. Смирнов",
+        "М. Н. Стриханов"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562917060239",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "переход"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s032079192006009x",
+      "title": "Движущийся объект: спектры сигналов пассивной, активной локации и переходное излучение",
+      "authors": [
+        "О. В. Руденко",
+        "В. А. Гусев"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s032079192006009x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "переход"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

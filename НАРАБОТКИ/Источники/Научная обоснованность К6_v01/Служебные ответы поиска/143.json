@@ -1,0 +1,245 @@
+{
+  "IDFE": "143",
+  "name": "Ударная ионизация",
+  "query": "impact ionization",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1051/epn/19730409006",
+      "title": "Impact Ionization",
+      "authors": [
+        "G. Peach"
+      ],
+      "journal": "Europhysics News",
+      "published": [
+        [
+          1973
+        ]
+      ],
+      "url": "https://doi.org/10.1051/epn/19730409006",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "impact",
+        "ionizat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/t-ed.1966.15723",
+      "title": "Impact ionization devices",
+      "authors": [
+        "S.K. Ghandhi",
+        "K.E. Mortenson",
+        "J.N. Park"
+      ],
+      "journal": "IEEE Transactions on Electron Devices",
+      "published": [
+        [
+          1966,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1109/t-ed.1966.15723",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1966-06-01T00:00:00Z",
+            "timestamp": -113184000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1966-06-01T00:00:00Z",
+            "timestamp": -113184000000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1966-06-01T00:00:00Z",
+            "timestamp": -113184000000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "impact",
+        "ionizat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/tns.1976.4328379",
+      "title": "Electron Impact Ionization",
+      "authors": [
+        "Gordon H. Dunn"
+      ],
+      "journal": "IEEE Transactions on Nuclear Science",
+      "published": [
+        [
+          1976
+        ]
+      ],
+      "url": "https://doi.org/10.1109/tns.1976.4328379",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1976,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1976-01-01T00:00:00Z",
+            "timestamp": 189302400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "impact",
+        "ionizat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s1387-3806(99)00259-6",
+      "title": "Electron impact ionization energies",
+      "authors": [
+        "D.L Hildenbrand"
+      ],
+      "journal": "International Journal of Mass Spectrometry",
+      "published": [
+        [
+          2000,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s1387-3806(99)00259-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2000-02-01T00:00:00Z",
+            "timestamp": 949363200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "impact",
+        "ionizat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-2313(81)90193-9",
+      "title": "Impact excitation and ionization",
+      "authors": [
+        "J.W. Allen"
+      ],
+      "journal": "Journal of Luminescence",
+      "published": [
+        [
+          1981,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-2313(81)90193-9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1981,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1981-07-01T00:00:00Z",
+            "timestamp": 362793600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "impact",
+        "ionizat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

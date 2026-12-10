@@ -1,0 +1,146 @@
+{
+  "IDFE": "948",
+  "name": "Эффект нелинейной прозрачности фуллеренсодержащих растворови соединений",
+  "query": "Эффект нелинейной прозрачности фуллеренсодержащих растворови соединений",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.58351/2949-2041.2025.21.4.018",
+      "title": "ЭФФЕКТ РЕЖИМА ОБРАБОТКИ НА ДОЛГОВЕЧНОСТЬ СВАРНЫХ СОЕДИНЕНИЙ",
+      "authors": [
+        "Г.В. Пачурин",
+        "Т.И. Курагина"
+      ],
+      "journal": "Вектор научной мысли",
+      "published": [
+        [
+          2025,
+          5,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.58351/2949-2041.2025.21.4.018",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "соедине"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791912060056",
+      "title": "Эффект аномальной прозрачности границы вода–воздух для объемного излучателя",
+      "authors": [
+        "Е. В. Глушков",
+        "Н. В. Глушкова",
+        "О. А. Годин"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791912060056",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "прозрач"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s003040341707025x",
+      "title": "Эффект электромагнитно-индуцированной прозрачности в калиевой наноячейке, \"Оптика и спектроскопия\"",
+      "authors": [
+        "А. Саргсян",
+        "А. Амирян",
+        "К. Леруа",
+        "Т.А. Вартанян",
+        "Д. Саркисян"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s003040341707025x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "прозрач"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s036767651907007x",
+      "title": "Эффект изменения прозрачности магнитной эмульсии при воздействии магнитного и гидродинамического полей",
+      "authors": [
+        "С. С. Белых",
+        "К. В. Ерин"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s036767651907007x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "прозрач"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791913020135",
+      "title": "Эффект аномальной прозрачности границы раздела жидкость<b></b>газ для звуковых волн",
+      "authors": [
+        "А. П. Волощенко",
+        "С. П. Тарасов"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791913020135",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "прозрач"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

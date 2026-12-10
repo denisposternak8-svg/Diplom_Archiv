@@ -1,0 +1,170 @@
+{
+  "IDFE": "152",
+  "name": "Горение",
+  "query": "combustion",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/0031-9112/35/10/020",
+      "title": "Combustion Physics: Turbulent combustion modelling",
+      "authors": [
+        "J B Moss"
+      ],
+      "journal": "Physics Bulletin",
+      "published": [
+        [
+          1984,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9112/35/10/020",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "combust"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0017-9310(79)90212-6",
+      "title": "Combustion",
+      "authors": [
+        "Norman Chigier"
+      ],
+      "journal": "International Journal of Heat and Mass Transfer",
+      "published": [
+        [
+          1979,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0017-9310(79)90212-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1979,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1979-10-01T00:00:00Z",
+            "timestamp": 307584000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "combust"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3060959",
+      "title": "Combustion",
+      "authors": [],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1959,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3060959",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/12/8/72/8254060/72_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "combust"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3058217",
+      "title": "Combustion",
+      "authors": [],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1962,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3058217",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/15/5/96/8258335/96_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "combust"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/scientificamerican11271886-9082supp",
+      "title": "Combustion",
+      "authors": [
+        "Frederick Siemens"
+      ],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1886,
+          11,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican11271886-9082supp",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "combust"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

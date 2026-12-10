@@ -1,0 +1,203 @@
+{
+  "IDFE": "309",
+  "name": "Звуковое радиационное давление",
+  "query": "acoustic radiation pressure",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1121/1.1908669",
+      "title": "Acoustic Radiation Pressure",
+      "authors": [
+        "Peter J. Westervelt"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          1957,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/1.1908669",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/asa/jasa/article-pdf/29/1/26/18736066/26_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "acousti",
+        "pressur",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1121/1.406957",
+      "title": "Acoustic radiation pressure",
+      "authors": [
+        "C. P. Lee",
+        "T. G. Wang"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          1993,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/1.406957",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/asa/jasa/article-pdf/94/2/1099/11556758/1099_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "acousti",
+        "pressur",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-460x(81)90286-8",
+      "title": "Acoustic radiation pressure",
+      "authors": [
+        "A.J. Livett",
+        "E.W. Emery",
+        "S. Leeman"
+      ],
+      "journal": "Journal of Sound and Vibration",
+      "published": [
+        [
+          1981,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-460x(81)90286-8",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1981,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1981-05-01T00:00:00Z",
+            "timestamp": 357523200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousti",
+        "pressur",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1121/1.404519",
+      "title": "Acoustic radiation pressure",
+      "authors": [
+        "C. P. Lee",
+        "T. G. Wang"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          1992,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/1.404519",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/asa/jasa/article-pdf/92/4_Supplement/2455/19940676/jas.v92.i4.2455_1.online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "acousti",
+        "pressur",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1121/1.1908726",
+      "title": "Acoustic Radiation Pressure Bearing",
+      "authors": [
+        "Manfred I. Seegall"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          1961,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/1.1908726",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/asa/jasa/article-pdf/33/5/566/18743935/566_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "acousti",
+        "pressur",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "IDFE": "863",
+  "name": "Зависимость эффективной диэлектрической проницаемости неоднородного диэлектрика от градиента напряженности электр. поля",
+  "query": "Зависимость эффективной диэлектрической проницаемости неоднородного диэлектрика от градиента напряженности электр. поля",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.26456/pcascnn/2026.18.332",
+      "title": "Зависимость межфазной энергии граней молибдена на границе с органическими жидкостями от диэлектрической проницаемости",
+      "authors": [
+        "А.М. Апеков",
+        "И.Г. Шебзухова",
+        "Л.А. Хамукова"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2026,
+          11,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2026.18.332",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект",
+        "проница"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26006/idg.2020.43.90.004",
+      "title": "ЭКСПЕРИМЕНТАЛЬНОЕ ИССЛЕДОВАНИЕ НЕЛИНЕЙНОСТИ ЗАВИСИМОСТИ ЭФФЕКТИВНОЙ ПРОНИЦАЕМОСТИ ОТ ГРАДИЕНТА ДАВЛЕНИЯ В ОБЛАСТИ МАЛЫХ СКОРОСТЕЙ ФИЛЬТРАЦИИ",
+      "authors": [
+        "Н.А. Барышников",
+        "Р.И. Шаяхметов",
+        "Е.В. Зенченко",
+        "С.Б. Турунтаев"
+      ],
+      "journal": "Dynamic Processes in Geospheres",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.26006/idg.2020.43.90.004",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "градиен",
+        "проница",
+        "эффекти"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0033849414020065",
+      "title": "Определение эффективной диэлектрической проницаемости тела в волноводе по коэффициенту отражения",
+      "authors": [
+        "Ю. Г. Смирнов",
+        "М. Ю. Медведик",
+        "Е. Е. Гришина"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0033849414020065",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект",
+        "проница",
+        "эффекти"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0033849421040094",
+      "title": "Обобщенная формула для эффективной диэлектрической проницаемости среды с эллипсоидальными включениями",
+      "authors": [
+        "В. И. Пономаренко",
+        "И. М. Лагунов"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0033849421040094",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект",
+        "проница",
+        "эффекти"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25514/chs.2025.1.28009",
+      "title": "Зависимость оценок аэрозольного загрязнения мегаполиса на базе напряженности атмосферного электрического поля от невозмущенного профиля проводимости",
+      "authors": [
+        "А.В. Крашенинников",
+        "Д.Н. Локтев",
+        "С.П. Соловьев"
+      ],
+      "journal": "Химическая безопасность / Chemical Safety Science",
+      "published": [
+        [
+          2025,
+          6,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.25514/chs.2025.1.28009",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "напряже",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

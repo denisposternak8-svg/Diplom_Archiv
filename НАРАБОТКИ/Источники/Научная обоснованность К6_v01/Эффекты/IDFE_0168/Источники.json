@@ -1,0 +1,160 @@
+{
+  "IDFE": "168",
+  "name": "Тепловое действие ударной волны",
+  "text": "При резком увеличении давления газа на фронте ударной волны, являющимся следствием быстрого адиабатического сжатия, происходит скачкообразное увеличение температуры этого газа в зоне ударной волны.",
+  "textInp": "Давление (Па). Резкое увеличение давления на фронте ударнойволны.",
+  "textObj": "Газ или жидкость.",
+  "textOut": "Температура (К). Быстрое повышение в зоне ударной волны.",
+  "query": "Тепловое действие ударной волны",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0002331020060072",
+      "title": "Модель ударной волны испарения",
+      "authors": [
+        "Ю. Б. Зудин",
+        "Д. С. Уртенов",
+        "В. С. Устинов"
+      ],
+      "journal": "Известия Российской академии наук. Энергетика",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002331020060072",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "ударной"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2017.11.44692.16407",
+      "title": "Взаимодействие ударной волны со свободным тлеющим разрядом",
+      "authors": [
+        "А.С. Барышников",
+        "И.В. Басаргин",
+        "С.В. Бобашев",
+        "Н.А. Монахов",
+        "П.А. Попов",
+        "В.А. Сахаров",
+        "М.В. Чистякова"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2017.11.44692.16407",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волны",
+        "ударной"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0370274x1908006x",
+      "title": "ИЗВЛЕЧЕНИЕ УДАРНОЙ АДИАБАТЫ МЕТАЛЛОВ ПО ХАРАКТЕРИСТИКАМ ЗАТУХАНИЯ УДАРНОЙ ВОЛНЫ В ЛАЗЕРНОМ ЭКСПЕРИМЕНТЕ",
+      "authors": [
+        "С.Ю. ГУСЬКОВ",
+        "И.К. КРАСЮК",
+        "А.Ю. СЕМЕНОВ",
+        "И.А. СТУЧЕБРЮХОВ",
+        "К.В. ХИЩЕНКО"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x1908006x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "ударной"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2023.16.55968.19643",
+      "title": "Визуализация эволюции тепловых полей при отражении ударной волны от торца канала ударной трубы",
+      "authors": [
+        "И.А. Знаменская",
+        "М.И. Муратов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2023.16.55968.19643",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волны",
+        "ударной"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034576625060061",
+      "title": "Структура фронта ударной волны в трехмерной комплексной плазме",
+      "authors": [
+        "Д.А. Заморин"
+      ],
+      "journal": "Письма в Журнал экспериментальной и теоретической физики / JETP Letters (Journal of Experimental and Theoretical Physics Letters)",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034576625060061",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волны",
+        "ударной"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

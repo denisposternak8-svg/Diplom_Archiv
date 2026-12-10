@@ -1,0 +1,160 @@
+{
+  "IDFE": "354",
+  "name": "Изменение интенсивности линейно-поляризованного света при прохождении через оптически анизотропную среду (з-н.Малюса)",
+  "query": "Изменение интенсивности линейно-поляризованного света при прохождении через оптически анизотропную среду (з-н.Малюса)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0030403413010182",
+      "title": "Особенности вектора Стокса поляризованного излучения при прохождении через магнитооптический кристалл в условиях магнитомеханического резонанса",
+      "authors": [
+        "И. В. Линчевский",
+        "Т. И. Шевченко",
+        "В. Д. Тронько"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413010182",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поляриз",
+        "прохожд",
+        "через"
+      ],
+      "title_overlap_ratio": 0.273,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0126.197809g.0152",
+      "title": "Изменение длины волны света при рассеянии",
+      "authors": [
+        "C.V. Raman"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1978
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0126.197809g.0152",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "света"
+      ],
+      "title_overlap_ratio": 0.182,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s000233291604007x",
+      "title": "Изменение состава и физиолого-биохимических свойств грибов при прохождении через пищеварительный тракт дождевых червей",
+      "authors": [
+        "А. В. Кураков",
+        "С. А. Харин",
+        "Б. А. Бызов"
+      ],
+      "journal": "Известия Российской академии наук. Серия биологическая",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s000233291604007x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "прохожд",
+        "через"
+      ],
+      "title_overlap_ratio": 0.273,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2023.05.56207.4975",
+      "title": "Двухфотонное внутризонное поглощение поляризованного света и его линейно-циркулярный дихроизм в алмазоподобных полупроводниках",
+      "authors": [
+        "Р.Я. Расулов",
+        "Ф. Касымов",
+        "Н.У. Кодиров",
+        "У.М. Исомиддинова"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2023.05.56207.4975",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "линейно",
+        "поляриз",
+        "света"
+      ],
+      "title_overlap_ratio": 0.273,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-7296.fros.2024.18.7.570.579",
+      "title": "Изменение эллиптичности поляризации лазерного излучения красного, зеленого и синего диапазонов при прохождении через листья растений кукурузы",
+      "authors": [
+        "Ю.Н. Кульчин",
+        "С.О. Кожанов",
+        "Е.П. Субботин",
+        "А.С. Холин",
+        "Н.И. Субботина",
+        "А.С. Гомольский",
+        "О.О. Слугина"
+      ],
+      "journal": "PHOTONICS Russia",
+      "published": [
+        [
+          2024,
+          11,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-7296.fros.2024.18.7.570.579",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "поляриз",
+        "прохожд",
+        "через"
+      ],
+      "title_overlap_ratio": 0.364,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

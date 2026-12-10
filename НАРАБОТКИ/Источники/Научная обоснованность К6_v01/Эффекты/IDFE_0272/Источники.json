@@ -1,0 +1,187 @@
+{
+  "IDFE": "272",
+  "name": "Звуколюминесценция",
+  "text": "Свечение в жидкости под действием интенсивной акусти ческой волны (при акустической кавитации). Световое излуче ние очень слабое и становится видимым только при значитель ном усилении или в полной темноте.Спектр звуколюминесценции в основном непрерывный.",
+  "textInp": "Упругая (акустическая) волна.Ультразвук. 1.Частота колебаний (Гц). От 5*10**4 до 10**6 Гц; 2.Интенсивность звука (Вт/м**2).",
+  "textObj": "Жидкость.",
+  "textOut": "Электромагнитное излучение.Видимое (свет),ультрафиолетовое. 1.Длина волны (м). 2.Интенсивность излучения (Вт/м**2).",
+  "query": "sonoluminescence",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1080/00018738400101711",
+      "title": "Sonoluminescence",
+      "authors": [
+        "Alan J. Walton",
+        "Geo. T. Reynolds"
+      ],
+      "journal": "Advances in Physics",
+      "published": [
+        [
+          1984,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00018738400101711",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "sonolum"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1126/science.266.5183.233",
+      "title": "Sonoluminescence",
+      "authors": [
+        "Lawrence A. Crum",
+        "Ronald A. Roy"
+      ],
+      "journal": "Science",
+      "published": [
+        [
+          1994,
+          10,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.1126/science.266.5183.233",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "sonolum"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1121/1.411103",
+      "title": "Sonoluminescence",
+      "authors": [
+        "Lawrence A. Crum",
+        "Sean Cordry"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          1994,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/1.411103",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/asa/jasa/article-pdf/96/5_Supplement/3239/19915156/jas.v96.i5.3239_1.online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "sonolum"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1121/1.2029380",
+      "title": "Sonoluminescence",
+      "authors": [
+        "Brad Barber",
+        "Ritva Löfstedt",
+        "Seth Putterman"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          1991,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/1.2029380",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/asa/jasa/article-pdf/89/4B_Supplement/1885/11924979/1885_3_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "sonolum"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0041-624x(87)90007-2",
+      "title": "Sonoluminescence",
+      "authors": [
+        "R.E. Verrall",
+        "C.M. Sehgal"
+      ],
+      "journal": "Ultrasonics",
+      "published": [
+        [
+          1987,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0041-624x(87)90007-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1987,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1987-01-01T00:00:00Z",
+            "timestamp": 536457600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "sonolum"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

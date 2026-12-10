@@ -1,0 +1,147 @@
+{
+  "IDFE": "326",
+  "name": "Зависимость предела текучести металлов и сплавов от скорос ти деформации",
+  "query": "Зависимость предела текучести металлов и сплавов от скорос ти деформации",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2021.09.51273.075",
+      "title": "Немонотонная скоростная зависимость динамического предела текучести сплавов в условиях высокоскоростной деформации",
+      "authors": [
+        "В.В. Малашенко"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.09.51273.075",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформа",
+        "предела",
+        "сплавов",
+        "текучес"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2020.10.49919.075",
+      "title": "Зависимость динамического предела текучести бинарных сплавов от плотности дислокаций при высокоэнергетических воздействиях",
+      "authors": [
+        "В.В. Малашенко"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.10.49919.075",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "предела",
+        "сплавов",
+        "текучес"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2019.10.48258.485",
+      "title": "Влияние зон Гинье-Престона на концентрационную зависимость предела текучести состаренных двухкомпонентных сплавов в условиях высокоскоростной деформации",
+      "authors": [
+        "В.В. Малашенко"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2019.10.48258.485",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформа",
+        "предела",
+        "сплавов",
+        "текучес"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2018.18.46611.17410",
+      "title": "Концентрационная зависимость динамического предела текучести состаренных алюминиево-медных сплавов при высокоскоростном деформировании",
+      "authors": [
+        "В.В. Малашенко"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.18.46611.17410",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "предела",
+        "сплавов",
+        "текучес"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2020.18.50001.18399",
+      "title": "Влияние коллективных эффектов на концентрационную зависимость предела текучести сплавов при высокоэнергетических воздействиях",
+      "authors": [
+        "В.В. Малашенко"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2020.18.50001.18399",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "предела",
+        "сплавов",
+        "текучес"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

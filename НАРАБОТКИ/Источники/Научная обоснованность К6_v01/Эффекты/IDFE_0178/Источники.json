@@ -1,0 +1,138 @@
+{
+  "IDFE": "178",
+  "name": "Эффект клина",
+  "text": "При силовом воздействии на торец твердого тела в форме клина боковые его грани передают это воздействие окружающим телам многократно увеличенным. С уменьшением угла заострения эффект, даваемый клином, увеличивается, однако возрастает влияние силы трения. Н",
+  "textInp": "Силовое (механическое) воздействие. Сила давления (Н).",
+  "textObj": "Твердое тело в форме клина.",
+  "textOut": "Силовое (механическое) воздействие. Сила давления (Н). Многократное увеличение.",
+  "query": "Эффект клина",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0005.192501e.0080",
+      "title": "Эффект Зеемана",
+      "authors": [
+        "S.E. Frish"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1925
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0005.192501e.0080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26006/29490995_2024_16_3_7",
+      "title": "ЭФФЕКТ САДОВСКОГО",
+      "authors": [
+        "Адушкин В. В."
+      ],
+      "journal": "ДИНАМИЧЕСКИЕ ПРОЦЕССЫ В ГЕОСФЕРАХ",
+      "published": [
+        [
+          2024,
+          11,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.26006/29490995_2024_16_3_7",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0032823519030044",
+      "title": "СТРУКТУРА СТРАТИФИЦИРОВАННОГО ТЕЧЕНИЯ ВБЛИЗИ ГОРИЗОНТАЛЬНОГО КЛИНА",
+      "authors": [
+        "Н. Ф. Димитриева"
+      ],
+      "journal": "Прикладная математика и механика",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0032823519030044",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "клина"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0089.196605e.0147",
+      "title": "Эффект Ганна",
+      "authors": [
+        "Dzh Gann"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1966,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0089.196605e.0147",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

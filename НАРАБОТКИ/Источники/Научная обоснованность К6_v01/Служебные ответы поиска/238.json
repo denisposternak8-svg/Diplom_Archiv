@@ -1,0 +1,209 @@
+{
+  "IDFE": "238",
+  "name": "Гальваноупругий магнитный момент",
+  "query": "galvanomagnetic effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/physrev.94.1121",
+      "title": "New Galvanomagnetic Effect",
+      "authors": [
+        "Colman Goldberg",
+        "R. E. Davis"
+      ],
+      "journal": "Physical Review",
+      "published": [
+        [
+          1954,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrev.94.1121",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1954,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1954-06-01T00:00:00Z",
+            "timestamp": -491875200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "galvano"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1143/jpsj.25.816",
+      "title": "Galvanomagnetic Effect in TlCl",
+      "authors": [
+        "Yunosuke Makita",
+        "Koichi Kobayashi",
+        "Mihoko Kanada",
+        "Takao Kawai"
+      ],
+      "journal": "Journal of the Physical Society of Japan",
+      "published": [
+        [
+          1968,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1143/jpsj.25.816",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "galvano"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/1.1261998",
+      "title": "Thermionic emission galvanomagnetic effect",
+      "authors": [
+        "Kh. N. Vezirov"
+      ],
+      "journal": "Technical Physics Letters",
+      "published": [
+        [
+          1998,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1134/1.1261998",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/1.1261998.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/1.1261998.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1998,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1998-01-01T00:00:00Z",
+            "timestamp": 883612800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1998,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1998-01-01T00:00:00Z",
+            "timestamp": 883612800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "galvano"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1143/jpsj.32.1262",
+      "title": "Galvanomagnetic Effect of TlBr",
+      "authors": [
+        "Yunosuke Makita",
+        "Koichi Kobayashi"
+      ],
+      "journal": "Journal of the Physical Society of Japan",
+      "published": [
+        [
+          1972,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1143/jpsj.32.1262",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "galvano"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1143/jpsj.41.1317",
+      "title": "Galvanomagnetic Size Effect in Copper",
+      "authors": [
+        "Isao Sakamoto"
+      ],
+      "journal": "Journal of the Physical Society of Japan",
+      "published": [
+        [
+          1976,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1143/jpsj.41.1317",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "galvano"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

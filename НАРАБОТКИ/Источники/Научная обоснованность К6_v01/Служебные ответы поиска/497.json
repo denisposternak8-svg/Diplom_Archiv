@@ -1,0 +1,179 @@
+{
+  "IDFE": "497",
+  "name": "Эффект Ричардсона в сильном электромагнитном поле",
+  "query": "Эффект Ричардсона в сильном электромагнитном поле",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s003040341305005x",
+      "title": "Динамический эффект Штарка и стабилизация атома в сильном неклассическом электромагнитном поле",
+      "authors": [
+        "А. В. Богацкая",
+        "А. М. Попов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s003040341305005x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поле",
+        "сильном",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0033849420110029",
+      "title": "Эффект Френкеля–Пула при ионизации акцепторной примеси бора в алмазе в сильном электрическом поле",
+      "authors": [
+        "И. В. Алтухов",
+        "М. С. Каган",
+        "С. К. Папроцкий",
+        "Н. А. Хвальковский",
+        "Н. Б. Родионов",
+        "А. П. Большаков",
+        "В. Г. Ральченко",
+        "Р. А. Хмельницкий"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0033849420110029",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поле",
+        "сильном"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/tmf10449",
+      "title": "Резонансный процесс Брейта-Уиллера в сильном электромагнитном поле; Resonant Breit-Wheeler process in a strong electromagnetic field",
+      "authors": [
+        "Vitalii Dmitrievich Serov",
+        "Sergei Pavlovich Roshchupkin",
+        "Viktor Viktorovich Dubov"
+      ],
+      "journal": "Теоретическая и математическая физика; Teoreticheskaya i Matematicheskaya Fizika",
+      "published": [
+        [
+          2023,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.4213/tmf10449",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поле",
+        "сильном",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044002714080121",
+      "title": "Термоядерный синтез в сильном лазерном поле",
+      "authors": [
+        "В. П. Крайнов"
+      ],
+      "journal": "Ядерная физика",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044002714080121",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поле",
+        "сильном"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20535/s002134700506004x",
+      "title": "Нелинейная динамика электронов во вращающемся электромагнитном поле",
+      "authors": [
+        "Юрий Васильевич Кириченко"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          2005,
+          6,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s002134700506004x",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://radio.kpi.ua/article/download/S002134700506004X/66051",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2005,
+                6,
+                14
+              ]
+            ],
+            "date-time": "2005-06-14T00:00:00Z",
+            "timestamp": 1118707200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://radio.kpi.ua/about/subscriptionsLicence"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "поле",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

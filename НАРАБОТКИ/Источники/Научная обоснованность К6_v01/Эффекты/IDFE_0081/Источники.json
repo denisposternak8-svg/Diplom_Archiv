@@ -1,0 +1,161 @@
+{
+  "IDFE": "81",
+  "name": "Фотоэлектронная эмиссия (внешний фотоэффект)",
+  "text": "Испускание электронов твердыми телами и жидкостями под действием электромагнитного излучения в вакуум или другую среду.Основные закономерности:1) количество испускаемых электронов пропорционально интенсивности излучения;2) для каждого вещества при определенном состоянии его поверхности и температуре 0 К существует порог - минимальная частота излучения, за которой фотоэлектронная эмиссия не возникает; 3) максимальная кинетическая энергия фотоэлектронов линейно возрастает с частотой излучения и не зависит от его интен сивности.",
+  "textInp": "Электромагнитное излучение.Монохроматическое.Частота (Гц). Частота должна превышать красную границу фотоэффекта.",
+  "textObj": "Твердое тело, жидкость.",
+  "textOut": "Поток электронов.Кинетическая энергия (Дж).От 0 до некото рого максимального значения, зависящего от частоты излуче ния.",
+  "query": "photoelectric effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21275/mr21819214715",
+      "title": "Photoelectric Effect",
+      "authors": [
+        "Tahira Kouser Chowdhary"
+      ],
+      "journal": "International Journal of Science and Research (IJSR)",
+      "published": [
+        [
+          2021,
+          8,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.21275/mr21819214715",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9120/10/2/117",
+      "title": "Photoelectric effect",
+      "authors": [
+        "E R Hodgson",
+        "R K Lambert"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1975,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/10/2/117",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2475/ajs.s4-36.215.501",
+      "title": "The photoelectric effect",
+      "authors": [
+        "L. Page"
+      ],
+      "journal": "American Journal of Science",
+      "published": [
+        [
+          1913,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.2475/ajs.s4-36.215.501",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1126/science.35.907.783",
+      "title": "The Photoelectric Effect",
+      "authors": [
+        "O. W. Richardson",
+        "Karl T. Compton"
+      ],
+      "journal": "Science",
+      "published": [
+        [
+          1912,
+          5,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.1126/science.35.907.783",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1937559",
+      "title": "Photoelectric Effect Experiment",
+      "authors": [
+        "Sumner P. Davis"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1961,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1937559",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/29/10/706/7411718/706_2_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

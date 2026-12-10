@@ -1,0 +1,186 @@
+{
+  "IDFE": "151",
+  "name": "Голография",
+  "query": "holography",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/220225b0",
+      "title": "Holography: Holography in Engineering",
+      "authors": [
+        ""
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1968,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1038/220225b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/220225b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/220225b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1968-10-01T00:00:00Z",
+            "timestamp": -39484800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hologra"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0368-2048(90)80140-6",
+      "title": "Photoelectron holography = holography + photoelectron diffraction",
+      "authors": [
+        "John J. Barton"
+      ],
+      "journal": "Journal of Electron Spectroscopy and Related Phenomena",
+      "published": [
+        [
+          1990,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0368-2048(90)80140-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1990,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1990-01-01T00:00:00Z",
+            "timestamp": 631152000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hologra"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2307/1572781",
+      "title": "Holography",
+      "authors": [
+        "H. Arthur Klein"
+      ],
+      "journal": "Leonardo",
+      "published": [
+        [
+          1974
+        ]
+      ],
+      "url": "https://doi.org/10.2307/1572781",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "hologra"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4018/ijecme.2021010102",
+      "title": "Holography",
+      "authors": [
+        "Aprajita Shriwastawa",
+        "Satyajee Srivastava"
+      ],
+      "journal": "International Journal of Electronics, Communications, and Measurement Engineering",
+      "published": [
+        [
+          2021,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.4018/ijecme.2021010102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "hologra"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2307/1572833",
+      "title": "Holography",
+      "authors": [
+        "Margaret Benyon"
+      ],
+      "journal": "Leonardo",
+      "published": [
+        [
+          1974
+        ]
+      ],
+      "url": "https://doi.org/10.2307/1572833",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "hologra"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

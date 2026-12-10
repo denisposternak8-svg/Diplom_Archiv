@@ -1,0 +1,152 @@
+{
+  "IDFE": "861",
+  "name": "Явление образования аномально-высок. периодических импульсовдавления при течении жидкост.через сужающе-расширяющ.канал(2",
+  "query": "Явление образования аномально-высок. периодических импульсовдавления при течении жидкост.через сужающе-расширяющ.канал(2",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s004446690003588-7",
+      "title": "К эталонной задаче о течении разреженного газа через шероховатый канал",
+      "authors": [
+        "",
+        "O. Sazhin"
+      ],
+      "journal": "Журнал вычислительной математики и математической физики",
+      "published": [
+        [
+          2018,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s004446690003588-7",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "канал",
+        "течении",
+        "через"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044466919060073",
+      "title": "О возникновении автоколебаний при протекании идеальной жидкости через канал",
+      "authors": [
+        "В. Н. Говорухин"
+      ],
+      "journal": "Журнал вычислительной математики и математической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044466919060073",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "канал",
+        "через"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18372/9865",
+      "title": "Оцінювання умов перевантаження при передаванні даних через супутниковий канал зв’язку",
+      "authors": [
+        "Wang Bo",
+        "Volodymyr Kharchenko",
+        "Andrii Grekhov",
+        "Ismail Ali"
+      ],
+      "journal": "Вісник Національного Авіаційного Університету",
+      "published": [
+        [
+          2016,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.18372/9865",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "канал",
+        "через"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.24.54015.19373",
+      "title": "Вскипание струи перегретой воды при истечении через канал малого диаметра",
+      "authors": [
+        "К.А. Бусов",
+        "Н.А. Мажейко",
+        "В.Н. Скоков"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.24.54015.19373",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "канал",
+        "через"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0040364421020022",
+      "title": "Вскипание струи перегретой воды при истечении через канал квадратного сечения",
+      "authors": [
+        "К. А. Бусов",
+        "Н. А. Мажейко"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364421020022",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "канал",
+        "через"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

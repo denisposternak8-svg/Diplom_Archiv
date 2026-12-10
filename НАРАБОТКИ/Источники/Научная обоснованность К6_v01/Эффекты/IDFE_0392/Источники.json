@@ -1,0 +1,153 @@
+{
+  "IDFE": "392",
+  "name": "Температурная зависимость положительной поверхностной ионизации металлов",
+  "text": "Поверхностная ионизация твердых тел с нагреванием - есть термически равновесная десорбция (испарение) атомов и ионов. Этот процесс характеризуется степенью поверхностной ионизации, которая зависит от температуры. Эта зависимость определяется ионизационным потенциалом и работой выхода электрона.",
+  "textInp": "Температура (К). Увеличение от 10**3 до 3*10**3 К.",
+  "textObj": "Однородная металлическая поверхность.",
+  "textOut": "Степень поверхностной ионизации (безразмерная величина).Увеличение.",
+  "query": "Температурная зависимость положительной поверхностной ионизации металлов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.26456/pcascnn/2015.7.350",
+      "title": "Температурная зависимость поверхностной фото ЭДС монокристаллического кремния p — типа",
+      "authors": [
+        "В.К. Люев",
+        "И.В. Люев"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2015,
+          11,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2015.7.350",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поверхн",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044457x13060184",
+      "title": "Температурная зависимость констант ионной ассоциации в неводных растворах перхлоратов металлов",
+      "authors": [
+        "А. И. Мишустин"
+      ],
+      "journal": "Журнал неорганической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044457x13060184",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металло",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s020735281505011x",
+      "title": "Температурная зависимость движущих сил поверхностной сегрегации в сплавах Cu–Ge и Cu–Mn",
+      "authors": [
+        "И. Н. Сергеев",
+        "К. Ч. Бжихатлов"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s020735281505011x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поверхн",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.20.53692.19186",
+      "title": "Исследование диссоциативной поверхностной ионизации молекул тебаина нестационарными методами поверхностной ионизации",
+      "authors": [
+        "Г.Т. Рахманов",
+        "Д.Т. Усманов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.20.53692.19186",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "ионизац",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044453719020298",
+      "title": "Температурная зависимость теплоемкости моноэтаноламина",
+      "authors": [
+        "А. В. Тюрин",
+        "И. А. Солонина",
+        "М. Н. Родникова"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044453719020298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

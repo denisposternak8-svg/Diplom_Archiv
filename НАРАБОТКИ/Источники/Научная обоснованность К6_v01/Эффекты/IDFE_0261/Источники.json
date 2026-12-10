@@ -1,0 +1,182 @@
+{
+  "IDFE": "261",
+  "name": "Поглощение звука на границе газ (жидкость) - твердое тело(поглощение Константинова)",
+  "text": "Если звуковая волна падает наклонно на границу жидкость (газ)-твердое тело, то в тонком пристеночном слое жидкости (газа) происходит сильное поглощение звука. Поглощение Константинова объясняется возникновением в пристеночном слое: 1) больших градиентов температуры, что приводит к большой диссипации энергии путем теплопроводности; 2) градиента касательной составляющей скорости звуковой волны в жидкости, что приводит к вязкой диссипации энергии. Коэффициент поглощения зависит от ряда акустических параметров среды и волны, он имеет максимум при определенных углах падения (близких к 90 град) и частотах колебаний волны.",
+  "textInp": "Упругие (акустические) волны. Звук, ультразвук. Частота колебаний (Гц).",
+  "textObj": "Граница газ (жидкость) - твердое тело.",
+  "textOut": "Коэффициент поглощения акустических волн (безразмерная величина).",
+  "query": "Поглощение звука на границе газ (жидкость) - твердое тело(поглощение Константинова)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0014.193403c.0298",
+      "title": "Поглощение звука",
+      "authors": [
+        "V.O. Knudsen"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1934
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0014.193403c.0298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0320791920020021",
+      "title": "Максимальное поглощение звука монополем в помещении на низких частотах",
+      "authors": [
+        "Н. Г. Канев"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0320791920020021",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791917030078",
+      "title": "ПОГЛОЩЕНИЕ ЗВУКА РЕЗОНАТОРОМ ГЕЛЬМГОЛЬЦА, \"Акустический журнал\"",
+      "authors": [
+        "А.И. Комкин",
+        "М.А. Миронов",
+        "А.И. Быков"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791917030078",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2017-01-01T00:00:00Z",
+            "timestamp": 1483228800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://www.libnauka.ru/biblioteka/polzovatelskoe-soglashenie/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36684/42-2021-1-116-119",
+      "title": "РАЗМЕРНАЯ ЗАВИСИМОСТЬ ТЕПЛОТЫ ПЛАВЛЕНИЯ НАНОЧАСТИЦ СФЕРИЧЕСКОЙ ФОРМЫ НА ГРАНИЦЕ ТВЕРДОЕ-ЖИДКОСТЬ",
+      "authors": [
+        "А.Г. Кузамишев",
+        "М.А. Шебзухова",
+        "К.Ч. Бжихатлов"
+      ],
+      "journal": "Материалы Международной научно-практической конференции «Современные методы исследования и диагностики поверхности»",
+      "published": [
+        [
+          2021,
+          5,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.36684/42-2021-1-116-119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "границе",
+        "жидкост",
+        "твердое"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17308/sorpchrom.2015.15/294",
+      "title": "Chromatographical study of alkyl-glucosides adsorption at solid-liquid interface; Хроматографическое исследование адсорбции алкил-глюкозидов на границе твердое тело-жидкость",
+      "authors": [
+        "Anton Yu. Eltekov"
+      ],
+      "journal": "Сорбционные и хроматографические процессы",
+      "published": [
+        [
+          2018,
+          2,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.17308/sorpchrom.2015.15/294",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.vsu.ru/sorpchrom/article/download/294/263",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "границе",
+        "жидкост",
+        "твердое",
+        "тело"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

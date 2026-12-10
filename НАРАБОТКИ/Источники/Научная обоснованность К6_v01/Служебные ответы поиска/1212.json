@@ -1,0 +1,150 @@
+{
+  "IDFE": "1212",
+  "name": "Изменение температуры Кюри при кристаллизации некоторыхаморфных ферримагнитных сплавов",
+  "query": "Изменение температуры Кюри при кристаллизации некоторыхаморфных ферримагнитных сплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2020.14.49657.18281",
+      "title": "Изменение температуры Кюри в пористом материале",
+      "authors": [
+        "А.В. Шишулин",
+        "В.Б. Федосеев",
+        "А.В. Шишулина"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2020.14.49657.18281",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "кюри",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323014020119",
+      "title": "О зависимости точки Кюри аморфных сплавов от температуры отжига",
+      "authors": [
+        "Б. А. Корниенков",
+        "М. А. Либман",
+        "Э. И. Эстрин"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014020119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кюри",
+        "сплавов",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2021.11.51645.2428-21",
+      "title": "Изменение оптических свойств оксида титана при кристаллизации",
+      "authors": [
+        "С.В. Булярский",
+        "Д.А. Коива",
+        "Г.Г. Гусаров",
+        "В.В. Светухин"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2021.11.51645.2428-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "кристал"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2019.20.48391.17944",
+      "title": "Изменение температуры Дебая при аморфизации однокомпонентного вещества",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.20.48391.17944",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002337x14080144",
+      "title": "Траектория и кинетика релаксационных процессов при кристаллизации неорганических сплавов",
+      "authors": [
+        "В. С. Первов",
+        "А. Е. Зотова"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x14080144",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

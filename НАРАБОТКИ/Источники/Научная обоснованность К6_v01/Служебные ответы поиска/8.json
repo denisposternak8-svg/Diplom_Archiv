@@ -1,0 +1,269 @@
+{
+  "IDFE": "8",
+  "name": "Эффект Холла",
+  "query": "Hall effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1109/jrproc.1952.273972",
+      "title": "Hall Effect",
+      "authors": [
+        "Olof Lindberg"
+      ],
+      "journal": "Proceedings of the IRE",
+      "published": [
+        [
+          1952,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1109/jrproc.1952.273972",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1952,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1952-11-01T00:00:00Z",
+            "timestamp": -541728000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hall"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/240494a0",
+      "title": "Hall Effect",
+      "authors": [
+        "JOHN STRINGER"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1972,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1038/240494a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/240494a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/240494a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1972-12-01T00:00:00Z",
+            "timestamp": 92016000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hall"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/5yxp-djy9",
+      "title": "Electric Hall Effect and Quantum Electric Hall Effect",
+      "authors": [
+        "Chaoxi Cui",
+        "Run-Wu Zhang",
+        "Yuhui Qiu",
+        "Yilin Han",
+        "Zhi-Ming Yu",
+        "Yugui Yao"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          2025,
+          9,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1103/5yxp-djy9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                8
+              ]
+            ],
+            "date-time": "2025-09-08T00:00:00Z",
+            "timestamp": 1757289600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hall"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0038-1101(67)90072-x",
+      "title": "Hall-effect analogues",
+      "authors": [
+        "J.P. Newsome"
+      ],
+      "journal": "Solid-State Electronics",
+      "published": [
+        [
+          1967,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0038-1101(67)90072-x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1967,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1967-03-01T00:00:00Z",
+            "timestamp": -89596800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hall"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.108.120403",
+      "title": "Relativistic Hall Effect",
+      "authors": [
+        "Konstantin Y. Bliokh",
+        "Franco Nori"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          2012,
+          3,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.108.120403",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.aps.org/accepted/10.1103/PhysRevLett.108.120403",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "unspecified"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                3,
+                21
+              ]
+            ],
+            "date-time": "2012-03-21T00:00:00Z",
+            "timestamp": 1332288000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                3,
+                21
+              ]
+            ],
+            "date-time": "2013-03-21T00:00:00Z",
+            "timestamp": 1363824000000
+          },
+          "content-version": "am",
+          "delay-in-days": 365,
+          "URL": "http://link.aps.org/licenses/aps-default-accepted-manuscript-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hall"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

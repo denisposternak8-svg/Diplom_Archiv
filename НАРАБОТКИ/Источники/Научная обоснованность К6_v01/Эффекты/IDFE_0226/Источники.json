@@ -1,0 +1,161 @@
+{
+  "IDFE": "226",
+  "name": "Влияние пластической деформации на электрическое сопротивление металлов",
+  "text": "Увеличение степени пластической деформации металлов приводит к возрастанию их удельного электрического сопротивления. Данный эффект более отчетливо выражен при низких температурах.",
+  "textInp": "Относительная деформация (величина безразмерная). УвеличениеОт нуля до относительной деформации, соответствующей разрушающему напряжению.",
+  "textObj": "Металл.",
+  "textOut": "Удельное электрическое сопротивление (Ом*м). Увеличение.Относительное изменение электрического сопротивления от 0.02до 0.06.",
+  "query": "Влияние пластической деформации на электрическое сопротивление металлов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25712/astu.1811-1416.2019.03.016",
+      "title": "ВЛИЯНИЕ МАГНИТНЫХ ПОЛЕЙ НА ПРОЦЕСС ПЛАСТИЧЕСКОЙ ДЕФОРМАЦИИ ЦВЕТНЫХ МЕТАЛЛОВ",
+      "authors": [
+        "В.В. Шляров",
+        "Д.В. Загуляев"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2019,
+          10,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2019.03.016",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформа",
+        "металло",
+        "пластич"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323017120105",
+      "title": "ВЛИЯНИЕ ПЛАСТИЧЕСКОЙ ДЕФОРМАЦИИ НА ФОРМИРОВАНИЕ СТРУКТУРЫ YBA2CU3OY, \"Физика металлов и металловедение\"",
+      "authors": [
+        "Е.И. Кузнецова",
+        "Т.П. Криницина",
+        "И.Б. Бобылев",
+        "Н.А. Зюзева",
+        "М.В. Дегтярев"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323017120105",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа",
+        "металло",
+        "пластич"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0040364419010137",
+      "title": "Влияние пластической деформации на теплоемкость кремния",
+      "authors": [
+        "Ш. М. Исмаилов",
+        "З. М. Омаров",
+        "А. Р. Велиханов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040364419010137",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа",
+        "пластич"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0040364420040080",
+      "title": "Влияние температуры нагрева на электрическое сопротивление пиролитического графита",
+      "authors": [
+        "А. В. Костановский",
+        "М. Г. Зеодинов",
+        "М. Е. Костановская",
+        "А. А. Пронкин"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364420040080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-07-2023-309",
+      "title": "Влияние фторопластов на удельное электрическое сопротивление газодиффузионных слоев",
+      "authors": [
+        "В.В. Марценюк"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-07-2023-309",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

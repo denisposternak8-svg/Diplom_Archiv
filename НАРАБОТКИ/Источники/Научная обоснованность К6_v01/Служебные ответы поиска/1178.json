@@ -1,0 +1,156 @@
+{
+  "IDFE": "1178",
+  "name": "Ослабление угольного пласта механическими колебаниями",
+  "query": "Ослабление угольного пласта механическими колебаниями",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0023117713010039",
+      "title": "Самонагревание угольного пласта в условиях затрудненного доступа кислорода",
+      "authors": [
+        "Э. П. Фельдман",
+        "И. Г. Старикова"
+      ],
+      "journal": "Химия твердого топлива",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023117713010039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "пласта",
+        "угольно"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2024.87.24.003",
+      "title": "ВЛИЯНИЕ ГИДРОРАЗРЫВА НА ОСТАТОЧНУЮ ГАЗОНОСТЬ УГОЛЬНОГО ПЛАСТА",
+      "authors": [
+        "Е.А. Уткаев",
+        "С.В. Соколов",
+        "Е.А. Салтымаков",
+        "М.П. Макеев"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2024,
+          12,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2024.87.24.003",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "пласта",
+        "угольно"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2025.77.68.001",
+      "title": "ПОВЫШЕНИЕ ЭФФЕКТИВНОСТИ ТЕХНОЛОГИИ ПОИНТЕРВАЛЬНОГО ГИДРОРАЗРЫВА УГОЛЬНОГО ПЛАСТА",
+      "authors": [
+        "Ю.М. Леконцев",
+        "П.В. Сажин",
+        "В.С. Соломенцев"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2025,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2025.77.68.001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "пласта",
+        "угольно"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2025.53.53.002",
+      "title": "О деформациях краевой зоны угольного пласта различной прочности",
+      "authors": [
+        "Н.В. Черданцев"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2025,
+          12,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2025.53.53.002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "пласта",
+        "угольно"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2020.13.25.005",
+      "title": "ОПРЕДЕЛЕНИЕ ПОТЕНЦИАЛЬНО ВЫБРОСООПАСНЫХ ЗОН УГОЛЬНОГО ПЛАСТА С УЧЕТОММЕХАНОДЕСТРУКЦИИ УГЛЯ",
+      "authors": [
+        "А.А. Фофанов",
+        "Т.Л. Ким",
+        "Е.А. Плотников"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2020,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2020.13.25.005",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "пласта",
+        "угольно"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

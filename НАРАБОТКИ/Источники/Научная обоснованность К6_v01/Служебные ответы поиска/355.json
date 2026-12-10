@@ -1,0 +1,279 @@
+{
+  "IDFE": "355",
+  "name": "Температурная зависимость спонтанной поляризации сегнетопо лупроводников вблизи температуры фазового перехода",
+  "query": "third harmonic generation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1364/oe.3.000315",
+      "title": "Third harmonic generation microscopy",
+      "authors": [
+        "Jeff A. Squier",
+        "Michiel Müller",
+        "G. J. Brakenhoff",
+        "Kent R. Wilson"
+      ],
+      "journal": "Optics Express",
+      "published": [
+        [
+          1998,
+          10,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.1364/oe.3.000315",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1998,
+                10,
+                26
+              ]
+            ],
+            "date-time": "1998-10-26T00:00:00Z",
+            "timestamp": 909360000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR-OA"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1998,
+                10,
+                26
+              ]
+            ],
+            "date-time": "1998-10-26T00:00:00Z",
+            "timestamp": 909360000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "generat",
+        "harmoni",
+        "third"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.42.9736",
+      "title": "Third-harmonic generation of polyacetylene",
+      "authors": [
+        "Chang-qin Wu",
+        "Xin Sun"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          1990,
+          11,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.42.9736",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1990,
+                11,
+                15
+              ]
+            ],
+            "date-time": "1990-11-15T00:00:00Z",
+            "timestamp": 658627200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "generat",
+        "harmoni",
+        "third"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1364/josab.19.000102",
+      "title": "High-intensity third-harmonic generation",
+      "authors": [
+        "Paul S. Banks",
+        "Michael D. Feit",
+        "Michael D. Perry"
+      ],
+      "journal": "Journal of the Optical Society of America B",
+      "published": [
+        [
+          2002,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1364/josab.19.000102",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2002,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2002-01-01T00:00:00Z",
+            "timestamp": 1009843200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2002,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2002-01-01T00:00:00Z",
+            "timestamp": 1009843200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "generat",
+        "harmoni",
+        "third"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0030-4018(81)90311-4",
+      "title": "Near resonant third harmonic generation",
+      "authors": [
+        "H. Scheingraber",
+        "C.R. Vidal"
+      ],
+      "journal": "Optics Communications",
+      "published": [
+        [
+          1981,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0030-4018(81)90311-4",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1981,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1981-07-01T00:00:00Z",
+            "timestamp": 362793600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "generat",
+        "harmoni",
+        "third"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physreva.32.2352",
+      "title": "Third-harmonic generation in liquids",
+      "authors": [
+        "F. Kajzar",
+        "J. Messier"
+      ],
+      "journal": "Physical Review A",
+      "published": [
+        [
+          1985,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physreva.32.2352",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1985-10-01T00:00:00Z",
+            "timestamp": 496972800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "generat",
+        "harmoni",
+        "third"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

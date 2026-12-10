@@ -1,0 +1,178 @@
+{
+  "IDFE": "262",
+  "name": "Влияние высокого давления на электрическое сопротивлениетвердого тела",
+  "query": "Влияние высокого давления на электрическое сопротивлениетвердого тела",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.56304/s1992722322040240",
+      "title": "ВЛИЯНИЕ ВЫСОКОГО ДАВЛЕНИЯ НА ОТНОСИТЕЛЬНУЮ ТЕПЛОПРОВОДНОСТЬ УГЛЕРОДНЫХ НАНОМАТЕРИАЛОВ",
+      "authors": [
+        "Д. Н. Соколовский",
+        "Я. Ю. Волкова",
+        "А. Н. Бабушкин"
+      ],
+      "journal": "Российские нанотехнологии",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s1992722322040240",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "высоког",
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676519060280",
+      "title": "Влияние высокого давления на электрические и структурные свойства фуллерена С70",
+      "authors": [
+        "Д. Н. Соколовский",
+        "П. С. Зеленовский",
+        "Я. Ю. Волкова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519060280",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "высоког",
+        "давлени",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32620/aktt.2020.7.06",
+      "title": "ВЛИЯНИЕ ПОЛЗУЧЕСТИ МАТЕРИАЛА НА РАБОТОСПОСОБНОСТЬ ЛОПАТОК СОПЛОВОГО АППАРАТА ТУРБИНЫ ВЫСОКОГО ДАВЛЕНИЯ",
+      "authors": [
+        "Роман Петрович Придорожный",
+        "Александр Викторович Шереметьев",
+        "Анатолий Павлович Зиньковский"
+      ],
+      "journal": "Aerospace technic and technology",
+      "published": [
+        [
+          2020,
+          8,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.32620/aktt.2020.7.06",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://nti.khai.edu/ojs/index.php/aktt/article/viewFile/1214/1286",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "высоког",
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32620/aktt.2019.1.07",
+      "title": "ВЛИЯНИЕ ПРОТЕЧЕК РАБОЧЕГО ТЕЛА НА КООРДИНАТУ ТОЧКИ МАКСИМАЛЬНОГО РОСТА ДАВЛЕНИЯ СЖАТИЯ",
+      "authors": [
+        "Алексей Валериевич Ерыганов",
+        "Роман Анатольевич Варбанец",
+        "Владислав Олегович Маулевич"
+      ],
+      "journal": "Aerospace technic and technology",
+      "published": [
+        [
+          2019,
+          3,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.32620/aktt.2019.1.07",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://nti.khai.edu/ojs/index.php/aktt/article/viewFile/587/637",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "давлени",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18799/24131830/2022/12/3576",
+      "title": "ВЛИЯНИЕ ВЫСОКОГО ДАВЛЕНИЯ НА ИЗМЕНЕНИЕ СТРУКТУРЫ ПАКЕТА, МИНЕРАЛА, КОЛЛОИДА И АГРЕГАТА БЕНТОНИТОВОЙ ГЛИНЫ",
+      "authors": [
+        "Валерий Викторович Середин",
+        "Марина Радиковна Ядзинская",
+        "Олег Александрович Маковецкий"
+      ],
+      "journal": "Bulletin of the Tomsk Polytechnic University Geo Assets Engineering",
+      "published": [
+        [
+          2022,
+          12,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.18799/24131830/2022/12/3576",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya.tpu.ru/archive/article/download/3576/2852",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "высоког",
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

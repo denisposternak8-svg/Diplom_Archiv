@@ -1,0 +1,159 @@
+{
+  "IDFE": "1065",
+  "name": "Снижение напряженного состояния горных пород локальным способом сотрясательного взрывания",
+  "query": "Снижение напряженного состояния горных пород локальным способом сотрясательного взрывания",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.18799/24131830/2020/8/2765",
+      "title": "ОЦЕНКА ВЛИЯНИЯ НАПРЯЖЕННОГО СОСТОЯНИЯ ГОРНЫХ ПОРОД НА ПРОНИЦАЕМОСТЬ КАРБОНАТНЫХ КОЛЛЕКТОРОВ",
+      "authors": [
+        "Дмитрий Александрович Мартюшев"
+      ],
+      "journal": "Izvestiya Tomskogo Politekhnicheskogo Universiteta Inziniring Georesursov",
+      "published": [
+        [
+          2020,
+          8,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.18799/24131830/2020/8/2765",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya.tpu.ru/archive/article/download/2765/2279",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "напряже",
+        "пород",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2019.3.7",
+      "title": "ОСОБЕННОСТИ ИСПОЛЬЗОВАНИЯ ЭФФЕКТА КАЙЗЕРА ДЛЯ ОЦЕНКИ НАПРЯЖЕННОГО СОСТОЯНИЯ МАССИВА ГОРНЫХ ПОРОД",
+      "authors": [
+        "Н.Л. БЕЛЬТЮКОВ"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2019.3.7",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "напряже",
+        "пород",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21455/std2020.2-3",
+      "title": "Электрическое сопротивление горных пород как чувствительный датчик изменений их напряженного состояния и деформаций",
+      "authors": [],
+      "journal": "НАУКА И ТЕХНОЛОГИЧЕСКИЕ РАЗРАБОТКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21455/std2020.2-3",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "напряже",
+        "пород",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2020.1.10",
+      "title": "О РЕЗУЛЬТАТАХ РАЗРАБОТКИ КРИТЕРИЯ ПРОЧНОСТИ ДЛЯ УСЛОВИЙ ИСТИННОГО ТРЕХОСНОГО НАПРЯЖЕННОГО СОСТОЯНИЯ ГОРНЫХ ПОРОД",
+      "authors": [
+        "И.Л. Паньков"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2020.1.10",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "напряже",
+        "пород",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25635/2313-1586.2019.02.069",
+      "title": "ЗАКОНОМЕРНОСТИ ФОРМИРОВАНИЯ НАПРЯЖЕННОГО СОСТОЯНИЯ В БЕТОННОЙ КРЕПИ И МАССИВЕ ГОРНЫХ ПОРОД НА ГАЙСКОМ МЕСТОРОЖДЕНИИ",
+      "authors": [
+        "С.В. Сентябов"
+      ],
+      "journal": "Проблемы недропользования",
+      "published": [
+        [
+          2019,
+          7,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.25635/2313-1586.2019.02.069",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "напряже",
+        "пород",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "IDFE": "4",
+  "name": "Эффект Коттона-Мутона",
+  "text": "Под воздействием однородного магнитного поля некоторые изотропные вещества становятся оптически анизотропными. Вещество приобретает свойства одноосного кристалла. Мерой возникающей оптической анизотропии служит разность показателей преломления обыкновенного и необыкновенного лучей. При прохождении света через анизотропное вещество наблюдается двойное лучепреломление.",
+  "textInp": "Вход1: Магнитное поле. Однородное. Магнитная индукция (Тл).Вход2:Электромагнитное излучение. Линейно-поляризованное.Монохроматическое. Видимое (свет). Длина волны (м).",
+  "textObj": "Оптически изотропное вещество (твердое тело, жидкость, жидкий кристалл).",
+  "textOut": "Разность показателей преломления обыкновенного и необыкновенного лучей (величина безразмерная).",
+  "query": "Cotton Mouton effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/bf02727499",
+      "title": "On the Cotton-Mouton effect in liquids",
+      "authors": [
+        "M. Omini"
+      ],
+      "journal": "Lettere Al Nuovo Cimento Series 2",
+      "published": [
+        [
+          1979,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02727499",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02727499.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1979,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1979-03-01T00:00:00Z",
+            "timestamp": 289094400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "cotton",
+        "mouton"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1671433",
+      "title": "Cotton–Mouton Effect through an Absorption Band",
+      "authors": [
+        "A. C. Boccara",
+        "J. Ferre",
+        "B. Briat",
+        "M. Billardon",
+        "J. P. Badoz"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          1969,
+          3,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1671433",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/50/6/2716/18861363/2716_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "cotton",
+        "mouton"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1209/0295-5075/94/44005",
+      "title": "Observation of the inverse Cotton-Mouton effect",
+      "authors": [
+        "A. Ben-Amar Baranga",
+        "R. Battesti",
+        "M. Fouché",
+        "C. Rizzo",
+        "G. L. J. A. Rikken"
+      ],
+      "journal": "EPL (Europhysics Letters)",
+      "published": [
+        [
+          2011,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1209/0295-5075/94/44005",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "cotton",
+        "mouton"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/1742-6596/1389/1/012040",
+      "title": "Terahertz modulation of the Cotton-Mouton effect",
+      "authors": [
+        "S Barsaume",
+        "E A Mashkovich",
+        "K A Grishunin",
+        "A V Telegin",
+        "Y P Sukhorukov",
+        "P C M Christianen",
+        "Th Rasing",
+        "A V Kimel"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "published": [
+        [
+          2019,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1742-6596/1389/1/012040",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1742-6596/1389/1/012040/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1742-6596/1389/1/012040/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1742-6596/1389/1/012040/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1742-6596/1389/1/012040/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1742-6596/1389/1/012040/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2019-11-01T00:00:00Z",
+            "timestamp": 1572566400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/3.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2019-11-01T00:00:00Z",
+            "timestamp": 1572566400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "cotton",
+        "mouton"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1677436",
+      "title": "Cotton—Mouton Effect in Atoms and Molecules",
+      "authors": [
+        "Tai Yup Chang"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          1972,
+          2,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1677436",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/56/4/1752/18877374/1752_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "cotton",
+        "mouton"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,164 @@
+{
+  "IDFE": "249",
+  "name": "Бароэффект при взаимной диффузии газа",
+  "text": "Если два сосуда, заполненные до одинакового давления различными газами соединить капилярной трубкой, то в изотермических условиях в результате диффузии устанавливается состояние с постоянной разностью давлений в сосудах.",
+  "textInp": "Разность молекулярных масс (кг/моль).",
+  "textObj": "Два объема с разными газами, соединенные капилярной трубкой.",
+  "textOut": "Разность давлений (Па).",
+  "query": "Бароэффект при взаимной диффузии газа",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044453714040189",
+      "title": "Коэффициент взаимной диффузии в смеси газов ртуть – аргон",
+      "authors": [
+        "В. В. Мешков",
+        "В. Н. Попов",
+        "Л. Р. Фокин"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453714040189",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "взаимно",
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25699/sssb.2025.64.6.072",
+      "title": "Расчёт ультразвуковой интенсификации диффузии газа в жидкости",
+      "authors": [
+        "Р.Н. Голых",
+        "А.Р. Барсуков",
+        "С.Г. Ильясов",
+        "Г.Т. Суханов",
+        "Г.В. Пышнограй",
+        "Л.Ф. Комарова",
+        "А.Н. Блазнов",
+        "А.Г. Овчаренко"
+      ],
+      "journal": "Южно-Сибирский научный вестник",
+      "published": [
+        [
+          2025,
+          12,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.25699/sssb.2025.64.6.072",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "газа",
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.1811-1416.2021.04.007",
+      "title": "МОЛЕКУЛЯРНО-ДИНАМИЧЕСКОЕ ИССЛЕДОВАНИЕ ВЛИЯНИЯ ОРИЕНТАЦИИ МЕЖФАЗНОЙ ГРАНИЦЫ НА СКОРОСТЬ ВЗАИМНОЙ ДИФФУЗИИ ПРИ ТВЕРДО-ЖИДКОФАЗНОМ КОНТАКТЕ Ti И Al",
+      "authors": [
+        "Г.М. Полетаев",
+        "В.В. Коваленко"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2021,
+          12,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2021.04.007",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "взаимно",
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323013010129",
+      "title": "Концентрационная зависимость коэффициентов взаимной диффузии в системе Cu–Fe–Ni",
+      "authors": [
+        "Ю. Э. Угасте",
+        "А. А. Коденцов",
+        "Ф. ван Лоо"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323013010129",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "взаимно",
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2022.04.52180.247",
+      "title": "Влияние ориентации межфазной границы Ti-Al на скорость взаимной диффузии при твердом и жидком состояниях алюминия: молекулярно-динамическое моделирование",
+      "authors": [
+        "Г.М. Полетаев",
+        "Р.Ю. Ракитин"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2022.04.52180.247",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "взаимно",
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,218 @@
+{
+  "IDFE": "146",
+  "name": "Аэродинамическая сила",
+  "text": "Hа твердое тело, помещенное в поток газа, действует сила со стороны потока. В случае невязкого обтекания, т.е. при отсутствии касательных сил на поверхности тела, результирующая аэродинамическая сила определяется законом распределения давления на контуре тела. Составляющая вдоль потока называется силой лобового сопротивления, составляющая поперек потока - подъемной силой. Аэродинамическая сила прямо пропорциональна плотности газовой среды и квадратично зависит от скорости движения.",
+  "textInp": "Скорость поступательного движения (м/с).",
+  "textObj": "Твердое тело, движущееся в газовой среде.",
+  "textOut": "Силовое (механическое) воздействие. Сила лобового сопротивления и подъемная сила (H).",
+  "query": "aerodynamic force",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1119/1.2342944",
+      "title": "Aerodynamic lifting force",
+      "authors": [
+        "Klauss Weltner"
+      ],
+      "journal": "The Physics Teacher",
+      "published": [
+        [
+          1990,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.2342944",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/28/2/78/11663973/78_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "aerodyn",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.13031/2013.37960",
+      "title": "Aerodynamic Force Predictions",
+      "authors": [
+        "Neil L. West"
+      ],
+      "journal": "Transactions of the ASAE",
+      "published": [
+        [
+          1972
+        ]
+      ],
+      "url": "https://doi.org/10.13031/2013.37960",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "aerodyn",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf02326382",
+      "title": "Auto-aerodynamic drag-force analysis",
+      "authors": [
+        "P. B. Hertz",
+        "P. R. Ukrainetz"
+      ],
+      "journal": "Experimental Mechanics",
+      "published": [
+        [
+          1967,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02326382",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02326382.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1967,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1967-03-01T00:00:00Z",
+            "timestamp": -89596800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "aerodyn",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.2342945",
+      "title": "Bernoulli’s law and aerodynamic lifting force",
+      "authors": [
+        "Klaus Weltner"
+      ],
+      "journal": "The Physics Teacher",
+      "published": [
+        [
+          1990,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.2342945",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/28/2/84/11663935/84_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "aerodyn",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1098/rsif.2014.1283",
+      "title": "<i>In vivo</i>recording of aerodynamic force with an aerodynamic force platform: from drones to birds",
+      "authors": [
+        "David Lentink",
+        "Andreas F. Haselsteiner",
+        "Rivers Ingersoll"
+      ],
+      "journal": "Journal of The Royal Society Interface",
+      "published": [
+        [
+          2015,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1098/rsif.2014.1283",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://royalsocietypublishing.org/doi/pdf/10.1098/rsif.2014.1283",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2015-03-01T00:00:00Z",
+            "timestamp": 1425168000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://royalsociety.org/journals/ethics-policies/data-sharing-mining/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "aerodyn",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

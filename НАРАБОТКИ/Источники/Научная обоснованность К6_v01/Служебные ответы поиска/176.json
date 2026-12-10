@@ -1,0 +1,158 @@
+{
+  "IDFE": "176",
+  "name": "Электролиз",
+  "query": "electrolysis",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1001/archderm.1942.01500120062006",
+      "title": "ELECTROLYSIS",
+      "authors": [
+        "EUGENE A. HAND"
+      ],
+      "journal": "Archives of Dermatology and Syphilology",
+      "published": [
+        [
+          1942,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1001/archderm.1942.01500120062006",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1615/atoz.e.electrl",
+      "title": "ELECTROLYSIS",
+      "authors": [
+        "K. Scott"
+      ],
+      "journal": "A-to-Z Guide to Thermodynamics, Heat and Mass Transfer, and Fluids Engineering",
+      "published": [
+        [
+          2006
+        ]
+      ],
+      "url": "https://doi.org/10.1615/atoz.e.electrl",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1001/jama.1938.72790530016012",
+      "title": "ELECTROLYSIS",
+      "authors": [
+        "ANTHONY C. CIPOLLARO"
+      ],
+      "journal": "Journal of the American Medical Association",
+      "published": [
+        [
+          1938,
+          12,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.1001/jama.1938.72790530016012",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1097/00007611-194707000-00015",
+      "title": "ELECTROLYSIS",
+      "authors": [
+        "Harry M. Robinson"
+      ],
+      "journal": "Southern Medical Journal",
+      "published": [
+        [
+          1947,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1097/00007611-194707000-00015",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0140-6736(02)27768-5",
+      "title": "ELECTROLYSIS.",
+      "authors": [
+        "T NUNN"
+      ],
+      "journal": "The Lancet",
+      "published": [
+        [
+          1888,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0140-6736(02)27768-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1888,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1888-03-01T00:00:00Z",
+            "timestamp": -2582496000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

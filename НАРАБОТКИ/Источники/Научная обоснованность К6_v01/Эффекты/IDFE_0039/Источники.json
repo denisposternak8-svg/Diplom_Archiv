@@ -1,0 +1,252 @@
+{
+  "IDFE": "39",
+  "name": "Срыв сверхпроводимости магнитным полем",
+  "text": "При увеличении индукции внешнего магнитного поля до некоторого критического значения, сверхпроводящее состояние разрушается. Критическое значение магнитной индукции зависит от температуры образца.",
+  "textInp": "Магнитное поле. Постоянное. Магнитная индукция (Тл). Увеличение от критического значения.",
+  "textObj": "Сверхпроводник.",
+  "textOut": "Электрическое сопротивление (Ом). Скачкообразное увеличение.",
+  "query": "critical magnetic field superconductivity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s1063776111140056",
+      "title": "Critical magnetic field of surface superconductivity in lead",
+      "authors": [
+        "I. N. Khlyustikov"
+      ],
+      "journal": "Journal of Experimental and Theoretical Physics",
+      "published": [
+        [
+          2011,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s1063776111140056",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/S1063776111140056.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/S1063776111140056.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2011-12-01T00:00:00Z",
+            "timestamp": 1322697600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2011-12-01T00:00:00Z",
+            "timestamp": 1322697600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "critica",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.aim.2010.08.004",
+      "title": "Nucleation of bulk superconductivity close to critical magnetic field",
+      "authors": [
+        "Søren Fournais",
+        "Ayman Kachmar"
+      ],
+      "journal": "Advances in Mathematics",
+      "published": [
+        [
+          2011,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.aim.2010.08.004",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2011-01-01T00:00:00Z",
+            "timestamp": 1293840000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                1,
+                30
+              ]
+            ],
+            "date-time": "2015-01-30T00:00:00Z",
+            "timestamp": 1422576000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 1490,
+          "URL": "https://www.elsevier.com/open-access/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "critica",
+        "superco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/pt.3.4616",
+      "title": "Magnetic field–boosted superconductivity",
+      "authors": [
+        "Anne de Visser"
+      ],
+      "journal": "Physics Today",
+      "published": [
+        [
+          2020,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/pt.3.4616",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/73/11/44/10123306/44_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "superco"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.330917",
+      "title": "Magnetic field induced superconductivity",
+      "authors": [
+        "W. W. Fuller",
+        "S. A. Wolf",
+        "C. Y. Huang",
+        "D. W. Harrison",
+        "H. L. Luo",
+        "S. Maekawa"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1982,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.330917",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/53/3/2622/18396532/2622_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "superco"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1209/0295-5075/20/3/013",
+      "title": "Magnetic-Field-Induced Superconductivity",
+      "authors": [
+        "M Palumbo",
+        "P Muzikar"
+      ],
+      "journal": "Europhysics Letters (EPL)",
+      "published": [
+        [
+          1992,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1209/0295-5075/20/3/013",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "superco"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

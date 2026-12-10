@@ -1,0 +1,184 @@
+{
+  "IDFE": "278",
+  "name": "Распространение геликоновой волны в твердотельной плазме",
+  "text": "Твердотельная плазма отражает электромагнитные волны,которые проникают в проводник только на толщину скин-слоя.Однако,при помещении плазмы во внешнее постоянное магнитное поле,она становится прозрачной для электромагнитных волн.Магнитное поле сильно снижает экранирующую способность проводящей среды,и в ней вдоль направления поля распространяются слабозатухающие низкочастотные электромагнитные волны с эллиптической поляризацией-геликоны.Во всех других направлениях эти волны сильно затухают.Скорость геликона и его затухание зависят от концентрации и подвижности свободных носителей заряда в плазме и напряженности магнитного поля.",
+  "textInp": "Вход 1. Электромагнитное излучение. Частота колебаний (Гц).Вход 2. Магнитное поле. Постоянное. Напряженность магнитного поля (А/м).",
+  "textObj": "Плазма в металлах и полупроводниках (твердотельная плазма).",
+  "textOut": "Электромагнитное излучение. Эллиптически поляризованное.Частота колебаний (Гц).",
+  "query": "Распространение геликоновой волны в твердотельной плазме",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s036729211407004x",
+      "title": "Диссипативные поверхностные волны в плазме",
+      "authors": [
+        "И. Н. Карташов",
+        "М. В. Кузелев"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s036729211407004x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "плазме"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292116060019",
+      "title": "Потенциальные поверхностные волны в анизотропной плазме",
+      "authors": [
+        "Ю. М. Алиев",
+        "К. Ю. Вагин",
+        "С. А. Урюпин",
+        "А. А. Фролов"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292116060019",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "плазме"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0061.195704d.0561",
+      "title": "Распространение электромагнитных волн в плазме (ионосфере)",
+      "authors": [
+        "B.N. Gershman",
+        "Vitalii L. Ginzburg",
+        "N.G. Denisov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0061.195704d.0561",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "плазме",
+        "распрос"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565215250076",
+      "title": "Распространение электромагнитной волны в нестационарной среде",
+      "authors": [
+        "Г. Я. Красников",
+        "Н. В. Черняев",
+        "И. В. Матюшкин"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565215250076",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "распрос"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26583/vestnik.2022.3",
+      "title": "АКУСТИЧЕСКИЕ ВОЛНЫ В РАЗРЕЖЕННОЙ ВЫСОКОТЕМПЕРАТУРНОЙ ПЛАЗМЕ",
+      "authors": [
+        "Д. Б. Бембитов",
+        "С. Б. Дертеев",
+        "Н. К. Шивидов",
+        "Б. Б. Михаляев"
+      ],
+      "journal": "Вестник НИЯУ МИФИ",
+      "published": [
+        [
+          2023,
+          4,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.26583/vestnik.2022.3",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://vestnikmephi.elpub.ru/jour/article/viewFile/3/222",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                4,
+                17
+              ]
+            ],
+            "date-time": "2023-04-17T00:00:00Z",
+            "timestamp": 1681689600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://vestnikmephi.elpub.ru/jour/about/editorialPolicies#openAccessPolicy"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "волны",
+        "плазме"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

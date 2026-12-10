@@ -1,0 +1,165 @@
+{
+  "IDFE": "293",
+  "name": "Катодолюминесценция",
+  "text": "Излучение света (люминесценция), возникающее при воз буждении люминофора электронным пучком (катодными лучами). Способностью к катодолюминесценции обладают многие вещества однако только кристаллические люминофоры стойки к действию электронного пучка и дают достаточную яркость свечения.",
+  "textInp": "Поток электронов.Энергия частицы (Дж).",
+  "textObj": "Люминофор, например, виллемит,сульфид цинка и кадмия,суль фид цинка и меди, сульфид цинка и серебра, вольфрамат каль ция.",
+  "textOut": "Электромагнитное излучения.Видимое. 1.Яркость (Кд/м**2). 2.Длина волны максимума испускательной способности (м).",
+  "query": "Катодолюминесценция",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.32523/2616-6836-2018-122-1-8-12",
+      "title": "«Таза» кристалдардың импульстiк катодолюминесценция спектрлерi",
+      "authors": [
+        "А.Т. Акылбеков",
+        "С.Б. Бижанова",
+        "Г.М. Баубекова",
+        "Ж.Т. Карипбаев"
+      ],
+      "journal": "BULLETIN OF THE L.N. GUMILYOV EURASIAN NATIONAL UNIVERSITY. PHYSICS. ASTRONOMY SERIES",
+      "published": [
+        [
+          2022,
+          7,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.32523/2616-6836-2018-122-1-8-12",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://bulphysast.enu.kz/index.php/physast/article/download/84/52",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "катодол"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413050267",
+      "title": "Катодолюминесценция излучающих центров в широкозонных материалах",
+      "authors": [
+        "М. В. Заморянская",
+        "А. Н. Трофимов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413050267",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "катодол"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2022.12.54088.4244-22",
+      "title": "Катодолюминесценция собственных дефектов в пленках La : HfZrO",
+      "authors": [
+        "Е.В. Дементьева",
+        "М.В. Заморянская",
+        "В.А. Гриценко -=SUP=-2,3-=/SUP=-"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2022.12.54088.4244-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "катодол"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676515020295",
+      "title": "Катодолюминесценция кислород-вакансионных центров в структурах нитрида алюминия",
+      "authors": [
+        "Д. М. Спиридонов",
+        "И. А. Вайнштейн",
+        "А. С. Вохминцев",
+        "А. Р. Бекетов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676515020295",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "катодол"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2019.02.47192.67-18",
+      "title": "Катодолюминесценция ZnSe : Fe в средней инфракрасной области спектра",
+      "authors": [
+        "М.В. Чукичев",
+        "В.П. Чегнов",
+        "Р.Р. Резванов",
+        "О.И. Чегнова",
+        "В.П. Калинушкин",
+        "А.А. Гладилин"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2019.02.47192.67-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "катодол"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

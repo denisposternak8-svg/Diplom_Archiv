@@ -1,0 +1,143 @@
+{
+  "IDFE": "617",
+  "name": "Кумулятивный эффект",
+  "text": "Кумуляция - существенное увеличение действия взрыва в определенном направлении, достигаемое специальной формой зарядов взрывчатых веществ - с выемкой (обычно конической формы) в противоположной от детонатора части заряда. При инициировании взрыва продукты химической реакции образуют сходящийся к выемке поток - формируется высокоскоростная кумуляционная струя. Выемку обычно облицовывают слоем металла толщиной 1 - 2 мм, что значительно повышает кумулятивный эффект: под действием высокого (до 10 ГПа) давления продуктов химической реакции образуется струя металла, скорость которой достигает 10 - 15 км/с, что обеспечивает ей большую пробивную силу. Струя проникает в преграду на максимальную глубину s = l* *(p(0)/p(1))^0.5, где l - длина струи, p(0) и p(1) - соотвественно плотность металлической облицовки и преграды, при некотором оптимальном удалении заряда от преграды, называемого фокусным расстоянием. Резкое падение пробивного действия при удалении заряда от преграды связано с неустойчивостью струи.",
+  "textInp": "Силовое (механическое) воздействие. Давление детонационнойволны (Па). До 10 ГПа.",
+  "textObj": "Слой металла (медь, берилий, сталь), покрывающий поверхность взрывчатого вещества.",
+  "textOut": "Поток металла. Скорость кумулятивной струи (м/с). 10 - 15км/с.",
+  "query": "Кумулятивный эффект",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.33764/2618-981x-2026-8-1-195-200",
+      "title": "Кумулятивный заряд с двухслойной облицовкой",
+      "authors": [
+        "А В Мищeнкo",
+        "Е В Проскуряков",
+        "М В Сорокин",
+        "А П Исаков"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2026,
+          5,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2026-8-1-195-200",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кумулят"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0005.192501e.0080",
+      "title": "Эффект Зеемана",
+      "authors": [
+        "S.E. Frish"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1925
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0005.192501e.0080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26006/29490995_2024_16_3_7",
+      "title": "ЭФФЕКТ САДОВСКОГО",
+      "authors": [
+        "Адушкин В. В."
+      ],
+      "journal": "ДИНАМИЧЕСКИЕ ПРОЦЕССЫ В ГЕОСФЕРАХ",
+      "published": [
+        [
+          2024,
+          11,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.26006/29490995_2024_16_3_7",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0089.196605e.0147",
+      "title": "Эффект Ганна",
+      "authors": [
+        "Dzh Gann"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1966,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0089.196605e.0147",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

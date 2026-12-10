@@ -1,0 +1,248 @@
+{
+  "IDFE": "285",
+  "name": "Зависимость вязкости газов от температуры",
+  "query": "temperature dependence gas viscosity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/167316a0",
+      "title": "Viscosity – Temperature Dependence",
+      "authors": [
+        "I. WILLIAMSON"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1951,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1038/167316a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/167316a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/167316a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1951,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1951-02-01T00:00:00Z",
+            "timestamp": -596937600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "viscosi"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/166905b0",
+      "title": "Viscosity-Temperature Dependence",
+      "authors": [
+        "A. V. BRANCKER"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1950,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1038/166905b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/166905b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/166905b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1950,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1950-11-01T00:00:00Z",
+            "timestamp": -604886400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "viscosi"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/1.1395131",
+      "title": "Temperature dependence of viscosity",
+      "authors": [
+        "R. L. Fogel’son",
+        "E. R. Likhachev"
+      ],
+      "journal": "Technical Physics",
+      "published": [
+        [
+          2001,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1134/1.1395131",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/1.1395131.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/1.1395131.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2001,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2001-08-01T00:00:00Z",
+            "timestamp": 996624000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2001,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2001-08-01T00:00:00Z",
+            "timestamp": 996624000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "viscosi"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00222347408215165",
+      "title": "Temperature dependence of liquid viscosity",
+      "authors": [
+        "L. A. Utracki†"
+      ],
+      "journal": "Journal of Macromolecular Science, Part B",
+      "published": [
+        [
+          1974,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00222347408215165",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "viscosi"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/j150564a018",
+      "title": "Temperature Dependence of Viscosity of Oils",
+      "authors": [
+        "Yatendra Pal Varshni",
+        "S. N. Srivastava"
+      ],
+      "journal": "The Journal of Physical Chemistry",
+      "published": [
+        [
+          1958,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1021/j150564a018",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "viscosi"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

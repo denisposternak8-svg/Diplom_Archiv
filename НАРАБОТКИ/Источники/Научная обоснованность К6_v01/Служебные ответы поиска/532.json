@@ -1,0 +1,169 @@
+{
+  "IDFE": "532",
+  "name": "Увеличение термоэлектрической эффективности халькогенидовмеди и серебра при термоциклировании",
+  "query": "Увеличение термоэлектрической эффективности халькогенидовмеди и серебра при термоциклировании",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0320972519030102",
+      "title": "УВЕЛИЧЕНИЕ ЭФФЕКТИВНОСТИ СОМАТИЧЕСКОГО РЕПРОГРАММИРОВАНИЯ ПРИ НОКАУТЕ ГЕНА Kaiso",
+      "authors": [
+        "Д.С. Каплун",
+        "Р.Э. Фок",
+        "В.С. Коростина",
+        "Е.Б. Прохорчук",
+        "С.В. Женило"
+      ],
+      "journal": "Биохимия",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0320972519030102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "увеличе",
+        "эффекти"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869803114050087",
+      "title": "Увеличение эффективности рентгенотерапии злокачественных новообразований при помощи гадолинийсодержащего препарата",
+      "authors": [
+        "А. А. Липенгольц",
+        "А. А Черепанов",
+        "И. Н. Шейно",
+        "В. Н. Кулаков",
+        "В. Ф. Хохлов",
+        "В. А. Климанов",
+        "Е. Ю. Григорьева"
+      ],
+      "journal": "Радиационная биология. Радиоэкология",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869803114050087",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "увеличе",
+        "эффекти"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s003040341412023x",
+      "title": "Увеличение эффективности накачки при использовании градиентно сенсибилизированных лазерных кристаллов",
+      "authors": [
+        "Е. В. Строганова",
+        "В. В. Галуцкий",
+        "Д. С. Ткачев",
+        "Н. Н. Налбантов",
+        "А. А. Цема",
+        "Н. А. Яковенко"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s003040341412023x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "увеличе",
+        "эффекти"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413030161",
+      "title": "Увеличение квантовой эффективности флуoресцентного цезиевого фильтра",
+      "authors": [
+        "В. Н. Кулясов",
+        "В. Б. Шилов",
+        "Г. М. Ермолаева",
+        "В. Г. Краснов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413030161",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "увеличе",
+        "эффекти"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0033849418080065",
+      "title": "Увеличение эффективности терагерцовой генерации при протекании тока в магнитных переходах из неоднородных ультратонких пленок ферромагнитного металла",
+      "authors": [
+        "Ю. В. Гуляев",
+        "Е. А. Вилков",
+        "С. Г. Чигарев",
+        "Р. С. Куликов",
+        "А. Р. Сафин",
+        "Н. Н. Удалов",
+        "Р. С. Давыденко",
+        "А. Г. Колесников",
+        "А. В. Огнев",
+        "Г. М. Михайлов",
+        "А. В. Черных",
+        "С. В. Ильин"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0033849418080065",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "увеличе",
+        "эффекти"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

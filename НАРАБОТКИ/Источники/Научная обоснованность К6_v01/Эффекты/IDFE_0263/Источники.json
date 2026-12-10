@@ -1,0 +1,218 @@
+{
+  "IDFE": "263",
+  "name": "Триболюминесценция",
+  "text": "Люминесценция, возникающая при растирании, раздавливании или раскалывании кристаллов.",
+  "textInp": "Силовое (механическое) воздействие. Давление (Па).",
+  "textObj": "Люминофор.",
+  "textOut": "Электромагнитное излучение. Видимое (свет). 1.Интенсивностьизлучения (Вт/м**2). 2.Длина волны (м).",
+  "query": "triboluminescence",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/scientificamerican12081917-368supp",
+      "title": "Triboluminescence",
+      "authors": [],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1917,
+          12,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican12081917-368supp",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "tribolu"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/060029b0",
+      "title": "Triboluminescence",
+      "authors": [
+        "A. S. HERSCHEL"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1899,
+          5,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1038/060029b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/060029b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/060029b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1899,
+                5,
+                11
+              ]
+            ],
+            "date-time": "1899-05-11T00:00:00Z",
+            "timestamp": -2229292800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1899,
+                5,
+                11
+              ]
+            ],
+            "date-time": "1899-05-11T00:00:00Z",
+            "timestamp": -2229292800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "tribolu"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ar50128a001",
+      "title": "Triboluminescence",
+      "authors": [
+        "Jeffrey I. Zink"
+      ],
+      "journal": "Accounts of Chemical Research",
+      "published": [
+        [
+          1978,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ar50128a001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "tribolu"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1259/jrs.1917.0038",
+      "title": "Triboluminescence",
+      "authors": [
+        "A. Imhof"
+      ],
+      "journal": "The Journal of the Röntgen Society",
+      "published": [
+        [
+          1917,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1259/jrs.1917.0038",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://academic.oup.com/bjrrss/article-pdf/13/53/112/57504596/jrs.1917.0038.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1917,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1917-10-01T00:00:00Z",
+            "timestamp": -1648944000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://academic.oup.com/pages/standard-publication-reuse-rights"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "tribolu"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1056/nejm196808082790616",
+      "title": "Triboluminescence",
+      "authors": [],
+      "journal": "New England Journal of Medicine",
+      "published": [
+        [
+          1968,
+          8,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1056/nejm196808082790616",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "tribolu"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

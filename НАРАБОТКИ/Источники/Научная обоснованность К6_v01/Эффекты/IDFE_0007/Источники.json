@@ -1,0 +1,225 @@
+{
+  "IDFE": "7",
+  "name": "Закон всемирного тяготения",
+  "text": "Hа тело, находящееся в любой точке гравитационного поля, образованного массой \"М1\", действует сила гравитации, зависящая от массы этого тела \"М2\" и от напряженности поля в рассматриваемой точке. Сила взаимного притяжения между двумя материальными частицами (любыми телами при условии, что их линейные размеры много меньше расстояния между ними) пропорциональна произведению масс этих частиц и обратно пропорциональна квадрату расстояния между ними.",
+  "textInp": "Гравитационное поле материальной точки. Напряженность гравитационного поля (Н/кг). От 0 до 10,37 Н/кг.",
+  "textObj": "Макроскопическое тело (материальная точка).",
+  "textOut": "Силовое (механическое) воздействие. Сила тяготения (Н).",
+  "query": "Newton law gravitation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.4236/jmp.2024.155033",
+      "title": "Refinement of Newton Gravitation Law",
+      "authors": [
+        "Youqi Wang"
+      ],
+      "journal": "Journal of Modern Physics",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.4236/jmp.2024.155033",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.scirp.org/journal/paperinformation?paperid=132855",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2024-01-01T00:00:00Z",
+            "timestamp": 1704067200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2024-01-01T00:00:00Z",
+            "timestamp": 1704067200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "gravita",
+        "newton"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1990451",
+      "title": "Newton and the Law of Gravitation",
+      "authors": [
+        "R. J. Stephenson"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1943,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1990451",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/11/2/95/11570922/95_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "gravita",
+        "newton"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf00327457",
+      "title": "Newton and the law of gravitation",
+      "authors": [
+        "L. Rosenfeld"
+      ],
+      "journal": "Archive for History of Exact Sciences",
+      "published": [
+        [
+          1965,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00327457",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00327457.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1965,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1965-08-01T00:00:00Z",
+            "timestamp": -139449600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "gravita",
+        "newton"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1484/j.arch.3.82",
+      "title": "Newton and the law of gravitation",
+      "authors": [
+        "Florian Cajori"
+      ],
+      "journal": "Archeion",
+      "published": [
+        [
+          1922,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1484/j.arch.3.82",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "gravita",
+        "newton"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00029890.1962.11989939",
+      "title": "How Newton Discovered the Law of Gravitation",
+      "authors": [
+        "James E. Miller"
+      ],
+      "journal": "The American Mathematical Monthly",
+      "published": [
+        [
+          1962,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00029890.1962.11989939",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "gravita",
+        "newton"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T02"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

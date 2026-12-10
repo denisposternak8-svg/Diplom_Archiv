@@ -1,0 +1,172 @@
+{
+  "IDFE": "841",
+  "name": "Явление возникновения магнитодвижущей силы в МЖ и МРСпри механических возмущениях",
+  "text": "В ненамагниченных и предварительно намагниченных МЖ иН\nМРС при механических возмущениях как при свободном паденииН\nколлоидных систем, так и при ударных импульсах синусоидаль-Н\nной формы с длительностями 0,01 - 0,02 с и максимальнымиН\nамплитудами нагрузок от 10 до 25 единиц, возникает магнитод-Н\nвижущая сила. Магнитодвижущей силой между концами цилиндри-Н\nческой катушки называется произведение напряженности магнит-Н\nного поля на длину катушки. Испытания по обнаружению явленияН\nмагнитодвижущей силы проводились с использованием магнито-Н\nжидкостного виброизолятора (МЖВ) сильфонного типа. Ток,Н\nнаводимый в индукторе МЖВ при сбросах, достигал 0,5-0,6 мА.Н\nВ коллоидном растворе частицы находятся в броуновском дви-Н\nжении со случайной ориентацией магнитных моментов, поэтомуН\nсуммарная намагниченость системы практически равна нулю. Н\nПод действием внешних сил происходит пространственная пере-Н\nориентация частиц и их магнитных моментов. Суммарная намаг-Н\nниченность системы изменяется. При этом возникает магнито-Н\nдвижущая сила, прямым проявлением которой является ток,Н\nзамеряемый на катушке индуктора. Н",
+  "textInp": "Силовое (механическое) воздействие. Сила (H).",
+  "textObj": "Hенамагниченные и предварительно намагниченные магнитныеН\nжидкости (МЖ) и магнитореологические суспензии (МРС), напри-Н\nмер, МЖ ММТ-43 (коллоид железа в трансформаторном масле);Н\nМРС \"Р-10\"-суспензия карбонильного железа Р-10 с объемнойН\nконцентрацией 10 % в масле АМГ-10.",
+  "textOut": "Электрический ток. Сила тока (А). Порядка 0,5-0,6 мА.",
+  "query": "Явление возникновения магнитодвижущей силы в МЖ и МРСпри механических возмущениях",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.51582/interconf.19-20.02.2021.094",
+      "title": "ФИЗИЧЕСКОЕ ОБЪЯСНЕНИЕ ВОЗНИКНОВЕНИЯ ЭЛЕКТРОДВИЖУЩЕЙ СИЛЫ ПРИ ОДНОРОДНОМ НАГРЕВЕ ИЗОТИПНОГО МИКРОЗЕРНИСТОГО КРЕМНИЕВОГО ПРЕОБРАЗОВАТЕЛЯ ТЕПЛОВОЙ ЭНЕРГИИ",
+      "authors": [
+        "Абдулахат Кадыров",
+        "Далер Касымов"
+      ],
+      "journal": "InterConf",
+      "published": [
+        [
+          2021,
+          3,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.51582/interconf.19-20.02.2021.094",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ojs.ukrlogos.in.ua/index.php/interconf/article/download/9468/9164",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                3,
+                3
+              ]
+            ],
+            "date-time": "2021-03-03T00:00:00Z",
+            "timestamp": 1614729600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "возникн",
+        "силы"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0005231022020039",
+      "title": "РАЗРЕЖЕННАЯ ФИЛЬТРАЦИЯ ПРИ ОГРАНИЧЕННЫХ ВНЕШНИХ ВОЗМУЩЕНИЯХ",
+      "authors": [],
+      "journal": "Автоматика и телемеханика",
+      "published": [
+        [
+          2022,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0005231022020039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возмуще"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0572329919050039",
+      "title": "ДВИЖЕНИЕ ЗЕМНОГО ПОЛЮСА ПРИ НЕСТАЦИОНАРНЫХ ВОЗМУЩЕНИЯХ",
+      "authors": [
+        "Л. Д. Акуленко",
+        "В. В. Перепёлкин"
+      ],
+      "journal": "Известия Российской академии наук. Механика твердого тела",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0572329919050039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возмуще"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25633/apsn.2021.05.04",
+      "title": "ЯДЕРНЫЕ СИЛЫ",
+      "authors": [
+        "Е.Н. Океанов"
+      ],
+      "journal": "Актуальные проблемы современной науки",
+      "published": [
+        [
+          2021,
+          12,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.25633/apsn.2021.05.04",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "силы"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

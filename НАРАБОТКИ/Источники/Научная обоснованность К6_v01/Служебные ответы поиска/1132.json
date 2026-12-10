@@ -1,0 +1,145 @@
+{
+  "IDFE": "1132",
+  "name": "Разрушение твердого тела распорным усилием биметаллическогоэлемента",
+  "query": "Разрушение твердого тела распорным усилием биметаллическогоэлемента",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0090.196609g.0179",
+      "title": "Плазма твердого тела",
+      "authors": [
+        "A.G. Chynoweth",
+        "S.J. Buchsbaum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1966,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0090.196609g.0179",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердог",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0113.197406ab.0372",
+      "title": "Квантовополевая теория твердого тела",
+      "authors": [
+        "N.N. Kristofel'"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1974
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0113.197406ab.0372",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердог",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0064.195804j.0797",
+      "title": "Введение в физику твердого тела",
+      "authors": [
+        "V.L. Bonch-Bruevich"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1958
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0064.195804j.0797",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердог",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.54503/0321-1339-2023.123.3-4-21",
+      "title": "Некоторые вопросы кинематики движения деформированного твердого тела по аналогии с кинематикой абсолютно твердого тела",
+      "authors": [
+        "А. А. Гукасян"
+      ],
+      "journal": "Proceedings of NAS RA. Earth Sciences",
+      "published": [
+        [
+          2023,
+          12,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.54503/0321-1339-2023.123.3-4-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "твердог",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0104.197106r.0344",
+      "title": "Актуальные вопросы физики твердого тела",
+      "authors": [
+        "A.N. Orlov",
+        "A.A. Gusev"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1971
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0104.197106r.0344",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердог",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

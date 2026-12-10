@@ -1,0 +1,58 @@
+{
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"input\": \"Электрический ток проходит через проводник\",\n  \"object\": \"проводник\",\n  \"output\": \"нагревается\"\n}"
+        }
+      }
+    ],
+    "created": 1792834574,
+    "model": "C:\\Users\\rpden\\OneDrive\\Desktop\\Диплом\\НАРАБОТКИ\\Локальный ИИ\\Модели\\Bonsai-8B-Q1_0.gguf",
+    "system_fingerprint": "b10787-73bfe6cc4",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 42,
+      "prompt_tokens": 84,
+      "total_tokens": 126,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-P6omtmLUa8TN5W4L0dLKKwwnSdH17bjK",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 84,
+      "prompt_ms": 4851.675,
+      "prompt_per_token_ms": 57.75803571428572,
+      "prompt_per_second": 17.3136081868633,
+      "predicted_n": 42,
+      "predicted_ms": 3779.269,
+      "predicted_per_token_ms": 92.17729268292682,
+      "predicted_per_second": 10.848658827937362
+    }
+  },
+  "request": {
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "temperature": 0.2,
+    "model": "Bonsai-8B",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Отвечай кратко на русском языке."
+      },
+      {
+        "role": "user",
+        "content": "Из текста «Электрический ток проходит через проводник, и проводник нагревается» выдели входное воздействие, объект и результат. Верни только JSON с ключами input, object, output."
+      }
+    ],
+    "max_tokens": 160,
+    "seed": 42
+  },
+  "wall_seconds": 8.7989804
+}

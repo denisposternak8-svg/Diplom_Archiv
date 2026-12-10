@@ -1,0 +1,18 @@
+[
+    {
+        "name":  "IdUrl",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "Nomer_p",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "IdRole",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "RoleType",
+        "type":  "System.Int16"
+    }
+]

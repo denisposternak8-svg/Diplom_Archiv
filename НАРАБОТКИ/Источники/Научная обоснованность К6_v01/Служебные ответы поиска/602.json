@@ -1,0 +1,222 @@
+{
+  "IDFE": "602",
+  "name": "Зaвиcимocть мaгнитнoй вocпpиимчивocти жидкoгo пoлyпpoвoдникaoт eгo элeктpoпpoвoднocти",
+  "query": "Зaвиcимocть мaгнитнoй вocпpиимчивocти жидкoгo пoлyпpoвoдникaoт eгo элeктpoпpoвoднocти",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/chem.geol.1972.3.11",
+      "title": "ПOЛУЧEHИE ЛABAHДУЛИЛXЛOPИДA И EГO ГИДPATA",
+      "authors": [
+        "Tiit Kaal",
+        "Koit Lääts"
+      ],
+      "journal": "Eesti NSV Teaduste Akadeemia Toimetised. Keemia. Geoloogia",
+      "published": [
+        [
+          1972,
+          11,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.3176/chem.geol.1972.3.11",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/chem.geol-3-1972-269-271_20230329183614.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "eгo"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-3115(61)90207-0",
+      "title": "зaвиcимocть пpoNицaeмocти oт плoтNocти b иccкycтвeNNoй oкиcи бepиллия",
+      "authors": [
+        "Дж.C. O'Neйль",
+        "A.B. Xeй",
+        "Л.T. Ливeй"
+      ],
+      "journal": "Journal of Nuclear Materials",
+      "published": [
+        [
+          1961,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-3115(61)90207-0",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1961,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1961-03-01T00:00:00Z",
+            "timestamp": -278899200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "зaвиcим"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0011-2275(66)90053-1",
+      "title": "Пaвнoвecнoe paцпpeдeлeниe кpиптoнa мeждю жидким киcлopoдoм и eгo пapoм",
+      "authors": [
+        "R.J. Burch"
+      ],
+      "journal": "Cryogenics",
+      "published": [
+        [
+          1966,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0011-2275(66)90053-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1966-04-01T00:00:00Z",
+            "timestamp": -118454400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "eгo"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0011-2275(66)90022-1",
+      "title": "Измereниe ильтraзвuкoвыч sвoésтв чruпкич мaтeтиaлoв пrи тeмпeraтuraч жидкoгo гeлия",
+      "authors": [
+        "A. Lehoczky",
+        "J.T. Lewis",
+        "C.V. Briscoe"
+      ],
+      "journal": "Cryogenics",
+      "published": [
+        [
+          1966,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0011-2275(66)90022-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1966-06-01T00:00:00Z",
+            "timestamp": -113184000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкoгo"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-3115(62)90063-6",
+      "title": "Плoтнocть жидкoгo bиcмyтa и cлaбыч pacтвopoв meди b жидкoм bиcмyтe",
+      "authors": [
+        "C.Y. Штpaycc",
+        "Л.E. Pичapдc"
+      ],
+      "journal": "Journal of Nuclear Materials",
+      "published": [
+        [
+          1962,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-3115(62)90063-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1962,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1962-01-01T00:00:00Z",
+            "timestamp": -252460800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкoгo"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+    {
+        "Код":  2,
+        "KOD_FE":  398,
+        "VX_OR_VIX":  true,
+        "VNUTR":  true,
+        "VNESH":  false,
+        "PROS1":  true,
+        "PROS2":  true,
+        "SPEC1":  false,
+        "FIZVEL":  3,
+        "IZMEN":  "00000"
+    },
+    {
+        "Код":  3,
+        "KOD_FE":  398,
+        "VX_OR_VIX":  false,
+        "VNUTR":  true,
+        "VNESH":  false,
+        "PROS1":  true,
+        "PROS2":  true,
+        "SPEC1":  false,
+        "FIZVEL":  1,
+        "IZMEN":  "10000"
+    },
+    {
+        "Код":  4,
+        "KOD_FE":  401,
+        "VX_OR_VIX":  true,
+        "VNUTR":  false,
+        "VNESH":  true,
+        "PROS1":  true,
+        "PROS2":  true,
+        "SPEC1":  true,
+        "FIZVEL":  1,
+        "IZMEN":  "00000"
+    },
+    {
+        "Код":  5,
+        "KOD_FE":  401,
+        "VX_OR_VIX":  false,
+        "VNUTR":  false,
+        "VNESH":  true,
+        "PROS1":  true,
+        "PROS2":  true,
+        "SPEC1":  true,
+        "FIZVEL":  2,
+        "IZMEN":  "10000"
+    }
+]

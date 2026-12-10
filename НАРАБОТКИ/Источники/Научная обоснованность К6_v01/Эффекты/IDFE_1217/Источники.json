@@ -1,0 +1,177 @@
+{
+  "IDFE": "1217",
+  "name": "Уменьшение электрического сопротивления при кристаллизацииаморфных сплавов",
+  "text": "Температура кристаллизации - температура, при которой отжиг в течение 1 часа практически приводит к полной кристаллизации образца. Температура варьируется в широких пределах 3001000 К (для наиболее распространенных сплавов 600-800 К). При температуре кристаллизации происходит резкое уменьшение электрического сопротивления (от 2 до 4 раз). Это объясняется уменьшением рассеяния электронов при переходе в кристаллическое состояние, которое характеризуется наличием не только ближнего, но и дальнего порядка.",
+  "textInp": "Температура (К). Немонотонное изменение (увеличение до температуры кристаллизации - постоянство - уменьшение).",
+  "textObj": "Аморфный сплав, например Fе(40)Ni(40)B(20), Fе(70)Au(30), Fе(32)Ni(36)Cr(14)P(12)B(6) и др., превращающийся в кристаллический.",
+  "textOut": "Удельное электрическое сопротивление (Ом*м). Уменьшение.",
+  "query": "Уменьшение электрического сопротивления при кристаллизацииаморфных сплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/phys.math.tech.1964.4.15",
+      "title": "УМЕНЬШЕНИЕ СОПРОТИВЛЕНИЯ ЗАЗЕМЛЕНИЯ ПРИ ПОМОЩИ СУСПЕНЗИЙ ГЛИНЫ",
+      "authors": [
+        "H. Raba"
+      ],
+      "journal": "Eesti NSV Teaduste Akadeemia Toimetised. Füüsika-, Matemaatika- ja Tehnikateaduste Seeria",
+      "published": [
+        [
+          1964,
+          12,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.tech.1964.4.15",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math.tech-4-1964-414-420_20230324184840.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "уменьше"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2021.02.50508.9530",
+      "title": "Учет подложки при расчете электрического сопротивления микродисковых лазеров",
+      "authors": [
+        "А.Е. Жуков",
+        "Н.В. Крыжановская",
+        "Э.И. Моисеев",
+        "А.М. Надточий",
+        "М.В. Максимов",
+        "А.С. Драгунова"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2021.02.50508.9530",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2023.01.54070.195-22",
+      "title": "Особенности электрического сопротивления сплавов Co-Fe-Si-B-Nb-РЗМ в аморфном и кристаллическом состояниях",
+      "authors": [
+        "В.Е. Сидоров",
+        "Б.А. Русанов",
+        "С.А. Петрова",
+        "Л.Д. Сон",
+        "В.И. Ладьянов",
+        "П. Швец",
+        "Д. Яничкович"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2023.01.54070.195-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "кристал",
+        "сопроти",
+        "сплавов",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.8,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0040364419020017",
+      "title": "Температурная зависимость электрического сопротивления оксида графена",
+      "authors": [
+        "А. А. Бабаев",
+        "М. Е. Зобов",
+        "Д. Ю. Корнилов",
+        "С. В. Ткачев",
+        "Е. И. Теруков",
+        "В. С. Левицкий"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040364419020017",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676518070074",
+      "title": "Особенности температурной зависимости электрического сопротивления оксида графена",
+      "authors": [
+        "А. А. Бабаев",
+        "М. Е. Зобов",
+        "Е. И. Теруков",
+        "В. С. Левицкий"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676518070074",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

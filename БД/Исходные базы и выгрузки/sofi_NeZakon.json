@@ -1,0 +1,242 @@
+[
+    {
+        "Id":  1,
+        "FizVel1":  "VOZ1_FIZVEL_7",
+        "FizVel2":  "VOZ1_FIZVEL_1"
+    },
+    {
+        "Id":  2,
+        "FizVel1":  "VOZ10_FIZVEL_3",
+        "FizVel2":  "VOZ10_FIZVEL_1"
+    },
+    {
+        "Id":  3,
+        "FizVel1":  "VOZ10_FIZVEL_4",
+        "FizVel2":  "VOZ10_FIZVEL_1"
+    },
+    {
+        "Id":  4,
+        "FizVel1":  "VOZ10_FIZVEL_6",
+        "FizVel2":  "VOZ10_FIZVEL_1"
+    },
+    {
+        "Id":  5,
+        "FizVel1":  "VOZ11_FIZVEL_R1_11",
+        "FizVel2":  "VOZ11_FIZVEL_R1_10"
+    },
+    {
+        "Id":  6,
+        "FizVel1":  "VOZ11_FIZVEL_R1_11",
+        "FizVel2":  "VOZ11_FIZVEL_R1_7"
+    },
+    {
+        "Id":  7,
+        "FizVel1":  "VOZ11_FIZVEL_R1_12",
+        "FizVel2":  "VOZ11_FIZVEL_R1_11"
+    },
+    {
+        "Id":  8,
+        "FizVel1":  "VOZ11_FIZVEL_R1_12",
+        "FizVel2":  "VOZ11_FIZVEL_R1_8"
+    },
+    {
+        "Id":  9,
+        "FizVel1":  "VOZ11_FIZVEL_R1_14",
+        "FizVel2":  "VOZ11_FIZVEL_R1_1"
+    },
+    {
+        "Id":  10,
+        "FizVel1":  "VOZ11_FIZVEL_R1_14",
+        "FizVel2":  "VOZ11_FIZVEL_R1_11"
+    },
+    {
+        "Id":  11,
+        "FizVel1":  "VOZ11_FIZVEL_R1_14",
+        "FizVel2":  "VOZ11_FIZVEL_R1_7"
+    },
+    {
+        "Id":  12,
+        "FizVel1":  "VOZ11_FIZVEL_R1_15",
+        "FizVel2":  "VOZ11_FIZVEL_R1_14"
+    },
+    {
+        "Id":  13,
+        "FizVel1":  "VOZ11_FIZVEL_R1_2",
+        "FizVel2":  "VOZ11_FIZVEL_R1_1"
+    },
+    {
+        "Id":  14,
+        "FizVel1":  "VOZ11_FIZVEL_R1_6",
+        "FizVel2":  "VOZ11_FIZVEL_R1_1"
+    },
+    {
+        "Id":  15,
+        "FizVel1":  "VOZ11_FIZVEL_R1_7",
+        "FizVel2":  "VOZ11_FIZVEL_R1_13"
+    },
+    {
+        "Id":  16,
+        "FizVel1":  "VOZ11_FIZVEL_R1_8",
+        "FizVel2":  "VOZ11_FIZVEL_R1_13"
+    },
+    {
+        "Id":  17,
+        "FizVel1":  "VOZ11_FIZVEL_R1_8",
+        "FizVel2":  "VOZ11_FIZVEL_R1_7"
+    },
+    {
+        "Id":  18,
+        "FizVel1":  "VOZ11_FIZVEL_R1_9",
+        "FizVel2":  "VOZ11_FIZVEL_R1_11"
+    },
+    {
+        "Id":  19,
+        "FizVel1":  "VOZ11_FIZVEL_R1_9",
+        "FizVel2":  "VOZ11_FIZVEL_R1_7"
+    },
+    {
+        "Id":  20,
+        "FizVel1":  "VOZ11_FIZVEL_R2_17",
+        "FizVel2":  "VOZ11_FIZVEL_R2_16"
+    },
+    {
+        "Id":  21,
+        "FizVel1":  "VOZ11_FIZVEL_R2_18",
+        "FizVel2":  "VOZ11_FIZVEL_R2_16"
+    },
+    {
+        "Id":  22,
+        "FizVel1":  "VOZ11_FIZVEL_R2_19",
+        "FizVel2":  "VOZ11_FIZVEL_R2_20"
+    },
+    {
+        "Id":  23,
+        "FizVel1":  "VOZ11_FIZVEL_R2_23",
+        "FizVel2":  "VOZ11_FIZVEL_R2_22"
+    },
+    {
+        "Id":  24,
+        "FizVel1":  "VOZ11_FIZVEL_R2_24",
+        "FizVel2":  "VOZ11_FIZVEL_R2_22"
+    },
+    {
+        "Id":  25,
+        "FizVel1":  "VOZ11_FIZVEL_R2_25",
+        "FizVel2":  "VOZ11_FIZVEL_R2_22"
+    },
+    {
+        "Id":  26,
+        "FizVel1":  "VOZ11_FIZVEL_R2_26",
+        "FizVel2":  "VOZ11_FIZVEL_R2_22"
+    },
+    {
+        "Id":  27,
+        "FizVel1":  "VOZ11_FIZVEL_R2_27",
+        "FizVel2":  "VOZ11_FIZVEL_R2_22"
+    },
+    {
+        "Id":  28,
+        "FizVel1":  "VOZ11_FIZVEL_R3_10",
+        "FizVel2":  "VOZ11_FIZVEL_R3_11"
+    },
+    {
+        "Id":  29,
+        "FizVel1":  "VOZ11_FIZVEL_R3_2",
+        "FizVel2":  "VOZ11_FIZVEL_R3_1"
+    },
+    {
+        "Id":  30,
+        "FizVel1":  "VOZ11_FIZVEL_R4_1",
+        "FizVel2":  "VOZ11_FIZVEL_R4_2"
+    },
+    {
+        "Id":  31,
+        "FizVel1":  "VOZ11_FIZVEL_R4_4",
+        "FizVel2":  "VOZ11_FIZVEL_R4_3"
+    },
+    {
+        "Id":  32,
+        "FizVel1":  "VOZ12_FIZVEL_3",
+        "FizVel2":  "VOZ12_FIZVEL_4"
+    },
+    {
+        "Id":  33,
+        "FizVel1":  "VOZ13_FIZVEL_3",
+        "FizVel2":  "VOZ13_FIZVEL_4"
+    },
+    {
+        "Id":  34,
+        "FizVel1":  "VOZ2_FIZVEL_3",
+        "FizVel2":  "VOZ2_FIZVEL_1"
+    },
+    {
+        "Id":  35,
+        "FizVel1":  "VOZ2_FIZVEL_4",
+        "FizVel2":  "VOZ2_FIZVEL_2"
+    },
+    {
+        "Id":  36,
+        "FizVel1":  "VOZ3_FIZVEL_3",
+        "FizVel2":  "VOZ3_FIZVEL_2"
+    },
+    {
+        "Id":  37,
+        "FizVel1":  "VOZ4_FIZVEL_4",
+        "FizVel2":  "VOZ4_FIZVEL_1"
+    },
+    {
+        "Id":  38,
+        "FizVel1":  "VOZ4_FIZVEL_5",
+        "FizVel2":  "VOZ4_FIZVEL_2"
+    },
+    {
+        "Id":  39,
+        "FizVel1":  "VOZ4_FIZVEL_6",
+        "FizVel2":  "VOZ4_FIZVEL_1"
+    },
+    {
+        "Id":  40,
+        "FizVel1":  "VOZ4_FIZVEL_7",
+        "FizVel2":  "VOZ4_FIZVEL_1"
+    },
+    {
+        "Id":  41,
+        "FizVel1":  "VOZ5_FIZVEL_3",
+        "FizVel2":  "VOZ5_FIZVEL_1"
+    },
+    {
+        "Id":  42,
+        "FizVel1":  "VOZ5_FIZVEL_4",
+        "FizVel2":  "VOZ5_FIZVEL_2"
+    },
+    {
+        "Id":  43,
+        "FizVel1":  "VOZ7_FIZVEL_10",
+        "FizVel2":  "VOZ7_FIZVEL_9"
+    },
+    {
+        "Id":  44,
+        "FizVel1":  "VOZ7_FIZVEL_2",
+        "FizVel2":  "VOZ7_FIZVEL_1"
+    },
+    {
+        "Id":  45,
+        "FizVel1":  "VOZ8_FIZVEL_6",
+        "FizVel2":  "VOZ8_FIZVEL_7"
+    },
+    {
+        "Id":  46,
+        "FizVel1":  "VOZ9_FIZVEL_29",
+        "FizVel2":  "VOZ9_FIZVEL_24"
+    },
+    {
+        "Id":  47,
+        "FizVel1":  "VOZ9_FIZVEL_29",
+        "FizVel2":  "VOZ9_FIZVEL_31"
+    },
+    {
+        "Id":  48,
+        "FizVel1":  "VOZ9_FIZVEL_31",
+        "FizVel2":  "VOZ9_FIZVEL_7"
+    }
+]

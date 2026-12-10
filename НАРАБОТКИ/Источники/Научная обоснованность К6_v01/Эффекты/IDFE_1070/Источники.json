@@ -1,0 +1,166 @@
+{
+  "IDFE": "1070",
+  "name": "Разгрузка контура горной выработки от напряжений взрывом",
+  "text": "В породном массиве бурят скважины,размещают в них заряды ВВ, взрывают с образованием зоны разгрузки в виде чередующихся параллельных слоев из разрушенной взрывом и ненарушенной породы. Слои ориентируют перпендикулярно плоскости действия максимального напряжения горного давления. Первый разрушенный слой располагают от контура выработки на минимально возможном расстоянии, более или равном мощности зоны разгрузки. Количество слоев разрушенной породы определяют по формуле: n=T/t, где n-количество слоев разрушенной породы; T-период эксплуатации выработки, мес.; t-срок защитного действия одного слоя разрушенной породы, мес.",
+  "textInp": "Силовое (механическое) воздействие. Взрыв. Давление (Па).",
+  "textObj": "Массив горной породы.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Уменьшение.",
+  "query": "Разгрузка контура горной выработки от напряжений взрывом",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25558/vostnii.2026.18.52.006",
+      "title": "Параметры течения пылегазовоздушных смесей за фронтом ударной волны, обусловленной «точечным» взрывом в атмосфере горной выработки",
+      "authors": [
+        "С.В. Черданцев",
+        "П.А. Шлапаков",
+        "Е.А. Шлапаков",
+        "В.В. Колыхалов",
+        "С.А. Хаймин"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2026,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2026.18.52.006",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "взрывом",
+        "выработ",
+        "горной"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33764/2618-981x-2024-2-3-181-188",
+      "title": "Применение щелевой разгрузки для определения смещений контура выработки",
+      "authors": [
+        "А. И. Чанышев",
+        "И. М. Абдулин",
+        "Д. О. Чещин",
+        "В. В. Плохих"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2024,
+          5,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2024-2-3-181-188",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выработ",
+        "контура",
+        "разгруз"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37101/ftpgp21.01.012",
+      "title": "Синергетика взаимодействия горной выработки с массивом пород",
+      "authors": [
+        "О.Е. Хоменко О.Е. Хоменко"
+      ],
+      "journal": "Fiziko-tehničeskie problemy gornogo proizvodstva",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.37101/ftpgp21.01.012",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выработ",
+        "горной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2025.92.37.004",
+      "title": "ТЕЧЕНИЕ СВЕРХЗВУКОВОГО ГАЗОВОЗДУШНОГО ПОТОКА В ОКРЕСТНОСТИ ПОВОРОТА ГОРНОЙ ВЫРАБОТКИ",
+      "authors": [
+        "С.В. Черданцев",
+        "П.А. Шлапаков",
+        "Е.А. Шлапаков",
+        "В.В. Колыхалов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2025,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2025.92.37.004",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "горной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2023.3.20",
+      "title": "ВЛИЯНИЕ ТЕПЛОВЫХ ФАКТОРОВ НА ВЕЛИЧИНУ АЭРОДИНАМИЧЕСКОГО СОПРОТИВЛЕНИЯ ГОРНОЙ ВЫРАБОТКИ",
+      "authors": [
+        "А.В. Шалимов",
+        "М.Д. Попов"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2023.3.20",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выработ",
+        "горной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,173 @@
+{
+  "IDFE": "788",
+  "name": "Получение металлических порошков распылением расплава",
+  "query": "Получение металлических порошков распылением расплава",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.30906/mitom.2024.1.36-42",
+      "title": "Электролитно-плазменное получение металлических порошков для аддитивного производства",
+      "authors": [
+        "Рушан Каюмов",
+        "Алсу Купутдинова",
+        "Алмаз Фивзатович Гайсин"
+      ],
+      "journal": "Металловедение и термическая обработка металлов",
+      "published": [
+        [
+          2024,
+          2,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.30906/mitom.2024.1.36-42",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://mitom.folium.ru/index.php/mitom/article/viewFile/1343/771",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "металли",
+        "получен",
+        "порошко"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0002337x21010073",
+      "title": "Магниетермическое получение порошков хрома",
+      "authors": [
+        "В. Н. Колосов",
+        "М. Н. Мирошниченко",
+        "В. М. Орлов"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002337x21010073",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "получен",
+        "порошко"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15673/swonaft.v81i1.685",
+      "title": "ПОЛУЧЕНИЕ НЕЭНЕРГОЕМКИХ ФИТОЭСТРОГЕННЫХ РАСТИТЕЛЬНЫХ ПОРОШКОВ",
+      "authors": [
+        "Жанна Александровна Петрова",
+        "Катерина Сергіївна Слободянюк"
+      ],
+      "journal": "Scientific Works",
+      "published": [
+        [
+          2017,
+          12,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.15673/swonaft.v81i1.685",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.ontu.edu.ua/index.php/swonaft/article/download/685/931",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "получен",
+        "порошко"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-8578.2020.13.2s.349.361",
+      "title": "ПОЛУЧЕНИЕ ПЬЕЗОЭЛЕКТРИЧЕСКИХ ПЛЕНОК ALN РЕАКТИВНЫМ ВЧ-МАГНЕТРОННЫМ РАСПЫЛЕНИЕМ",
+      "authors": [
+        "А.Ф. Белянин",
+        "А.С. Багдасарян",
+        "С.А. Налимов"
+      ],
+      "journal": "NANOINDUSTRY Russia",
+      "published": [
+        [
+          2020,
+          4,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-8578.2020.13.2s.349.361",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "получен",
+        "распыле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2018.12.47357.158",
+      "title": "Получение наноразмерных порошков оксида вольфрама и вольфрама",
+      "authors": [
+        "Х.А. Абдуллин",
+        "А.А. Азаткалиев",
+        "М.Т. Габдуллин",
+        "Ж.К. Калкозова",
+        "Б.Н. Мукашев",
+        "А.А. Серикканов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.12.47357.158",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "получен",
+        "порошко"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

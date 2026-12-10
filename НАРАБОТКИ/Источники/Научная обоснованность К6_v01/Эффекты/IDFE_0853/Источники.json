@@ -1,0 +1,159 @@
+{
+  "IDFE": "853",
+  "name": "Акустическое распыление закрученным потоком жидкости",
+  "text": "При подаче к закрученному потоку жидкости слабых возму-Н\nщений давления (скорости), вызванных внешним акустическимН\nлибо импульсным воздействием, происходит их усиление, обус-Н\nловленное временным запаздыванием реакции потока на эти воз-Н\nмущения. Коэффициент усиления возрастает при нарушенииН\nсплошности потока вплоть до наступления автоколебательногоН\nрежима. Закрутка жидкостного потока центробежным каналомН\nобеспечивает повышение мелкости распыления жидкости вследс-Н\nтвие возникновения двухфазности (газожидкостной фазы) ее те-Н\nчения. Н",
+  "textInp": "Упругие (акустические) волны. Звук. Частота колебаний (Гц).Порядка 9 кГц.",
+  "textObj": "Закрученный поток жидкости в центробежной форсунке сН\nсоплом. Н",
+  "textOut": "Коэффициент распыления (безразмерная величина). Увеличениемелкости распыления в 5-10 раз.",
+  "query": "Акустическое распыление закрученным потоком жидкости",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676518050137",
+      "title": "НЕЛИНЕЙНОЕ АКУСТИЧЕСКОЕ ПРОФИЛИРОВАНИЕ ТЕЧЕНИЙ ЖИДКОСТИ, \"Известия Российской академии наук. Серия физическая\"",
+      "authors": [
+        "И.Н. Диденкулов",
+        "Н.В. Прончатов-Рубцов",
+        "В. Г. Пазухин"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676518050137",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21662/mfs2023.4.086",
+      "title": "Режимы массопереноса в горизонтальном пористом слое с вертикальным потоком двухкомпонентной жидкости",
+      "authors": [
+        "",
+        "Е.Б. Соболева"
+      ],
+      "journal": "Multiphase Systems",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21662/mfs2023.4.086",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "потоком"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf02537428",
+      "title": "Обтекание плоским потоком идеальной несжимаемой жидкости тонких профилей с большим выгибом",
+      "authors": [
+        "А. И. Борисенко",
+        "А. Д. Мыщкис"
+      ],
+      "journal": "Ukrainian Mathematical Journal",
+      "published": [
+        [
+          1963,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02537428",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "потоком"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2218117216040088",
+      "title": "Моделирование конвективно-диффузионного транспорта в половолоконных контакторах с радиальным поперечным потоком жидкости",
+      "authors": [
+        "В. А. Кирш",
+        "В. И. Ролдугин",
+        "Т. В. Плиско",
+        "С. Д. Баженов"
+      ],
+      "journal": "Мембраны и Мембранные технологии",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2218117216040088",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "потоком"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0032823519030068",
+      "title": "ВАЛИДАЦИЯ МЕТОДА КОНЕЧНО-ЭЛЕМЕНТНОГО МОДЕЛИРОВАНИЯ АКУСТИЧЕСКОГО ПЕРЕИЗЛУЧЕНИЯ ТЕЛ, ОБТЕКАЕМЫХ ТУРБУЛЕНТНЫМ ПОТОКОМ ЖИДКОСТИ",
+      "authors": [
+        "А. В. Кайнова",
+        "П. И. Коротин",
+        "Е. М. Соков",
+        "А. С. Суворов"
+      ],
+      "journal": "Прикладная математика и механика",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0032823519030068",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич",
+        "жидкост",
+        "потоком"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

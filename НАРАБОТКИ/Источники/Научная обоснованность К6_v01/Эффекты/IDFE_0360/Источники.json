@@ -1,0 +1,197 @@
+{
+  "IDFE": "360",
+  "name": "Униполярная индукция",
+  "text": "Если намагниченное тело движется непараллельно оси намагничивания, то наблюдается возникновение ЭДС.",
+  "textInp": "Скорость (м/с). Увеличение. Скорость много меньше скоростисвета в вакууме.",
+  "textObj": "Постоянный магнит.",
+  "textOut": "Электрическое поле. Электродвижущая сила индукции (В). Увеличение.",
+  "query": "unipolar induction",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/physrev.15.365",
+      "title": "Unipolar Induction",
+      "authors": [
+        "W. F. G. Swann"
+      ],
+      "journal": "Physical Review",
+      "published": [
+        [
+          1920,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrev.15.365",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1920,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1920-05-01T00:00:00Z",
+            "timestamp": -1567468800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "inducti",
+        "unipola"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0305-4470/22/17/013",
+      "title": "Relativistic unipolar induction",
+      "authors": [
+        "M Mukherjee",
+        "R W Tucker"
+      ],
+      "journal": "Journal of Physics A: Mathematical and General",
+      "published": [
+        [
+          1989,
+          9,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0305-4470/22/17/013",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "inducti",
+        "unipola"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4006/1.3025392",
+      "title": "Experiments on Unipolar Induction",
+      "authors": [
+        "A. G. Kelly"
+      ],
+      "journal": "Physics Essays",
+      "published": [
+        [
+          1999,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.4006/1.3025392",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "inducti",
+        "unipola"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/pasj/64.3.50",
+      "title": "Peculiar Black-Hole Unipolar Induction",
+      "authors": [
+        "Isao Okamoto"
+      ],
+      "journal": "Publications of the Astronomical Society of Japan",
+      "published": [
+        [
+          2012,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.1093/pasj/64.3.50",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://academic.oup.com/pasj/article-pdf/64/3/50/61210184/pasj_64_3_50.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                12,
+                20
+              ]
+            ],
+            "date-time": "2023-12-20T00:00:00Z",
+            "timestamp": 1703030400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 4195,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/3.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "inducti",
+        "unipola"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/14786440608637294",
+      "title": "XCIII. <i>Unipolar induction</i>",
+      "authors": [
+        "E.H. Kennard"
+      ],
+      "journal": "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science",
+      "published": [
+        [
+          1912,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1080/14786440608637294",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "inducti",
+        "unipola"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

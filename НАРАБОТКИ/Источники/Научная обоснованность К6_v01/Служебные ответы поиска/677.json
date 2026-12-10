@@ -1,0 +1,154 @@
+{
+  "IDFE": "677",
+  "name": "Термокондуктометрическая измерительная ячейка",
+  "query": "Термокондуктометрическая измерительная ячейка",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.17586/1023-5086-2018-85-05-53-59",
+      "title": "Видеоинерциальная измерительная система",
+      "authors": [
+        "Д.О. Малашин",
+        "М.В. Петерсон",
+        "Р.О. Малашин"
+      ],
+      "journal": "Оптический журнал",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.17586/1023-5086-2018-85-05-53-59",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "измерит"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0033849418090085",
+      "title": "Ячейка приемника радиосвета",
+      "authors": [
+        "Ю. В. Гуляев",
+        "А. С. Дмитриев",
+        "В. В. Ицков",
+        "М. М. Петросян",
+        "А. И. Рыжов",
+        "А. В. Уваров"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0033849418090085",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ячейка"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0032816216020154",
+      "title": "Импульсная безбарьерная разрядная ячейка",
+      "authors": [
+        "В. В. Андреев",
+        "Ю. П. Пичугин"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032816216020154",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ячейка"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2018.21.46859.17115",
+      "title": "Экспериментальная ячейка приемника радиосвета",
+      "authors": [
+        "Ю.В. Гуляев",
+        "А.С. Дмитриев",
+        "В.В. Ицков",
+        "М.М. Петросян",
+        "А.И. Рыжов",
+        "А.В. Уваров"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.21.46859.17115",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "ячейка"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034564225020118",
+      "title": "КОНДЕНСАТОРНАЯ ЯЧЕЙКА С ФОРСИРОВАННЫМ ВКЛЮЧЕНИЕМ",
+      "authors": [
+        "B.E. Fridman",
+        "A.V. Vasil&apos;ev",
+        "R.S. Enikeev",
+        "A.V. Korkunov",
+        "D.E. Popkov",
+        "K.S. Sapoznikov",
+        "P.V. Tomasevic"
+      ],
+      "journal": "Приборы и техника эксперимента / Instruments and Experimental Techniques",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034564225020118",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "ячейка"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

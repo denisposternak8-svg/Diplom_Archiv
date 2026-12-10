@@ -1,0 +1,162 @@
+{
+  "IDFE": "1057",
+  "name": "Уменьшение напряженности призабойной части массива микробиологическим способом",
+  "query": "Уменьшение напряженности призабойной части массива микробиологическим способом",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25558/vostnii.2024.11.56.001",
+      "title": "НАТУРНЫЕ ИССЛЕДОВАНИЯ РАСПРЕДЕЛЕНИЯ ГАЗОВОГО ДАВЛЕНИЯ В ПРИЗАБОЙНОЙ ЧАСТИ УГОЛЬНОГО ПЛАСТА",
+      "authors": [
+        "М.С. Плаксин",
+        "Р.И. Родин",
+        "Г.В. Иванов",
+        "И.В. Радиковский"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2024,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2024.11.56.001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "призабо",
+        "части"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31241/fns.2018.15.059",
+      "title": "СТРУКТУРНЫЕ ПАРАГЕНЕЗЫ И ТЕКТОНИЧЕСКИЕ НАПРЯЖЕНИЯ ЮЖНОЙ ЧАСТИ ХИБИНСКОГО МАССИВА",
+      "authors": [
+        "А.В. Маринин",
+        "Л.А. Сим",
+        "Д.В. Жиров",
+        "И.В. Бондарь"
+      ],
+      "journal": "Труды Ферсмановской научной сессии ГИ КНЦ РАН",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.31241/fns.2018.15.059",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "массива",
+        "напряже",
+        "части"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31241/fns.2018.15.033",
+      "title": "НЕОТЕКТОНИКА ЮЖНОЙ ЧАСТИ ХИБИНСКОГО МАССИВА: РЕЗУЛЬТАТЫ КОМПЛЕКСНОЙ ИНТЕРПРЕТАЦИИ ПРОТИВОРЕЧИВЫХ ЯВЛЕНИЙ",
+      "authors": [
+        "",
+        "Д.В. Жиров",
+        "А.В. Маринин",
+        "",
+        "А.М. Жирова",
+        "",
+        "Л.А. Сим",
+        ""
+      ],
+      "journal": "Труды Ферсмановской научной сессии ГИ КНЦ РАН",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.31241/fns.2018.15.033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "массива",
+        "части"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31241/fns.2022.19.002",
+      "title": "Особенности новейшей тектоники южной части Хибинского массива по тектонофизическим данным",
+      "authors": [
+        "",
+        "Бондарь И.В",
+        "Маринин А.В",
+        ""
+      ],
+      "journal": "Труды Ферсмановской научной сессии ГИ КНЦ РАН",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31241/fns.2022.19.002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "массива",
+        "части"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26117/2079-6641-2025-53-4-105-117",
+      "title": "Измерение напряженности вертикального электротеллурического поля в разломных зонах южной части Сахалина",
+      "authors": [
+        "Н.С. Стовбун",
+        "Л.М. Богомолов"
+      ],
+      "journal": "Вестник КРАУНЦ. Физико-математические науки",
+      "published": [
+        [
+          2025,
+          12,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.26117/2079-6641-2025-53-4-105-117",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "напряже",
+        "части"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

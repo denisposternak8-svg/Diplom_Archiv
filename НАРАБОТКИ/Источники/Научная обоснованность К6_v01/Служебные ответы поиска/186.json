@@ -1,0 +1,191 @@
+{
+  "IDFE": "186",
+  "name": "Интерференция поляризованных лучей",
+  "query": "polarized light interference",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1119/1.1987296",
+      "title": "Interference with Polarized Light",
+      "authors": [
+        "S. Mallick"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1973,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1987296",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/41/4/583/11409912/583_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "interfe",
+        "light",
+        "polariz"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1986257",
+      "title": "Interference With Polarized Light",
+      "authors": [
+        "C. Pontiggia"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1971,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1986257",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/39/6/679/12131710/679_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "interfe",
+        "light",
+        "polariz"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.2342627",
+      "title": "Interference and polarized light",
+      "authors": [
+        "Seymour Charas"
+      ],
+      "journal": "The Physics Teacher",
+      "published": [
+        [
+          1988,
+          12,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.2342627",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/26/9/570/11709392/570_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "interfe",
+        "light",
+        "polariz"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1976024",
+      "title": "Interference with Polarized Light Beams",
+      "authors": [
+        "James L. Hunt",
+        "Gabriel Karl"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1970,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1976024",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/38/10/1249/12131113/1249_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "interfe",
+        "light",
+        "polariz"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1986628",
+      "title": "Interference between Elliptically Polarized Light Beams",
+      "authors": [
+        "D. Pescetti"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1972,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1986628",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/40/5/735/10114759/735_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "interfe",
+        "light",
+        "polariz"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

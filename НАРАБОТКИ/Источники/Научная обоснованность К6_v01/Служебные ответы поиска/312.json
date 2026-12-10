@@ -1,0 +1,184 @@
+{
+  "IDFE": "312",
+  "name": "Влияние электрического поля на интенсивность радикало-ре комбинационной люминесценции полупроводников",
+  "query": "Влияние электрического поля на интенсивность радикало-ре комбинационной люминесценции полупроводников",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/bf02064790",
+      "title": "Влияние молекулярной компоненты газа на выход и интенсивность радикало-рекомбинационной люминесценции",
+      "authors": [
+        "М. Д. Нуржанов",
+        "В. Ф. Харламов"
+      ],
+      "journal": "Reaction Kinetics and Catalysis Letters",
+      "published": [
+        [
+          1982,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02064790",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02064790.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1982,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1982-03-01T00:00:00Z",
+            "timestamp": 383788800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "интенси",
+        "люминес",
+        "радикал"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2021.09.51294.24",
+      "title": "Влияние электрического поля на движущийся экситон в GaAs",
+      "authors": [
+        "Д.К. Логинов",
+        "П.А. Белов",
+        "И.Я. Герловин",
+        "И.В. Игнатьев"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2021.09.51294.24",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.54503/0002-3035-2025-60.4-470",
+      "title": "Влияние электрического поля на графитовое покрытие алюминиевой фольги",
+      "authors": [
+        "Р. Н. Баласанян",
+        "Г. P. Бадалян",
+        "И. М. Григорьян",
+        "П. Г. Мужикян",
+        "Р. Б. Костанян"
+      ],
+      "journal": "Proceedings of the NAS RA: Physics",
+      "published": [
+        [
+          2025,
+          1,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.54503/0002-3035-2025-60.4-470",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044451020020042",
+      "title": "ВЛИЯНИЕ ВНЕШНЕГО ЭЛЕКТРИЧЕСКОГО ПОЛЯ НА РАСПРЕДЕЛЕНИЕ ЗАРЯДОВ И ПОЛЯ В МЕТАЛЛИЧЕСКОМ ОСТРИЕ",
+      "authors": [
+        "М.А. КОЖУШНЕР",
+        "В.С. ПОСВЯНСКИЙ",
+        "Б.В. ЛИДСКИЙ",
+        "В.Л. БОДНЕВА",
+        "Л.И. ТРАХТЕНБЕРГ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044451020020042",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0207401x19070045",
+      "title": "Влияние внешнего электрического поля на параметры плазмы нижней ионосферы",
+      "authors": [
+        "Г. В. Голубков",
+        "В. Л. Бычков",
+        "Н. В. Арделян",
+        "К. В. Космачевский",
+        "М. Г. Голубков"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0207401x19070045",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

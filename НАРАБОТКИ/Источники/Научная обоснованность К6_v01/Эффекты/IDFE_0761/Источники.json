@@ -1,0 +1,136 @@
+{
+  "IDFE": "761",
+  "name": "Эффект Молтера",
+  "text": "Эффект Молтера - эмиссия электронов в вакуум из тонкого диэлектрического слоя на проводящей подложке при наличии сильного электрического поля в слое. Для сплошных слоев причиной эффекта является автоэлектронная эмиссия из подложки в слой, \"разогрев\" электронного газа, ударная ионизация в основной части слоя. В пористых слоях эффект обусловлен лавинной ударной ионизацией в порах, являющихся центрами электронной эмиссии. Ток молтеровской эмиссии резко растет с повышением анодного напряжения. Эмиссия формируется за время 0.2-10 с и обладает свойством самоподдержания.",
+  "textInp": "Электрическое поле. Сильное. Разность потенциалов (B). Увеличение от 0 до 250 - 300 В.",
+  "textObj": "Тонкий диэлектрический слой (преимущественно из оксидов Al(2)O(3) + Cs(2)O, B(2)O(3), KCl, MgO) на проводящей подложке (из алюминия, например).",
+  "textOut": "Поток электронов. Эмиссия электронов в вакуум. Плотность потока (с**-1*м**-2).Резкое увеличение до 10**8 частиц/(с*м**2).",
+  "query": "Эффект Молтера",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0005.192501e.0080",
+      "title": "Эффект Зеемана",
+      "authors": [
+        "S.E. Frish"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1925
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0005.192501e.0080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26006/29490995_2024_16_3_7",
+      "title": "ЭФФЕКТ САДОВСКОГО",
+      "authors": [
+        "Адушкин В. В."
+      ],
+      "journal": "ДИНАМИЧЕСКИЕ ПРОЦЕССЫ В ГЕОСФЕРАХ",
+      "published": [
+        [
+          2024,
+          11,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.26006/29490995_2024_16_3_7",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0089.196605e.0147",
+      "title": "Эффект Ганна",
+      "authors": [
+        "Dzh Gann"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1966,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0089.196605e.0147",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0178.200803e.0309",
+      "title": "Эффект Сена",
+      "authors": [
+        "Борис М. Смирнов"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          2008
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0178.200803e.0309",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

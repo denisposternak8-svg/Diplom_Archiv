@@ -1,0 +1,192 @@
+{
+  "IDFE": "1184",
+  "name": "Эффект вибрационного погружения",
+  "text": "Под вибрационным погружением принято понимать внедрение твердого тела в сопротивляющуюся среду под одновременным действием постоянной и знакопеременной сил. Введение знакопеременной составляющей силы может существенно снизить постоянную составляющую силы, необходимую для эффективного погружения твердого тела в сопротивляющую среду. Это дает возможность с помощью вибрационных машин небольшой массы погружать в песчаные и глинистые грунты тела, элементы сопротивления внедрению которых во много раз превосходят силу тяжести вибрирующей системы. В случаях значительного изменения свойств грунта под действием вибрации можно добиться сниже-Н\nния энергии для погружения.",
+  "textInp": "Вход1. Силовое (механическое) воздействие. Постоянное. Сила (Н).Вход2. Силовое (механическое) воздействие. Переменное (виб рационное). Сила (Н).",
+  "textObj": "Твердое тело в контакте с сопротивляющейся твердой средой.",
+  "textOut": "Глубина погружения твердого тела.",
+  "query": "Эффект вибрационного погружения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/phys.math.1977.2.15",
+      "title": "О ЗАДАЧЕ ПОГРУЖЕНИЯ ПОЛЕЙ",
+      "authors": [
+        "A. Krjutškov"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1977,
+          1,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1977.2.15",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-2-1977-209-211_20230427185525.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1977,
+                1,
+                17
+              ]
+            ],
+            "date-time": "1977-01-17T00:00:00Z",
+            "timestamp": 222307200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "погруже"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22405/2226-8383-2025-26-2-33-48",
+      "title": "Погружения двудольных графов и нумизматика",
+      "authors": [
+        "Семеон Антонович Богатый",
+        "Сергей Федорович Грубиянов"
+      ],
+      "journal": "Чебышевский сборник",
+      "published": [
+        [
+          2025,
+          7,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.22405/2226-8383-2025-26-2-33-48",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.chebsbornik.ru/jour/article/viewFile/1958/1303",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                10
+              ]
+            ],
+            "date-time": "2025-07-10T00:00:00Z",
+            "timestamp": 1752105600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.chebsbornik.ru/jour/about/editorialPolicies#openAccessPolicy"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "погруже"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0005.192501e.0080",
+      "title": "Эффект Зеемана",
+      "authors": [
+        "S.E. Frish"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1925
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0005.192501e.0080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26006/29490995_2024_16_3_7",
+      "title": "ЭФФЕКТ САДОВСКОГО",
+      "authors": [
+        "Адушкин В. В."
+      ],
+      "journal": "ДИНАМИЧЕСКИЕ ПРОЦЕССЫ В ГЕОСФЕРАХ",
+      "published": [
+        [
+          2024,
+          11,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.26006/29490995_2024_16_3_7",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

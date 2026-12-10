@@ -1,0 +1,157 @@
+{
+  "IDFE": "1021",
+  "name": "Зависимость электрической проводимости ионно-имплантированного р-слоя на алмазе от температуры отжига",
+  "query": "Зависимость электрической проводимости ионно-имплантированного р-слоя на алмазе от температуры отжига",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25633/etn.2026.09.14",
+      "title": "Зависимость электрической проводимости жидкой фазы цементного клинкера от степени разбавления",
+      "authors": [
+        "А.Л. Даудова"
+      ],
+      "journal": "Естественные и технические науки",
+      "published": [
+        [
+          2026,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.25633/etn.2026.09.14",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "проводи",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2022.03.52172.2721-21",
+      "title": "Зависимость фотолюминесценции от температуры отжига поликристаллических слоев ZnO : Te/Si(111)",
+      "authors": [
+        "А.К. Омаев",
+        "А.М. Багамадова,",
+        "М.Е. Зобов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2022.03.52172.2721-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "отжига",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36684/118-2024-2-2-81-84",
+      "title": "ИССЛЕДОВАНИЕ ТОЛЩИНЫ ПОВЕРХНОСТНОГО СЛОЯ ЖИДКИХ МЕТАЛЛОВ И ЕЁ ЗАВИСИМОСТЬ ОТ ТЕМПЕРАТУРЫ",
+      "authors": [
+        "З.И. Дадашева",
+        "М.А. Магомерзаева",
+        "Д.С.-Х. Керимова"
+      ],
+      "journal": "Научный бюллетень Чеченского государственного университета им. А.А. Кадырова",
+      "published": [
+        [
+          2024,
+          6,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.36684/118-2024-2-2-81-84",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "слоя",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.01.51871.18998",
+      "title": "Зависимость электрической проводимости никель-саленовых полимеров от напряжения затвор-исток в электрохимическом транзисторе",
+      "authors": [
+        "E.А. Смирнова",
+        "И.А. Чепурная"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.01.51871.18998",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "проводи",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665124010058",
+      "title": "Зависимость микротвердости стекол от температуры",
+      "authors": [
+        "Юрий Станиславович Тверьянович"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665124010058",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0132-6651/article/viewFile/261831/240593",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

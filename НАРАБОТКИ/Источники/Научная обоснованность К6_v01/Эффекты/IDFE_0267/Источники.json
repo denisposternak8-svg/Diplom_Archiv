@@ -1,0 +1,150 @@
+{
+  "IDFE": "267",
+  "name": "Ионно-ионная эмиссия",
+  "text": "Ионно-ионная эмиссия - это испускание ионов (вторичных) поверхностью твердого тела при облучении ее потоком ионов (первичных). В составе вторичных ионов наблюдается отраженные первичные ионы, изменившие при отражении знак заряда (конверсия ионов), а также ионы примесных веществ облучаемой мишени.",
+  "textInp": "Поток микрочастиц. Ионный. 1.Поток частиц (с**-1). 2.Кинетическая энергия частицы (Дж). Больше энергии связи иона с поверхностью.",
+  "textObj": "Поверхность твердого тела.",
+  "textOut": "Поток микрочастиц. Ионный. Поток частиц (с**-1).",
+  "query": "Ионно-ионная эмиссия",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s036767651602023x",
+      "title": "Вторичная ионная эмиссия монокристалла GaAs при бомбардировке кластерными ионами  ",
+      "authors": [
+        "С. Н. Морозов",
+        "У. Х. Расулев"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s036767651602023x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионная",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1028096022030062",
+      "title": "Ионно-электронная эмиссия и эрозия поверхности наноструктурного никеля при высокодозном облучении ионами аргона с энергией 30 кэВ",
+      "authors": [
+        "А. М. Борисов",
+        "Е. С. Машкова",
+        "М. А. Овчинников",
+        "Р. Х. Хисамов",
+        "Р. Р. Мулюков"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1028096022030062",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионно",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0025.194103i.0379",
+      "title": "Термоионная эмиссия",
+      "authors": [
+        "G.A. Tyagunov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1941
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0025.194103i.0379",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0016.193604d.0467",
+      "title": "Вторичная электронная эмиссия",
+      "authors": [
+        "N.S. Khlebnikov",
+        "V.V. Nalimov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193604d.0467",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0016.193605e.0689",
+      "title": "Аномальная вторичная эмиссия",
+      "authors": [
+        "N.S. Khlebnikov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193605e.0689",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

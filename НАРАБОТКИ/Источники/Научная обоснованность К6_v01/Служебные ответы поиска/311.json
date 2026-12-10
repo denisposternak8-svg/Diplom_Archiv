@@ -1,0 +1,187 @@
+{
+  "IDFE": "311",
+  "name": "Температурная зависимость радиационной электропроводности диэлектриков",
+  "query": "Температурная зависимость радиационной электропроводности диэлектриков",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s2308112015030165",
+      "title": "Температурная зависимость электропроводности пленок сополимера поливинилхлорид–полиацетилен",
+      "authors": [
+        "Д. В. Власов",
+        "В. И. Крыштоб",
+        "Т. В. Власова",
+        "Л. А. Апресян",
+        "С. И. Расмагин"
+      ],
+      "journal": "Высокомолекулярные соединения А",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s2308112015030165",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v21i2.56",
+      "title": "ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ ОСЦИЛЛЯЦИЙ ПРОДОЛЬНОЙ ЭЛЕКТРОПРОВОДНОСТИ В УЗКОЗОННЫХ ПОЛУПРОВОДНИКАХ",
+      "authors": [
+        "Г. Гулямов",
+        "У.И. Эркабоев",
+        "А.Г. Гулямов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2019,
+          4,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v21i2.56",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ufj.uz/index.php/ufj/article/download/56/34",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52575/2687-0959-2022-54-3-178-185",
+      "title": "Знакопеременное магнетосопротивление и температурная зависимость электропроводности монокристаллов твердых растворов арсенида кадмия",
+      "authors": [
+        "Евгения Павловна Кочура",
+        "Александр Васильевич Борисенко",
+        "Василий Сергеевич Захвалинский",
+        "Аунг Зо Хтет"
+      ],
+      "journal": "Прикладная математика &amp; Физика",
+      "published": [
+        [
+          2022,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.52575/2687-0959-2022-54-3-178-185",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://maths-physics-journal.ru/index.php/journal/article/download/128/109",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                9,
+                30
+              ]
+            ],
+            "date-time": "2022-09-30T00:00:00Z",
+            "timestamp": 1664496000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044453719020298",
+      "title": "Температурная зависимость теплоемкости моноэтаноламина",
+      "authors": [
+        "А. В. Тюрин",
+        "И. А. Солонина",
+        "М. Н. Родникова"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044453719020298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453713050026",
+      "title": "Температурная зависимость поверхностного натяжения индия",
+      "authors": [
+        "Б. Б. Алчагиров",
+        "Р. Х. Дадашев",
+        "Ф. Ф. Дышекова",
+        "Дж. З. Элимханов"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453713050026",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

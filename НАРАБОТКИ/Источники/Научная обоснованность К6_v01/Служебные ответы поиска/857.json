@@ -1,0 +1,148 @@
+{
+  "IDFE": "857",
+  "name": "Параметрический эффект Черенкова",
+  "query": "Параметрический эффект Черенкова",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0030403413080205",
+      "title": "Параметрический эффект Допплера в кварцевом стекле",
+      "authors": [
+        "Н. В. Высотина",
+        "Н. Н. Розанов",
+        "С. Г. Алексеев",
+        "Г. М. Ермолаева",
+        "В. Б. Шилов",
+        "В. Л. Малевич",
+        "Г. В. Синицын"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413080205",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "парамет"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413060184",
+      "title": "Параметрический эффект Допплера в среде с лоренцевой дисперсией",
+      "authors": [
+        "Н. Н. Розанов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413060184",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "парамет"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403414020184",
+      "title": "Параметрический эффект Допплера при наклонном падении пробного излучения",
+      "authors": [
+        "Н. Н. Розанов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403414020184",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "парамет"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403414060233",
+      "title": "Параметрический эффект Допплера при наклонном падении излучения в кварцевом стекле",
+      "authors": [
+        "Н. В. Высотина",
+        "Н. Н. Розанов",
+        "В. Б. Шилов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403414060233",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "парамет"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s207956291601005x",
+      "title": "Эффект трансформации конуса излучения Вавилова–Черенкова при влете релятивистского электрона в слой вещества",
+      "authors": [
+        "И. А. Кищин",
+        "А. С. Кубанкин",
+        "Т. Б. Никуличева",
+        "Аль-Омари",
+        "А. В. Сотников",
+        "А. С. Старовойтов"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s207956291601005x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "черенко"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

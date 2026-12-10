@@ -1,0 +1,293 @@
+{
+  "IDFE": "110",
+  "name": "Уменьшение температуры при адиабатическом размагничиваниипарамагнетика (адиабатическое размагничивание)",
+  "query": "adiabatic demagnetization cooling",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/s10909-007-9441-7",
+      "title": "Cooling Capabilities of Adiabatic Demagnetization Refrigerators",
+      "authors": [
+        "Peter J. Shirron"
+      ],
+      "journal": "Journal of Low Temperature Physics",
+      "published": [
+        [
+          2007,
+          6,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s10909-007-9441-7",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s10909-007-9441-7.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s10909-007-9441-7.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2007,
+                6,
+                19
+              ]
+            ],
+            "date-time": "2007-06-19T00:00:00Z",
+            "timestamp": 1182211200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2007,
+                6,
+                19
+              ]
+            ],
+            "date-time": "2007-06-19T00:00:00Z",
+            "timestamp": 1182211200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "adiabat",
+        "cooling",
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0011-2275(96)90078-8",
+      "title": "Cooling by adiabatic demagnetization of copper nuclei",
+      "authors": [
+        "E.B. Osgood",
+        "J.M. Goodkind"
+      ],
+      "journal": "Cryogenics",
+      "published": [
+        [
+          1966,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0011-2275(96)90078-8",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1966-02-01T00:00:00Z",
+            "timestamp": -123552000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "adiabat",
+        "cooling",
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0011-2275(60)80021-5",
+      "title": "Cooling by Adiabatic Demagnetization of Nuclear Spins",
+      "authors": [
+        "N. Kurti"
+      ],
+      "journal": "Cryogenics",
+      "published": [
+        [
+          1960,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0011-2275(60)80021-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1960,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1960-09-01T00:00:00Z",
+            "timestamp": -294537600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "adiabat",
+        "cooling",
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3389/frqst.2025.1535581",
+      "title": "Cooling strongly self-organized particles using adiabatic demagnetization",
+      "authors": [
+        "Simon B. Jäger"
+      ],
+      "journal": "Frontiers in Quantum Science and Technology",
+      "published": [
+        [
+          2025,
+          6,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.3389/frqst.2025.1535581",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                6,
+                19
+              ]
+            ],
+            "date-time": "2025-06-19T00:00:00Z",
+            "timestamp": 1750291200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "adiabat",
+        "cooling",
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physreva.98.033607",
+      "title": "Cooling fermions in an optical lattice by adiabatic demagnetization",
+      "authors": [
+        "Anthony E. Mirasola",
+        "Michael L. Wall",
+        "Kaden R. A. Hazzard"
+      ],
+      "journal": "Physical Review A",
+      "published": [
+        [
+          2018,
+          9,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physreva.98.033607",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.aps.org/accepted/10.1103/PhysRevA.98.033607",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "unspecified"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                9,
+                24
+              ]
+            ],
+            "date-time": "2018-09-24T00:00:00Z",
+            "timestamp": 1537747200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                9,
+                24
+              ]
+            ],
+            "date-time": "2019-09-24T00:00:00Z",
+            "timestamp": 1569283200000
+          },
+          "content-version": "am",
+          "delay-in-days": 365,
+          "URL": "https://link.aps.org/licenses/aps-default-accepted-manuscript-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "adiabat",
+        "cooling",
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "IDFE": "330",
+  "name": "Влияние гидростатического давления на диэлектрическую про ницаемость сегнетоэлектриков",
+  "query": "Влияние гидростатического давления на диэлектрическую про ницаемость сегнетоэлектриков",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftp.2018.01.45315.8359",
+      "title": "Влияние гидростатического давления на статическую диэлектрическую проницаемость германия",
+      "authors": [
+        "А.М. Мусаев"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2018.01.45315.8359",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "гидрост",
+        "давлени",
+        "диэлект"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0023291219050033",
+      "title": "Влияние гидростатического давления на краевой угол сидящего пузырька",
+      "authors": [
+        "Н. Е. Есипова",
+        "А. И. Русанов",
+        "В. Д. Соболев",
+        "С. В. Ицков"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0023291219050033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "гидрост",
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37220/mit.2025.70.4.039",
+      "title": "Влияние гидростатического давления до 14 МПа на эксплуатационные характеристики LiFePO4 аккумуляторов",
+      "authors": [
+        "А.В. Дикарев",
+        "С.М. Дмитриев",
+        "В.А. Кубкин",
+        "А.В. Василенко",
+        "А.П. Абеленцев"
+      ],
+      "journal": "MORSKIE INTELLEKTUAL`NYE TEHNOLOGII)&lt;/msg&gt;",
+      "published": [
+        [
+          2025,
+          11,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.37220/mit.2025.70.4.039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "гидрост",
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0514749219010026",
+      "title": "ВЛИЯНИЕ ВЫСОКОГО ГИДРОСТАТИЧЕСКОГО ДАВЛЕНИЯ, ТЕМПЕРАТУРЫ И РАСТВОРИТЕЛЕЙ НА СКОРОСТЬ РЕАКЦИИ ДИЛЬСА-АЛЬДЕРА ФУРАНА С N-ФЕНИЛМАЛЕИНИМИДОМ",
+      "authors": [
+        "",
+        "Д.А. КОРНИЛОВ",
+        "В.Д. КИСЕЛЕВ",
+        "",
+        "О.В. АНИКИН",
+        "",
+        "А.О. КОЛЕСНИКОВА",
+        "",
+        "А.А. ШУЛЯТЬЕВ",
+        ""
+      ],
+      "journal": "Журнал Органической Химии",
+      "published": [
+        [
+          2019,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0514749219010026",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "гидрост",
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1234567822040036",
+      "title": "ВЛИЯНИЯ ГИДРОСТАТИЧЕСКОГО ДАВЛЕНИЯ НА ЭЛЕКТРОСОПРОТИВЛЕНИЕ КЕРАМИКИ LA0.8AG0.1MNO3 ВБЛИЗИ TC",
+      "authors": [
+        "А. Г. ГАМЗАТОВ",
+        "С. А. ГУДИН",
+        "Т. Р. АРСЛАНОВ",
+        "М. Н. МАРКЕЛОВА",
+        "А. Р. КАУЛЬ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567822040036",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "гидрост",
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

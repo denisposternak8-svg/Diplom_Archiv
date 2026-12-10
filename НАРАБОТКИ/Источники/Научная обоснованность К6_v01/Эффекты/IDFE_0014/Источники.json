@@ -1,0 +1,249 @@
+{
+  "IDFE": "14",
+  "name": "Электромагнитная индукция",
+  "text": "Возникновение ЭДС индукции в проводящем контуре, находящемся в переменном магнитном поле. Если контур замкнут, то в нем возникает электрический ток, называемый индукционным током. ЭДС индукции возникает и в постоянном магнитном поле, если магнитный поток через ограниченную контуром поверхность изменяется во времени, т.е. контур должен двигаться и пересекать линии магнитной индукции.",
+  "textInp": "Магнитное поле. Переменное. Постоянное. Поток магнитной индукции (Вб). Изменение.",
+  "textObj": "Проводящий контур.",
+  "textOut": "Электрическое поле. Переменное. ЭДС (В). До 10**5 В.",
+  "query": "electromagnetic induction",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/0143-0807/7/3/009",
+      "title": "Electromagnetic or electromagnetic induction?",
+      "authors": [
+        "W Gough",
+        "J P G Richards"
+      ],
+      "journal": "European Journal of Physics",
+      "published": [
+        [
+          1986,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0143-0807/7/3/009",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/165089b0",
+      "title": "Electromagnetic Induction",
+      "authors": [],
+      "journal": "Nature",
+      "published": [
+        [
+          1950,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1038/165089b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/165089b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/165089b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1950,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1950-01-01T00:00:00Z",
+            "timestamp": -631152000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1108/aeat.2001.12773aab.007",
+      "title": "Electromagnetic induction",
+      "authors": [],
+      "journal": "Aircraft Engineering and Aerospace Technology",
+      "published": [
+        [
+          2001,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1108/aeat.2001.12773aab.007",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2001,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2001-02-01T00:00:00Z",
+            "timestamp": 980985600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.emerald.com/insight/site-policies"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/ee.1949.6444777",
+      "title": "Electromagnetic induction",
+      "authors": [
+        "George I. Cohn"
+      ],
+      "journal": "Electrical Engineering",
+      "published": [
+        [
+          1949,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1109/ee.1949.6444777",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1949,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1949-05-01T00:00:00Z",
+            "timestamp": -652320000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1949,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1949-05-01T00:00:00Z",
+            "timestamp": -652320000000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1949,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1949-05-01T00:00:00Z",
+            "timestamp": -652320000000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00107516108202659",
+      "title": "Electromagnetic induction",
+      "authors": [
+        "R. R. Birss"
+      ],
+      "journal": "Contemporary Physics",
+      "published": [
+        [
+          1961,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00107516108202659",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

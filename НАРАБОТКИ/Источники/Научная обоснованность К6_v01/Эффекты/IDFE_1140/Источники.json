@@ -1,0 +1,153 @@
+{
+  "IDFE": "1140",
+  "name": "Разрушение твердых тел давильными элементами, раздвигаемымипод воздействием электродинамических сил (2)",
+  "text": "Разрушение твердых тел,например,горных пород, бетонов и т.п. за счет вводимых в пробуренное отверстие давильных элементов, раздвигаемых под воздействием электродинамических сил, создаваемых с помощью индуктора. Индуктор представляет собой два параллельно расположенных в пробуренном отверстии линейных токопровода, являющихся собственно давильными элементами, которые разделены слоем изоляции и подключены к мощному источнику импульсного тока. При пропускании через токопроводы импульса тока противоположного направления они взаимно отталкиваются, создавая разрушающее усилие.",
+  "textInp": "Вход. Электрический ток. Импульсный. Сила тока (А).",
+  "textObj": "Твердое тело, например, горная порода, бетон и т.п.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Увеличение выше предела прочности твердого тела.",
+  "query": "Разрушение твердых тел давильными элементами, раздвигаемымипод воздействием электродинамических сил (2)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22184/2499-9407.2020.21.4.54.55",
+      "title": "РАЗРУШЕНИЕ МОНОКРИСТАЛЛА ПОД ВОЗДЕЙСТВИЕМ ТОКА",
+      "authors": [
+        "М. Пахомов",
+        "В. Столяров"
+      ],
+      "journal": "STANKOINSTRUMENT Russia",
+      "published": [
+        [
+          2020,
+          11,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.22184/2499-9407.2020.21.4.54.55",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0063.195712m.0861",
+      "title": "Квантовая теория твердых тел",
+      "authors": [
+        "A.G. Samoilovich"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0063.195712m.0861",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0023.194002a.0089",
+      "title": "Современная теория твердых тел",
+      "authors": [
+        "F. Seitz",
+        "R.P. Jones"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1940
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0023.194002a.0089",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0023.194003c.0293",
+      "title": "Современная теория твердых тел",
+      "authors": [
+        "F. Seitz",
+        "R.P. Jones"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1940
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0023.194003c.0293",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0112.197404i.0731",
+      "title": "Механика твердых деформируемых тел",
+      "authors": [
+        "I.A. Zhilin",
+        "A.I. Lur'e"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1974
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0112.197404i.0731",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

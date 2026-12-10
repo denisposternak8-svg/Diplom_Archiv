@@ -1,0 +1,158 @@
+{
+  "IDFE": "556",
+  "name": "Влияние напряженности электрического поля на величину шума вполупроводниках",
+  "query": "Влияние напряженности электрического поля на величину шума вполупроводниках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0016794013040159",
+      "title": "Влияние конвективного генератора на суточный ход напряженности электрического поля в приземной атмосфере на Камчатке",
+      "authors": [
+        "С. Э. Смирнов"
+      ],
+      "journal": "Геомагнетизм и аэрономия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0016794013040159",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "напряже",
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25699/sssb.2025.62.4.014",
+      "title": "ВЛИЯНИЕ РАЗМЕРОВ ЧУВСТВИТЕЛЬНЫХ ЭЛЕМЕНТОВ СДВОЕННЫХ СФЕРИЧЕСКИХ ДАТЧИКОВ НАПРЯЖЕННОСТИ ЭЛЕКТРИЧЕСКОГО ПОЛЯ НА ПОГРЕШНОСТЬ ИЗМЕРЕНИЯ",
+      "authors": [
+        "С.В. Бирюков",
+        "Ю.И. Привалова"
+      ],
+      "journal": "Южно-Сибирский научный вестник",
+      "published": [
+        [
+          2025,
+          8,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.25699/sssb.2025.62.4.014",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "напряже",
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292115030014",
+      "title": "Влияние неоднородностей концентрации плазмы и электрического поля на генерацию электростатического шума в авроральной зоне",
+      "authors": [
+        "А. А. Чернышов",
+        "А. А. Ильясов",
+        "М. М. Могилевский",
+        "И. В. Головчанская",
+        "Б. В. Козелов"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292115030014",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "шума",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2021.09.51294.24",
+      "title": "Влияние электрического поля на движущийся экситон в GaAs",
+      "authors": [
+        "Д.К. Логинов",
+        "П.А. Белов",
+        "И.Я. Герловин",
+        "И.В. Игнатьев"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2021.09.51294.24",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15827/0236-235x.115.187-191",
+      "title": "Влияние внешних дестабилизирующих факторов на величину низкочастотного шума интегральных схем",
+      "authors": [
+        "М.И. Горлов",
+        "M.I. Gorlov",
+        "Д.М. Жуков",
+        "D.M. Zhukov"
+      ],
+      "journal": "Международный журнал \"Программные продукты и системы\"; International journal \"Programmnye produkty i sistemy\"",
+      "published": [
+        [
+          2016,
+          8,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.15827/0236-235x.115.187-191",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "величин",
+        "шума"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

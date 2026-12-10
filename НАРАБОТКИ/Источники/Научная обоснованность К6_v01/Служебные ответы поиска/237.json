@@ -1,0 +1,154 @@
+{
+  "IDFE": "237",
+  "name": "Влияние температуры на предел текучести металлов и сплавов",
+  "query": "Влияние температуры на предел текучести металлов и сплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/jtf.2017.05.44458.1948",
+      "title": "Влияние зон Гинье--Престона на динамический предел текучести сплавов при ударно-волновом нагружении",
+      "authors": [
+        "В.В. Малашенко"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2017.05.44458.1948",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "предел",
+        "сплавов",
+        "текучес"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2021.12.51667.148",
+      "title": "Влияние гигантской магнитострикции на динамический предел текучести в условиях высокоскоростной деформации",
+      "authors": [
+        "В.В. Малашенко"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.12.51667.148",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "предел",
+        "текучес"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2020.18.50001.18399",
+      "title": "Влияние коллективных эффектов на концентрационную зависимость предела текучести сплавов при высокоэнергетических воздействиях",
+      "authors": [
+        "В.В. Малашенко"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2020.18.50001.18399",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сплавов",
+        "текучес"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.1811-1416.2022.04.011",
+      "title": "ВЛИЯНИЕ ПЕРЕХОДНЫХ МЕТАЛЛОВ НА МИКРОСТРУКТУРНУЮ КОМПОЗИЦИЮ АЛЮМИНИЕВЫХ СПЛАВОВ В ЛИТОМ СОСТОЯНИИ",
+      "authors": [
+        "Зорин, И.А.",
+        "Дриц, А.М.",
+        "Арышенский, Е.В.",
+        "Коновалов, С.В.",
+        "Гречников, Ф.В.",
+        "Комаров, В.С."
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2022,
+          12,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2022.04.011",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "металло",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2022.01.51852.165-21",
+      "title": "Влияние редкоземельных металлов на стеклообразующую способность и кристаллизацию аморфных сплавов CoFeSiBNb",
+      "authors": [
+        "Б.А. Русанов",
+        "В.Е. Сидоров",
+        "P. Svec",
+        "D. Janickovic",
+        "В.И. Ладьянов",
+        "С.А. Петрова",
+        "А.А. Сабирзянов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2022.01.51852.165-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "металло",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

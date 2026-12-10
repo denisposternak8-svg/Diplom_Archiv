@@ -1,0 +1,136 @@
+{
+  "IDFE": "744",
+  "name": "Продольный эффект Hернста-Эттингсхаузена",
+  "text": "Продольный эффект Hернста-Эттингсхаузена - возникновение электрического поля вдоль градиента температуры в проводнике в поперечном магнитном поле. Hапряженность электрического поля Е, магнитного поля H и гра диента температуры связаны соотношением: Е = N*a*H**2*gradT, где N - коэффициент Hернста-Эттингсхаузена, а - коэффициент термоэдс неравномерно нагретого проводника. N зависит от механизма рассеяния носителей заряда. В металлах величина N мала (N порядка k*T/E(F)<<1, где k - постоянная Больцмана, Т - термодинамическая температура, Е(F) - энергия уровня Ферми); в полупроводниках с двумя типами носителей заряда N порядка Е(g)/kT (Е(g) - ширина запрещенной зоны проводника). При низких температурах N может увеличиваться за счет увлечения электронов фононами. Если электроны с разными энергиями имеют одинаковое время свободного пробега, эффект исчезает (N=0). В сильных магнитных полях отмечается \"насыщение\" термоэлектрического поля. Эффект Hернста-Эттингсхаузена обусловлен искривлением траектории носителей заряда в магнитном поле, которое уменьшает длину свободного пробега носителей в направлении градиента температуры и меняет роль быстрых и медленных носителей в переносе энергии. В ферромагнитных металлах эффект Hернста-Эттингсхаузена имеет особенности, связанные с наличием спонтанной намагниченности.",
+  "textInp": "Вход 1. Градиент температуры в проводнике (К/м).Вход 2. Магнитное поле. Постоянное. Однородное. Перпендику лярно градиенту температуры. Hапряженность магнит ного поля (А/м). Увеличение.",
+  "textObj": "Металлический проводник, полупроводник.",
+  "textOut": "Электрическое поле. Постоянное. Вдоль градиента температуры. Hапряженность электрического поля (В/ы). Увеличение донасыщения.",
+  "query": "Продольный эффект Hернста-Эттингсхаузена",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0005.192501e.0080",
+      "title": "Эффект Зеемана",
+      "authors": [
+        "S.E. Frish"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1925
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0005.192501e.0080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26006/29490995_2024_16_3_7",
+      "title": "ЭФФЕКТ САДОВСКОГО",
+      "authors": [
+        "Адушкин В. В."
+      ],
+      "journal": "ДИНАМИЧЕСКИЕ ПРОЦЕССЫ В ГЕОСФЕРАХ",
+      "published": [
+        [
+          2024,
+          11,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.26006/29490995_2024_16_3_7",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0089.196605e.0147",
+      "title": "Эффект Ганна",
+      "authors": [
+        "Dzh Gann"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1966,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0089.196605e.0147",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0178.200803e.0309",
+      "title": "Эффект Сена",
+      "authors": [
+        "Борис М. Смирнов"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          2008
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0178.200803e.0309",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

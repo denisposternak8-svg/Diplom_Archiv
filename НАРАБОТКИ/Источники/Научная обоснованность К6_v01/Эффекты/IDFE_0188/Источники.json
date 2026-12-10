@@ -1,0 +1,153 @@
+{
+  "IDFE": "188",
+  "name": "Колебания жидкости в сообщающихся сосудах",
+  "text": "В состоянии покоя уровень жидкости в U-образной трубке в обоих коленах одинаков. Если нарушить равновесие (сообщить толчок),то уровень жидкости будет колебаться около положения равновесия. Роль восстанавливающей силы играет сила тяжести неуравновешенного столбика жидкости, стремящаяся возвратить уровень к равновесному положению.",
+  "textInp": "Гравитационное поле. Однородное. Постоянное. Напряженностьгравитационного поля (Н/кг).",
+  "textObj": "Жидкость в сообщающихся сосудах.",
+  "textOut": "Перемещение (м). Периодическое колебание.",
+  "query": "Колебания жидкости в сообщающихся сосудах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s2686740020040124",
+      "title": "НЕЛИНЕЙНЫЕ КОЛЕБАНИЯ ЦЕПОЧКИ МАСС В ЖИДКОСТИ",
+      "authors": [
+        "О. В. Руденко"
+      ],
+      "journal": "Доклады Российской академии наук. Физика, технические науки",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2686740020040124",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "колебан"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0568528122040053",
+      "title": "КОЛЕБАНИЯ ЖИДКОСТИ В СОСУДЕ С ТРЕУГОЛЬНЫМ ОСНОВАНИЕМ",
+      "authors": [],
+      "journal": "Известия Российской академии наук. Механика жидкости и газа",
+      "published": [
+        [
+          2022,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0568528122040053",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "колебан"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0568528122010029",
+      "title": "КОЛЕБАНИЯ В ЖИДКОСТИ ПЛАСТИН С РЕБРАМИ ЖЕСТКОСТИ",
+      "authors": [
+        "В. А. Бужинский",
+        "Д. А. Петряхин",
+        "Е. В. Соломонов"
+      ],
+      "journal": "Известия Российской академии наук. Механика жидкости и газа",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0568528122010029",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "колебан"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-02-2024-524",
+      "title": "Колебания струны на свободной поверхности жидкости в баке",
+      "authors": [
+        "А.А. Пожалостин",
+        "Д.А. Гончаров",
+        "А.В. Паншина"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-02-2024-524",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидкост",
+        "колебан"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21662/mfs2023.4.089",
+      "title": "Свободные колебания стратифицированной вращающейся жидкости в цилиндрической полости",
+      "authors": [
+        "",
+        "Наинг У Ян"
+      ],
+      "journal": "Multiphase Systems",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21662/mfs2023.4.089",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "колебан"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T02"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

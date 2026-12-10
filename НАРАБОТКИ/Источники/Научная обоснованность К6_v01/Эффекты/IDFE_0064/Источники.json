@@ -1,0 +1,172 @@
+{
+  "IDFE": "64",
+  "name": "Изменение температуры в изохорном процессе в зависимости от подводимого количества теплоты",
+  "text": "В изохорном процессе, протекающем в газе с постоянной мас сой, при сообщении газу некоторого количества теплоты про исходит изменение его внутренней энергии, в результате чего температура газа повышается. Связь температуры газа и под водимого количества теплоты выражается соотношением: dQ=mС*dT, где dQ и dT - соответственно сообщаемое количест во теплоты и изменение температуры газа, m - масса газа, С - удельная теплоемкость газа при постоянном объеме.",
+  "textInp": "Количество теплоты (Дж).Увеличение.",
+  "textObj": "Газ, масса и объем которого постоянны.",
+  "textOut": "Изменение температуры (К).Увеличение от температуры конден сации до температуры ионизации.",
+  "query": "Изменение температуры в изохорном процессе в зависимости от подводимого количества теплоты",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.37816/2713-0789-2021-1-2-81-90",
+      "title": "Изменение теплоты сгорания древесных пеллет в зависимости от степени их торрефикации",
+      "authors": [
+        "Юлия Геллер",
+        "Евгений Ходяшов"
+      ],
+      "journal": "Industrial processes and technologies",
+      "published": [
+        [
+          2021,
+          12,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.37816/2713-0789-2021-1-2-81-90",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ojs.iptjournal.org/index.php/ipt/article/download/15/21",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "зависим",
+        "изменен",
+        "теплоты"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044457x13120064",
+      "title": "Способ аппроксимации зависимости изобарной теплоемкости от температуры",
+      "authors": [
+        "В. А. Бычинский",
+        "А. А. Тупицын",
+        "А. В. Мухетдинова",
+        "К. В. Чудненко",
+        "С. В. Фомичев",
+        "В. А. Кренев"
+      ],
+      "journal": "Журнал неорганической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044457x13120064",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s2686953520060047",
+      "title": "Специфика зависимости скорости реакций горения газов от температуры",
+      "authors": [
+        "В. В. Азатян"
+      ],
+      "journal": "Доклады Российской академии наук. Химия, науки о материалах",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2686953520060047",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040364415010093",
+      "title": "Экспериментальное определение зависимости коэффициента теплопроводности стали от температуры",
+      "authors": [
+        "М. В. Ильичев",
+        "В. Б. Мордынский",
+        "Д. В. Терешонок",
+        "А. С. Тюфтяев",
+        "С. Е. Чикунов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364415010093",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030157416040031",
+      "title": "Изменение интенсивности размножения двух видов копепод рода<i>Pseudocalanus</i>в Белом море в зависимости от температуры",
+      "authors": [
+        "Е. А. Ершова",
+        "К. Н. Кособокова",
+        "О. В. Воробьева"
+      ],
+      "journal": "Океанология",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030157416040031",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "изменен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

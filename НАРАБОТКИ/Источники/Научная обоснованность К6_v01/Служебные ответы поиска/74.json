@@ -1,0 +1,244 @@
+{
+  "IDFE": "74",
+  "name": "Зависимость силы трения скольжения от скорости",
+  "query": "sliding friction velocity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/physreve.68.066118",
+      "title": "Friction in the zero sliding velocity limit",
+      "authors": [
+        "C. Daly",
+        "J. Zhang",
+        "J. B. Sokoloff"
+      ],
+      "journal": "Physical Review E",
+      "published": [
+        [
+          2003,
+          12,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physreve.68.066118",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                12,
+                30
+              ]
+            ],
+            "date-time": "2003-12-30T00:00:00Z",
+            "timestamp": 1072742400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "frictio",
+        "sliding",
+        "velocit"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4106/jsse.9.214",
+      "title": "Dynamic Friction Resistance of Snow and Sliding Velocity",
+      "authors": [
+        "Masajiro Abe",
+        "Hiroshi Ito",
+        "Katsumi Ueda",
+        "Hiroshi Aoyagi",
+        "Takashi Nishimura"
+      ],
+      "journal": "Journal of Snow Engineering of Japan",
+      "published": [
+        [
+          1993
+        ]
+      ],
+      "url": "https://doi.org/10.4106/jsse.9.214",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "frictio",
+        "sliding",
+        "velocit"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1504/ijmsi.2007.013872",
+      "title": "Characterisations of friction force and sliding velocity in nano-scale interfacial friction",
+      "authors": [
+        "Liao Ningbo",
+        "Yang Ping"
+      ],
+      "journal": "International Journal of Materials and Structural Integrity",
+      "published": [
+        [
+          2007
+        ]
+      ],
+      "url": "https://doi.org/10.1504/ijmsi.2007.013872",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "frictio",
+        "sliding",
+        "velocit"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.wear.2013.06.027",
+      "title": "Moisture effect on velocity dependence of sliding friction in brake friction materials",
+      "authors": [
+        "Wan Kyu Lee",
+        "Ho Jang"
+      ],
+      "journal": "Wear",
+      "published": [
+        [
+          2013,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.wear.2013.06.027",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2013-08-01T00:00:00Z",
+            "timestamp": 1375315200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "frictio",
+        "sliding",
+        "velocit"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.triboint.2021.107133",
+      "title": "Nanoscale dry friction: Dependence on load and sliding velocity",
+      "authors": [
+        "Marek Weiss",
+        "Łukasz Majchrzycki",
+        "Ewelina Borkowska",
+        "Michał Cichomski",
+        "Arkadiusz Ptak"
+      ],
+      "journal": "Tribology International",
+      "published": [
+        [
+          2021,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.triboint.2021.107133",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2021-10-01T00:00:00Z",
+            "timestamp": 1633046400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2021-10-01T00:00:00Z",
+            "timestamp": 1633046400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                6,
+                11
+              ]
+            ],
+            "date-time": "2021-06-11T00:00:00Z",
+            "timestamp": 1623369600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "frictio",
+        "sliding",
+        "velocit"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

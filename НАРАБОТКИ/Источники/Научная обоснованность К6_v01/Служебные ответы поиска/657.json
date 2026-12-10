@@ -1,0 +1,149 @@
+{
+  "IDFE": "657",
+  "name": "Акустическая эмиссия(1)",
+  "query": "Акустическая эмиссия(1)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0015323014100040",
+      "title": "Акустическая эмиссия в техническом титане после барокриодеформирования",
+      "authors": [
+        "Е. В. Черняева",
+        "П. А. Хаймович",
+        "Н. А. Шульгин"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014100040",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.1811-1416.2020.01.019",
+      "title": "АКУСТИЧЕСКАЯ ЭМИССИЯ ПРИ ПЛАСТИЧЕСКОЙ ДЕФОРМАЦИИ ОЛОВЯННО-СВИНЦОВЫХ СПЛАВОВ",
+      "authors": [
+        "Д.С. Салита",
+        "В.В. Поляков"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2020,
+          5,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2020.01.019",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "акустич",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.1811-1416.2019.04.010",
+      "title": "АКУСТИЧЕСКАЯ ЭМИССИЯ ПРИ ПЛАСТИЧЕСКОЙ ДЕФОРМАЦИИ ЭВТЕКТИЧЕСКОГО СПЛАВА Pb–Sn",
+      "authors": [
+        "Д.С. Салита",
+        "В.В. Поляков"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2020,
+          1,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2019.04.010",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "акустич",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.08.44757.457",
+      "title": "Акустическая эмиссия при взаимодействии скользящей дислокации с точечными препятствиями",
+      "authors": [
+        "В.В. Благовещенский",
+        "И.Г. Панин"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.08.44757.457",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "акустич",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676516010063",
+      "title": "Акустическая эмиссия сверхкоротких лазерных импульсов в воздухе и аэрозоле",
+      "authors": [
+        "Н. Н. Бочкарев"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676516010063",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

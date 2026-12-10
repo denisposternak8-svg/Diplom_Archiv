@@ -1,0 +1,153 @@
+{
+  "IDFE": "721",
+  "name": "Мембранный потенциал течения",
+  "query": "Мембранный потенциал течения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0233475513040087",
+      "title": "Мембранный потенциал нейронов таламуса новорожденных крысят",
+      "authors": [
+        "А. В. Яковлев",
+        "К. С. Королева",
+        "Ф. Ф. Валиуллина",
+        "Р. Н. Хазипов"
+      ],
+      "journal": "Биологические мембраны: Журнал мембранной и клеточной биологии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0233475513040087",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "мембран",
+        "потенци"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0006302919030104",
+      "title": "СОВМЕСТНОЕ ВЛИЯНИЕ ГЛЮКОЗЫ И β-ГИДРОКСИБУТИРАТА НА МЕМБРАННЫЙ ПОТЕНЦИАЛ ВНУТРИСИНАПТОСОМАЛЬНЫХ МИТОХОНДРИЙ",
+      "authors": [
+        "",
+        "ДУБОВСКАЯ Т.Г.",
+        "ГРИНЕВИЧ С.В.",
+        "",
+        "ФЕДОРОВИЧ С.В.",
+        ""
+      ],
+      "journal": "Биофизика",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0006302919030104",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "мембран",
+        "потенци"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2021.24.51794.18970",
+      "title": "Акустоэлектрический преобразователь на основе электрокинетического явления потенциал течения",
+      "authors": [
+        "Б.П. Шарфарец",
+        "С.П. Дмитриев",
+        "В.Е. Курочкин",
+        "Ф.Ф. Легуша"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2021.24.51794.18970",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "потенци",
+        "течения"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s1027813316040154",
+      "title": "Влияние альфа-токоферола и Н\n            <sub>\n              2\n            </sub>\n            О\n            <sub>\n              2\n            </sub>\n            на мембранный потенциал митохондрий и отношение Bax/Bcl-xL в клетках РС12",
+      "authors": [
+        "Ю. А. Власова",
+        "И. О. Захарова",
+        "Н. Ф. Аврова"
+      ],
+      "journal": "Нейрохимия",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s1027813316040154",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "мембран",
+        "потенци"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044461818070071",
+      "title": "ЦИНК-БРОМНЫЙ ЩЕЛОЧНО-СОЛЕВОЙ МЕМБРАННЫЙ ХИМИЧЕСКИЙ ИСТОЧНИК ТОКА",
+      "authors": [
+        "",
+        "Д.Ю. ТУРАЕВ"
+      ],
+      "journal": "Журнал прикладной химии",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044461818070071",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "мембран"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

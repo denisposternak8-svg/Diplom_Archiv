@@ -1,0 +1,172 @@
+{
+  "IDFE": "539",
+  "name": "Ультразвуковой электропластический эффект",
+  "text": "Ультразвуковой электропластический эффект - повышение пластичности металла при прямом (нетепловом) действии в зоне деформации электрического тока большой плотности и ультразвука. При комбинированном воздействии на труднодеформируемые металлы и сплавы снижаются усилия прокатки, изменяется предел прочности, увеличивается степень единичного обжатия (отношение разности исходной и конечной толщины заготовки к ее исходной толщине).",
+  "textInp": "Вход1: Электрический ток. Постоянный, переменный. Плотностьэлектрического тока (А/м**2).Вход2: Упругие (акустические) волны. Ультразвук. Частотаколебаний (Гц).",
+  "textObj": "Металлы, сплавы.",
+  "textOut": "Пластическая деформация. Относительная деформация (безразмерная величина). Увеличение.",
+  "query": "Ультразвуковой электропластический эффект",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.30906/mitom.2026.4.25-31",
+      "title": "Электропластический эффект в оловянно-фосфористой бронзе",
+      "authors": [
+        "Михаил Андреевич Пахомов",
+        "Георгий Георгиевич Савенков",
+        "Михаил Сергеевич Смаковский",
+        "Владимир Владимирович Столяров"
+      ],
+      "journal": "Металловедение и термическая обработка металлов",
+      "published": [
+        [
+          2026,
+          5,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.30906/mitom.2026.4.25-31",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://mitom.folium.ru/index.php/mitom/article/viewFile/2032/1046",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/2499-9407.2022.27.2.66.72",
+      "title": "Электропластический эффект в крупнозернистом и ультрамелкозернистом титане",
+      "authors": [
+        "В.В. Столяров",
+        "М.С. Смаковский"
+      ],
+      "journal": "STANKOINSTRUMENT Russia",
+      "published": [
+        [
+          2022,
+          5,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.22184/2499-9407.2022.27.2.66.72",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676515090203",
+      "title": "Электропластический эффект и фазовые превращения в аморфных и нанокристаллических сплавах под влиянием растяжения с током",
+      "authors": [
+        "В. В. Столяров"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676515090203",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0002337x23110052",
+      "title": "Эффект ультразвуковой обработки мембранной фольги сплава Pd–4 ат. % In–1 ат. % Ru: сорбция и водородопроницаемость",
+      "authors": [
+        "В. М. Иевлев",
+        "К. А. Солнцев",
+        "С. В. Горбунов",
+        "Н. Р. Рошан",
+        "В. С. Касьянов",
+        "Н. Б. Морозова",
+        "А. И. Донцов"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2023,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002337x23110052",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0002-337X/article/viewFile/252410/230570",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0026898418040067",
+      "title": "Ультразвуковой футпринтинг",
+      "authors": [
+        "С. Л. Гроховский"
+      ],
+      "journal": "Молекулярная биология",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0026898418040067",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

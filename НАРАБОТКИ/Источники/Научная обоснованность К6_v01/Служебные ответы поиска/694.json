@@ -1,0 +1,153 @@
+{
+  "IDFE": "694",
+  "name": "Капиллярная контракция",
+  "query": "Капиллярная контракция",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.18411/trnio-12-2023-860",
+      "title": "Капиллярная вода в почве",
+      "authors": [
+        "П.А. Бражицкая",
+        "Ю.С. Попова"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-12-2023-860",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "капилля"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/10.22184/1993-8578.2025.18.1.40.46",
+      "title": "СКАНИРУЮЩАЯ КАПИЛЛЯРНАЯ МИКРОСКОПИЯ КЛЕТОК ФИБРОСАРКОМЫ",
+      "authors": [
+        "А.И. Ахметова",
+        "Т.О. Советников",
+        "А.Д. Терентьев",
+        "И.В. Яминский"
+      ],
+      "journal": "Nanoindustry Russia",
+      "published": [
+        [
+          2025,
+          2,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.22184/10.22184/1993-8578.2025.18.1.40.46",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "капилля"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2021.11.51647.19-21",
+      "title": "Фокусирующая капиллярная и пористая рентгеновская оптика",
+      "authors": [
+        "В.В. Лидер"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2021.11.51647.19-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "капилля"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-8578.2022.15.3-4.168.173",
+      "title": "СКАНИРУЮЩАЯ КАПИЛЛЯРНАЯ МИКРОСКОПИЯ: ВИЗУАЛИЗАЦИЯ ОПУХОЛЕВЫХ КЛЕТОК",
+      "authors": [
+        "И.В. Яминский",
+        "А.И. Ахметова",
+        "Т.О. Советников",
+        "М.А. Тихомирова",
+        "Шуанг Янг"
+      ],
+      "journal": "Nanoindustry Russia",
+      "published": [
+        [
+          2022,
+          6,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-8578.2022.15.3-4.168.173",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "капилля"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-8578.2024.17.6.364.370",
+      "title": "СКАНИРУЮЩАЯ КАПИЛЛЯРНАЯ МИКРОСКОПИЯ ДЛЯ БИОЛОГИЧЕСКИХ ПРИМЕНЕНИЙ",
+      "authors": [
+        "А.И. Ахметова",
+        "А.Д. Терентьев",
+        "А.И. Федосеев",
+        "Д.И. Яминский",
+        "И.В. Яминский"
+      ],
+      "journal": "Nanoindustry Russia",
+      "published": [
+        [
+          2024,
+          9,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-8578.2024.17.6.364.370",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "капилля"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

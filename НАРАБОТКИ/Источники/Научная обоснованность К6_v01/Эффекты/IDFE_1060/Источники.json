@@ -1,0 +1,151 @@
+{
+  "IDFE": "1060",
+  "name": "Устранение накопления напряжений в горных массивах с помощьюизолирующего слоя",
+  "text": "Установлено, что влага из рудничной атмосферы, конденсируясь в трещинах горных пород, уплотняется в диссипативные структуры, что приводит к резкому увеличению давления в них до десятков мегапаскалей. Для предотвращения этого явления предложен следующий способ. По контуру выработки по всей площади ее поверхности создают изолирующий водогазонепроницаемый слой. Изолирующий слой может быть создан за счет использования вяжущих веществ, отверждаемых полимерных композиций, смол, битума, гудрона в смеси с отвердителем, формалином и катализатором - раствором щелочи.",
+  "textInp": "Поток вещества. Жидкость. Массовый расход (кг/с).",
+  "textObj": "Прочные монолитные породы.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Уменьшение.",
+  "query": "Устранение накопления напряжений в горных массивах с помощьюизолирующего слоя",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21455/si2025.3-4",
+      "title": "Реконструкция пластовых напряжений в массивах горных пород на нефтяном месторождении Республики Татарстан в рамках слоистой модели",
+      "authors": [],
+      "journal": "СЕЙСМИЧЕСКИЕ ПРИБОРЫ",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.21455/si2025.3-4",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "массива",
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21455/std2017.2-3",
+      "title": "Разведка пьезоэлектрических и полиметаллических ископаемых в массивах горных пород",
+      "authors": [],
+      "journal": "НАУКА И ТЕХНОЛОГИЧЕСКИЕ РАЗРАБОТКИ",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21455/std2017.2-3",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "массива"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0002333718060042",
+      "title": "О распределении напряжений в слоистом массиве горных пород",
+      "authors": [
+        "Н. В. Дубиня",
+        "А. Н. Галыбин"
+      ],
+      "journal": "Физика Земли",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0002333718060042",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25635/2313-1586.2023.01.054",
+      "title": "МЕТОДЫ ОПРЕДЕЛЕНИЯ ПЕРВОНАЧАЛЬНЫХ НАПРЯЖЕНИЙ МАССИВА ГОРНЫХ ПОРОД НАТУРНЫМИ ИЗМЕРЕНИЯМИ",
+      "authors": [
+        "С.В. Сентябов",
+        "Д.В. Карамнов"
+      ],
+      "journal": "Проблемы недропользования",
+      "published": [
+        [
+          2023,
+          4,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.25635/2313-1586.2023.01.054",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "массива",
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25635/2313-1586.2022.01.025",
+      "title": "КОМПЬЮТЕРНОЕ МОДЕЛИРОВАНИЕ НАЧАЛЬНОГО ПОЛЯ НАПРЯЖЕНИЙ ДЛЯ ПРОГНОЗИРОВАНИЯ ГОРНЫХ УДАРОВ",
+      "authors": [
+        "Александр Сергеевич Пугач"
+      ],
+      "journal": "Проблемы недропользования",
+      "published": [
+        [
+          2022,
+          6,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.25635/2313-1586.2022.01.025",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

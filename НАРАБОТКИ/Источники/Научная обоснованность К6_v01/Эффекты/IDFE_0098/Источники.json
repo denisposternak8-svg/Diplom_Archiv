@@ -1,0 +1,272 @@
+{
+  "IDFE": "98",
+  "name": "Барометрическая формула",
+  "text": "Атмосферное давление обусловлено весом вышележащих сло ев газа.По этой причине давление газа в гравитационном поле уменьшается с увеличением высоты и, следовательно, с увели чением разности потенциалов этого поля.При выполнении ряда условий зависимость давления газа от высоты (от условно принятого за нуль уровня) носит экспоненциальный характер.",
+  "textInp": "Гравитационное поле.Разность потенциалов гравитационного поля (Дж/кг).",
+  "textObj": "Газ.",
+  "textOut": "Давление (Па).От 1 до 10**5 Па.",
+  "query": "barometric formula",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1119/1.18555",
+      "title": "On the barometric formula",
+      "authors": [
+        "Mário N. Berberan-Santos",
+        "Evgeny N. Bodunov",
+        "Lionello Pogliani"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1997,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.18555",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/65/5/404/10115551/404_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "baromet",
+        "formula"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0305-4470/5/1/001",
+      "title": "A barometric formula in relativistic magnetohydrodynamics",
+      "authors": [
+        "C D Ciubotariu"
+      ],
+      "journal": "Journal of Physics A: General Physics",
+      "published": [
+        [
+          1972,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0305-4470/5/1/001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "baromet",
+        "formula"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/1742-6596/2131/2/022053",
+      "title": "Barometric formula for non-isothermal atmosphere",
+      "authors": [
+        "E N Bodunov",
+        "GG Khokhlov"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "published": [
+        [
+          2021,
+          12,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1742-6596/2131/2/022053",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1742-6596/2131/2/022053/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1742-6596/2131/2/022053/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1742-6596/2131/2/022053/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2021-12-01T00:00:00Z",
+            "timestamp": 1638316800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/3.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2021-12-01T00:00:00Z",
+            "timestamp": 1638316800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "baromet",
+        "formula"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1770166",
+      "title": "Simple and Accurate Formula for Barometric Corrections",
+      "authors": [
+        "L. Cintra do Prado"
+      ],
+      "journal": "Review of Scientific Instruments",
+      "published": [
+        [
+          1943,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1770166",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/rsi/article-pdf/14/7/221/19003392/221_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "baromet",
+        "formula"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s10511-020-09660-1",
+      "title": "Barometric Formula for Ultrarelativistic Degenerate Fermi-Gases",
+      "authors": [
+        "A. E. Dubinov"
+      ],
+      "journal": "Astrophysics",
+      "published": [
+        [
+          2020,
+          11,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s10511-020-09660-1",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s10511-020-09660-1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s10511-020-09660-1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                11,
+                14
+              ]
+            ],
+            "date-time": "2020-11-14T00:00:00Z",
+            "timestamp": 1605312000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                11,
+                14
+              ]
+            ],
+            "date-time": "2020-11-14T00:00:00Z",
+            "timestamp": 1605312000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "baromet",
+        "formula"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

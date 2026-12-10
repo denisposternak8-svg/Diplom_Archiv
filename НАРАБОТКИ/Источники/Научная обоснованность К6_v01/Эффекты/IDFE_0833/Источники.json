@@ -1,0 +1,145 @@
+{
+  "IDFE": "833",
+  "name": "Явление электрогирации в кристаллах",
+  "text": "Электрогирация - возникновение или изменение естественноН\nсуществующей оптической активности в кристаллах под действи-Н\nем внешнего электрического поля. Электрогирация обусловленаН\nдействием электрического поля на структуру кристалла и егоН\nэлектронные состояния. Линейно-поляризованный свет, падающийН\nна кристалл, при приложении электрического поля к кристаллуН\nпревращается в циркулярно- или эллиптически-поляризован-Н\nный; одновременно происходит его двойное лучепреломле-Н\nние. Электрогирация бывает линейной, при которой оптическаяН\nактивность пропорциональна напряженности электрического поляН\nи квадратичной.",
+  "textInp": "Вход1. Электромагнитное излучение. Линейно-поляризованноевидимое (свет), лазерное. Длина волны (м).Вход2. Электрическое поле. Hапряженность электрическогополя (В/м). Увеличение.",
+  "textObj": "Все классы кристаллов кроме классов m, 3m, 432, напри-Н\nмер, ряд диэлектрических и полупроводниковых кристаллов:Н\nLiJO(3) , PbMoO(4), Pb(5)Ge(3)O(11) и др. Н",
+  "textOut": "Электромагнитное излучение. Циркулярно-поляризованное,эллиптически-поляризованное, видимое (свет), лазерное. Уголповорота плоскости поляризации (град). Увеличение.",
+  "query": "Явление электрогирации в кристаллах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-05-2023-205",
+      "title": "Афоризм как лингвистическое явление",
+      "authors": [
+        "Э.С Комикова .,",
+        "Ж.Н. Сарангаева"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-05-2023-205",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0062.195707h.0377",
+      "title": "Дислокации в кристаллах",
+      "authors": [
+        "V.L. Indenbom"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0062.195707h.0377",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кристал"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33876/2687-119x/2023-32/3-13",
+      "title": "Русский патриотизм как историческое явление",
+      "authors": [
+        "Олег Викторович Кириченко"
+      ],
+      "journal": "Традиции и современность",
+      "published": [
+        [
+          2023,
+          5,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.33876/2687-119x/2023-32/3-13",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7498/aps.18.670",
+      "title": "НЕИЗОХРОННОЕ ЯВЛЕНИЕ В ИЗОХРОННОМ ЦИКЛОТРОНЕ",
+      "authors": [
+        "方守贤,魏开煜"
+      ],
+      "journal": "Acta Physica Sinica",
+      "published": [
+        [
+          1962
+        ]
+      ],
+      "url": "https://doi.org/10.7498/aps.18.670",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

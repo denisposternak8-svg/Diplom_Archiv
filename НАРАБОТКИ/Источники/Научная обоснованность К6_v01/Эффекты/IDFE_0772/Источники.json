@@ -1,0 +1,173 @@
+{
+  "IDFE": "772",
+  "name": "Электроакустическое эхо (ЭАЭ)",
+  "text": "Если в некоторый момент времени на пьезокристалл подается сигнал-радиоимпульс c частотой заполнения f, а через промежуток времени t - второй импульс с удвоенной частотой 2*f, то в результате возбуждения первым импульсом ультразвуковой волны с частотой f и ее нелинейного взаимодействия со вторым импульсом в образце возникает дополнительный радиосигнал (отклик) с частотой f через время t после подачи второго импульса. Отклик характеризуется амплитудой и длительностью сигнала эха. Огибающая амплитуд откликов при различных временах t приблизительно описывается экспонентой с эффективным временем релаксации Т: А ~ exp{-t/T}.",
+  "textInp": "Электрическое поле. Импульсное, высокочастотное. 1.Частотаколебаний (Гц). Фиксирована в диапазоне 10**6 - 10**11 Гц.2.Длительность импульсов (с). Много меньше времени релаксации.",
+  "textObj": "Пьезоэлектрические монокристаллы и порошки. (Bi(12)GeO(20), SbSI, CdS).",
+  "textOut": "Электрическое поле. Импульсное, высокочастотное. Мощностьимпульса (Вт). Уменьшение с увеличением времени задержки.",
+  "query": "Электроакустическое эхо (ЭАЭ)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0030403413010236",
+      "title": "Оптическая эхо-голография",
+      "authors": [
+        "Е. И. Штырков"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413010236",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "эхо"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.53953/08696365_2024_185_1_296",
+      "title": "Эхо языковых разломов",
+      "authors": [
+        "Масалов А."
+      ],
+      "journal": "Novoe Literaturnoe Obozrenie",
+      "published": [
+        [
+          2024,
+          1,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.53953/08696365_2024_185_1_296",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "эхо"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1986.3.15",
+      "title": "ЗАПАЗДЫВАЮЩЕЕ И ОПЕРЕЖАЮЩЕЕ ЭХО",
+      "authors": [
+        "Vladimir Hizhnyakov"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1986,
+          1,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1986.3.15",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1986-332-335_20230425152049.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1986,
+                1,
+                28
+              ]
+            ],
+            "date-time": "1986-01-28T00:00:00Z",
+            "timestamp": 507254400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "эхо"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352816020074",
+      "title": "Спин-эхо спектрометр нейтронов скользящей геометрии",
+      "authors": [
+        "Ю. В. Никитенко"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352816020074",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "эхо"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.35634/2412-9550-2025-35-3-324-330",
+      "title": "МЕРЛИН В.С. ДОЛГОЕ ЭХО ВОЙНЫ",
+      "authors": [
+        "Елена Юрьевна Воронова",
+        "Бронислав Александрович Вяткин"
+      ],
+      "journal": "Bulletetin of Udmurt University. Series Philosophy. Psychology. Pedagogy",
+      "published": [
+        [
+          2025,
+          9,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.35634/2412-9550-2025-35-3-324-330",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "эхо"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

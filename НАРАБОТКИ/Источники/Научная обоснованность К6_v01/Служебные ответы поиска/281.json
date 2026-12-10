@@ -1,0 +1,161 @@
+{
+  "IDFE": "281",
+  "name": "Зависимость магнитной восприимчивости антиферромагнетиков от напряженности внешнего магнитного поля",
+  "query": "Зависимость магнитной восприимчивости антиферромагнетиков от напряженности внешнего магнитного поля",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.36535/0233-6723-2019-166-57-65",
+      "title": "Система компьютерного моделирования колебаний намагничивающихся микрокапель с учетом зависимостей межфазного натяжения от напряженности внешнего магнитного поля",
+      "authors": [
+        "Марина Геннадьевна Романенко",
+        "M G Romanenko",
+        "Галина Вячеславовна Шагрова",
+        "G V Shagrova",
+        "Виктория Игоревна Дроздова",
+        "V I Drozdova"
+      ],
+      "journal": "Итоги науки и техники. Серия «Современная математика и ее приложения. Тематические обзоры»; Itogi Nauki i Tekhniki. Seriya \"Sovremennaya Matematika i ee Prilozheniya. Tematicheskie Obzory\"",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.36535/0233-6723-2019-166-57-65",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "внешнег",
+        "магнитн",
+        "напряже",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21684/2411-7978-2025-11-3-71-92",
+      "title": "Вклад внешнего магнитного поля в динамику фазового разделения двухкомпонентной магнитной смеси",
+      "authors": [
+        "А.Я. Гильманов",
+        "Н.Е. Сараева",
+        "А.П. Шевелев"
+      ],
+      "journal": "Tyumen State University Herald Physical and Mathematical Modeling Oil Gas Energy",
+      "published": [
+        [
+          2025,
+          12,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.21684/2411-7978-2025-11-3-71-92",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "внешнег",
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676520020374",
+      "title": "Измерение магнитного поля методом магнитной локации",
+      "authors": [
+        "В. С. Шевцов",
+        "Н. Е. Кулезнев",
+        "П. А. Поляков"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676520020374",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320010813070127",
+      "title": "Зависимость скорости солнечного ветра от магнитного поля короны в ходе 23 цикла",
+      "authors": [
+        "Н. А. Лотова",
+        "В. Н. Обридко"
+      ],
+      "journal": "Письма в астрономический журнал: Астрономия и космическая астрофизика",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320010813070127",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37539/2782-3075.2023.17.5.003",
+      "title": "ЗАВИСИМОСТЬ ВЛИЯНИЯ МАГНИТНОГО ПОЛЯ НА ВЯЗКОСТЬ КРОВИ ПРИ РАЗЛИЧНЫХ ПАРАМЕТРАХ МАГНИТНОГО ПОЛЯ",
+      "authors": [
+        "Ю.Б. Захаров",
+        "Ю.М. Перов",
+        "Б.Л. Минасян",
+        "М.М. Скугарь",
+        "Э.А. Рефатов"
+      ],
+      "journal": "Нацразвитие. Наука и образование",
+      "published": [
+        [
+          2023,
+          7,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.37539/2782-3075.2023.17.5.003",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

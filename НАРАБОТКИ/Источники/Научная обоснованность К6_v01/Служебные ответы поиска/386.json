@@ -1,0 +1,160 @@
+{
+  "IDFE": "386",
+  "name": "Распыление поверхности металла под действием ионнойбомбардировки",
+  "query": "Распыление поверхности металла под действием ионнойбомбардировки",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/jtf.2022.11.53448.48-22",
+      "title": "Распыление карбидных пленок с поверхности металла ионами гелия",
+      "authors": [
+        "В.В. Манухин"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2022.11.53448.48-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "металла",
+        "поверхн",
+        "распыле"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2304487x1806007x",
+      "title": "Численное моделирование изменения поврежденности металла под действием импульсов тока высокой плотности",
+      "authors": [
+        "К. В. Кукуджанов",
+        "А. Л. Левитин"
+      ],
+      "journal": "Вестник НИЯУ МИФИ",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2304487x1806007x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "действи",
+        "металла",
+        "под"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676516040128",
+      "title": "Нано- и микроструктурирование поверхности материалов под действием фемтосекундных лазерных импульсов",
+      "authors": [
+        "А. И. Гаврилов",
+        "Д. В. Головин",
+        "А. М. Емельяненко",
+        "Д. А. Заярный",
+        "А. А. Ионин",
+        "С. И. Кудряшов",
+        "С. В. Макаров",
+        "П. Н. Салтуганов",
+        "Л. Б. Бойнович"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676516040128",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "действи",
+        "поверхн",
+        "под"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2017.12.45195.1779",
+      "title": "Спектр электронов при холодной нелинейной эмиссии из металла под действием лазерного импульса",
+      "authors": [
+        "П.А. Головинский",
+        "Е.А. Михин"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2017.12.45195.1779",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "действи",
+        "металла",
+        "под"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676516040153",
+      "title": "Сверхбыстрая электронная динамика поверхности материалов под действием интенсивных фемтосекундных лазерных импульсов",
+      "authors": [
+        "А. А. Ионин",
+        "С. И. Кудряшов",
+        "С. В. Макаров",
+        "П. Н. Салтуганов",
+        "Л. В. Селезнев",
+        "Д. В. Синицын"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676516040153",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "действи",
+        "поверхн",
+        "под"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

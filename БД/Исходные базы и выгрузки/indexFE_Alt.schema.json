@@ -1,0 +1,14 @@
+[
+    {
+        "name":  "IdUrl",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "IdAlt",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "Alt",
+        "type":  "System.String"
+    }
+]

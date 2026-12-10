@@ -1,0 +1,179 @@
+{
+  "IDFE": "430",
+  "name": "Зависимость удельной электрической проводимости полупроводников n-типа от напряженности высокочастотного электр. поля",
+  "query": "Зависимость удельной электрической проводимости полупроводников n-типа от напряженности высокочастотного электр. поля",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25514/chs.2025.1.28009",
+      "title": "Зависимость оценок аэрозольного загрязнения мегаполиса на базе напряженности атмосферного электрического поля от невозмущенного профиля проводимости",
+      "authors": [
+        "А.В. Крашенинников",
+        "Д.Н. Локтев",
+        "С.П. Соловьев"
+      ],
+      "journal": "Химическая безопасность / Chemical Safety Science",
+      "published": [
+        [
+          2025,
+          6,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.25514/chs.2025.1.28009",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "напряже",
+        "поля",
+        "проводи",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25633/etn.2026.09.14",
+      "title": "Зависимость электрической проводимости жидкой фазы цементного клинкера от степени разбавления",
+      "authors": [
+        "А.Л. Даудова"
+      ],
+      "journal": "Естественные и технические науки",
+      "published": [
+        [
+          2026,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.25633/etn.2026.09.14",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "проводи",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.01.51871.18998",
+      "title": "Зависимость электрической проводимости никель-саленовых полимеров от напряжения затвор-исток в электрохимическом транзисторе",
+      "authors": [
+        "E.А. Смирнова",
+        "И.А. Чепурная"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.01.51871.18998",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "напряже",
+        "проводи",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33764/2618-981x-2026-2-2-197-203",
+      "title": "Зависимость поверхностной релаксивности от типа глинистости и удельной поверхности по данным ЯМР-релаксометрии",
+      "authors": [
+        "Т А Янушенко",
+        "Н А Голиков"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2026,
+          5,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2026-2-2-197-203",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "типа",
+        "удельно"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1985.1.08",
+      "title": "АНИЗОТРОПИЯ И АНОМАЛЬНАЯ ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ ПРОВОДИМОСТИ СЕГНЕТОЭЛЕКТРИКОВ- ПОЛУПРОВОДНИКОВ AIV BVI",
+      "authors": [
+        "V. Altuhhov"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1985,
+          1,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1985.1.08",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-1-1985-53-61_20230425152629.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                1,
+                27
+              ]
+            ],
+            "date-time": "1985-01-27T00:00:00Z",
+            "timestamp": 475632000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "полупро",
+        "проводи"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

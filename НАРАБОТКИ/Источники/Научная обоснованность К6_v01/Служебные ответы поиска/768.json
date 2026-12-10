@@ -1,0 +1,135 @@
+{
+  "IDFE": "768",
+  "name": "Электрофорез",
+  "query": "Электрофорез",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044450216010084",
+      "title": "Капиллярный электрофорез (Проблемы аналитической химии, Т. 18). Под ред. Карцовой Л.А.",
+      "authors": [],
+      "journal": "Журнал аналитической химии",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044450216010084",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электро"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30906/0023-1134-2025-59-10-56-60",
+      "title": "Капиллярный зональный электрофорез — новый подход к фармакокинетическим исследованиям нейропротекторов на основе порфирина-C&lt;sub&gt;60&lt;/sub&gt;",
+      "authors": [
+        "Александр Александрович Бухвостов",
+        "Станислав Евгеньевич Архангельский",
+        "Ольга Васильевна Камкина",
+        "Анна Вячеславовна Семенова",
+        "Дмитрий Анатольевич Кузнецов"
+      ],
+      "journal": "Химико-фармацевтический журнал",
+      "published": [
+        [
+          2025,
+          11,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.30906/0023-1134-2025-59-10-56-60",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.chem.folium.ru/index.php/chem/article/viewFile/8817/4614",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "электро"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30906/1999-5636-2015-11-14-20",
+      "title": "Электрофорез белков семян для сортовой идентификации высокополиморфных культур на примере козлятника восточного (&lt;i&gt;Galega orientalis&lt;/i&gt; Lam.)",
+      "authors": [
+        "Э. Э. Егги"
+      ],
+      "journal": "Аграрная Россия",
+      "published": [
+        [
+          2015,
+          9,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.30906/1999-5636-2015-11-14-20",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://agros.folium.ru/index.php/agros/article/viewFile/2104/1903",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "электро"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0002332919030159",
+      "title": "Белковый электрофорез в полиакриламидном геле как метод идентификации видов-двойников обыкновенной полевки\n            <i>\n              Microtus arvalis\n            </i>\n            Pallas, 1779 и\n            <i>\n              M\n            </i>\n            .\n            <i>\n              rossiaemeridionalis\n            </i>\n            Ognev, 1924 (Rodentia, Cricetidae)",
+      "authors": [
+        "И. А. Жигарев",
+        "Д. И. Жигарев",
+        "В. В. Алпатов",
+        "В. В. Лапковский",
+        "В. М. Малыгин",
+        "С. В. Симак"
+      ],
+      "journal": "Известия Российской академии наук. Серия биологическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0002332919030159",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электро"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

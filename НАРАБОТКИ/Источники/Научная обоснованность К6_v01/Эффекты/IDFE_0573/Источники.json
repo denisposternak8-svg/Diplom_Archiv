@@ -1,0 +1,207 @@
+{
+  "IDFE": "573",
+  "name": "Зависимость теплопроводности металлов от температуры всверхпроводящем состоянии",
+  "text": "У чистых сверхпроводящих металлов с понижением температуры коэффициент теплопроводности уменьшается, в то время как у металлов в нормальном состоянии увеличивается.",
+  "textInp": "Температура (К). Уменьшение ниже критической температуры.",
+  "textObj": "Сверхпроводник (металлический).",
+  "textOut": "Коэффициент теплопроводности (Вт/м*К). Уменьшение.",
+  "query": "Зависимость теплопроводности металлов от температуры всверхпроводящем состоянии",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0040364424020051",
+      "title": "Зависимость эффективной теплопроводности гранитов от давления и температуры",
+      "authors": [
+        "А. А. Аливердиев",
+        "Р. М. Алиев",
+        "А. А. Амирова",
+        "В. Д. Бейбалаев",
+        "Б. А. Григорьев",
+        "Ю. П. Заричняк",
+        "М. Р. Эфендиева"
+      ],
+      "journal": "Teplofizika vysokih temperatur",
+      "published": [
+        [
+          2024,
+          12,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364424020051",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0040-3644/article/viewFile/273116/252102",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера",
+        "теплопр"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36684/118-2024-2-2-81-84",
+      "title": "ИССЛЕДОВАНИЕ ТОЛЩИНЫ ПОВЕРХНОСТНОГО СЛОЯ ЖИДКИХ МЕТАЛЛОВ И ЕЁ ЗАВИСИМОСТЬ ОТ ТЕМПЕРАТУРЫ",
+      "authors": [
+        "З.И. Дадашева",
+        "М.А. Магомерзаева",
+        "Д.С.-Х. Керимова"
+      ],
+      "journal": "Научный бюллетень Чеченского государственного университета им. А.А. Кадырова",
+      "published": [
+        [
+          2024,
+          6,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.36684/118-2024-2-2-81-84",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "металло",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v25i2.418",
+      "title": "Зависимость характеристик фотоэлемента от температуры",
+      "authors": [
+        "Г. Гулямов",
+        "Г.Н. Мажидова",
+        "Ф.Р. Мухитдинова",
+        "Б.Т. Абдулазизов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2023,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v25i2.418",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665124010058",
+      "title": "Зависимость микротвердости стекол от температуры",
+      "authors": [
+        "Юрий Станиславович Тверьянович"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665124010058",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0132-6651/article/viewFile/261831/240593",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22353/physics.v29i518.1180",
+      "title": "Зависимость газодинамического явления от температуры и давления",
+      "authors": [
+        "Г. Шилагарди",
+        "П Түвшинтур",
+        "Т Отгончимэг",
+        "Д Улам-Оргих",
+        "С Мөнхцэцэг"
+      ],
+      "journal": "Физик сэтгүүл",
+      "published": [
+        [
+          2022,
+          10,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.22353/physics.v29i518.1180",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journal.num.edu.mn/physics/article/download/1180/1086",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                10,
+                13
+              ]
+            ],
+            "date-time": "2022-10-13T00:00:00Z",
+            "timestamp": 1665619200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

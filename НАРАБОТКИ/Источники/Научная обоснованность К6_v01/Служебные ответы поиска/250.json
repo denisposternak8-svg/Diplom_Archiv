@@ -1,0 +1,243 @@
+{
+  "IDFE": "250",
+  "name": "Электроосмос",
+  "query": "electroosmosis",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1615/atoz.e.electrs",
+      "title": "ELECTROOSMOSIS",
+      "authors": [],
+      "journal": "A-to-Z Guide to Thermodynamics, Heat and Mass Transfer, and Fluids Engineering",
+      "published": [
+        [
+          2006
+        ]
+      ],
+      "url": "https://doi.org/10.1615/atoz.e.electrs",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0021-9673(91)80061-k",
+      "title": "Field effect electroosmosis",
+      "authors": [
+        "Kiumars Ghowsi",
+        "Robert J. Gale"
+      ],
+      "journal": "Journal of Chromatography A",
+      "published": [
+        [
+          1991,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0021-9673(91)80061-k",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1991,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1991-10-01T00:00:00Z",
+            "timestamp": 686275200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ac062457i",
+      "title": "Electroosmosis-Based Nanopipettor",
+      "authors": [
+        "Chang Kyu Byun",
+        "Xiayan Wang",
+        "Qiaosheng Pu",
+        "Shaorong Liu"
+      ],
+      "journal": "Analytical Chemistry",
+      "published": [
+        [
+          2007,
+          4,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ac062457i",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/1741-2552/ac00d3",
+      "title": "Neuromodulation using electroosmosis",
+      "authors": [
+        "Sai Siva Kare",
+        "Corey M Rountree",
+        "John B Troy",
+        "John D Finan",
+        "Laxman Saggere"
+      ],
+      "journal": "Journal of Neural Engineering",
+      "published": [
+        [
+          2021,
+          6,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1741-2552/ac00d3",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-2552/ac00d3/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-2552/ac00d3/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-2552/ac00d3/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-2552/ac00d3/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-2552/ac00d3/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-2552/ac00d3/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                6,
+                2
+              ]
+            ],
+            "date-time": "2021-06-02T00:00:00Z",
+            "timestamp": 1622592000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                6,
+                2
+              ]
+            ],
+            "date-time": "2021-06-02T00:00:00Z",
+            "timestamp": 1622592000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1085/jgp.41.2.383",
+      "title": "ELECTROOSMOSIS IN NITELLA",
+      "authors": [
+        "L. R. Blinks",
+        "R. L. Airth"
+      ],
+      "journal": "The Journal of General Physiology",
+      "published": [
+        [
+          1957,
+          11,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.1085/jgp.41.2.383",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://rupress.org/jgp/article-pdf/41/2/383/1803498/383.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "electro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

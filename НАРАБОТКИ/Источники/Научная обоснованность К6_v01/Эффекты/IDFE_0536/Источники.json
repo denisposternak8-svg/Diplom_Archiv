@@ -1,0 +1,154 @@
+{
+  "IDFE": "536",
+  "name": "Ядерный квадрупольный резонанс (ЯКР)",
+  "text": "Резонансное поглощение электромагнитной энергии в кристаллах, обусловленное квантовыми переходами между энергетическими уровнями, образующимися в результате взаимодействия ядер, обладающих электрическим квадрупольным моментом, с внутрикристаллическим полем. \"Чистый\" ЯКР наблюдается в отсутствии постоянного магнитного поля. Радиочастотное магнитное поле вызывает вынужденные переходы, что обнаруживается как резонансное поглощение электромагнитной энергии. Резонансные частоты определяются структурой кристалла.",
+  "textInp": "Вход1: Электромагнитное излучение. Радиоволны. Частота колебаний (Гц). Увеличение от сотен кГц до тысяч мГц.Вход2: Электрическое поле. Неоднородное. Постоянное. Напряженность электрического поля (В/м).",
+  "textObj": "Кристаллическое твердое тело.",
+  "textOut": "Коэффициент поглощения (м**-1). Резкое увеличение в областирезонансного поглощения.",
+  "query": "Ядерный квадрупольный резонанс (ЯКР)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.5922/2223-2095-2009-4-11",
+      "title": "Двойной ядерный квадрупольный резонанс 14N некоторых азотсодержащих соединений",
+      "authors": [
+        "В. С. Гречишкин",
+        "А. А. Шпилевой"
+      ],
+      "journal": "Vestnik Immanuel Kant Baltic Federal University",
+      "published": [
+        [
+          2009
+        ]
+      ],
+      "url": "https://doi.org/10.5922/2223-2095-2009-4-11",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "квадруп",
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0083.196406d.0299",
+      "title": "Ядерный магнитный резонанс",
+      "authors": [
+        "R. Richards"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1964
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0083.196406d.0299",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323014110059",
+      "title": "Ядерный магнитный резонанс в манганитах",
+      "authors": [
+        "К. Н. Михалев",
+        "З. Н. Волкова",
+        "А. П. Геращенко"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014110059",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0177.200710c.1107",
+      "title": "Ядерный магнитный резонанс в конденсированных средах",
+      "authors": [
+        "А.Г. Лундин",
+        "В.Е. Зорин"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          2007
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0177.200710c.1107",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323014030115",
+      "title": "Ядерный магнитный резонанс в магнетиках со спиральной структурой",
+      "authors": [
+        "А. П. Танкеев",
+        "М. А. Борич",
+        "В. В. Смагин"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014030115",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

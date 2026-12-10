@@ -1,0 +1,244 @@
+{
+  "IDFE": "87",
+  "name": "Намагничивание тел",
+  "query": "magnetization",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1029/jb092ib08p08077",
+      "title": "Magnetization of the oceanic crust: Thermoremanent magnetization of chemical remanent magnetization?",
+      "authors": [
+        "C. A. Raymond",
+        "J. L. LaBrecque"
+      ],
+      "journal": "Journal of Geophysical Research: Solid Earth",
+      "published": [
+        [
+          1987,
+          7,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1029/jb092ib08p08077",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                9,
+                20
+              ]
+            ],
+            "date-time": "2012-09-20T00:00:00Z",
+            "timestamp": 1348099200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 9204,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "magneti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0304-8853(87)90439-2",
+      "title": "Sublattice magnetization and magnetization process in TbCu2",
+      "authors": [
+        "N. Iwata",
+        "T. Kimura",
+        "T. Shigeoka",
+        "Y. Hashimoto"
+      ],
+      "journal": "Journal of Magnetism and Magnetic Materials",
+      "published": [
+        [
+          1987,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0304-8853(87)90439-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1987,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1987-12-01T00:00:00Z",
+            "timestamp": 565315200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1987,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1987-12-01T00:00:00Z",
+            "timestamp": 565315200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/5.0281008",
+      "title": "Magnetization spinodal: A mechanism of magnetization switching",
+      "authors": [
+        "Xiaoqin Ke",
+        "Mengyao Liu",
+        "Ben Tian",
+        "Sen Yang",
+        "Yunzhi Wang"
+      ],
+      "journal": "Applied Physics Letters",
+      "published": [
+        [
+          2025,
+          9,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1063/5.0281008",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/apl/article-pdf/doi/10.1063/5.0281008/20704995/112409_1_5.0281008.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "magneti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.16.572",
+      "title": "Heat Magnetization",
+      "authors": [
+        "Y. Kitano",
+        "G. T. Trammell"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          1966,
+          3,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.16.572",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                3,
+                28
+              ]
+            ],
+            "date-time": "1966-03-28T00:00:00Z",
+            "timestamp": -118800000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-3697(60)90161-x",
+      "title": "Anisotropic magnetization",
+      "authors": [
+        "E.R. Callen",
+        "H.B. Callen"
+      ],
+      "journal": "Journal of Physics and Chemistry of Solids",
+      "published": [
+        [
+          1960,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-3697(60)90161-x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1960,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1960-11-01T00:00:00Z",
+            "timestamp": -289267200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

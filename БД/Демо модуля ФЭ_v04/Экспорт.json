@@ -1,0 +1,17 @@
+{
+  "schema": "fe-demo-8-weighted-v04",
+  "weights": {
+    "K1": 0.12,
+    "K2": 0.08,
+    "K3": 0.1,
+    "K4": 0.2,
+    "K5": 0.15,
+    "K6": 0.15,
+    "K7": 0.1,
+    "K8": 0.1
+  },
+  "findings": [],
+  "fact_reviews": [],
+  "evaluations": [],
+  "updated_at": "2026-11-30 13:34:01"
+}

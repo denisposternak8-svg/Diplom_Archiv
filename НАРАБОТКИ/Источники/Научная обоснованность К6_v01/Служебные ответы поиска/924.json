@@ -1,0 +1,144 @@
+{
+  "IDFE": "924",
+  "name": "Очистка материалов на основе явления светоиндуцированногодрейфа частиц в полупроводниках",
+  "query": "Очистка материалов на основе явления светоиндуцированногодрейфа частиц в полупроводниках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0060.195610e.0225",
+      "title": "Обзор работ, доложенных на заседаниях секции «Фотоэлектрические явления в полупроводниках»",
+      "authors": [
+        "S.M. Ryvkin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1956
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0060.195610e.0225",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полупро",
+        "явления"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040357113010132",
+      "title": "Биоактивность материалов на основе кальцийфосфатных систем",
+      "authors": [
+        "П. Д. Саркисов",
+        "Н. Ю. Михайленко",
+        "Е. Е. Строганова"
+      ],
+      "journal": "Теоретические основы химической технологии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040357113010132",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "основе"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14258/jcprm.1403295",
+      "title": "ПОЛУЧЕНИЕ СОРБЦИОННЫХ МАТЕРИАЛОВ НА ОСНОВЕ ТОРФА",
+      "authors": [],
+      "journal": "chemistry of plant raw material",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.14258/jcprm.1403295",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "основе"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2021.24.51794.18970",
+      "title": "Акустоэлектрический преобразователь на основе электрокинетического явления потенциал течения",
+      "authors": [
+        "Б.П. Шарфарец",
+        "С.П. Дмитриев",
+        "В.Е. Курочкин",
+        "Ф.Ф. Легуша"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2021.24.51794.18970",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "основе",
+        "явления"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-05-2023-124",
+      "title": "Формирование коммуникативной компетенции на основе аутентичных материалов",
+      "authors": [
+        "Н.Б Хасанов",
+        "А.А Алыбекова"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-05-2023-124",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "основе"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

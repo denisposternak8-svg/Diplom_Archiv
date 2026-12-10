@@ -1,0 +1,167 @@
+{
+  "IDFE": "337",
+  "name": "Фотостимулированный сдвиг температуры фазового перехода в сегнетополупроводниках",
+  "text": "Электромагнитное излучение с длиной волны в области собственного поглощения кристалла, падающее на сегнетополу проводник, приводит к сдвигу температуры Кюри кристалла в область меньших значений.",
+  "textInp": "Электромагнитное излучение.Интенсивность излучение (Вт/м**2",
+  "textObj": "Сегнетополупроводник.",
+  "textOut": "Температура Кюри (К).Изменение.Максимальное изменение 1 1.5 К.",
+  "query": "Фотостимулированный сдвиг температуры фазового перехода в сегнетополупроводниках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/os.2020.01.48841.216-19",
+      "title": "Неравновесные флуктуации интенсивности светорассеяния в окрестности температуры фазового перехода",
+      "authors": [
+        "А.Н. Алексеев",
+        "Л.Ю. Вэргун",
+        "Ю.Ф. Забашта",
+        "В.И. Ковальчук",
+        "М.М. Лазаренко",
+        "Е.Г. Рудников",
+        "Л.А. Булавин"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2020.01.48841.216-19",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "темпера",
+        "фазовог"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2016.12.43859.466",
+      "title": "О механизме повышения температуры фазового перехода в сегнетоактивных нанокомпозитах",
+      "authors": [
+        "В.Н. Нечаев",
+        "А.В. Висковатых"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2016.12.43859.466",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "сегнето",
+        "темпера",
+        "фазовог"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565216350164",
+      "title": "СДВИГ ТЕМПЕРАТУРЫ ПЕРЕХОДА НЕМАТИК – ИЗОТРОПНАЯ ФАЗА В ТОНКОМ СЛОЕ МЕТАЛЛОМЕЗОГЕННОГО КОМПЛЕКСА",
+      "authors": [
+        "С. Г. Полушин",
+        "В. Б. Рогожин",
+        "Г. Е. Полушина",
+        "И. Е. Лезова",
+        "Е. И. Рюмцев",
+        "А. А. Князев",
+        "Ю. Г. Галяметдинов"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565216350164",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход",
+        "сдвиг",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2018.05.45797.251",
+      "title": "О вычислении температуры Дебая и температуры фазового перехода кристалл-жидкость для бинарного сплава замещения",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.05.45797.251",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "темпера",
+        "фазовог"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044451019050110",
+      "title": "СРАВНЕНИЕ РАЗЛИЧНЫХ МЕТОДОВ АТОМИСТИЧЕСКОГО МОДЕЛИРОВАНИЯ ДЛЯ РАСЧЕТА ТЕМПЕРАТУРЫ ФАЗОВОГО ПЕРЕХОДА НА ПРИМЕРЕ ЦИРКОНИЯ",
+      "authors": [
+        "И. С. ГОРДЕЕВ",
+        "С. В. СТАРИКОВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044451019050110",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход",
+        "темпера",
+        "фазовог"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,184 @@
+{
+  "IDFE": "510",
+  "name": "Уменьшение коэффициента поглощения света магнитного полу проводника при увеличении мощности излучения и температуры",
+  "text": "Коэффициент поглощения циркулярно-поляризованного света в магнитном полупроводнике существенно уменьшается при уве личении температуры и мощности падающего излучения.",
+  "textInp": "Вход 1.Электромагнитное излучение.Циркулярно-поляризованное Импульсное.Интенсивность излучения (Вт/см**2).Увели чение от 1 до 10**2 кВт/см**2. Вход 2.Температура (К).Увеличение от 20 до 140 К.",
+  "textObj": "Ферромагнитный полупроводник типа CdCr(2)Se(4).",
+  "textOut": "Коэффициент поглощения (м**-1).Уменьшение.",
+  "query": "Уменьшение коэффициента поглощения света магнитного полу проводника при увеличении мощности излучения и температуры",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0046.195202d.0279",
+      "title": "Уменьшение поглощения рентгеновского излучения кристаллом при падении под углом отражения",
+      "authors": [
+        "A.K. A.K."
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1952
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0046.195202d.0279",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "поглоще",
+        "уменьше"
+      ],
+      "title_overlap_ratio": 0.273,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565213040117",
+      "title": "Уменьшение поглощения резонансного излучения в расширяющемся газе",
+      "authors": [
+        "Н. Я. Шапарев"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565213040117",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "поглоще",
+        "уменьше"
+      ],
+      "title_overlap_ratio": 0.273,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2019.06.47645.331-18",
+      "title": "Частотная зависимость коэффициента поглощения электромагнитного излучения в магнитной жидкости",
+      "authors": [
+        "К.Г. Гареев",
+        "В.В. Лучинин",
+        "Е.Н. Севостьянов",
+        "И.О. Тестов",
+        "О.А. Тестов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2019.06.47645.331-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "коэффиц",
+        "магнитн",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.364,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20948/mm-2020-02-02",
+      "title": "Малопараметрическая аппроксимация коэффициента яркости солнечного излучения в полосе газового поглощения",
+      "authors": [
+        "Ольга Васильевна Николаева",
+        "Ol'ga Vasil'evna Nikolaeva"
+      ],
+      "journal": "Математическое моделирование; Matematicheskoe modelirovanie",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.20948/mm-2020-02-02",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "коэффиц",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.273,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1989.1.18",
+      "title": "ФЛУКТУАЦИИ ПРИМЕСНОГО ПОГЛОЩЕНИЯ и ИЗЛУЧЕНИЯ ПРИ НИЗКОЙ ТЕМПЕРАТУРЕ",
+      "authors": [
+        "Vladimir Hizhnyakov"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1989,
+          2,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1989.1.18",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-1-1989-111-113_20230424152838.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1989,
+                2,
+                2
+              ]
+            ],
+            "date-time": "1989-02-02T00:00:00Z",
+            "timestamp": 602380800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "поглоще",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.273,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

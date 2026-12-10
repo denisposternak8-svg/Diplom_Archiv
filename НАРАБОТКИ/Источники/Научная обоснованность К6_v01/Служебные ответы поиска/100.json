@@ -1,0 +1,261 @@
+{
+  "IDFE": "100",
+  "name": "Рассеяние света мелкими частицами",
+  "query": "particle light scattering",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1039/ap9862300051",
+      "title": "Particle sizing by light scattering",
+      "authors": [
+        "S. A. Boothroyd",
+        "R. W. Lines"
+      ],
+      "journal": "Analytical Proceedings",
+      "published": [
+        [
+          1986
+        ]
+      ],
+      "url": "https://doi.org/10.1039/ap9862300051",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "light",
+        "particl",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s1672-2515(07)60008-6",
+      "title": "Particle Characterization: Light Scattering Methods",
+      "authors": [
+        "Renliang Xu"
+      ],
+      "journal": "China Particuology",
+      "published": [
+        [
+          2003,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s1672-2515(07)60008-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2003-12-01T00:00:00Z",
+            "timestamp": 1070236800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2003-12-01T00:00:00Z",
+            "timestamp": 1070236800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "light",
+        "particl",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1177/000456329202900104",
+      "title": "Particle Enhanced Light Scattering Immunoassay",
+      "authors": [
+        "D J Newman",
+        "H Henneberry",
+        "C P Price"
+      ],
+      "journal": "Annals of Clinical Biochemistry: International Journal of Laboratory Medicine",
+      "published": [
+        [
+          1992,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1177/000456329202900104",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.sagepub.com/doi/pdf/10.1177/000456329202900104",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1992,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1992-01-01T00:00:00Z",
+            "timestamp": 694224000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "light",
+        "particl",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0360-1285(98)00017-3",
+      "title": "Light scattering for particle characterization",
+      "authors": [
+        "A.R. Jones"
+      ],
+      "journal": "Progress in Energy and Combustion Science",
+      "published": [
+        [
+          1999,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0360-1285(98)00017-3",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1999,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1999-02-01T00:00:00Z",
+            "timestamp": 917827200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "light",
+        "particl",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1364/ao.15.001616",
+      "title": "Light scattering measurements of particle distributions",
+      "authors": [
+        "A. L. Wertheimer",
+        "W. L. Wilcock"
+      ],
+      "journal": "Applied Optics",
+      "published": [
+        [
+          1976,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1364/ao.15.001616",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1976,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1976-06-01T00:00:00Z",
+            "timestamp": 202435200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1976,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1976-06-01T00:00:00Z",
+            "timestamp": 202435200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "light",
+        "particl",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

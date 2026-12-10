@@ -1,0 +1,154 @@
+{
+  "IDFE": "549",
+  "name": "Влияние ориентации кристаллов на глубину проникновения диффундирующих веществ",
+  "query": "Влияние ориентации кристаллов на глубину проникновения диффундирующих веществ",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0002337x15100085",
+      "title": "Влияние диффузии на глубину очистки веществ дистилляцией",
+      "authors": [
+        "Ю. П. Кириллов",
+        "Л. А. Кузнецов",
+        "В. А. Шапошников",
+        "М. Ф. Чурбанов"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x15100085",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "веществ",
+        "глубину"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.28999/2541-9595-2021-11-5-500-505",
+      "title": "Влияние гранулометрического состава песка на глубину проникновения дизельного топлива",
+      "authors": [
+        "Dzhamil U. Dumbolov",
+        "Alexander V. Dedov",
+        "Luiza U. Dumbolova"
+      ],
+      "journal": "SCIENCE &amp; TECHNOLOGIES OIL AND OIL PRODUCTS PIPELINE TRANSPORTATION",
+      "published": [
+        [
+          2021,
+          12,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.28999/2541-9595-2021-11-5-500-505",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "глубину",
+        "проникн"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1028096021080033",
+      "title": "Влияние поверхностной ориентации на спектральные характеристики жидкокристаллических фотонных кристаллов",
+      "authors": [
+        "П. В. Долганов",
+        "К. Д. Бакланова",
+        "В. К. Долганов"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1028096021080033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кристал",
+        "ориента"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15393/j2.art.2001.2280",
+      "title": "Особенности влияния основных факторов на глубину проникновения пропиточной жидкости",
+      "authors": [
+        "V A Novikov"
+      ],
+      "journal": "Resources and Technology",
+      "published": [
+        [
+          2001
+        ]
+      ],
+      "url": "https://doi.org/10.15393/j2.art.2001.2280",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "глубину",
+        "проникн"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26902/jsc_id177806",
+      "title": "Определение ориентации крупных кристаллов на примере Li6-хNaхMo9O30",
+      "authors": [
+        "Д.С. Сычкова",
+        "В.Д. Григорьева",
+        "А.С. Сухих",
+        "П.C. Серебренникова",
+        "В.Ю. Комаров",
+        "С.А. Громилов"
+      ],
+      "journal": "Журнал структурной химии",
+      "published": [
+        [
+          2027
+        ]
+      ],
+      "url": "https://doi.org/10.26902/jsc_id177806",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "кристал",
+        "ориента"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

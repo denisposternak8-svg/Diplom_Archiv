@@ -1,0 +1,140 @@
+{
+  "IDFE": "37",
+  "name": "Закон Ома",
+  "query": "Ohm law",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1049/jiee-3.1958.0294",
+      "title": "Georg Simon Ohm and his law",
+      "authors": [
+        "H.T.G. Marshall"
+      ],
+      "journal": "Journal of the Institution of Electrical Engineers",
+      "published": [
+        [
+          1958,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1049/jiee-3.1958.0294",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ohm"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1049/jiee-3.1958.0259",
+      "title": "Georg Simon Ohm and his law",
+      "authors": [
+        "H.R.J. Klewe"
+      ],
+      "journal": "Journal of the Institution of Electrical Engineers",
+      "published": [
+        [
+          1958,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1049/jiee-3.1958.0259",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ohm"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1049/jiee-3.1958.0202",
+      "title": "Georg Simon Ohm and his law",
+      "authors": [
+        "P. Hammond"
+      ],
+      "journal": "Journal of the Institution of Electrical Engineers",
+      "published": [
+        [
+          1958,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1049/jiee-3.1958.0202",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ohm"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1049/jiee-3.1958.0133",
+      "title": "Georg Simon Ohm and his law",
+      "authors": [
+        "P. Hammond"
+      ],
+      "journal": "Journal of the Institution of Electrical Engineers",
+      "published": [
+        [
+          1958,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1049/jiee-3.1958.0133",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ohm"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1049/jiee-3.1958.0295",
+      "title": "Georg Simon Ohm and his law",
+      "authors": [
+        "H. Berring"
+      ],
+      "journal": "Journal of the Institution of Electrical Engineers",
+      "published": [
+        [
+          1958,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1049/jiee-3.1958.0295",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ohm"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "IDFE": "1041",
+  "name": "Разрушение твердого материала замораживанием жидкости",
+  "text": "В объеме твердого тела бурят шпуры, заполняют их жидкостью, увеличивающей объем при переходе в твердое состояние и охлаж дают ее до затвердевания.В качестве такой жидкости применяют органические растворители-диметилсульфоксид C(2)H(6)OS и эти лендиамин C(2)H(8)N(2) в смеси с водой.Температура замерзания смеси этилендиамина с водой находится в интервале 0-8,5 градС,а смеси диметилсульфоксида-в интервале 0-18,4 градС (в зависимости от соотношения компонентов).Следовательно,для их замораживания требуется меньшие энергозатраты,чем для замора живания воды или водных растворов электролитов,причем при пе реходе в твердое состояние жидкости увеличивают объем на6-9%",
+  "textInp": "Температура (К). Уменьшение ниже точки замерзания смеси.",
+  "textObj": "Твердое тело в контакте с жидкостью.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Увеличение выше предела прочности твердого тела.",
+  "query": "Разрушение твердого материала замораживанием жидкости",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0235711924020025",
+      "title": "Квазихрупкое разрушение ферромагнитного материала в магнитном поле",
+      "authors": [
+        "А. Н. Болотов",
+        "Л. Е. Афанасьева",
+        "В. И. Гультяев",
+        "А. А. Алексеев"
+      ],
+      "journal": "Problemy mašinostroeniâ i nadežnosti mašin",
+      "published": [
+        [
+          2024,
+          9,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0235711924020025",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0235-7119/article/viewFile/264624/243486",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.46573/2658-5030-2024-2-15-22",
+      "title": "ВЛИЯНИЕ МАГНИТНОГО ПОЛЯ НА ХРУПКОЕ РАЗРУШЕНИЕ ФЕРРОМАГНИТНОГО МАТЕРИАЛА",
+      "authors": [
+        "А.Н. БОЛОТОВ"
+      ],
+      "journal": "Вестник Тверского государственного технического университета. Серия Технические науки",
+      "published": [
+        [
+          2024,
+          5,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.46573/2658-5030-2024-2-15-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040357115030021",
+      "title": "Моделирование растворимости твердого тела в жидкости для органических систем",
+      "authors": [
+        "З. Н. Есина",
+        "М. Р. Корчуганова"
+      ],
+      "journal": "Теоретические основы химической технологии",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040357115030021",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "твердог"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2020.03.48989.17970",
+      "title": "Влияние поверхностного натяжения на разрушение макрообъема жидкости при его свободном падении",
+      "authors": [
+        "В.А. Архипов",
+        "С.А. Басалаев",
+        "Н.Н. Золоторёв",
+        "К.Г. Перфильева",
+        "А.С. Усанина"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2020.03.48989.17970",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидкост",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s037196851604018x",
+      "title": "Управляемое движение твердого тела с внутренними механизмами в идеальной несжимаемой жидкости",
+      "authors": [
+        "Е. В. Ветчанин",
+        "А. А. Килин"
+      ],
+      "journal": "Труды математического института им. Стеклова",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s037196851604018x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "твердог"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,170 @@
+{
+  "IDFE": "370",
+  "name": "Контакт Джозефсона в микроволновом поле",
+  "query": "Контакт Джозефсона в микроволновом поле",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.34077/rcsp2019-134",
+      "title": "Туннельный точечный контакт в терагерцовом поле",
+      "authors": [],
+      "journal": "Тезисы докладов Российской конференции и школы молодых ученых по актуальным проблемам полупроводниковой фотоэлектроники «ФОТОНИКА-2019»",
+      "published": [
+        [
+          2019,
+          5,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.34077/rcsp2019-134",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "контакт",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21691/ret.v52i1.44",
+      "title": "КИНЕТИКА СУШКИ ЗЕРНОВЫХ МАТЕРИАЛОВ В МИКРОВОЛНОВОМ ПОЛЕ",
+      "authors": [
+        "Н. В. Волгушева"
+      ],
+      "journal": "Refrigeration Engineering and Technology",
+      "published": [
+        [
+          2016,
+          6,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.21691/ret.v52i1.44",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.onaft.edu.ua/index.php/reftech/article/download/44/37",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "микрово",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15673/ret.v54i3.1110",
+      "title": "Аналитическое исследование нагрева диэлектрического материала в микроволновом поле",
+      "authors": [
+        "І. Л. Бошкова",
+        "Н. В. Волгушева",
+        "Л. З. Бошков",
+        "О. С. Бодюл"
+      ],
+      "journal": "Refrigeration Engineering and Technology",
+      "published": [
+        [
+          2018,
+          12,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.15673/ret.v54i3.1110",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "микрово",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15673/ret.v53i1.538",
+      "title": "ЭНЕРГЕТИЧЕСКАЯ ЭФФЕКТИВНОСТЬ СПЕКАНИЯ ТЕХНИЧЕСКОЙ КЕРАМИКИ В МИКРОВОЛНОВОМ ПОЛЕ",
+      "authors": [
+        "И.Л. Бошкова",
+        "Н. В. Волгушева",
+        "Н.А. Колесниченко"
+      ],
+      "journal": "Refrigeration Engineering and Technology",
+      "published": [
+        [
+          2017,
+          9,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.15673/ret.v53i1.538",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.onaft.edu.ua/index.php/reftech/article/download/538/543",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "микрово",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0023117718030088",
+      "title": "ВЛИЯНИЕ ПРЕДВАРИТЕЛЬНОЙ ДЕМИНЕРАЛИЗАЦИИ НА АЛКИЛИРОВАНИЕ БУРОГО УГЛЯ В МИКРОВОЛНОВОМ ПОЛЕ, \"Химия твердого топлива\"",
+      "authors": [
+        "С.Д. Фазылов",
+        "Ж.Б. Сатпаева",
+        "Г. Ж. Карипова",
+        "Т. С. Животова",
+        "Ж.С. Ахметкаримова",
+        "А. Е. Аринова"
+      ],
+      "journal": "Химия твердого топлива",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023117718030088",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "микрово",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

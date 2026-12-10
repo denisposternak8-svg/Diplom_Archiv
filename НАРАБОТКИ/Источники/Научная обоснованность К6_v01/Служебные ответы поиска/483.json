@@ -1,0 +1,153 @@
+{
+  "IDFE": "483",
+  "name": "Влияние магнитного поля на частоту плазменных ионно-звуко вых волн в газовой плазмы",
+  "query": "Влияние магнитного поля на частоту плазменных ионно-звуко вых волн в газовой плазмы",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676513100232",
+      "title": "Влияние постоянного магнитного поля на усиление интенсивности эванесцентных волн в магнитно-скомпенсированном антиферромагнетике",
+      "authors": [
+        "Д. В. Кулагин",
+        "А. С. Савченко",
+        "О. С. Сухорукова",
+        "А. С. Тарасенко",
+        "С. В. Тарасенко",
+        "В. Г. Шавров"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513100232",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0033849421120081",
+      "title": "Влияние однородности магнитного поля, намагничивающего ферритовую пленку, на точность измерения характеристик спиновых волн",
+      "authors": [
+        "С. В. Герус",
+        "Э. Г. Локк",
+        "А. Ю. Анненков"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0033849421120081",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292118040042",
+      "title": "ВЛИЯНИЕ СОУДАРЕНИЙ ЭЛЕКТРОНОВ НА ОПРОКИДЫВАНИЕ ПЛАЗМЕННЫХ КОЛЕБАНИЙ, \"Физика плазмы\"",
+      "authors": [
+        "А. А. Фролов",
+        "Е. В. Чижонков"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292118040042",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "плазмен",
+        "плазмы"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.46573/2658-5030-2024-2-15-22",
+      "title": "ВЛИЯНИЕ МАГНИТНОГО ПОЛЯ НА ХРУПКОЕ РАЗРУШЕНИЕ ФЕРРОМАГНИТНОГО МАТЕРИАЛА",
+      "authors": [
+        "А.Н. БОЛОТОВ"
+      ],
+      "journal": "Вестник Тверского государственного технического университета. Серия Технические науки",
+      "published": [
+        [
+          2024,
+          5,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.46573/2658-5030-2024-2-15-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s004445102012010x",
+      "title": "ВЛИЯНИЕ МАГНИТНОГО ПОЛЯ НА МАГНИТНОЕ СОСТОЯНИЕ МОНОКРИСТАЛЛА GDBACO1.86O5.32",
+      "authors": [
+        "Т. И. АРБУЗОВА",
+        "С. В. НАУМОВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s004445102012010x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

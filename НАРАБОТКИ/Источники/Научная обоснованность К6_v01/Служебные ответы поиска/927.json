@@ -1,0 +1,178 @@
+{
+  "IDFE": "927",
+  "name": "Влияние фазовых переходов на термодесорбцию с поверхноститвердого тела (2)",
+  "query": "Влияние фазовых переходов на термодесорбцию с поверхноститвердого тела (2)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2017.12.45250.163",
+      "title": "Влияние фазовых переходов на кинетические параметры деформации политетрафторэтилена",
+      "authors": [
+        "В.М. Егоров",
+        "П.Н. Якушев"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.12.45250.163",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "фазовых"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1988.2.10",
+      "title": "ВЛИЯНИЕ СЕГНЕТОЭЛЕКТРИЧЕСКИХ ФАЗОВЫХ ПЕРЕХОДОВ НА ФОРМУ КРАЯ ОПТИЧЕСКОГО ПОГЛОЩЕНИЯ",
+      "authors": [
+        "P. Konsin"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1988,
+          1,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1988.2.10",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-2-1988-215-219_20230424165154.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1988,
+                1,
+                31
+              ]
+            ],
+            "date-time": "1988-01-31T00:00:00Z",
+            "timestamp": 570585600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "фазовых"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2020.07.49473.036",
+      "title": "Влияние наноконфайнмента на кинетику фазовых переходов в органическом сегнетоэлектрике DIPAI",
+      "authors": [
+        "А.Ю. Милинский",
+        "С.В. Барышников",
+        "Е.В. Чарная",
+        "И.В. Егорова",
+        "Н.И. Ускова"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.07.49473.036",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "фазовых"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2016.8.259",
+      "title": "Влияние внешнего давления на температуру фазовых переходов в биметаллических серебросодержащих наночастицах",
+      "authors": [
+        "Мясниченко В.С.",
+        "Кулагин В.В.",
+        "Соколов Д.Н.",
+        "Сдобняков Н.Ю.",
+        "Кирилов Л."
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2016,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2016.8.259",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход",
+        "фазовых"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0028242120040103",
+      "title": "Влияние фазовых переходов в высокопарафинистой нефти и эмульсиях на структурно-реологические свойства",
+      "authors": [
+        "Н. А. Небогина",
+        "Н. В. Юдина"
+      ],
+      "journal": "Нефтехимия",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0028242120040103",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход",
+        "фазовых"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

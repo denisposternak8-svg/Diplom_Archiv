@@ -1,0 +1,156 @@
+{
+  "IDFE": "543",
+  "name": "Квантование магнитного потока в сверхпроводниках",
+  "query": "Квантование магнитного потока в сверхпроводниках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/phys.math.tech.1962.4.03",
+      "title": "УСКОРЕНИЕ И ЭНЕРГЕТИКА НАРАСТАНИЯ МАГНИТНОГО ПОТОКА",
+      "authors": [
+        "V. Sarv"
+      ],
+      "journal": "Eesti NSV Teaduste Akadeemia Toimetised. Füüsikalis-Matemaatiliste ja Tehniliste Teaduste Seeria",
+      "published": [
+        [
+          1962,
+          12,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.tech.1962.4.03",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math.tech-4-1962-263-271_20230324160134.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн",
+        "потока"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.46573/2658-7459-2025-1-61-67",
+      "title": "ИНТЕРПРЕТАЦИЯ РЕЗУЛЬТАТОВ ИЗМЕРЕНИЯ КВАНТА МАГНИТНОГО ПОТОКА",
+      "authors": [
+        "В.Д. Павлов"
+      ],
+      "journal": "Вестник Тверского государственного технического университета. Серия Строительство. Электротехника и химические технологии",
+      "published": [
+        [
+          2025,
+          7,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.46573/2658-7459-2025-1-61-67",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "потока"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.56304/s2782375x23030063",
+      "title": "Накачка магнитного потока динамически вращающимся магнитным полем",
+      "authors": [
+        "Е. П. Красноперов",
+        "А. В. Прутков"
+      ],
+      "journal": "Вестник Военного инновационного технополиса «ЭРА»",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s2782375x23030063",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "потока"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2017.04.44313.1943",
+      "title": "Резистивные состояния композитных сверхпроводников при крипе магнитного потока",
+      "authors": [
+        "В.Р. Романовский"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2017.04.44313.1943",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "потока",
+        "сверхпр"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0032816219040165",
+      "title": "ВЫСОКОРАЗРЕШАЮЩАЯ ТЕХНИКА ДЕКОРИРОВАНИЯ СТРУКТУРЫ МАГНИТНОГО ПОТОКА ДЛЯ НИЗКИХ ТЕМПЕРАТУР",
+      "authors": [
+        "Л. Я. Винников",
+        "И. С. Вещунов",
+        "М. С. Сидельников",
+        "В. С. Столяров"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0032816219040165",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "потока"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

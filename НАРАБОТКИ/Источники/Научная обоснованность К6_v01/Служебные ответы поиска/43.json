@@ -1,0 +1,233 @@
+{
+  "IDFE": "43",
+  "name": "Закон Блоха (закон 3/2)",
+  "query": "Bloch law magnetization",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7566/jpsj.86.044713",
+      "title": "Theory of Magnetization in Bloch Electron Systems",
+      "authors": [
+        "Masao Ogata"
+      ],
+      "journal": "Journal of the Physical Society of Japan",
+      "published": [
+        [
+          2017,
+          4,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.7566/jpsj.86.044713",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "bloch",
+        "magneti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1140/epjb/e2011-20146-6",
+      "title": "Magnetization structure of a Bloch point singularity",
+      "authors": [
+        "R. G. Elías",
+        "A. Verga"
+      ],
+      "journal": "The European Physical Journal B",
+      "published": [
+        [
+          2011,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1140/epjb/e2011-20146-6",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1140/epjb/e2011-20146-6.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2011-07-01T00:00:00Z",
+            "timestamp": 1309478400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bloch",
+        "magneti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/nsr/nwag692",
+      "title": "Orbital magnetization from parallel transport of Bloch states",
+      "authors": [
+        "Johannes Mitscherling",
+        "Jan Priessnitz",
+        "Libor Šmejkal"
+      ],
+      "journal": "National Science Review",
+      "published": [
+        [
+          2026,
+          11,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1093/nsr/nwag692",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://academic.oup.com/nsr/advance-article-pdf/doi/10.1093/nsr/nwag692/72894373/nwag692.pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                3
+              ]
+            ],
+            "date-time": "2026-11-03T00:00:00Z",
+            "timestamp": 1793664000000
+          },
+          "content-version": "am",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "bloch",
+        "magneti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/t-aiee.1926.5061298",
+      "title": "Law of Magnetization",
+      "authors": [
+        "S. L. Gokhale"
+      ],
+      "journal": "Transactions of the American Institute of Electrical Engineers",
+      "published": [
+        [
+          1926,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1109/t-aiee.1926.5061298",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1926,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1926-01-01T00:00:00Z",
+            "timestamp": -1388534400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneti"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0304-8853(90)90187-u",
+      "title": "The process of magnetization of a single Bloch wall with a single Bloch line",
+      "authors": [
+        "K. Pátek",
+        "I. Tomáš",
+        "P. Boháček"
+      ],
+      "journal": "Journal of Magnetism and Magnetic Materials",
+      "published": [
+        [
+          1990,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0304-8853(90)90187-u",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1990,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1990-06-01T00:00:00Z",
+            "timestamp": 644198400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bloch",
+        "magneti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

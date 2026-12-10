@@ -1,0 +1,182 @@
+{
+  "IDFE": "737",
+  "name": "Параметрический лазер",
+  "text": "При распространении мощных световых потоков в веществе сильное световое поле волны изменяет оптические характеристики среды (показатель преломления, коэффициент поглощения), которые становятся функциями напряженности поля. Параметрические лазеры основаны на нелинейном явлении распада одного фотона на два других, суммарная энергия которых равна энергии исходного фотона. Для накачки параметрических лазеров используется интенсивное лазерное излучение. Основное преимущество этих лазеров - возможность перестройки частоты генерируемого излучения.",
+  "textInp": "Электромагнитное излучение. Лазерное. Интенсивное.1. Поток (мощность) накачки (Вт). 2. Круговая (циклическая)частота (с**-1).",
+  "textObj": "Рабочее вещество лазера - кристаллы, например, LiNb(O)3, N(H)4(D)2P(O)4, K(H)2P(O)4, N(H)4(H)2P(O)4 и др.",
+  "textOut": "Электромагнитное излучение. Лазерное. Спектр. 1. Поток (мощность) излучения (Вт). 2. Круговая (циклическая) частота(с**-1). Уменьшение.",
+  "query": "Параметрический лазер",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0098.196908n.0745",
+      "title": "Лазер",
+      "authors": [],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1969
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0098.196908n.0745",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазер"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17308/lic.2021.1/3246",
+      "title": "Параметрический анализ чеченско-русского словаря",
+      "authors": [
+        "А. А. Кретов",
+        "А. В. Черечеча"
+      ],
+      "journal": "Вестник ВГУ. Серия: Лингвистика и межкультурная коммуникация",
+      "published": [
+        [
+          2021,
+          3,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.17308/lic.2021.1/3246",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.vsu.ru/lic/article/download/3246/3376",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "парамет"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0106.197204i.0723",
+      "title": "Лазер на окиси углерода",
+      "authors": [
+        "G.B. Bubyakin",
+        "Aleksandr V. Eletskii",
+        "V.F. Papulovskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1972
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0106.197204i.0723",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазер"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676515020301",
+      "title": "Параметрический процесс при оптическом полинге стекла",
+      "authors": [
+        "Л. И. Вострикова",
+        "В. А. Смирнов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676515020301",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "парамет"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1983.1.17",
+      "title": "ЭЛЕКТРОРАЗРЯДНЫЙ ЭКСИМЕРНЫЙ ИМПУЛЬСНО-ПЕРИОДИЧЕСКИЙ ЛАЗЕР",
+      "authors": [
+        "A. Vill",
+        "T. Klementi",
+        "Virgo Mihkelsoo",
+        "V. Altuhhov"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1983,
+          1,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1983.1.17",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-1-1983-109-113_20230425164322.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1983,
+                1,
+                26
+              ]
+            ],
+            "date-time": "1983-01-26T00:00:00Z",
+            "timestamp": 412387200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "лазер"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

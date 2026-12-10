@@ -1,0 +1,186 @@
+{
+  "IDFE": "1143",
+  "name": "Разрушение горных пород инфракрасным излучением и электрическим током",
+  "text": "Ha горную породу для предварительного ослабления воздействуют инфракрасным излучением, определяют месторасположение и величину трещин. В местах наибольшей трещиноватости осушествляют электродинамическое воздействие электрическим током, подводимым с помощью электродов, находящихся в контакте с породой и расположенными один от другого на расстоянии, достаточном для образования электропроводящего канала в межэлектродном промежутке. Указанный способ создает благоприятные условия для развития канала пробоя не по поверхности породы, а на некоторой глубине, которая может достигать до L/3, где L - расстояние между электродами.",
+  "textInp": "Вход1. Электромагнитное излучение. Инфракрасное. Интенсив ность излучения (Вт/м**2).Вход2. Электрическое поле. Импульсное. Напряжение (Па).",
+  "textObj": "Массив горных пород.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Увеличение выше предела прочности горной породы.",
+  "query": "Разрушение горных пород инфракрасным излучением и электрическим током",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.48498/minmag.2025.237.1.008",
+      "title": "ДИНАМИЧЕСКОЕ РАЗРУШЕНИЕ ГОРНЫХ ПОРОД: ЭКСПЕРИМЕНТАЛЬНЫЕ И ЧИСЛЕННЫЕ МЕТОДЫ",
+      "authors": [
+        "К.Т. Атагелдиев",
+        "Н.Б. Бахтыбаев",
+        "О.А. Абиль"
+      ],
+      "journal": "Горный журнал Казахстана",
+      "published": [
+        [
+          2025,
+          1,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.48498/minmag.2025.237.1.008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2018.1-2018.12476",
+      "title": "РАЗРУШЕНИЕ ГОРНЫХ ПОРОД ЭЛЕКТРОИМПУЛЬСНЫМ споСОБОМ в технологиях шахтного строительства",
+      "authors": [
+        "И.Л. Абрамов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2018,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2018.1-2018.12476",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21455/gpb2024.2-5",
+      "title": "ТРЕЩИНЫ И РАЗРУШЕНИЕ ГОРНЫХ ПОРОД В ПЛАСТОВЫХ УСЛОВИЯХ: СОСТОЯНИЕ ПРОБЛЕМЫ",
+      "authors": [],
+      "journal": "ГEOФИЗИЧЕСКИЕ ПРОЦЕССЫ И БИОСФЕРА",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.21455/gpb2024.2-5",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0023476115060314",
+      "title": "Исследование механизмов подавления прерывистой деформации электрическим током",
+      "authors": [
+        "А. А. Шибков",
+        "А. Е. Золотов",
+        "М. А. Желтов",
+        "А. А. Денисов",
+        "М. Ф. Гасанов"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023476115060314",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "током",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36107/hfb.2019.i2.s209",
+      "title": "Повышение посевных качеств семян маша инфракрасным излучением",
+      "authors": [
+        "Владимир Васильевич Кирдяшкин",
+        "Алеся Адольфовна Андреева",
+        "Юлия Евгеньевна Елисеева"
+      ],
+      "journal": "Health, Food &amp; Biotechnology",
+      "published": [
+        [
+          2019,
+          6,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.36107/hfb.2019.i2.s209",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://hfb-mgupp.com/index.php/hfb/article/download/209/212",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                6,
+                28
+              ]
+            ],
+            "date-time": "2019-06-28T00:00:00Z",
+            "timestamp": 1561680000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "инфракр"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

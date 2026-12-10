@@ -1,0 +1,159 @@
+{
+  "IDFE": "496",
+  "name": "Газодинамический нагрев в полостях под воздействием пульса ций давлений на входе",
+  "query": "Газодинамический нагрев в полостях под воздействием пульса ций давлений на входе",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.30906/1999-5636-2009-0-93-94",
+      "title": "Изменение устойчивости лесов под воздействием аэротехногенного загрязнения на Урале и на севере Сибири",
+      "authors": [
+        "С. Л. Менщиков"
+      ],
+      "journal": "Аграрная Россия",
+      "published": [
+        [
+          2009,
+          12,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.30906/1999-5636-2009-0-93-94",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://agros.folium.ru/index.php/agros/article/viewFile/1089/1007",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "воздейс",
+        "под"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.15.53126.19261",
+      "title": "Возникновение микроструктур на поверхности стали под воздействием разряда плазменного фокуса",
+      "authors": [
+        "Д.Л. Кирко",
+        "П.П. Сидоров",
+        "О.А. Башутин",
+        "А.С. Савелов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.15.53126.19261",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс",
+        "под"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367292118110082",
+      "title": "Флуктуации заряда на поверхности диэлектрика под воздействием плазмы или электромагнитного излучения",
+      "authors": [
+        "Е. В. Розенфельд",
+        "А. В. Захаров"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367292118110082",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "воздейс",
+        "под"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-8578.2020.13.4s.599.600",
+      "title": "НЕЙРОМОРФНЫЕ ВЫЧИСЛЕНИЯ НА ОСНОВЕ АНТИФЕРРОМАГНИТНЫХ СПИНТРОННЫХ ОСЦИЛЛЯТОРОВ ПОД ВНЕШНИМ ПЕРИОДИЧЕСКИМ ВОЗДЕЙСТВИЕМ",
+      "authors": [
+        "А.Р. Сафин",
+        "С.А. Никитов"
+      ],
+      "journal": "NANOINDUSTRY Russia",
+      "published": [
+        [
+          2020,
+          9,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-8578.2020.13.4s.599.600",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс",
+        "под"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/2499-9407.2020.21.4.54.55",
+      "title": "РАЗРУШЕНИЕ МОНОКРИСТАЛЛА ПОД ВОЗДЕЙСТВИЕМ ТОКА",
+      "authors": [
+        "М. Пахомов",
+        "В. Столяров"
+      ],
+      "journal": "STANKOINSTRUMENT Russia",
+      "published": [
+        [
+          2020,
+          11,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.22184/2499-9407.2020.21.4.54.55",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс",
+        "под"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "IDFE": "780",
+  "name": "Хемоконцентрационный капиллярный эффект при движении каплив жидкости",
+  "query": "Хемоконцентрационный капиллярный эффект при движении каплив жидкости",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.15827/0236-235x.110.130-134",
+      "title": "Моделирование поверхностных возмущений при движении объекта в жидкости",
+      "authors": [
+        "А.В. Барулин",
+        "А.V. Barulin",
+        "И.С. Кулаков",
+        "I.S. Kulakov"
+      ],
+      "journal": "Международный журнал \"Программные продукты и системы\"; International journal \"Programmnye produkty i sistemy\"",
+      "published": [
+        [
+          2015,
+          6,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.15827/0236-235x.110.130-134",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "движени",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0568528121020018",
+      "title": "КАСАТЕЛЬНОЕ НАПРЯЖЕНИЕ ПРИ ПЕРИОДИЧЕСКОМ ДВИЖЕНИИ ВЯЗКОУПРУГОЙ ЖИДКОСТИ В ЦИЛИНДРИЧЕСКОЙ ТРУБЕ",
+      "authors": [
+        "Ж. А. Акилов",
+        "М. С. Джаббаров",
+        "Б. Х. Хужаёров"
+      ],
+      "journal": "Известия Российской академии наук. Механика жидкости и газа",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0568528121020018",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "движени",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0032823521020028",
+      "title": "Оптимальное демпфирование колебаний при поступательном движении панели в потоке жидкости",
+      "authors": [
+        "Н. В. Баничук",
+        "С. Ю. Иванова"
+      ],
+      "journal": "Прикладная математика и механика",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0032823521020028",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "движени",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040364418030213",
+      "title": "ПЛАЗМЕННЫЙ КАПИЛЛЯРНЫЙ ЭФФЕКТ, \"Теплофизика высоких температур\"",
+      "authors": [
+        "А.Е. Дубинов",
+        "Ю. П. Кожаева",
+        "В.Д. Селемир"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364418030213",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "капилля"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040364415060204",
+      "title": "Гидродинамика и теплообмен при движении однофазной жидкости в трубах с искусственной шероховатостью",
+      "authors": [
+        "С. Э. Тарасевич",
+        "А. В. Злобин",
+        "А. Б. Яковлев"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364415060204",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "движени",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

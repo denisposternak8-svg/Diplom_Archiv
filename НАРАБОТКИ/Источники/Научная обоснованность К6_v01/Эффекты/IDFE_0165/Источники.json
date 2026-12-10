@@ -1,0 +1,204 @@
+{
+  "IDFE": "165",
+  "name": "Ферримагнетизм",
+  "text": "Ферримагнетизм-магнитоупорядоченное состояние вещества,в котором магнитные моменты атомных носителей магнетизма образуют несколько магнитных подрешеток,с магнитными моментами,направленными навстречу друг другу либо более сложным образом. Отличная от нуля сумма намагниченностей подрешеток определяет самопроизвольную намагниченность вещества. Ферримагнетики в не очень сильных магнитных полях ведут себя подобно ферромагнетикам (с кривой намагничивания с насыщением, гистерезисом, магнитострикцией). В сильных полях в веществах с неколлинеарными структурами насыщение не наблюдается,намагничивание происходит за счет скашивания и опрокидывания подрешеток",
+  "textInp": "Магнитное поле. Напряженность магнитного поля (A/м). Увеличение.",
+  "textObj": "Ферримагнетики - диэлектрические и полупроводниковые кристаллы (ферриты, двойные фториды, интерметаллические соединения группы Fe и редкоземельных элементов).",
+  "textOut": "Намагниченность (A/м). Немонотонное изменение.",
+  "query": "ferrimagnetism",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1063/1.3061966",
+      "title": "Ferrimagnetism",
+      "authors": [
+        "Philip W. Anderson"
+      ],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1955,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3061966",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/8/3/28/8325658/28_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ferrima"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ed066p337",
+      "title": "Ferrimagnetism",
+      "authors": [
+        "Kerro Knox"
+      ],
+      "journal": "Journal of Chemical Education",
+      "published": [
+        [
+          1989,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ed066p337",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ferrima"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0034-4885/24/1/306",
+      "title": "Ferrimagnetism",
+      "authors": [
+        "W P Wolf"
+      ],
+      "journal": "Reports on Progress in Physics",
+      "published": [
+        [
+          1961,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0034-4885/24/1/306",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ferrima"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0143-0807/34/2/213",
+      "title": "Experiments on ferrimagnetism",
+      "authors": [
+        "Yaakov Kraftmakher"
+      ],
+      "journal": "European Journal of Physics",
+      "published": [
+        [
+          2012,
+          12,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0143-0807/34/2/213",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/0143-0807/34/2/213/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/0143-0807/34/2/213/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                12,
+                14
+              ]
+            ],
+            "date-time": "2012-12-14T00:00:00Z",
+            "timestamp": 1355443200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://iopscience.iop.org/info/page/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                12,
+                14
+              ]
+            ],
+            "date-time": "2012-12-14T00:00:00Z",
+            "timestamp": 1355443200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://iopscience.iop.org/page/copyright"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "ferrima"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0370-1298/65/11/301",
+      "title": "Antiferromagnetism and Ferrimagnetism",
+      "authors": [
+        "Louis Néel"
+      ],
+      "journal": "Proceedings of the Physical Society. Section A",
+      "published": [
+        [
+          1952,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0370-1298/65/11/301",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ferrima"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

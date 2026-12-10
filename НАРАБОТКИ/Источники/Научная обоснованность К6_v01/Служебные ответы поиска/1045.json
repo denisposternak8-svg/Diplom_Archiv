@@ -1,0 +1,162 @@
+{
+  "IDFE": "1045",
+  "name": "Разрушение монолитных объектов гидравлическим ударом,созданным в жидкости взрывом заряда взрывчатых веществ",
+  "query": "Разрушение монолитных объектов гидравлическим ударом,созданным в жидкости взрывом заряда взрывчатых веществ",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.14498/vsgtu69",
+      "title": "Деформационные процессы при обработке металлов взрывом. Методики расчета массы удлиненных зарядов взрывчатых веществ",
+      "authors": [
+        "Владимир Васильевич Калашников",
+        "Vladimir Vasil'evich Kalashnikov",
+        "В Д Суханов",
+        "V D Sukhanov",
+        "Н И Лаптев",
+        "N I Laptev",
+        "Д А Деморецкий",
+        "D A Demoretskii",
+        "Максим Владимирович Ненашев",
+        "Maxim Vladimirovich Nenashev"
+      ],
+      "journal": "Вестник Самарского государственного технического университета. Серия «Физико-математические науки»; Vestnik Samarskogo Gosudarstvennogo Tekhnicheskogo Universiteta. Seriya Fiziko-Matematicheskie Nauki",
+      "published": [
+        [
+          2001
+        ]
+      ],
+      "url": "https://doi.org/10.14498/vsgtu69",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "веществ",
+        "взрывом",
+        "взрывча"
+      ],
+      "title_overlap_ratio": 0.273,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22227/1997-0935.2012.6.88-91",
+      "title": "РАЗРУШЕНИЕ ВЛАЖНЫХ МАТЕРИАЛОВ УДАРОМ",
+      "authors": [
+        "N. M. Ladaev",
+        "P. P. Guyumdzhyan",
+        "E. V. Zhbanova"
+      ],
+      "journal": "Vestnik MGSU",
+      "published": [
+        [
+          2012,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.22227/1997-0935.2012.6.88-91",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "разруше",
+        "ударом"
+      ],
+      "title_overlap_ratio": 0.182,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2079562917040212",
+      "title": "Фотоядерная технология обнаружения скрытых взрывчатых веществ",
+      "authors": [
+        "Е. Е. Журавлев",
+        "А. И. Карев",
+        "В. Б. Лопатко",
+        "В. В. Ханкин",
+        "С. Н. Черепня",
+        "В. И. Шведунов"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562917040212",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "веществ",
+        "взрывча"
+      ],
+      "title_overlap_ratio": 0.182,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48498/minmag.2025.238.2.008",
+      "title": "РАЗРАБОТКА И ПРИМЕНЕНИЕ НИЗКОПЛОТНЫХ ВЗРЫВЧАТЫХ ВЕЩЕСТВ",
+      "authors": [
+        "А.С. Турдалиева",
+        "Б.Р. Ракишев",
+        "Р.В. Гаврилко"
+      ],
+      "journal": "Горный журнал Казахстана",
+      "published": [
+        [
+          2025,
+          3,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.48498/minmag.2025.238.2.008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "веществ",
+        "взрывча"
+      ],
+      "title_overlap_ratio": 0.182,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0207401x20090083",
+      "title": "Определение теплоты взрыва алюминизированных взрывчатых веществ",
+      "authors": [
+        "М. Н. Махов"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0207401x20090083",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "веществ",
+        "взрывча"
+      ],
+      "title_overlap_ratio": 0.182,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

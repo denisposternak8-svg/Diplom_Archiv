@@ -1,0 +1,184 @@
+{
+  "IDFE": "321",
+  "name": "Динамо-эффект (гидромагнитное динамо)",
+  "query": "magnetohydrodynamic dynamo",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1063/1.871002",
+      "title": "Nonlinear magnetohydrodynamic dynamo",
+      "authors": [
+        "Robert G. Kleva",
+        "J. F. Drake"
+      ],
+      "journal": "Physics of Plasmas",
+      "published": [
+        [
+          1995,
+          12,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.871002",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/pop/article-pdf/2/12/4455/19184333/4455_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "dynamo",
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1017/jfm.2012.40",
+      "title": "Magnetohydrodynamic drift equations: from Langmuir circulations to magnetohydrodynamic dynamo?",
+      "authors": [
+        "V. A. Vladimirov"
+      ],
+      "journal": "Journal of Fluid Mechanics",
+      "published": [
+        [
+          2012,
+          3,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.1017/jfm.2012.40",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                3,
+                23
+              ]
+            ],
+            "date-time": "2012-03-23T00:00:00Z",
+            "timestamp": 1332460800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://www.cambridge.org/core/terms"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "dynamo",
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/03091927908244535",
+      "title": "Necessary conditions for the magnetohydrodynamic dynamo",
+      "authors": [
+        "M. R. E. Proctor"
+      ],
+      "journal": "Geophysical &amp; Astrophysical Fluid Dynamics",
+      "published": [
+        [
+          1979,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1080/03091927908244535",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dynamo",
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1111/j.1365-2966.2005.08814.x",
+      "title": "The general relativistic magnetohydrodynamic dynamo equation",
+      "authors": [
+        "M. Marklund",
+        "C. A. Clarkson"
+      ],
+      "journal": "Monthly Notices of the Royal Astronomical Society",
+      "published": [
+        [
+          2005,
+          4,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1111/j.1365-2966.2005.08814.x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dynamo",
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.871485",
+      "title": "Computer simulation of a magnetohydrodynamic dynamo. II",
+      "authors": [
+        "Akira Kageyama",
+        "Tetsuya Sato",
+        ""
+      ],
+      "journal": "Physics of Plasmas",
+      "published": [
+        [
+          1995,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.871485",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/pop/article-pdf/2/5/1421/12413593/1421_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "dynamo",
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

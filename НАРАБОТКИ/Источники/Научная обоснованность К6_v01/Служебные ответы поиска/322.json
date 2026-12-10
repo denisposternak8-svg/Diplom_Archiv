@@ -1,0 +1,148 @@
+{
+  "IDFE": "322",
+  "name": "Метание пластины при взрыве",
+  "query": "Метание пластины при взрыве",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25686/2410-0773.2021.4.77",
+      "title": "МЕТАНИЕ ПРИ ПОМОЩИ ПРАЩИ",
+      "authors": [
+        "о.Г.Н. Буньямин"
+      ],
+      "journal": "SOCIO TIME / СОЦИАЛЬНОЕ ВРЕМЯ",
+      "published": [
+        [
+          2022,
+          1,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.25686/2410-0773.2021.4.77",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "метание"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1234567821160096",
+      "title": "ЛАЗЕРНЫЙ ЭФФЕКТ ПРИ ВЗРЫВЕ ПОРИСТОГО КРЕМНИЯ",
+      "authors": [
+        "Г. Г. ЗЕГРЯ",
+        "Е. В. ШАШКОВ",
+        "А. А. КАРПОВА",
+        "Н. С. ВОРОБЬЕВ",
+        "В. М. ФРЕЙМАН",
+        "А. Г. ЗЕГРЯ",
+        "Ю. С. СОЛОМОНОВ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567821160096",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "взрыве"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25635/2313-1586.2022.03.005",
+      "title": "ОЦЕНКА ВЕЛИЧИНЫ ЭФФЕКТИВНОГО ИМПУЛЬСА ПРИ ВЗРЫВЕ ЦИЛИНДРИЧЕСКОГО ЗАРЯДА",
+      "authors": [
+        "Сергей Александрович Горинов",
+        "Илья Юрьевич Маслов"
+      ],
+      "journal": "Проблемы недропользования",
+      "published": [
+        [
+          2022,
+          10,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.25635/2313-1586.2022.03.005",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "взрыве"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565213190146",
+      "title": "Радиочастотное сверхизлучение при реологическом взрыве парамагнитного полимерного композита",
+      "authors": [
+        "А. И. Александров",
+        "И. А. Александров",
+        "А. И. Прокофьев"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565213190146",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "взрыве"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0568528119050104",
+      "title": "ТУРБУЛЕНТНОE ТЕЧЕНИЕ ПРИ СВЕРХЗВУКОВОМ ПРОСТРАНСТВЕННОМ ОБТЕКАНИИ ПЛАСТИНЫ",
+      "authors": [
+        "Р. Я. Тугазаков"
+      ],
+      "journal": "Известия Российской академии наук. Механика жидкости и газа",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0568528119050104",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "пластин"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

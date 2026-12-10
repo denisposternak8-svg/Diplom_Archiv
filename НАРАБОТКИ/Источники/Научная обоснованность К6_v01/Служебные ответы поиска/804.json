@@ -1,0 +1,156 @@
+{
+  "IDFE": "804",
+  "name": "Явление диффузионной перестройки структуры твердых тел приналожении циклических деформаций",
+  "query": "Явление диффузионной перестройки структуры твердых тел приналожении циклических деформаций",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2019.04.47419.293",
+      "title": "Динамические пространственно-временные структуры на поверхности нагруженных твердых тел",
+      "authors": [
+        "Ю.А. Хон",
+        "H. Zapolsky",
+        "П.П. Каминский",
+        "Е.Е. Слядников"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2019.04.47419.293",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "структу",
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565213010167",
+      "title": "Явление взаимодействия струн, формирующихся в гомохиральных растворах, с поверхностью твердых тел",
+      "authors": [
+        "С. В. Стовбун",
+        "А. И. Михайлов",
+        "А. А. Скоблин",
+        "А. М. Занин",
+        "М. В. Гришин",
+        "А. А. Кирсанкин",
+        "Б. Р. Шуб"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565213010167",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "тел",
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0207401x22120135",
+      "title": "ЭНЕРГИИ ПЕРЕСТРОЙКИ ЦИКЛИЧЕСКИХ РАДИКАЛОВ",
+      "authors": [],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2022,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0207401x22120135",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "перестр",
+        "цикличе"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323017120117",
+      "title": "БИМОДАЛЬНЫЕ СТРУКТУРЫ ТВЕРДЫХ ТЕЛ, ПОЛУЧЕННЫЕ  ПРИ МЕГАПЛАСТИЧЕСКОЙ ДЕФОРМАЦИИ, \"Физика металлов и металловедение\"",
+      "authors": [
+        "Л. С. Метлов",
+        "И.Г. Бродова",
+        "В.М. Ткаченко",
+        "А.Н. Петрова",
+        "И.Г. Ширинкина"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323017120117",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа",
+        "структу",
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0063.195712m.0861",
+      "title": "Квантовая теория твердых тел",
+      "authors": [
+        "A.G. Samoilovich"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0063.195712m.0861",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

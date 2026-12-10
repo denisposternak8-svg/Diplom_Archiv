@@ -1,0 +1,240 @@
+{
+  "IDFE": "79",
+  "name": "Эффект Доплера в оптике",
+  "text": "Изменение частоты колебаний электромагнитной волны,вос принимаемой наблюдателем, при движении источника электро магнитного излучения и наблюдателя относительно друг друга. Если источник движется в сторону наблюдателя, то частота волны, воспринимаемая наблюдателем будет больше частоты,ис пускаемой источником.При удалении источника от наблюдателя принимаемая частота уменьшается.",
+  "textInp": "Вход 1.Электромагнитное излучение.Монохроматическое.Круго вая (циклическая) частота (с**-1). Вход 2.Скорость равномерного движения (м/с).",
+  "textObj": "Приемник электромагнитного излучения.",
+  "textOut": "Электромагнитное излучение.Монохроматическое.Круговая (цик лическая) частота (с**-1).Изменение.",
+  "query": "optical Doppler effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1002/opph.201190318",
+      "title": "Optical Doppler effect inverted",
+      "authors": [
+        "Rainer Scharf"
+      ],
+      "journal": "Optik &amp; Photonik",
+      "published": [
+        [
+          2011,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1002/opph.201190318",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                5,
+                6
+              ]
+            ],
+            "date-time": "2011-05-06T00:00:00Z",
+            "timestamp": 1304640000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 5,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "doppler",
+        "optical"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.11400",
+      "title": "Doppler effect: An optical experiment",
+      "authors": [
+        "François Remy"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1978,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.11400",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/46/7/763/11661430/763_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "doppler",
+        "optical"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1364/josa.62.0709_1",
+      "title": "Erratum: Doppler Effect for Moving Optical Instruments",
+      "authors": [
+        "J. Gibson Winans"
+      ],
+      "journal": "Journal of the Optical Society of America",
+      "published": [
+        [
+          1972,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1364/josa.62.0709_1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1972-05-01T00:00:00Z",
+            "timestamp": 73526400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1972-05-01T00:00:00Z",
+            "timestamp": 73526400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "doppler",
+        "optical"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physreva.28.1173",
+      "title": "Optical Hanle effect of Doppler-broadened transitions",
+      "authors": [
+        "V. P. Kaftandjian",
+        "Y. Botzanowski",
+        "B. Talin",
+        "L. Klein"
+      ],
+      "journal": "Physical Review A",
+      "published": [
+        [
+          1983,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physreva.28.1173",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1983,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1983-08-01T00:00:00Z",
+            "timestamp": 428544000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "doppler",
+        "optical"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.14430",
+      "title": "Relativistic acoustic Doppler effect in the optical limit",
+      "authors": [
+        "R. A. Bachman"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1986,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.14430",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/54/9/848/11484423/848_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "doppler",
+        "optical"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

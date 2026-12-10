@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="ru" xml:lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>
+		ИДЕНТИФИКАЦИЯ КЛЮЧЕВЫХ ТЕХНОЛОГИЙ НА ОСНОВЕ СБОРА  И АНАЛИЗА ДАННЫХ ИЗ ОТКРЫТЫХ РУССКОЯЗЫЧНЫХ ИСТОЧНИКОВ
+							| Известия ЮФУ. Технические науки.
+			</title>
+
+	
+<meta name="csrf-token" content="sCAPa9VBqfyxAz14qYHpu0kZXMzDVrGWBpcxtwiY" />
+<meta name="generator" content="Open Journal Systems 3.5.0.5" />
+<link rel='alternate' hreflang='en' href='https://izv-tn.tti.sfedu.ru/index.php/izv_tn/en/article/view/1145' />
+<link rel='alternate' hreflang='ru' href='https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/article/view/1145' />
+<link rel='alternate' hreflang='x-default' href='https://izv-tn.tti.sfedu.ru/index.php/izv_tn/article/view/1145' />
+<link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" />
+<meta name="DC.Creator.PersonalName" content="А.Г. Бондаренко "/>
+<meta name="DC.Creator.PersonalName" content="А.Г. Кравец "/>
+<meta name="DC.Date.created" scheme="ISO8601" content="2025-07-24"/>
+<meta name="DC.Date.dateSubmitted" scheme="ISO8601" content="2025-07-24"/>
+<meta name="DC.Date.issued" scheme="ISO8601" content="2025-07-24"/>
+<meta name="DC.Date.modified" scheme="ISO8601" content="2025-07-24"/>
+<meta name="DC.Description" xml:lang="en" content="This article is devoted to the development and approbation of a new approach to the collection, processing and analysis of open data in the Russian language for identification of key technological trends. To solve the problem of formation and subsequent analysis of structured datasets methods of web scraping, natural language processing and analysis of time-series have been developed and implemented via programming. The approach described in the article has been applied for the first time in order to extract and structure information from scientific articles, news resources and patent documentation in the Russian language for the first time. As a result of analyzing the obtained dataset of scientific publications, 30 most frequently mentioned bigrams and the same number of trigrams of technological terms have been identified. Based on the frequency analysis of bigrams and trigrams, key technological terms were&amp;nbsp;&amp;nbsp; identified which then were used for complex filtration on key technologies. Complex filtration enabled to fulfill the search of patents in Russian and their collection for further analysis. As a result of preprocessing of the obtained patent data time series of patent activity have been formed. The programme system of key technological identification has been implemented in JavaScript and Python using Selenium and BeautifulSoup libraries for web scraping, NLTK and Scikit-learn for text data processing and analysis. The study focused on the dynamics of the development of key technologies over time has allowed to identify periods of intensive patent activity and declining interest in this or that kind of technology. The results presented in the article provide a basis for further development of machine learning methods for the purpose of predicting technological development and identifying promising areas of applied research."/>
+<meta name="DC.Description" xml:lang="ru" content="Данная статья посвящена разработке и апробации нового подхода к сбору, обработке и анализу открытых данных на русском языке для идентификации ключевых технологических направлений. Для решения задачи формирования и последующего анализа структурированных датасетов разработаны и программно реализованы методы веб-скрейпинга, обработки естественного языка и анализа временных рядов. Описанный в статье подход впервые применен для извлечения и структурирования информации из научных статей, новостных ресурсов и патентной документации на русском языке. В результате анализа полученного датасета научных публикаций выделены 30 наиболее часто упоминаемых биграмм и столько же триграмм технологических терминов. На основе анализа частотности биграмм и триграмм выделены ключевые технологические термины, которые затем использованы для комплексной фильтрации по ключевым технологиям. Комплексная фильтрация позволила осуществить поиск русскоязычных патентов и их сбор для дальнейшего анализа. В результате предварительной обработки полученной патентной информации сформированы временные ряды патентной активности. Программная система идентификации ключевых технологий реализована на JavaScript и Python с использованием библиотек Selenium и BeautifulSoup для веб-скрейпинга, NLTK и Scikit-learn для обработки и анализа текстовых данных. Исследование динамики развития ключевых технологий во времени позволило выявить периоды интенсивной патентной деятельности и снижения интереса к той или иной технологии. Результаты, изложенные в статье, создают основу для дальнейшей разработки методов машинного обучения с целью прогнозирования технологического развития и выявления перспективных направлений прикладных исследований."/>
+<meta name="DC.Format" scheme="IMT" content="application/pdf"/>
+<meta name="DC.Identifier" content="1145"/>
+<meta name="DC.Identifier.pageNumber" content="144-159"/>
+<meta name="DC.Identifier.DOI" content="10.18522/2311-3103-2025-3-144-159"/>
+<meta name="DC.Identifier.URI" content="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/article/view/1145"/>
+<meta name="DC.Language" scheme="rfc5646" content="ru"/>
+<meta name="DC.Source" content="Известия ЮФУ. Технические науки."/>
+<meta name="DC.Source.ISSN" content="2311-3103"/>
+<meta name="DC.Source.Issue" content="3"/>
+<meta name="DC.Source.URI" content="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/izv_tn"/>
+<meta name="DC.Subject" xml:lang="ru" content="Веб-скрейпинг"/>
+<meta name="DC.Subject" xml:lang="ru" content="анализ текста"/>
+<meta name="DC.Subject" xml:lang="ru" content="обработка естественного языка"/>
+<meta name="DC.Subject" xml:lang="ru" content="ключевые термины"/>
+<meta name="DC.Subject" xml:lang="ru" content="триграммы"/>
+<meta name="DC.Subject" xml:lang="ru" content="патентная активность"/>
+<meta name="DC.Subject" xml:lang="ru" content="временные ряды"/>
+<meta name="DC.Subject" xml:lang="ru" content="прогнозирование технологического развития"/>
+<meta name="DC.Subject" xml:lang="ru" content="открытые данные"/>
+<meta name="DC.Subject" xml:lang="en" content="Web scraping"/>
+<meta name="DC.Subject" xml:lang="en" content="text analysis"/>
+<meta name="DC.Subject" xml:lang="en" content="natural language processing"/>
+<meta name="DC.Subject" xml:lang="en" content="key terms"/>
+<meta name="DC.Subject" xml:lang="en" content="trigrams"/>
+<meta name="DC.Subject" xml:lang="en" content="patent activity"/>
+<meta name="DC.Subject" xml:lang="en" content="time series"/>
+<meta name="DC.Subject" xml:lang="en" content="predicting of technological development"/>
+<meta name="DC.Subject" xml:lang="en" content="open data"/>
+<meta name="DC.Title" content="ИДЕНТИФИКАЦИЯ КЛЮЧЕВЫХ ТЕХНОЛОГИЙ НА ОСНОВЕ СБОРА  И АНАЛИЗА ДАННЫХ ИЗ ОТКРЫТЫХ РУССКОЯЗЫЧНЫХ ИСТОЧНИКОВ"/>
+<meta name="DC.Title.Alternative" xml:lang="en" content="IDENTIFICATION OF KEY TECHNOLOGIES BASED ON COLLECTION  AND ANALYSIS OF DATA FROM OPEN RUSSIAN-LANGUAGE SOURCES"/>
+<meta name="DC.Type" content="Text.Serial.Journal"/>
+<meta name="DC.Type.articleType" content="РАЗДЕЛ IV. МАШИННОЕ ОБУЧЕНИЕ И ОБРАБОТКА ДАННЫХ"/>
+<meta name="gs_meta_revision" content="1.1"/>
+<meta name="citation_journal_title" content="Известия ЮФУ. Технические науки."/>
+<meta name="citation_journal_abbrev" content="izv_tn"/>
+<meta name="citation_issn" content="2311-3103"/> 
+<meta name="citation_author" content="А.Г. Бондаренко "/>
+<meta name="citation_author_institution" content="Федеральное государственное бюджетное образовательное учреждение высшего образования Волгоградский государственный технический университет"/>
+<meta name="citation_author" content="А.Г. Кравец "/>
+<meta name="citation_author_institution" content="Федеральное государственное бюджетное образовательное учреждение высшего образования Волгоградский государственный технический университет"/>
+<meta name="citation_title" content="ИДЕНТИФИКАЦИЯ КЛЮЧЕВЫХ ТЕХНОЛОГИЙ НА ОСНОВЕ СБОРА  И АНАЛИЗА ДАННЫХ ИЗ ОТКРЫТЫХ РУССКОЯЗЫЧНЫХ ИСТОЧНИКОВ"/>
+<meta name="citation_language" content="ru"/>
+<meta name="citation_date" content="2025/07/24"/>
+<meta name="citation_issue" content="3"/>
+<meta name="citation_firstpage" content="144"/>
+<meta name="citation_lastpage" content="159"/>
+<meta name="citation_doi" content="10.18522/2311-3103-2025-3-144-159"/>
+<meta name="citation_abstract_html_url" content="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/article/view/1145"/>
+<meta name="citation_abstract" xml:lang="ru" content="Данная статья посвящена разработке и апробации нового подхода к сбору, обработке и анализу открытых данных на русском языке для идентификации ключевых технологических направлений. Для решения задачи формирования и последующего анализа структурированных датасетов разработаны и программно реализованы методы веб-скрейпинга, обработки естественного языка и анализа временных рядов. Описанный в статье подход впервые применен для извлечения и структурирования информации из научных статей, новостных ресурсов и патентной документации на русском языке. В результате анализа полученного датасета научных публикаций выделены 30 наиболее часто упоминаемых биграмм и столько же триграмм технологических терминов. На основе анализа частотности биграмм и триграмм выделены ключевые технологические термины, которые затем использованы для комплексной фильтрации по ключевым технологиям. Комплексная фильтрация позволила осуществить поиск русскоязычных патентов и их сбор для дальнейшего анализа. В результате предварительной обработки полученной патентной информации сформированы временные ряды патентной активности. Программная система идентификации ключевых технологий реализована на JavaScript и Python с использованием библиотек Selenium и BeautifulSoup для веб-скрейпинга, NLTK и Scikit-learn для обработки и анализа текстовых данных. Исследование динамики развития ключевых технологий во времени позволило выявить периоды интенсивной патентной деятельности и снижения интереса к той или иной технологии. Результаты, изложенные в статье, создают основу для дальнейшей разработки методов машинного обучения с целью прогнозирования технологического развития и выявления перспективных направлений прикладных исследований."/>
+<meta name="citation_keywords" xml:lang="ru" content="Веб-скрейпинг"/>
+<meta name="citation_keywords" xml:lang="ru" content="анализ текста"/>
+<meta name="citation_keywords" xml:lang="ru" content="обработка естественного языка"/>
+<meta name="citation_keywords" xml:lang="ru" content="ключевые термины"/>
+<meta name="citation_keywords" xml:lang="ru" content="триграммы"/>
+<meta name="citation_keywords" xml:lang="ru" content="патентная активность"/>
+<meta name="citation_keywords" xml:lang="ru" content="временные ряды"/>
+<meta name="citation_keywords" xml:lang="ru" content="прогнозирование технологического развития"/>
+<meta name="citation_keywords" xml:lang="ru" content="открытые данные"/>
+<meta name="citation_pdf_url" content="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/article/download/1145/1306"/>
+<meta name="citation_reference" content="1. Bezrukov A.O., Baydarov D.Yu., Faykov D.Yu. Tekhnologicheskoye liderstvo gosudarstva: kontseptu-al&#039;noye ponimaniye i mekhanizmy formirovaniya [Technological leadership of the state: conceptual un-derstanding and mechanisms of formation], Ekonomicheskoye vozrozhdenie Rossii [Economic Revival of Russia], 2024, No. 1 (79), pp. 75-89. DOI: 10.37930/1990-9780-2024-1-79-75-89."/>
+<meta name="citation_reference" content="2. Eliseev V.A. Dominanty prognozirovaniya nauchno-tekhnologicheskogo razvitiya [Dominants of fore-casting scientific and technological development], Avtomatizatsiya. Sovremennye tekhnologii [Automa-tion. Modern Technologies], 2019, Vol. 73, No. 10, pp. 461-466."/>
+<meta name="citation_reference" content="3. Bondarenko A.G., Kravets A.G. Instrumenty prognozirovaniya tekhnologicheskogo razvitiya na osnove dannykh iz otkrytykh istochnikov: sistematicheskoye issledovaniye russkoyazychnykh dokumentov [Tools for forecasting technological development based on data from open sources: a systematic study of Russian-language documents], Prikaspiyskiy zhurnal: upravlenie i vysokie tekhnologii [Caspian Journal: Management and High Technologies], 2024, No. 3 (67), pp. 49-62."/>
+<meta name="citation_reference" content="4. Porter A.L. et al. Emergence scoring to identify frontier R&amp;D topics and key players, Technol. Forecast. Soc. Change, 2019, Vol. 146, pp. 628-643. DOI: 10.1016/j.techfore.2018.04.016."/>
+<meta name="citation_reference" content="5. Kravets A.G., Nguyen T.V. Prognozirovaniye tekhnologicheskikh tendentsiy na osnove analiza razno-rodnykh dannykh [Forecasting technological trends based on the analysis of heterogeneous data], Pro-grammnye produkty i sistemy [Software &amp; Systems], 2022, No. 3, pp. 396-412. DOI: 10.15827/0236-235X.139.396-412."/>
+<meta name="citation_reference" content="6. Nivash J.P., Babu L.D.D. Analyzing the impact of news trends on research publications and scientific collaboration networks, Concurrency and Computation-Practice &amp; Experience, 2019,"/>
+<meta name="citation_reference" content="Vol. 31, No. 14, pp. 10."/>
+<meta name="citation_reference" content="7. Injadat M.N., Salo F., Nassif A.B. Data mining techniques in social media: A survey, Neurocomputing, 2016, Vol. 214, pp. 654-670. DOI: 10.1016/j.neucom.2016.06.045."/>
+<meta name="citation_reference" content="8. Antons D. et al. The application of text mining methods in innovation research: current state, evolution patterns, and development priorities, R &amp; D Management, 2020, pp. 329-351. DOI: 10.1111/radm.12408."/>
+<meta name="citation_reference" content="9. Zhou Y. et al. Forecasting emerging technologies using data augmentation and deep learning, Scientomet-rics, 2020. DOI: 10.1007/s11192-020-03351-6."/>
+<meta name="citation_reference" content="10. Kalenov N.E., Vlasova S.A. O realizatsii mnogofunktsional&#039;noy web-sistemy registratsii i ucheta rezul&#039;ta-tov intellektual&#039;noy deyatel&#039;nosti uchenykh [On the implementation of a multifunctional web-system for registration and accounting of the results of intellectual activity of scientists], Programmnye produkty i sistemy [Software &amp; Systems], 2021, No. 4, pp. 501-510. DOI: 10.15827/0236-235X.136.501-510."/>
+<meta name="citation_reference" content="11. Sotnikov A.N., Kalenov N.E., Vlasova S.A. Razvitiye sistemy «Ekspertiza» kak instrumenta dlya formiro-vaniya entsiklopediy i napolneniya Edinogo tsifrovogo prostranstva nauchnykh znaniy [Development of the &quot;Expertise&quot; system as a tool for the formation of encyclopedias and filling the Unified Digital Space of Scientific Knowledge], Programmnye produkty i sistemy [Software &amp; Systems], 2022, No. 4, pp. 541-548. DOI: 10.15827/0236-235X.140.541-548."/>
+<meta name="citation_reference" content="12. Vasiliev S.S., Korobkin D.M., Kravets A.G. et al. Extraction of Cyber-Physical Systems Inventions&#039; Structural Elements of Russian-Language Patents, Studies in Systems, Decision and Control, 2020, Vol. 259, pp. 55-68. DOI: 10.1007/978-3-030-32579-4_5."/>
+<meta name="citation_reference" content="13. Song K., Kim K., Lee S. Identifying promising technologies using patents: A retrospective feature analy-sis and a prospective needs analysis on outlier patents, Technol. Forecast. Soc. Change, 2018. DOI: 10.1016/j.techfore.2017.11.008."/>
+<meta name="citation_reference" content="14. Korobkin D.M., Rublev A.A., Fomenkov S.A. Prognozirovanie znachimosti zapatenovannykh tekhnologiy na osnove metrik innovatsionnogo potentsiala [Forecasting the significance of patented technologies based on metrics of innovative potential], Programmnaya Inzheneriya [Software Engineering], 2024, Vol. 15, No. 5, pp. 243-253. DOI: 10.17587/prin.15.243-253."/>
+<meta name="citation_reference" content="15. Lee C., Kwon O., Kim M., Kwon D. Early identification of emerging technologies: A machine learning approach using multiple patent indicators, Technol. Forecast. Soc. Change, 2018. doi:10.1016/j.techfore.2017.10.002."/>
+<meta name="citation_reference" content="16. Yu J. et al. Identification of vacant and emerging technologies in smart mobility through the GTM-based patent map development, Sustain, 2020. DOI: 10.3390/su12229310."/>
+<meta name="citation_reference" content="17. Jun S. et al. Identification of promising vacant technologies for the development of truck on freight train transportation systems, Appl. Sci., 2021. DOI: 10.3390/app11020499."/>
+<meta name="citation_reference" content="18. Yoon B., Park I., Yun D., Park, G. Exploring promising vacant technology areas in a technology-oriented company based on bibliometric analysis and visualisation, Technol. Anal. Strateg.Manag., 2019. DOI: 10.1080/09537325.2018.1516864."/>
+<meta name="citation_reference" content="19. Belevtsev A.A., Belevtsev A.M., Balyberdin V.A. Metodika prognozirovaniya razvitiya tekhnologicheskikh trendov i postroyeniya dorozhnykh kart na osnove konstruirovaniya budushchikh sobytiy [Methodology for forecasting the development of technological trends and building roadmaps based on the construction of future events], Izvestiya YuFU. Tekhnicheskiye Nauki [Izvestiya SFedU. Engineering Sciences], 2023, No. 3(233), pp. 56-64. DOI: 10.18522/2311-3103-2023-3-56-64."/>
+<meta name="citation_reference" content="20. Viet N.T., Kravets A.G. Algoritm raboty web-kraulera dlya resheniya zadachi sbora dannykh iz ot-krytykh internet istochnikov [The algorithm of the web crawler for solving the problem of collecting data from open Internet sources], Izvestiya Sankt-Peterburgskogo gosudarstvennogo tekhnologicheskogo in-stituta (tekhnicheskogo universiteta) [Izvestiya of Saint-Petersburg State Technological Institute (Tech-nical University)], 2019, No. 51 (77), pp. 115-119. DOI: 10.36807/1998-9849-2019-51-77-115-119."/>
+<meta name="citation_reference" content="21. Kozina S.A., Kulinchenko I.A., Korobkin D.M., Fomenkov S.A. Kontseptsiya i arkhitektura parsinga i khraneniya edinoy bazy patentov i nauchnykh zhurnal&#039;nykh publikatsiy [The concept and architecture of parsing and storing a unified database of patents and scientific journal publications], Modelirovanie, op-timizatsiya i informatsionnye tekhnologii [Modeling, Optimization and Information Technology], 2024, Vol. 12, No. 4, 15 p. DOI: 10.26102/2310-6018/2024.47.4.024. Available at: https://moitvivt.ru/ru/journal/pdf?id=1740."/>
+	<link rel="stylesheet" href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/$$$call$$$/page/page/css?name=stylesheet" type="text/css" /><link rel="stylesheet" href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/$$$call$$$/page/page/css?name=font" type="text/css" /><link rel="stylesheet" href="https://izv-tn.tti.sfedu.ru/lib/pkp/styles/fontawesome/fontawesome.css?v=3.5.0.5" type="text/css" /><link rel="stylesheet" href="https://izv-tn.tti.sfedu.ru/plugins/themes/sfedu/js/lib/swiper/swiper-bundle.min.css?v=3.5.0.5" type="text/css" />
+</head>
+<body class="pkp_page_article pkp_op_view has_site_logo" dir="ltr">
+
+	<div class="pkp_structure_page">
+
+				<header class="pkp_structure_head" id="headerNavigationContainer" role="banner">
+						 <nav class="cmp_skip_to_content" aria-label="Переходы к ссылкам на контент">
+	<a href="#pkp_content_main">Перейти к основному контенту</a>
+	<a href="#siteNav">Перейти к главному меню навигации</a>
+		<a href="#pkp_content_footer">Перейти к нижнему колонтитулу сайта</a>
+</nav>
+
+			<div class="pkp_head_wrapper">
+
+				<div class="pkp_site_name_wrapper">
+					
+										<div class="pkp_site_name">
+																<a href="https://sfedu.ru" class="is_img pkp_main_container">
+								<img src="https://izv-tn.tti.sfedu.ru/public/journals/1/pageHeaderLogoImage_ru.png" width="140" height="140" alt="##common.pageHeaderLogo.altText##" />
+								<div class="pkp_main_titleContainer">
+									<div class="pkp_main_title">Известия ЮФУ</div>
+									<span class="pkp_main_subtitle">Технические науки</span>
+								</div>
+									
+							</a>
+										</div>
+				</div>
+
+				
+				<nav class="pkp_site_nav_menu" aria-label="Навигация сайта">
+					<a id="siteNav"></a>
+					<div class="pkp_navigation_primary_row">
+						<div class="pkp_navigation_primary_wrapper">
+																				<ul id="navigationPrimary" class="pkp_navigation_primary pkp_nav_list">
+								<li class="">
+				<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/issue/current">
+					Текущий выпуск
+				</a>
+							</li>
+								<li class="">
+				<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/previous_issues">
+					Предыдущие выпуски
+				</a>
+									<ul>
+																					<li class="">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/issue/archive">
+										Архив
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/oldissues">
+										Выпуски 1995 – 2019
+									</a>
+								</li>
+																		</ul>
+							</li>
+								<li class="">
+				<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/editorialboard">
+					Редакционный совет
+				</a>
+							</li>
+								<li class="">
+				<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/aboutjournal">
+					О журнале
+				</a>
+									<ul>
+																					<li class="">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/official">
+										Официально
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/tasks">
+										Основные задачи
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/sections">
+										Основные рубрики
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/vak1">
+										Специальности ВАК РФ
+									</a>
+								</li>
+																												<li class="">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/editorinchief1">
+										Главный редактор
+									</a>
+								</li>
+																		</ul>
+							</li>
+			</ul>
+
+				
+
+																						<div class="pkp_navigation_search_wrapper">
+									<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/search" class="pkp_search pkp_search_desktop">
+										<span class="fa fa-search" aria-hidden="true"></span>
+										Найти
+									</a>
+								</div>
+														<div class="mobile_nav">
+							<img src="https://izv-tn.tti.sfedu.ru/plugins/themes/sfedu/images/languageIc.png"/>
+							
+														
+								
+							</div>
+
+						</div>
+					</div>
+					
+				</nav>
+
+				<nav class="pkp_navigation_user_wrapper pkp_navigation_primary_wrapper" id="navigationUserWrapper" aria-label="Навигация пользователя">
+					<div class="pkp_isn_container">
+					<span>
+					ISSN <a target="_blank" href="https://portal.issn.org/resource/ISSN/1999-9429">1999-9429</a>
+					print
+					</span>
+					<div class="pkp_isn_line"></div>
+					<span>
+					ISSN <a target="_blank" href="https://portal.issn.org/resource/ISSN/2311-3103">2311-3103</a>
+					online
+					</span>
+					</div>
+						<ul id="navigationUser" class="pkp_navigation_user pkp_nav_list">
+															<li class="profile">
+				<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/login">
+					Вход
+				</a>
+							</li>
+										</ul>
+
+				</nav>
+			</div><!-- .pkp_head_wrapper -->
+		</header><!-- .pkp_structure_head -->
+
+						<div class="pkp_structure_content has_sidebar">
+			<div class="pkp_structure_main" role="main">
+				<a id="pkp_content_main"></a>
+
+<div class="page page_article">
+			<nav class="cmp_breadcrumbs" role="navigation" aria-label="Вы здесь:">
+	<ol>
+		<li>
+			<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/index">
+				Главная
+			</a>
+			<span class="separator">/</span>
+		</li>
+		<li>
+			<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/issue/archive">
+				Архивы
+			</a>
+			<span class="separator">/</span>
+		</li>
+					<li>
+				<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/issue/view/56">
+					№ 3 (2025)
+				</a>
+				<span class="separator">/</span>
+			</li>
+				<li class="current" aria-current="page">
+			<span aria-current="page">
+									РАЗДЕЛ IV. МАШИННОЕ ОБУЧЕНИЕ И ОБРАБОТКА ДАННЫХ
+							</span>
+		</li>
+	</ol>
+</nav>
+	
+		     
+<article class="obj_article_details">
+
+        
+    <h1 class="page_title">
+        ИДЕНТИФИКАЦИЯ КЛЮЧЕВЫХ ТЕХНОЛОГИЙ НА ОСНОВЕ СБОРА  И АНАЛИЗА ДАННЫХ ИЗ ОТКРЫТЫХ РУССКОЯЗЫЧНЫХ ИСТОЧНИКОВ
+    </h1>
+
+    
+    <div class="row">
+        <div class="main_entry">
+            <div class="tabs">
+                <div class="nav nav-tabs tab-buttons">
+                    <button class="active tab-link"><a href="#abstract" data-tab="abstract">Аннотация</a></button>
+                    <button class="tab-link"><a href="#authors" data-tab="authors">Авторы</a></button>
+                    <button class="tab-link"><a href="#references" data-tab="references">Список литературы</a></button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane active" id="abstract">
+                                                    <section class="item abstract">
+                                <h2 class="label">Аннотация</h2>
+                                <p>Данная статья посвящена разработке и апробации нового подхода к сбору, обработке и анализу открытых данных на русском языке для идентификации ключевых технологических направлений. Для решения задачи формирования и последующего анализа структурированных датасетов разработаны и программно реализованы методы веб-скрейпинга, обработки естественного языка и анализа временных рядов. Описанный в статье подход впервые применен для извлечения и структурирования информации из научных статей, новостных ресурсов и патентной документации на русском языке. В результате анализа полученного датасета научных публикаций выделены 30 наиболее часто упоминаемых биграмм и столько же триграмм технологических терминов.  На основе анализа частотности биграмм и триграмм выделены ключевые технологические термины, которые затем использованы для комплексной фильтрации по ключевым технологиям. Комплексная фильтрация позволила осуществить поиск русскоязычных патентов и их сбор для дальнейшего анализа. В результате предварительной обработки полученной патентной информации сформированы временные ряды патентной активности. Программная система идентификации ключевых технологий реализована на JavaScript и Python с использованием библиотек Selenium и BeautifulSoup для веб-скрейпинга, NLTK и Scikit-learn для обработки и анализа текстовых данных. Исследование динамики развития ключевых технологий во времени позволило выявить периоды интенсивной патентной деятельности и снижения интереса к той или иной технологии. Результаты, изложенные в статье, создают основу для дальнейшей разработки методов машинного обучения с целью прогнозирования технологического развития и выявления перспективных направлений прикладных исследований.</p>
+                            </section>
+                                            </div>
+                    <div class="tab-pane" id="authors">
+                                                    <section class="item authors">
+                                <h2 class="pkp_screen_reader">Авторы</h2>
+                                <ul class="authors">
+                                                                    <li>
+                                        <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&authors=А.Г. Бондаренко " target="_blank">
+                                            <span class="name">
+                                                А.Г. Бондаренко 
+                                            </span>
+                                        </a>
+                                                                                                                    </li>
+                                                                    <li>
+                                        <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&authors=А.Г. Кравец " target="_blank">
+                                            <span class="name">
+                                                А.Г. Кравец 
+                                            </span>
+                                        </a>
+                                                                                                                    </li>
+                                                                </ul>
+                            </section>
+                                            </div>
+                    <div class="tab-pane" id="references">
+                                                    <section class="item references">
+                                <h2 class="label">Список литературы</h2>
+                                <div class="value">
+                                                                                                                        <p>1. Bezrukov A.O., Baydarov D.Yu., Faykov D.Yu. Tekhnologicheskoye liderstvo gosudarstva: kontseptu-al'noye ponimaniye i mekhanizmy formirovaniya [Technological leadership of the state: conceptual un-derstanding and mechanisms of formation], Ekonomicheskoye vozrozhdenie Rossii [Economic Revival of Russia], 2024, No. 1 (79), pp. 75-89. DOI: 10.37930/1990-9780-2024-1-79-75-89. </p>
+                                                                                    <p>2. Eliseev V.A. Dominanty prognozirovaniya nauchno-tekhnologicheskogo razvitiya [Dominants of fore-casting scientific and technological development], Avtomatizatsiya. Sovremennye tekhnologii [Automa-tion. Modern Technologies], 2019, Vol. 73, No. 10, pp. 461-466. </p>
+                                                                                    <p>3. Bondarenko A.G., Kravets A.G. Instrumenty prognozirovaniya tekhnologicheskogo razvitiya na osnove dannykh iz otkrytykh istochnikov: sistematicheskoye issledovaniye russkoyazychnykh dokumentov [Tools for forecasting technological development based on data from open sources: a systematic study of Russian-language documents], Prikaspiyskiy zhurnal: upravlenie i vysokie tekhnologii [Caspian Journal: Management and High Technologies], 2024, No. 3 (67), pp. 49-62. </p>
+                                                                                    <p>4. Porter A.L. et al. Emergence scoring to identify frontier R&amp;D topics and key players, Technol. Forecast. Soc. Change, 2019, Vol. 146, pp. 628-643. DOI: 10.1016/j.techfore.2018.04.016. </p>
+                                                                                    <p>5. Kravets A.G., Nguyen T.V. Prognozirovaniye tekhnologicheskikh tendentsiy na osnove analiza razno-rodnykh dannykh [Forecasting technological trends based on the analysis of heterogeneous data], Pro-grammnye produkty i sistemy [Software &amp; Systems], 2022, No. 3, pp. 396-412. DOI: 10.15827/0236-235X.139.396-412. </p>
+                                                                                    <p>6. Nivash J.P., Babu L.D.D. Analyzing the impact of news trends on research publications and scientific collaboration networks, Concurrency and Computation-Practice &amp; Experience, 2019, </p>
+                                                                                    <p>Vol. 31, No. 14, pp. 10. </p>
+                                                                                    <p>7. Injadat M.N., Salo F., Nassif A.B. Data mining techniques in social media: A survey, Neurocomputing, 2016, Vol. 214, pp. 654-670. DOI: 10.1016/j.neucom.2016.06.045. </p>
+                                                                                    <p>8. Antons D. et al. The application of text mining methods in innovation research: current state, evolution patterns, and development priorities, R &amp; D Management, 2020, pp. 329-351. DOI: 10.1111/radm.12408. </p>
+                                                                                    <p>9. Zhou Y. et al. Forecasting emerging technologies using data augmentation and deep learning, Scientomet-rics, 2020. DOI: 10.1007/s11192-020-03351-6. </p>
+                                                                                    <p>10. Kalenov N.E., Vlasova S.A. O realizatsii mnogofunktsional'noy web-sistemy registratsii i ucheta rezul'ta-tov intellektual'noy deyatel'nosti uchenykh [On the implementation of a multifunctional web-system for registration and accounting of the results of intellectual activity of scientists], Programmnye produkty i sistemy [Software &amp; Systems], 2021, No. 4, pp. 501-510. DOI: 10.15827/0236-235X.136.501-510. </p>
+                                                                                    <p>11. Sotnikov A.N., Kalenov N.E., Vlasova S.A. Razvitiye sistemy «Ekspertiza» kak instrumenta dlya formiro-vaniya entsiklopediy i napolneniya Edinogo tsifrovogo prostranstva nauchnykh znaniy [Development of the "Expertise" system as a tool for the formation of encyclopedias and filling the Unified Digital Space of Scientific Knowledge], Programmnye produkty i sistemy [Software &amp; Systems], 2022, No. 4, pp. 541-548. DOI: 10.15827/0236-235X.140.541-548. </p>
+                                                                                    <p>12. Vasiliev S.S., Korobkin D.M., Kravets A.G. et al. Extraction of Cyber-Physical Systems Inventions' Structural Elements of Russian-Language Patents, Studies in Systems, Decision and Control, 2020, Vol. 259, pp. 55-68. DOI: 10.1007/978-3-030-32579-4_5. </p>
+                                                                                    <p>13. Song K., Kim K., Lee S. Identifying promising technologies using patents: A retrospective feature analy-sis and a prospective needs analysis on outlier patents, Technol. Forecast. Soc. Change, 2018. DOI: 10.1016/j.techfore.2017.11.008. </p>
+                                                                                    <p>14. Korobkin D.M., Rublev A.A., Fomenkov S.A. Prognozirovanie znachimosti zapatenovannykh tekhnologiy na osnove metrik innovatsionnogo potentsiala [Forecasting the significance of patented technologies based on metrics of innovative potential], Programmnaya Inzheneriya [Software Engineering], 2024, Vol. 15, No. 5, pp. 243-253. DOI: 10.17587/prin.15.243-253. </p>
+                                                                                    <p>15. Lee C., Kwon O., Kim M., Kwon D. Early identification of emerging technologies: A machine learning approach using multiple patent indicators, Technol. Forecast. Soc. Change, 2018. doi:10.1016/j.techfore.2017.10.002. </p>
+                                                                                    <p>16. Yu J. et al. Identification of vacant and emerging technologies in smart mobility through the GTM-based patent map development, Sustain, 2020. DOI: 10.3390/su12229310. </p>
+                                                                                    <p>17. Jun S. et al. Identification of promising vacant technologies for the development of truck on freight train transportation systems, Appl. Sci., 2021. DOI: 10.3390/app11020499. </p>
+                                                                                    <p>18. Yoon B., Park I., Yun D., Park, G. Exploring promising vacant technology areas in a technology-oriented company based on bibliometric analysis and visualisation, Technol. Anal. Strateg.Manag., 2019. DOI: 10.1080/09537325.2018.1516864. </p>
+                                                                                    <p>19. Belevtsev A.A., Belevtsev A.M., Balyberdin V.A. Metodika prognozirovaniya razvitiya tekhnologicheskikh trendov i postroyeniya dorozhnykh kart na osnove konstruirovaniya budushchikh sobytiy [Methodology for forecasting the development of technological trends and building roadmaps based on the construction of future events], Izvestiya YuFU. Tekhnicheskiye Nauki [Izvestiya SFedU. Engineering Sciences], 2023, No. 3(233), pp. 56-64. DOI: 10.18522/2311-3103-2023-3-56-64. </p>
+                                                                                    <p>20. Viet N.T., Kravets A.G. Algoritm raboty web-kraulera dlya resheniya zadachi sbora dannykh iz ot-krytykh internet istochnikov [The algorithm of the web crawler for solving the problem of collecting data from open Internet sources], Izvestiya Sankt-Peterburgskogo gosudarstvennogo tekhnologicheskogo in-stituta (tekhnicheskogo universiteta) [Izvestiya of Saint-Petersburg State Technological Institute (Tech-nical University)], 2019, No. 51 (77), pp. 115-119. DOI: 10.36807/1998-9849-2019-51-77-115-119. </p>
+                                                                                    <p>21. Kozina S.A., Kulinchenko I.A., Korobkin D.M., Fomenkov S.A. Kontseptsiya i arkhitektura parsinga i khraneniya edinoy bazy patentov i nauchnykh zhurnal'nykh publikatsiy [The concept and architecture of parsing and storing a unified database of patents and scientific journal publications], Modelirovanie, op-timizatsiya i informatsionnye tekhnologii [Modeling, Optimization and Information Technology], 2024, Vol. 12, No. 4, 15 p. DOI: 10.26102/2310-6018/2024.47.4.024. Available at: <a href="https://moitvivt.ru/ru/journal/pdf?id=1740">https://moitvivt.ru/ru/journal/pdf?id=1740</a>. </p>
+                                                                                                            </div>
+                            </section>
+                                            </div>
+                </div>
+            </div>
+
+            
+        </div><!-- .main_entry -->
+
+        <div class="entry_details">
+           
+                            <div class="item galleys">
+                    <h2 class="pkp_screen_reader">Скачивания</h2>
+                    <ul class="value galleys_links">
+                                                    <li>
+                                
+	
+							
+
+<a class="obj_galley_link pdf" href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/article/view/1145/1306">
+
+		
+	13
+
+	</a>
+                            </li>
+                                            </ul>
+                </div>
+                        
+                        <div class="item published">
+                <section class="sub_item">
+                    <h2 class="label">Опубликовано:</h2>
+                    <div class="value">
+                                                    <span>2025-07-24</span>
+                                            </div>
+                </section>
+                            </div>
+            
+            
+                            <div class="item issue">
+                                            <section class="sub_item">
+                            <h2 class="label">Номер:</h2>
+                            <div class="value">
+                                <a class="title" href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/issue/view/56">
+                                    № 3 (2025)
+                                </a>
+                            </div>
+                        </section>
+                    
+                                            <section class="sub_item">
+                            <h2 class="label">Раздел:</h2>
+                            <div class="value">
+                                РАЗДЕЛ IV. МАШИННОЕ ОБУЧЕНИЕ И ОБРАБОТКА ДАННЫХ
+                            </div>
+                        </section>
+                    
+                                    </div>
+            
+
+                                                <section class="item pubid">
+                        <h2 class="label">
+                            DOI: 
+                        </h2>
+                        <div class="value">
+                                                            <a id="pub-id::10.18522/2311-3103-2025-3-144-159" href="https://doi.org/10.18522/2311-3103-2025-3-144-159">
+                                    https://doi.org/10.18522/2311-3103-2025-3-144-159
+                                </a>
+                                                    </div>
+                    </section>
+                            
+            			<section class="item keywords">
+				<h2 class="label">
+										Ключевые слова:
+				</h2>
+				<span class="value">
+					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=Веб-скрейпинг" target="_blank">
+						Веб-скрейпинг, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=анализ текста" target="_blank">
+						анализ текста, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=обработка естественного языка" target="_blank">
+						обработка естественного языка, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=ключевые термины" target="_blank">
+						ключевые термины, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=триграммы" target="_blank">
+						триграммы, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=патентная активность" target="_blank">
+						патентная активность, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=временные ряды" target="_blank">
+						временные ряды, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=прогнозирование технологического развития" target="_blank">
+						прогнозирование технологического развития, 
+                        </a>					                    <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/search/index?query=&dateFromYear=&dateFromMonth=&dateFromDay=&dateToYear=&dateToMonth=&dateToDay=&subject=открытые данные" target="_blank">
+						открытые данные									</span>
+			</section>
+			
+
+
+                                    <section class="item quote">
+                        <h2 class="label">
+                           
+                            Для цитирования:
+                        </h2>
+                        <div class="value">
+                                                            Бондаренко  А.Г.
+                                ,                                                             Кравец  А.Г.
+                                                                                        ИДЕНТИФИКАЦИЯ КЛЮЧЕВЫХ ТЕХНОЛОГИЙ НА ОСНОВЕ СБОРА  И АНАЛИЗА ДАННЫХ ИЗ ОТКРЫТЫХ РУССКОЯЗЫЧНЫХ ИСТОЧНИКОВ. Известия ЮФУ. Технические науки.. – 2025. - № 3. – С. 144-159.
+                        </div>
+                    </section>
+                                
+            
+        </div><!-- .entry_details -->
+    </div><!-- .row -->
+</article>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const tabButtons = document.querySelectorAll('.tab-link');
+        const tabPanes = document.querySelectorAll('.tab-pane');
+
+        tabButtons.forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault(); 
+               
+                tabButtons.forEach(btn => btn.classList.remove('active'));
+                tabPanes.forEach(pane => pane.classList.remove('active'));
+
+               
+                this.classList.add('active');
+
+               
+                const tabId = this.querySelector('a').getAttribute('data-tab'); 
+                const tabPane = document.getElementById(tabId);
+                if (tabPane) {
+                    tabPane.classList.add('active');
+                }
+            });
+        });
+    });
+</script>
+
+	
+
+</div><!-- .page -->
+
+	</div><!-- pkp_structure_main -->
+
+									<div class="pkp_structure_sidebar left" role="complementary" aria-label="Боковая панель">
+				<div class="pkp_block block_custom" id="customblock-links">
+	<h2 class="title pkp_screen_reader">links</h2>
+	<div class="content">
+		<div class="conateiner"><span class="title">Для авторов</span></div>
+<div class="content">
+<ul>
+<li class="show"><a href="/index.php/izv_tn/submitarticle">Подать статью</a></li>
+<li class="show"><a href="/index.php/izv_tn/authorrequirements"> Требования к рукописи </a></li>
+<li class="show"><a href="/index.php/izv_tn/editorialpolicy"> Редакционная политика </a></li>
+<li class="show"><a href="/index.php/izv_tn/editorialpolicy#reviewing">Рецензирование</a></li>
+<li class="show"><a href="/index.php/izv_tn/editorialpolicy#ethics">Этика научных публикаций</a></li>
+<li class="show"><a href="/index.php/izv_tn/openaccesspolicy">Политика открытого доступа</a></li>
+<li class="show"><a href="/index.php/izv_tn/acompdocs">Сопроводительные документы</a></li>
+</ul>
+</div>
+	</div>
+</div>
+<div class="pkp_block block_language">
+	<div class="conateiner">
+		<span class="title">
+			Язык
+		</span>
+	</div>
+	
+
+	<div class="content">
+		<ul>
+							<li class="locale_en">
+					<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/user/setLocale/en?source=%2Findex.php%2Fizv_tn%2Fru%2Farticle%2Fview%2F1145">
+						English
+					</a>
+				</li>
+							<li class="locale_ru current">
+					<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/user/setLocale/ru?source=%2Findex.php%2Fizv_tn%2Fru%2Farticle%2Fview%2F1145">
+						русский
+					</a>
+				</li>
+					</ul>
+	</div>
+</div><!-- .block_language -->
+<div class="pkp_block block_custom" id="customblock-journal">
+	<h2 class="title pkp_screen_reader">journal</h2>
+	<div class="content">
+		<div id="sidebarCrossref" class="block flex">
+<div class="rec_container"><a id="crAP" class="flexNormal" href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/editorialpolicy" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/mainLinks/openAccess.png"></a><a id="crAP" class="flexNormal" href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/editorialpolicy" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/mainLinks/Antiplagiat.png"></a> <a id="crAP" class="flexNormal" href="https://creativecommons.org/licenses/by/4.0/deed.ru" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/mainLinks/cc.png"></a> <a id="crAP" class="flexNormal" href="https://search.crossref.org/search/works?q=IZVESTIYA+SFedU.+ENGINEERING+SCIENCES&amp;from_ui=yes" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/mainLinks/Monster.png"></a></div>
+<div class="noadv"><a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/editorialpolicy" target="_blank" rel="nofollow noopener">* не является рекламой</a></div>
+</div>
+	</div>
+</div>
+<div class="pkp_block block_custom" id="customblock-index">
+	<h2 class="title pkp_screen_reader">index</h2>
+	<div class="content">
+		<div id="sidebarCrossref" class="block flex">
+<div class="conateiner"><span class="title"> Индексация журнала </span></div>
+<div class="rec_container"><a id="crOA" class="flexNormal" title="Политика свободного доступа" href="https://elibrary.ru/title_about_new.asp?id=26690" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/Library.png"> </a> <a id="crCR" class="flexNormal" title="Статьи журнала в Crossref" href="https://vak.minobrnauki.gov.ru/uploader/loader?type=19&amp;name=91107547002&amp;f=23267" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/VAK.png"> </a> <a id="crAP" class="flexNormal" href="https://scholar.google.com/scholar?hl=ru&amp;as_sdt=0%2C5&amp;q=Izvestiya+SFedU&amp;btnG=" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/jurnal/akademy.png"> </a> <a id="crAP" class="flexNormal" href="https://cyberleninka.ru/journal/n/izvestiya-yuzhnogo-federalnogo-universiteta-tehnicheskie-nauki?i=1128455" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/jurnal/Cyber.png"> </a> <a id="crAP" class="flexNormal" href="https://elibrary.ru/title_about_new.asp?id=26690" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/jurnal/science.png"> </a> <a id="crAP" class="flexNormal" href="https://search.rsl.ru/ru/search#q=%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%8F%20%D0%AE%D0%A4%D0%A3" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/jurnal/monum.png"> </a><a id="crAP" class="flexNormal" href="https://library.lib.sfedu.ru" target="_blank" rel="nofollow noopener"><img src="/plugins/themes/sfedu/images/jurnal/zonllib.png"> </a><a id="crAP" class="flexNormal" href="https://app.dimensions.ai/discover/publication?search_mode=content&amp;search_text=IZVESTIYA%20SFedU.%20ENGINEERING%20SCIENCES&amp;search_type=kws&amp;search_field=full_search&amp;and_facet_journal=jour.1299022&amp;and_facet_source_title=jour.1159663" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/dimensions.png" width="118" height="44"> </a> <a id="crAP" class="flexNormal" href="https://www.mendeley.com/search/?page=1&amp;query=2311-3103&amp;sortBy=relevance" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/mendeley.png" width="118" height="44"> </a> <a id="crAP" class="flexNormal" href="https://www.scilit.com/sources?q=2311-3103&amp;sort=relevancy&amp;facet=%7B%22is_journal%22%3A%5Btrue%5D%2C%22is_active%22%3A%5Btrue%5D%7D" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/scilit.png" width="120" height="45"> </a> <a id="crAP" class="flexNormal" href="https://openalex.org/works?page=1&amp;filter=ids.openalex:s4210212763" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/openalex.png" width="118" height="44"> </a> <a id="crAP" class="flexNormal" href="https://hinari.summon.serialssolutions.com/#!/search?pn=1&amp;ho=f&amp;include.ft.matches=f&amp;l=en&amp;q=2311-3103" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/R4L.png"> </a> <a id="crAP" class="flexNormal" href="https://www.wikidata.org/wiki/Q96709166" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/wikidata.png"> </a> <a id="crAP" class="flexNormal" href="https://ulrichsweb.serialssolutions.com/login" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/ulrichs.png"> </a> <a id="crAP" class="flexNormal" href="https://jgatenext.com/" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/jgate.png"> </a> <a id="crAP" class="flexNormal" href="https://doaj.org/toc/2311-3103" target="_blank" rel="nofollow noopener"> <img src="/plugins/themes/sfedu/images/jurnal/DOAJ.jpg" width="112" height="43"> </a></div>
+</div>
+<div class="noadv"><a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/editorialpolicy">* не является рекламой</a></div>
+	</div>
+</div>
+<div class="pkp_block block_information">
+	<div class="conateiner">
+		<span class="title">Информация</span>
+	</div>
+	
+	<div class="content">
+		<ul>
+							<li>
+					<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/information/readers">
+						Для читателей
+					</a>
+				</li>
+										<li>
+					<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/information/authors">
+						Для авторов
+					</a>
+				</li>
+										<li>
+					<a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/information/librarians">
+						Для библиотек
+					</a>
+				</li>
+					</ul>
+	</div>
+</div>
+
+			</div><!-- pkp_sidebar.left -->
+			</div><!-- pkp_structure_content -->
+
+<div class="pkp_structure_footer_wrapper" role="contentinfo">
+	
+ <div class="pkp_structure_footer">
+
+	 
+	 <div class="pkp_brand_footer" role="complementary">
+	
+	 <div class="pkp_footer_left_container">
+		 <div class="pkp_footer_info">
+			 <span>Адрес редакции: 347900, г. Таганрог, ул. Чехова, д. 22, А-211</span>
+			 <span>Телефон: +7 (8634) 37-19-80</span>
+			 <span>Электронная почта: <a href="mailto:iborodyanskiy@sfedu.ru" type="email"> iborodyanskiy@sfedu.ru</a></span>
+		 </div>
+		 <span class="pkp_footer_public">Публикация в журнале бесплатна</span>
+	 </div>
+	 <div class="pkp_footer_right_container">
+	 <a href="https://izv-tn.tti.sfedu.ru/index.php/izv_tn/ru/about/aboutThisPublishingSystem">
+		 <img alt="Больше информации об этой издательской системе, платформе и рабочем процессе от OJS/PKP." src="https://izv-tn.tti.sfedu.ru/templates/images/ojs_brand.png">
+	 </a>
+	 <div class="pkp_footer_develop">
+	 <img src="/plugins/themes/sfedu/images/rdc.svg" alt="logo"> <span>Сайт разработан командой</span> <a href="https://rdcenter.ru/" target="_blank"> ЦИИР</a></div>
+ </div>
+ </div>
+</div><!-- pkp_structure_footer_wrapper -->
+
+</div><!-- pkp_structure_page -->
+
+<script src="https://izv-tn.tti.sfedu.ru/js/build/jquery/jquery.min.js?v=3.5.0.5" type="text/javascript"></script><script src="https://izv-tn.tti.sfedu.ru/js/build/jquery-ui/jquery-ui.min.js?v=3.5.0.5" type="text/javascript"></script><script src="https://izv-tn.tti.sfedu.ru/plugins/themes/sfedu/js/lib/popper/popper.js?v=3.5.0.5" type="text/javascript"></script><script src="https://izv-tn.tti.sfedu.ru/plugins/themes/sfedu/js/lib/bootstrap/util.js?v=3.5.0.5" type="text/javascript"></script><script src="https://izv-tn.tti.sfedu.ru/plugins/themes/sfedu/js/lib/bootstrap/dropdown.js?v=3.5.0.5" type="text/javascript"></script><script src="https://izv-tn.tti.sfedu.ru/plugins/themes/sfedu/js/lib/swiper/swiper-bundle.min.js?v=3.5.0.5" type="text/javascript"></script><script type="text/javascript">var pkpDefaultThemeI18N = {"nextSlide":"\u0421\u043b\u0435\u0434\u0443\u044e\u0449\u0438\u0439 \u0441\u043b\u0430\u0439\u0434","prevSlide":"\u041f\u0440\u0435\u0434\u044b\u0434\u0443\u0449\u0438\u0439 \u0441\u043b\u0430\u0439\u0434"}</script><script src="https://izv-tn.tti.sfedu.ru/plugins/themes/sfedu/js/main.js?v=3.5.0.5" type="text/javascript"></script>
+
+
+</body>
+</html>

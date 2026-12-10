@@ -1,0 +1,310 @@
+{
+  "IDFE": "290",
+  "name": "Деформационное упрочнение металлов (наклеп)",
+  "query": "strain hardening",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1243/jmes_jour_1972_014_004_02",
+      "title": "Apparent Strain-Hardening",
+      "authors": [
+        "M. J. Hillier"
+      ],
+      "journal": "Journal of Mechanical Engineering Science",
+      "published": [
+        [
+          1972,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1243/jmes_jour_1972_014_004_02",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.sagepub.com/doi/pdf/10.1243/JMES_JOUR_1972_014_004_02",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1972-02-01T00:00:00Z",
+            "timestamp": 65750400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "hardeni",
+        "strain"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3103/s1068798x16050166",
+      "title": "Hardening curves for materials with strain hardening",
+      "authors": [
+        "L. D. Olenin",
+        "M. A. Lekveishvili"
+      ],
+      "journal": "Russian Engineering Research",
+      "published": [
+        [
+          2016,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.3103/s1068798x16050166",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.3103/S1068798X16050166.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.3103/S1068798X16050166.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2016-05-01T00:00:00Z",
+            "timestamp": 1462060800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2016-05-01T00:00:00Z",
+            "timestamp": 1462060800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hardeni",
+        "strain"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf02642769",
+      "title": "Strain-Hardening equations and uniform strain",
+      "authors": [
+        "Kanji Ono"
+      ],
+      "journal": "Metallurgical Transactions",
+      "published": [
+        [
+          1972,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02642769",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/BF02642769.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/BF02642769.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1972-03-01T00:00:00Z",
+            "timestamp": 68256000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1972,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1972-03-01T00:00:00Z",
+            "timestamp": 68256000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hardeni",
+        "strain"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/2091123a0",
+      "title": "Strain Hardening in Fatigue",
+      "authors": [
+        "A. T. PRICE",
+        "P. J. SMITH"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1966,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1038/2091123a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/2091123a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/2091123a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1966-03-01T00:00:00Z",
+            "timestamp": -121132800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hardeni",
+        "strain"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.scriptamat.2012.08.008",
+      "title": "Geometrically induced strain hardening",
+      "authors": [
+        "O. Bouaziz"
+      ],
+      "journal": "Scripta Materialia",
+      "published": [
+        [
+          2013,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.scriptamat.2012.08.008",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2013-01-01T00:00:00Z",
+            "timestamp": 1356998400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hardeni",
+        "strain"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

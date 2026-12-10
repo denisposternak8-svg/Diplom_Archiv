@@ -1,0 +1,178 @@
+{
+  "IDFE": "308",
+  "name": "Влияние нагрева на механические свойства деформированного металла (рекристаллизационные процессы)",
+  "text": "Hагрев предварительно пластически деформированного ме талла или сплава приводит к уменьшению его предела прочнос ти, улучшению пластичности и снижению твердости.",
+  "textInp": "Температура (К).Увеличение.Меньше температуры плавления металла.",
+  "textObj": "Металл, сплав.",
+  "textOut": "Предел прочности (Па).Уменьшение.",
+  "query": "Влияние нагрева на механические свойства деформированного металла (рекристаллизационные процессы)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.37142/1993-8222/2019-2(46)11",
+      "title": "Влияние термообработки на механические свойства наплавленного металла в штамповых сталях",
+      "authors": [
+        "D. M. Golub",
+        "A. M. Kushchii",
+        "О. О. Haivoronskyi"
+      ],
+      "journal": "HERALD  of the Donbass State Engineering Academy",
+      "published": [
+        [
+          2019,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.37142/1993-8222/2019-2(46)11",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://herald.dgma.donetsk.ua/index.php/main/article/download/17/7",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "металла",
+        "механич",
+        "свойств"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.1811-1416.2022.02.009",
+      "title": "ВЛИЯНИЕ КОЛИЧЕСТВА АТОМОВ МЕТАЛЛА НА МЕХАНИЧЕСКИЕ СВОЙСТВА КОМПОЗИТА НИКЕЛЬ/СКОМКАННЫЙ ГРАФЕН",
+      "authors": [
+        "Л.Р. Сафина",
+        "К.А. Крылова",
+        "Ю.А. Баимова"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2022,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2022.02.009",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "металла",
+        "механич",
+        "свойств"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s2308112015030037",
+      "title": "Влияние предварительной прокатки на механические свойства полиэтилентерефталата",
+      "authors": [
+        "С. Л. Баженов",
+        "А. В. Ефимов",
+        "А. В. Бобров",
+        "А. С. Кечекьян",
+        "Т. Е. Гроховская"
+      ],
+      "journal": "Высокомолекулярные соединения А",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s2308112015030037",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "механич",
+        "свойств"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14498/vsgtu298",
+      "title": "Влияние микролегирования на механические свойства аморфных сплавов",
+      "authors": [
+        "А П Семин",
+        "A P Semin",
+        "Александр Маркович Глезер",
+        "Aleksandr Markovich Glezer",
+        "В Е Громов",
+        "V E Gromov",
+        "С В Коновалов",
+        "S V Konovalov"
+      ],
+      "journal": "Вестник Самарского государственного технического университета. Серия Физико-математические науки; Vestnik Samarskogo Gosudarstvennogo Tekhnicheskogo Universiteta. Seriya \"Fiziko-Matematicheskie Nauki\"",
+      "published": [
+        [
+          2004
+        ]
+      ],
+      "url": "https://doi.org/10.14498/vsgtu298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "механич",
+        "свойств"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0040363620020022",
+      "title": "Влияние низкотемпературной восстановительной термообработки на структуру и механические свойства металла барабанов котлов после длительной эксплуатации",
+      "authors": [
+        "С. В. Лепихин",
+        "С. В. Гладковский",
+        "О. Г. Грановский"
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040363620020022",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металла",
+        "механич",
+        "свойств"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

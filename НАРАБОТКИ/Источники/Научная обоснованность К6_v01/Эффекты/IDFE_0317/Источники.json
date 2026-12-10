@@ -1,0 +1,155 @@
+{
+  "IDFE": "317",
+  "name": "Влияние гравитационного поля на процесс кипения",
+  "text": "Увеличение ускорения падения (напряженности гравитацио нного поля) приводит к возрастанию гидростатического давле ния и, следовательно, температуры насыщения, что затрудняет вскипание жидкости на поверхности нагрева.Величина ускоре ния оказывает влияние на формирование и рост пузырьков на поверхности нагрева, на отрывной характер пузырька, на ско рость подъема его, на условия и ход теплоотдачи.",
+  "textInp": "Вход 1.Гравитационное поле.Напряженность гравитационного поля (Н/кг).Изменение. Вход 2.Поток тепла.Тепловой поток (Вт).Изменение.",
+  "textObj": "Жидкость.",
+  "textOut": "Температура кипения (К).Изменение.",
+  "query": "Влияние гравитационного поля на процесс кипения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.15587/2313-8416.2015.37631",
+      "title": "Влияние временной изменчивости гравитационного поля на атмосферу и океан",
+      "authors": [
+        "Вадим Дмитриевич Доля",
+        "Наталья Васильевна Кучеренко",
+        "Борис Борисович Капочкин"
+      ],
+      "journal": "ScienceRise",
+      "published": [
+        [
+          2015,
+          2,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.15587/2313-8416.2015.37631",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "гравита",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.35540/903258-451.2021.8.06",
+      "title": "ВЛИЯНИЕ ГЕОДИНАМИЧЕСКИХ ПРОЦЕССОВ НА ПЕРИОДИЧЕСКИЕ ИЗМЕНЕНИЯ ГРАВИТАЦИОННОГО ПОЛЯ ЗЕМЛИ",
+      "authors": [
+        "М.Г. Валитов",
+        "З.Н. Прошкина"
+      ],
+      "journal": "ПРОБЛЕМЫ КОМПЛЕКСНОГО ГЕОФИЗИЧЕСКОГО МОНИТОРИНГА СЕЙСМОАКТИВНЫХ РЕГИОНОВ",
+      "published": [
+        [
+          2021,
+          9,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.35540/903258-451.2021.8.06",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "гравита",
+        "поля",
+        "процесс"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0023119318040174",
+      "title": "Влияние кипения на радиолиз диглима",
+      "authors": [
+        "С. И. Власов",
+        "Е. М. Холодкова",
+        "А. В. Пономарев"
+      ],
+      "journal": "Химия высоких энергий",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0023119318040174",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кипения"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/gig2019027",
+      "title": "ВЛИЯНИЕ ФОРМЫ ИМПУЛЬСА ТОКА НА ПРОЦЕСС СТАНОВЛЕНИЯ ЭЛЕКТРОМАГНИТНОГО ПОЛЯ В ЗЕМЛЕ",
+      "authors": [],
+      "journal": "Геология и геофизика",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.15372/gig2019027",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "процесс"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0023119319040119",
+      "title": "Влияние кипения на радиолиз 1-пропанола",
+      "authors": [
+        "А. В. Пономарев",
+        "С. И. Власов",
+        "Е. М. Холодкова"
+      ],
+      "journal": "Химия высоких энергий",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0023119319040119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кипения"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

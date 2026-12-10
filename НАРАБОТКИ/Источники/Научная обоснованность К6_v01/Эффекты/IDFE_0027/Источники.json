@@ -1,0 +1,245 @@
+{
+  "IDFE": "27",
+  "name": "Молекулярное рассеяние света в чистом веществе",
+  "text": "Изменение какой-либо характеристики потока оптического излучения (света) при его взаимодействии с флуктуациями плотности оптически неоднородной среды. Такими характеристиками могут быть пространственное распределение интенсивности, частотный спектр, поляризация света.",
+  "textInp": "Электромагнитное излучение. Видимое. 1. Длина волны (м).2. Интенсивность излучения (Вт/м**2).",
+  "textObj": "Оптически-неоднородная среда, например, вода, бензол, кварц кристаллический, каменная соль и др.",
+  "textOut": "Электромагнитное излучение. Видимое. Интенсивность излучения(Вт/м**2). Уменьшение.",
+  "query": "Rayleigh scattering",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1109/tap.1973.1140429",
+      "title": "Rayleigh scattering",
+      "authors": [
+        "T. Senior",
+        "D. Ahlgren"
+      ],
+      "journal": "IEEE Transactions on Antennas and Propagation",
+      "published": [
+        [
+          1973,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1109/tap.1973.1140429",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1973-01-01T00:00:00Z",
+            "timestamp": 94694400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "rayleig",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1364/ao.3.001150",
+      "title": "Rayleigh Scattering",
+      "authors": [
+        "Victor Twersky"
+      ],
+      "journal": "Applied Optics",
+      "published": [
+        [
+          1964,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1364/ao.3.001150",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1964,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1964-10-01T00:00:00Z",
+            "timestamp": -165715200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1964,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1964-10-01T00:00:00Z",
+            "timestamp": -165715200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "rayleig",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.2890003",
+      "title": "Rayleigh scattering",
+      "authors": [
+        "Andrew T. Young"
+      ],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1982,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.2890003",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/35/1/42/8289756/42_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "rayleig",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1364/ao.20.000533",
+      "title": "Rayleigh scattering",
+      "authors": [
+        "Andrew T. Young"
+      ],
+      "journal": "Applied Optics",
+      "published": [
+        [
+          1981,
+          2,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1364/ao.20.000533",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1981,
+                2,
+                15
+              ]
+            ],
+            "date-time": "1981-02-15T00:00:00Z",
+            "timestamp": 351043200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1981,
+                2,
+                15
+              ]
+            ],
+            "date-time": "1981-02-15T00:00:00Z",
+            "timestamp": 351043200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "rayleig",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1126/science.285.5427.493d",
+      "title": "Superradiant Rayleigh Scattering",
+      "authors": [],
+      "journal": "Science",
+      "published": [
+        [
+          1999,
+          7,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.1126/science.285.5427.493d",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "rayleig",
+        "scatter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

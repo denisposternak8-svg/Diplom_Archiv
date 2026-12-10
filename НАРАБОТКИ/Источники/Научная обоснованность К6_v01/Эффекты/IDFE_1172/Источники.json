@@ -1,0 +1,160 @@
+{
+  "IDFE": "1172",
+  "name": "Механическое разрушение твердых частиц в водных суспензияхпод действием ультразвука",
+  "text": "Механическое разрушение твердых частиц в водных суспензиях является следствием кавитации, возникающей в жидкости, подвергнутой облучению интенсивным ультразвуковым полем. В результате схлопывания кавитационных пузырей, сопровождающегося сильными кратковременными ударами происходит локальное мгновенное повышение давления до 10^3-10^4 атм. Разрушению рудных частиц в водных суспензиях способствуют и большие ускорения, о6условленные действием ультразвука. Звуковая волна, обтекая частицу минерала, вызывает в ее различных точках разные по модулю и знаку ускорения, что приводит к возникновению сил, стремящихся ее разорвать.",
+  "textInp": "Упругие (акустические) волны. Ультразвук. Частота (Гц).Около 25 кГц.",
+  "textObj": "Водная минеральная суспензия.",
+  "textOut": "Силовое (механическое) воздействие. Hапряжение (Па).Выше предела прочности.",
+  "query": "Механическое разрушение твердых частиц в водных суспензияхпод действием ультразвука",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0023291219010075",
+      "title": "Разрушение оболочек полимерных и композитных микрокапсул под действием фокусированного ультразвука высокой интенсивности",
+      "authors": [
+        "О. А. Иноземцева",
+        "Д. В. Воронин",
+        "А. В. Петров",
+        "В. В. Петров",
+        "С. А. Лапин",
+        "А. А. Козлова",
+        "Д. Н. Браташов",
+        "А. М. Захаревич",
+        "Д. А. Горин"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0023291219010075",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "действи",
+        "разруше",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034576625060125",
+      "title": "Усиление вынужденного комбинационного рассеяния под действием ультразвука",
+      "authors": [
+        "M.A. Karpov"
+      ],
+      "journal": "Письма в Журнал экспериментальной и теоретической физики / JETP Letters (Journal of Experimental and Theoretical Physics Letters)",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034576625060125",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "действи",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21662/mfs2023.3.071",
+      "title": "Численное моделирование динамики скоплений твердых частиц",
+      "authors": [
+        "",
+        "Д.А. Тукмаков"
+      ],
+      "journal": "Multiphase Systems",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21662/mfs2023.3.071",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "частиц"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0321059621020103",
+      "title": "Плотность частиц донных отложений водных объектов",
+      "authors": [
+        "Ш. Р. Поздняков",
+        "А. В. Ревунова"
+      ],
+      "journal": "Водные ресурсы",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0321059621020103",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "водных",
+        "частиц"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0370274x19220053",
+      "title": "НЕУСТОЙЧИВОСТЬ НИЗКОЧАСТОТНОЙ ГРАВИТАЦИОННО-КАПИЛЛЯРНОЙ ВОЛНЫ ПОД ДЕЙСТВИЕМ СТАЦИОНАРНОГО УЛЬТРАЗВУКА",
+      "authors": [
+        "Л. М. КРУТЯНСКИЙ",
+        "В. Л. ПРЕОБРАЖЕНСКИЙ",
+        "Ф. ПЕРНО"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x19220053",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "действи",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

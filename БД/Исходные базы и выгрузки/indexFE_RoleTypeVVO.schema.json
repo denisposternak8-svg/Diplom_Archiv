@@ -1,0 +1,10 @@
+[
+    {
+        "name":  "VVO",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "RoleType",
+        "type":  "System.String"
+    }
+]

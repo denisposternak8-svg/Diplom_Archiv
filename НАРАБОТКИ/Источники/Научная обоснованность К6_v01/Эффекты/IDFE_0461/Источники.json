@@ -1,0 +1,185 @@
+{
+  "IDFE": "461",
+  "name": "Зависимость поглощенной плазмой лазерной энергии от разме ров плазменной мишени",
+  "text": "При облучении оболочечных мишеней мощным лазерным им пульсом образуется плазменная \"корона\", которая поглощает энергию лазерного излучения.Величина поглощенной энергии (или коэффициент поглощения) зависит от радиуса мишени.Уве личение радиуса мишени приводит к увеличению коэффициента поглощения.",
+  "textInp": "Вход 1.Диаметр (м).Увеличение от 5*10**-7 до 25*10**-7 м. Вход 2.Электромагнитное излучение.Лазерное.Плотность потока (Вт/см*с).",
+  "textObj": "Плазменная корона, образованная лазерным облучением.",
+  "textOut": "Коэффициент поглощения.Величина безразмерная.Увеличение от 25% до 50%.",
+  "query": "Зависимость поглощенной плазмой лазерной энергии от разме ров плазменной мишени",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2023.01.54055.19206",
+      "title": "Теоретическая зависимость пороговой энергии распыления мишени от угла падения первичных ионов",
+      "authors": [
+        "А.Н. Пустовит"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2023.01.54055.19206",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "мишени",
+        "энергии"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s1028096019120173",
+      "title": "Зависимость кинетики радиационного дефектообразования от энергии, поглощенной в Si и SiC, при воздействии быстрых заряженных частиц",
+      "authors": [
+        "В. В. Козловский",
+        "А. Э. Васильев",
+        "В. В. Емцев",
+        "Г. А. Оганесян",
+        "А. А. Лебедев"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s1028096019120173",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поглоще",
+        "энергии"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17308/kcmf.2017.19/239",
+      "title": "ЗАВИСИМОСТЬ ЭНЕРГИИ ГЕЛЬМГОЛЬЦА ОТ ТЕМПЕРАТУРЫ ВСПЫШКИ Н-АЛКИЛБЕНЗОЛОВ",
+      "authors": [
+        "Юлия Николаевна Сорокина",
+        "Юрий Константинович Сунцов"
+      ],
+      "journal": "Конденсированные среды и межфазные границы",
+      "published": [
+        [
+          2017,
+          12,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.17308/kcmf.2017.19/239",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.vsu.ru/kcmf/article/download/239/18",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "энергии"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1978.3.16",
+      "title": "ЗАВИСИМОСТЬ ПЛАЗМЕННОЙ ЧАСТОТЫ НОСИТЕЛЕЙ ВИБРОННОГО СЕГНЕТОЭЛЕКТРИКА ОТ СПОНТАННОГО ИСКАЖЕНИЯ РЕШЕТКИ",
+      "authors": [
+        "Nikolai Kristoffel"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1978,
+          1,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1978.3.16",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1978-373-375_20230427172545.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1978,
+                1,
+                18
+              ]
+            ],
+            "date-time": "1978-01-18T00:00:00Z",
+            "timestamp": 253929600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "плазмен"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2022.05.52369.2-22",
+      "title": "Зависимость коэффициента распыления от угла падения ионов на поверхность мишени",
+      "authors": [
+        "А.И. Толмачев",
+        "Л. Форлано"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2022.05.52369.2-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "мишени"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

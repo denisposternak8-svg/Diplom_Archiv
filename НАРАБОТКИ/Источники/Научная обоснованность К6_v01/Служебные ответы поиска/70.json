@@ -1,0 +1,277 @@
+{
+  "IDFE": "70",
+  "name": "Излучение Вавилова - Черенкова",
+  "query": "Cherenkov radiation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/j.radphyschem.2005.12.007",
+      "title": "Cherenkov radiation and Cherenkov detectors in the Cherenkov laboratory",
+      "authors": [
+        "A.S. Belousov"
+      ],
+      "journal": "Radiation Physics and Chemistry",
+      "published": [
+        [
+          2006,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.radphyschem.2005.12.007",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2006-08-01T00:00:00Z",
+            "timestamp": 1154390400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "cherenk",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf00674341",
+      "title": "Cherenkov radiation spectrum",
+      "authors": [
+        "L. F�l�p",
+        "T. Bir�"
+      ],
+      "journal": "International Journal of Theoretical Physics",
+      "published": [
+        [
+          1992,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00674341",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00674341.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1992,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1992-01-01T00:00:00Z",
+            "timestamp": 694224000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "cherenk",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4236/ojpp.2024.143042",
+      "title": "Cherenkov Radiation and Hawking Radiation",
+      "authors": [
+        "Ardeshir Irani"
+      ],
+      "journal": "Open Journal of Philosophy",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.4236/ojpp.2024.143042",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.scirp.org/journal/paperinformation?paperid=135077",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2024-01-01T00:00:00Z",
+            "timestamp": 1704067200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2024-01-01T00:00:00Z",
+            "timestamp": 1704067200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "cherenk",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0168-9002(86)90526-7",
+      "title": "Cherenkov radiation in radiation chemistry",
+      "authors": [
+        "I.G. Kaplan"
+      ],
+      "journal": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
+      "published": [
+        [
+          1986,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0168-9002(86)90526-7",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1986,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1986-07-01T00:00:00Z",
+            "timestamp": 520560000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1986,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1986-07-01T00:00:00Z",
+            "timestamp": 520560000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "cherenk",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3390/sym10100424",
+      "title": "(Gravitational) Vacuum Cherenkov Radiation",
+      "authors": [
+        "Marco Schreck"
+      ],
+      "journal": "Symmetry",
+      "published": [
+        [
+          2018,
+          9,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.3390/sym10100424",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                9,
+                21
+              ]
+            ],
+            "date-time": "2018-09-21T00:00:00Z",
+            "timestamp": 1537488000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "cherenk",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

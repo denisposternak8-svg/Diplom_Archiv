@@ -1,0 +1,154 @@
+{
+  "IDFE": "340",
+  "name": "Зависимость диэлектрической проницаемости сегнетополупрово дников от электрического поля",
+  "query": "Зависимость диэлектрической проницаемости сегнетополупрово дников от электрического поля",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.26456/pcascnn/2026.18.332",
+      "title": "Зависимость межфазной энергии граней молибдена на границе с органическими жидкостями от диэлектрической проницаемости",
+      "authors": [
+        "А.М. Апеков",
+        "И.Г. Шебзухова",
+        "Л.А. Хамукова"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2026,
+          11,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2026.18.332",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект",
+        "проница"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2020.02.48869.599",
+      "title": "Зависимость продольно-поперечного расщепления экситона в квантовой яме от внешнего однородного электрического поля",
+      "authors": [
+        "Д.К. Логинов",
+        "А.В. Донец"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.02.48869.599",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2022.03.52097.201",
+      "title": "Зависимость энергии эмиссионных молекулярных орбиталей в коротких открытых углеродных нанотрубках от электрического поля",
+      "authors": [
+        "О.Б. Томилин",
+        "Е.В. Родионова",
+        "Е.А. Родин",
+        "Н.А. Поклонский",
+        "И.И. Аникеев",
+        "С.В. Раткевич"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2022.03.52097.201",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25514/chs.2025.1.28009",
+      "title": "Зависимость оценок аэрозольного загрязнения мегаполиса на базе напряженности атмосферного электрического поля от невозмущенного профиля проводимости",
+      "authors": [
+        "А.В. Крашенинников",
+        "Д.Н. Локтев",
+        "С.П. Соловьев"
+      ],
+      "journal": "Химическая безопасность / Chemical Safety Science",
+      "published": [
+        [
+          2025,
+          6,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.25514/chs.2025.1.28009",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34077/semicond2019-169",
+      "title": "Зависимость продольно-поперечного расщепления экситона в\nквантовой яме от внешнего однородного электрического поля / Логинов Д.К.",
+      "authors": [],
+      "journal": "Тезисы докладов XIV РОССИЙСКОЙ КОНФЕРЕНЦИИ ПО ФИЗИКЕ ПОЛУПРОВОДНИКОВ «ПОЛУПРОВОДНИКИ-2019»",
+      "published": [
+        [
+          2019,
+          8,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.34077/semicond2019-169",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

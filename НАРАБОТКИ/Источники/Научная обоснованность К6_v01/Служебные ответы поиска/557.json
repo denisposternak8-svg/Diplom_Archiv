@@ -1,0 +1,161 @@
+{
+  "IDFE": "557",
+  "name": "Влияние проводимости стенок канала на газодинамическое сопротивление потока жидкого металла в магнитном поле",
+  "query": "Влияние проводимости стенок канала на газодинамическое сопротивление потока жидкого металла в магнитном поле",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.56304/s0040363625600594",
+      "title": "Исследование затопленного струйного течения жидкого металла в трубе в продольном магнитном поле",
+      "authors": [
+        "М. А. Соколов",
+        "Н. Г. Разуванов"
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2026
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s0040363625600594",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкого",
+        "магнитн",
+        "металла",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.56304/s0040363626600114",
+      "title": "Исследование затопленной струи жидкого металла в продольном магнитном поле методами гибридного LES-моделирования и эксперимента",
+      "authors": [
+        "М. А. Соколов",
+        "Н. Г. Разуванов",
+        "О. Н. Полянская"
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2026
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s0040363626600114",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкого",
+        "магнитн",
+        "металла",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0040363613050081",
+      "title": "Исследование теплообмена жидкого металла при течении в вертикальной трубе с неоднородным обогревом в поперечном магнитном поле",
+      "authors": [
+        "Мельников И.А.",
+        "Разуванов Н.Г.",
+        "Свиридов В.Г.",
+        "Свиридов Е.В.",
+        "Шестаков А.А."
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040363613050081",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкого",
+        "магнитн",
+        "металла",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.56304/s004036362310003x",
+      "title": "Теплообмен в комбинированной системе “труба в канале” при подъемном течении жидкого металла в поперечном магнитном поле",
+      "authors": [
+        "Н. А. Лучинкин",
+        "Н. Г. Разуванов",
+        "О. Н. Полянская"
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s004036362310003x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкого",
+        "магнитн",
+        "металла",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0040363618090059",
+      "title": "Исследование гидродинамики и теплообмена при подъемном течении жидкого металла в канале прямоугольного сечения в компланарном магнитном поле",
+      "authors": [
+        "П. В. Костычев",
+        "Н. Г. Разуванов",
+        "В. Г. Свиридов"
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040363618090059",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкого",
+        "магнитн",
+        "металла",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "IDFE": "384",
+  "name": "Зависимость скачка длины сегнетоэлектрика при фазовом переходе от гидростатического давления",
+  "text": "При переходе сегнетоэлектрика из неполярной фазы в полярную имеет место скачок длины последнего. Возрастание давление приводит к уменьшению температуры Кюри и уменьшение скачка длины сегнетоэлектрика типа A(V)B(VI)C(VII).",
+  "textInp": "Давление (гидростатическое) (Па). Увеличение от 10**5 до2*10**8 Па для SbSI.",
+  "textObj": "Сегнетоэлектрические кристаллы типа A(V)B(VI)C(VII), где Aэлемент 5 группы таблицы Менделеева, B и C - элементы 6 и 7 групп) при температуре фазового перехода (температуре Кюри).",
+  "textOut": "Относительная деформация (безразмерная величина). Уменьшениеот 0 до 1,2*10**-3 для SbSI.",
+  "query": "Зависимость скачка длины сегнетоэлектрика при фазовом переходе от гидростатического давления",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/phys.math.1969.3.13",
+      "title": "ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ ТЕПЛОЕМКОСТИ ПРИ ВИБРОННОМ ФАЗОВОМ ПЕРЕХОДЕ",
+      "authors": [
+        "P. Konsin",
+        "Nikolai Kristoffel"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1969,
+          1,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1969.3.13",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1969-344-346_20230508175509.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                1,
+                4
+              ]
+            ],
+            "date-time": "1969-01-04T00:00:00Z",
+            "timestamp": -31276800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "фазовом"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023291220040102",
+      "title": "Зависимость краевого угла от давления газа",
+      "authors": [
+        "А. И. Русанов"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023291220040102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2021.02.50462.209",
+      "title": "Изменение свойств железа при ОЦК-ГЦК-фазовом переходе",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.02.50462.209",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "фазовом"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32523/2616-7263-2022-139-2-102-110",
+      "title": "Математическая модель теплообмена при фазовом переходе теплоаккумулирующего материала",
+      "authors": [
+        "Р.Б. Кудабаев",
+        "А.А. Джумабаев",
+        "У.С. Сулейменов",
+        "М.А. Камбаров",
+        "Р.А. Риставлетов",
+        "Э.Н. Калшабекова"
+      ],
+      "journal": "Bulletin of L.N. Gumilyov Eurasian National University Technical Science and Technology Series",
+      "published": [
+        [
+          2022,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.32523/2616-7263-2022-139-2-102-110",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://bultech.enu.kz/index.php/main/article/download/358/263",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "фазовом"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22353/physics.v29i518.1180",
+      "title": "Зависимость газодинамического явления от температуры и давления",
+      "authors": [
+        "Г. Шилагарди",
+        "П Түвшинтур",
+        "Т Отгончимэг",
+        "Д Улам-Оргих",
+        "С Мөнхцэцэг"
+      ],
+      "journal": "Физик сэтгүүл",
+      "published": [
+        [
+          2022,
+          10,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.22353/physics.v29i518.1180",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journal.num.edu.mn/physics/article/download/1180/1086",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                10,
+                13
+              ]
+            ],
+            "date-time": "2022-10-13T00:00:00Z",
+            "timestamp": 1665619200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

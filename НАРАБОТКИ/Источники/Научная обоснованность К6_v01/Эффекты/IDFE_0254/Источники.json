@@ -1,0 +1,226 @@
+{
+  "IDFE": "254",
+  "name": "Эффект Садовского",
+  "text": "Если на тело падает эллиптически-поляризованный свет, то тело начинает вращаться (возникает механический вращательный момент). Эллиптически поляризованная световая волна обладает моментом импульса, который и передается телу. Величина вращательного момента прямо пропорциональна длине волны излучения и плотности электромагнитной энергии в падающем пучке.",
+  "textInp": "Электромагнитное излучение. Эллиптически поляризованное.Видимое, радиоволны. 1. Длина волны (м). 2. Объемная плотность энергии (Дж/м**3). Увеличение.",
+  "textObj": "Твердое тело.",
+  "textOut": "Момент импульса (кг*м**2/с). Увеличение.",
+  "query": "Sadovsky effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.15407/ub.15.181",
+      "title": "Mykola Sadovsky and the Sadovsky Theatre during the revolutionary events 1917 - 1919 in Kyiv",
+      "authors": [
+        "",
+        "A. Marchenko"
+      ],
+      "journal": "Ukraïnsʹka bìografìstika",
+      "published": [
+        [
+          2018,
+          4,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.15407/ub.15.181",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "sadovsk"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.ajog.2005.12.034",
+      "title": "Closing statement by Dr Sadovsky",
+      "authors": [],
+      "journal": "American Journal of Obstetrics and Gynecology",
+      "published": [
+        [
+          2006,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.ajog.2005.12.034",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2006-04-01T00:00:00Z",
+            "timestamp": 1143849600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2006-04-01T00:00:00Z",
+            "timestamp": 1143849600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "sadovsk"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0002-9378(84)90584-2",
+      "title": "Reply to Sadovsky et al",
+      "authors": [
+        "J. Lueck",
+        "S. Aladjem",
+        "J.I. Brewer",
+        "Marilyn Novotny"
+      ],
+      "journal": "American Journal of Obstetrics and Gynecology",
+      "published": [
+        [
+          1984,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0002-9378(84)90584-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1984,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1984-03-01T00:00:00Z",
+            "timestamp": 446947200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1984,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1984-03-01T00:00:00Z",
+            "timestamp": 446947200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "sadovsk"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22363/2224-7580-2020-4-175-180",
+      "title": "THE EFFECT OF A.I. SADOVSKY AND THE LAW OF CONSERVATION OF ANGULAR MOMENTUM",
+      "authors": [
+        "V. B Lapshin",
+        "A. V Belinsky"
+      ],
+      "journal": "Metafizika",
+      "published": [
+        [
+          2020,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.22363/2224-7580-2020-4-175-180",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://journals.rudn.ru/metaphysics/article/viewFile/26247/19344",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "sadovsk"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.24030/24092517-2023-0-2-120-139",
+      "title": "Boris Sadovsky – Traditionalist Thinker of the Silver Age",
+      "authors": [
+        "Vera Darenskaya"
+      ],
+      "journal": "Almanac “Essays on Conservatism”",
+      "published": [
+        [
+          2023,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.24030/24092517-2023-0-2-120-139",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "sadovsk"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

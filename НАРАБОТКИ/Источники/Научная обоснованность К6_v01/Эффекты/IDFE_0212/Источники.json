@@ -1,0 +1,280 @@
+{
+  "IDFE": "212",
+  "name": "Магнитопластический эффект",
+  "text": "Магнитопластический эффект - повышение пластической деформации металлов под действием магнитного поля в условиях нагружения. Магнитное поле разупрочняет металл. Переменное магнитное поле действует эффективнее, чем постоянное. Примеси, границы зерен, легирующие элементы, упрочняющие металл, значително снижают эффект в переменном поле (например, для Fe) и не играют роли в постоянном. Магнитопластический эффект максимален в области сильной зависимости намагниченности от напряженности поля.",
+  "textInp": "Вход1:Силовое (механическое) воздействие. Напряжение (Па).Больше предела текучести при данной температуре.Вход2:Магнитное поле. Постоянное, переменное. Продольное,поперечное. Напряженность магнитного поля (А/м). Увеличениеот 0 до 2.7*10**6 А/м.",
+  "textObj": "Металлы, например, Ni, Fe, Cu, Al; некоторые сплавы на основе железа, например Fe-4%Co, Fe-4%Ni и др.",
+  "textOut": "Пластическая деформация. Относительная деформация (безразмерная величина). Увеличение.",
+  "query": "magnetoplastic effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/1.568170",
+      "title": "Magnetoplastic effect in InSb",
+      "authors": [
+        "E. V. Darinskaya",
+        "E. A. Petrzhik",
+        "S. A. Erofeev",
+        "V. P. Kisel’"
+      ],
+      "journal": "Journal of Experimental and Theoretical Physics Letters",
+      "published": [
+        [
+          1999,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1134/1.568170",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1134/1.568170.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1999,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1999-08-01T00:00:00Z",
+            "timestamp": 933465600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4028/www.scientific.net/ssp.69-70.503",
+      "title": "Magnetoplastic Effect in Compound Semiconductors",
+      "authors": [
+        "E.V. Darinskaya",
+        "E.A. Petrzhik",
+        "S.A. Erofeeva",
+        "V.P. Kisel"
+      ],
+      "journal": "Solid State Phenomena",
+      "published": [
+        [
+          1999,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.4028/www.scientific.net/ssp.69-70.503",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1999,
+                8,
+                11
+              ]
+            ],
+            "date-time": "1999-08-11T00:00:00Z",
+            "timestamp": 934329600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 10,
+          "URL": "https://www.scientific.net/PolicyAndEthics/PublishingPolicies"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1999,
+                8,
+                11
+              ]
+            ],
+            "date-time": "1999-08-11T00:00:00Z",
+            "timestamp": 934329600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 10,
+          "URL": "https://www.scientific.net/license/TDM_Licenser.pdf"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15199/48.2015.12.34",
+      "title": "Modelling of the Magnetoplastic Effect",
+      "authors": [
+        "Romuald KOTOWSKI"
+      ],
+      "journal": "PRZEGLĄD ELEKTROTECHNICZNY",
+      "published": [
+        [
+          2015,
+          12,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.15199/48.2015.12.34",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0921-5093(97)00307-9",
+      "title": "Magnetoplastic effect in nonmagnetic crystals",
+      "authors": [
+        "V.I. Alshits",
+        "E.V. Darinskaya",
+        "O.L. Kazakova",
+        "E.Yu. Mikhina",
+        "E.A. Petrzhik"
+      ],
+      "journal": "Materials Science and Engineering: A",
+      "published": [
+        [
+          1997,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0921-5093(97)00307-9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1997,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1997-08-01T00:00:00Z",
+            "timestamp": 870393600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/1.1427951",
+      "title": "Magnetoplastic effect in NaNO2 ferroelectric crystals",
+      "authors": [
+        "B. I. Smirnov",
+        "N. N. Peschanskaya",
+        "V. I. Nikolaev"
+      ],
+      "journal": "Physics of the Solid State",
+      "published": [
+        [
+          2001,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1134/1.1427951",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/1.1427951.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/1.1427951.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2001,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2001-12-01T00:00:00Z",
+            "timestamp": 1007164800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2001,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2001-12-01T00:00:00Z",
+            "timestamp": 1007164800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magneto"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

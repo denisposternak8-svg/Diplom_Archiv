@@ -1,0 +1,215 @@
+{
+  "IDFE": "356",
+  "name": "Влияние давления газа на интенсивность радикало-рекомбина ционной люминесценции полупроводников",
+  "text": "Рекомбинация свободных атомов и радикалов на поверхнос ти полупроводникового люминофора приводит к возбуждению кристалла. При переходе кристалла в основное состояние ис пускается световое излучение (радикало-рекомбинационная люминесценция (РРЛ). Интенсивность РРЛ зависит от парциаль ного давления активного газа. При увеличении парциального давления газа интенсивность возрастает, причем в области больших давлений зависимость интенсивности от давления носит линейный характер.",
+  "textInp": "Парциальное давление активного газа (Па).Увеличение.",
+  "textObj": "Поверхность полупроводника в газовой смеси свободных атомов и радикалов.",
+  "textOut": "Электромагнитное излучение.Видимое (свет).Интенсивность из лучения (Вт/м**2).Увеличение.",
+  "query": "Влияние давления газа на интенсивность радикало-рекомбина ционной люминесценции полупроводников",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/bf02064790",
+      "title": "Влияние молекулярной компоненты газа на выход и интенсивность радикало-рекомбинационной люминесценции",
+      "authors": [
+        "М. Д. Нуржанов",
+        "В. Ф. Харламов"
+      ],
+      "journal": "Reaction Kinetics and Catalysis Letters",
+      "published": [
+        [
+          1982,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02064790",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02064790.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1982,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1982-03-01T00:00:00Z",
+            "timestamp": 383788800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "газа",
+        "интенси",
+        "люминес",
+        "радикал",
+        "рекомби"
+      ],
+      "title_overlap_ratio": 0.625,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1968.2.14",
+      "title": "ВЛИЯНИЕ ДАВЛЕНИЯ НА ВРЕМЯ ЗАТУХАНИЯ ЛЮМИНЕСЦЕНЦИИ O2– -ЦЕНТРОВ В KВr",
+      "authors": [
+        "A. Laisaar"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1968,
+          12,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1968.2.14",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-2-1968-238-240_20230508173824.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "давлени",
+        "люминес"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023476120060028",
+      "title": "Влияние давления рабочего газа на структуру слоев оксида цинка",
+      "authors": [
+        "А. Х. Абдуев",
+        "А. К. Ахмедов",
+        "А. Ш. Асваров",
+        "А. Э. Муслимов",
+        "В. М. Каневский"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023476120060028",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газа",
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352814110110",
+      "title": "Влияние размерного фактора на интенсивность люминесценции фотолюминофоров для светодиодов видимого диапазона спектра",
+      "authors": [
+        "М. М. Михайлов"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования.",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352814110110",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "интенси",
+        "люминес"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1974.3.06",
+      "title": "ВЛИЯНИЕ МОНОХРОМАТИЧЕСКОГО ВОЗБУЖДЕНИЯ НА ШИРИНУ И ИНТЕНСИВНОСТЬ НЕОДНОРОДНО УШИРЕННЫХ ЛИНИЙ В СПЕКТРЕ ЛЮМИНЕСЦЕНЦИИ",
+      "authors": [
+        "R. Avarmaa"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1974,
+          1,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1974.3.06",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1974-238-247_20230428173328.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1974,
+                1,
+                12
+              ]
+            ],
+            "date-time": "1974-01-12T00:00:00Z",
+            "timestamp": 127180800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси",
+        "люминес"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

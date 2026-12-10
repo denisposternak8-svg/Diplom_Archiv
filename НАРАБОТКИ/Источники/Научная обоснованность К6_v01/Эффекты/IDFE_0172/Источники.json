@@ -1,0 +1,153 @@
+{
+  "IDFE": "172",
+  "name": "Зависимость напряжения на конденсаторе от заряда",
+  "text": "При увеличении на конденсаторе электрического заряда при неизменной электроемкости происходит увеличение напряжения между обкладками конденсатора, причем математическая зависимость выражается соотношением: U = q/C, где U - напряжение, q - накапливаемый конденсатором заряд, C - электроемкость.",
+  "textInp": "Электрический заряд (Кл). Увеличение.",
+  "textObj": "Проводники, разделенные слоем диэлектрика. Конденсатор.",
+  "textOut": "Электрическое поле. Разность потенциалов (В). Увеличение.",
+  "query": "Зависимость напряжения на конденсаторе от заряда",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22184/2070-8963.2019.81.4.52.58",
+      "title": "Двухканальный ШИМ на ЛЭ с сохранением заряда на времязадающем конденсаторе от действия пилообразного напряжения",
+      "authors": [
+        "В. Горячев",
+        "А. Чуприн"
+      ],
+      "journal": "LAST MILE Russia",
+      "published": [
+        [
+          2019,
+          6,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.22184/2070-8963.2019.81.4.52.58",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "заряда",
+        "конденс",
+        "напряже"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0048.195212e.0587",
+      "title": "Зависимость поперечного сечения фотозахвата от заряда ядра",
+      "authors": [
+        "B.R. B.R."
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1952
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0048.195212e.0587",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "заряда"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s036767652105015x",
+      "title": "Зависимость временных параметров кремниевых детекторов от напряжения смещения",
+      "authors": [
+        "М. В. Мордовской",
+        "В. В. Мицук",
+        "И. В. Суркова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s036767652105015x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s207956291604014x",
+      "title": "Зависимость энергетического разрешения полусферического полупроводникового детектора от напряжения смещения",
+      "authors": [
+        "В. В. Самедов"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s207956291604014x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2019.01.46999.8897",
+      "title": "Фотоанодирование n-Si в присутствии перекиси водорода: зависимость от напряжения",
+      "authors": [
+        "Г.В. Ли",
+        "Е.В. Астрова",
+        "А.И. Лихачев"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2019.01.46999.8897",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

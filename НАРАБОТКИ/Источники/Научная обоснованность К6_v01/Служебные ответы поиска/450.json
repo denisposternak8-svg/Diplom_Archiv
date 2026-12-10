@@ -1,0 +1,168 @@
+{
+  "IDFE": "450",
+  "name": "Поглощение гамма-излучения веществом",
+  "query": "Поглощение гамма-излучения веществом",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0320010818100066",
+      "title": "Поглощение фотонов от далеких источников гамма-излучения",
+      "authors": [
+        "А. Н. Попов",
+        "Д. П. Барсуков",
+        "А. В. Иванчик"
+      ],
+      "journal": "Письма в астрономический журнал: Астрономия и космическая астрофизика",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0320010818100066",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "гамма",
+        "излучен",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0126.197809i.0154",
+      "title": "Отрицательное поглощение излучения",
+      "authors": [
+        "C.V. Raman",
+        "K.S. Krishnan"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1978
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0126.197809i.0154",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0064.195802c.0315",
+      "title": "Поглощение инфракрасного излучения в полупроводниках",
+      "authors": [
+        "N.Y. Fan"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1958
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0064.195802c.0315",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15827/0236-235x.121.158-165",
+      "title": "Алгоритмы идентификации источников гамма-излучения",
+      "authors": [
+        "А.Е. Давыдов",
+        "Davydov A.E.",
+        "И.К. Фомина",
+        "Fomina I.K.",
+        "Б.Б. Никольский",
+        "Nikolsky B.B."
+      ],
+      "journal": "Международный журнал \"Программные продукты и системы\"; International journal \"Programmnye produkty i sistemy\"",
+      "published": [
+        [
+          2018,
+          3,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.15827/0236-235x.121.158-165",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "гамма",
+        "излучен"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676519050375",
+      "title": "Будущий космический гамма-телескоп ГАММА-400 для исследования гамма-излучения и космических лучей",
+      "authors": [
+        "Н. П. Топчиев",
+        "А. М. Гальпер",
+        "И. В. Архангельская",
+        "А. И. Архангельский",
+        "А. В. Бакалдин",
+        "Ю. В. Гусаков",
+        "О. Д. Далькаров",
+        "А. Е. Егоров",
+        "В. Г. Зверев",
+        "А. А. Леонов",
+        "П. Ю. Наумов",
+        "Н. Ю. Паппе",
+        "М. Ф. Рунцо",
+        "Ю. И. Стожков",
+        "С. И. Сучков",
+        "М. Д. Хеймиц",
+        "И. В. Чернышева",
+        "Ю. Т. Юркин"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519050375",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "гамма",
+        "излучен"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

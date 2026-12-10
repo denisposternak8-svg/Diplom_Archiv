@@ -1,0 +1,150 @@
+{
+  "IDFE": "1113",
+  "name": "Teмпepaтypнaя зaвиcимocть тeмпepaтypoпpoвoднocти aмopфныxгopныx пopoд, yглeй и глин",
+  "query": "Teмпepaтypнaя зaвиcимocть тeмпepaтypoпpoвoднocти aмopфныxгopныx пopoд, yглeй и глин",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0023291218060174",
+      "title": "Жидкие кристаллы дисперсий глин",
+      "authors": [
+        "А. С. Сонин",
+        "Н. А. Чурочкина",
+        "А. В. Казначеев",
+        "А. В. Голованов"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0023291218060174",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "глин"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044185614030085",
+      "title": "Адсорбционные свойства пилларированных глин",
+      "authors": [
+        "Т. В. Конькова",
+        "М. Б. Алехина",
+        "А. И. Михайличенко",
+        "Г. И. Канделаки",
+        "А. Н. Морозов"
+      ],
+      "journal": "Физикохимия поверхности и защита материалов",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044185614030085",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "глин"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22227/1997-0935.2012.4.56-62",
+      "title": "ИССЛЕДОВАНИЕ НАБУХАНИЯ СУЗАКСКИХ ГЛИН",
+      "authors": [
+        "V. L. Kubetskiy"
+      ],
+      "journal": "Vestnik MGSU",
+      "published": [
+        [
+          2012,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.22227/1997-0935.2012.4.56-62",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "глин"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0021.193901a.0001",
+      "title": "О структуре и свойствах глин",
+      "authors": [
+        "W.G. Bragg"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1939
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0021.193901a.0001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "глин"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.59251/2181-1296.v1.1252.994",
+      "title": "ИССЛЕДОВАНИЕ ПОВЕРХНОСТНЫХ СВОЙСТВ МОДИФИЦИРОВАННЫХ ГЛИН.",
+      "authors": [
+        "",
+        "А б д и к а м а л о в а   А Б",
+        "К а л б а е в   А М",
+        "М а м а т а л и е в   Н XXX",
+        "У т а ш е в   Ё И",
+        "Э ш м е т о в   И Д"
+      ],
+      "journal": "2022-yil, 3-son (133/1) ANIQ FANLAR SERIYASI",
+      "published": [
+        [
+          2021,
+          2,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.59251/2181-1296.v1.1252.994",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "глин"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

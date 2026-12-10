@@ -1,0 +1,173 @@
+{
+  "IDFE": "921",
+  "name": "Топографирование температурного поля по параметрам доменнойструктуры аморфных пленок",
+  "query": "Топографирование температурного поля по параметрам доменнойструктуры аморфных пленок",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.18500/0869-6632-2011-19-5-76-90",
+      "title": "ДИНАМИКА ТРЕХ НЕИДЕНТИЧНЫХ ПО УПРАВЛЯЮЩИМ ПАРАМЕТРАМ СВЯЗАННЫХ ОСЦИЛЛЯТОРОВ ВАН ДЕР ПОЛЯ",
+      "authors": [],
+      "journal": "Applied nonlinear dynamics. Izvestiya VUZ",
+      "published": [
+        [
+          2011
+        ]
+      ],
+      "url": "https://doi.org/10.18500/0869-6632-2011-19-5-76-90",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "парамет",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-8578.2025.18.12s.60.68",
+      "title": "ЭЛЕКТРОФИЗИЧЕСКИЕ СВОЙСТВА ВЫСОКООМНЫХ АМОРФНЫХ ТОНКИХ ПЛЕНОК Ge2Sb2Te5 В ШИРОКОМ ДИАПАЗОНЕ НАПРЯЖЕННОСТИ ЭЛЕКТРИЧЕСКОГО ПОЛЯ",
+      "authors": [
+        "Л.А. Эль-Хадж",
+        "И.А. Волощук",
+        "А.В. Ермачихин",
+        "Ю.В. Воробьев",
+        "А.И. Савицкий",
+        "Г.В. Миронов",
+        "А.В. Киселев",
+        "Д.Д. Тужилин",
+        "П.И. Лазаренко",
+        "Д.Ю. Терехов",
+        "А.О. Якубов"
+      ],
+      "journal": "Nanoindustry Russia",
+      "published": [
+        [
+          2025,
+          11,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-8578.2025.18.12s.60.68",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аморфны",
+        "пленок",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0015323018080041",
+      "title": "Магнитооптическая визуализация и топографирование магнитных полей рассеяния над поверхностью композиционных постоянных магнитов при помощи аморфных пленок гадолиний–кобальт",
+      "authors": [
+        "В. Е. Иванов"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0015323018080041",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "пленок",
+        "топогра"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18799/24131830/2019/8/2209",
+      "title": "ИССЛЕДОВАНИЕ ТЕМПЕРАТУРНОГО ПОЛЯ В СЛОИСТОМ ПЛАСТЕ",
+      "authors": [
+        "Денис Фавилович Исламов",
+        "Александр Александрович Садретдинов"
+      ],
+      "journal": "Izvestiya Tomskogo Politekhnicheskogo Universiteta Inziniring Georesursov",
+      "published": [
+        [
+          2019,
+          8,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.18799/24131830/2019/8/2209",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya.tpu.ru/archive/article/download/2209/2012",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36910/acm.vi49.1021",
+      "title": "МОДЕЛЮВАННЯ ТЕМПЕРАТУРНОГО ПОЛЯ В ҐРУНТОВОМУ МАСИВІ",
+      "authors": [
+        "О.В. Золотовська",
+        "Г.В. Теслюк",
+        "В.Б. Бойко"
+      ],
+      "journal": "СІЛЬСЬКОГОСПОДАРСЬКІ МАШИНИ",
+      "published": [
+        [
+          2023,
+          6,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.36910/acm.vi49.1021",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://eforum.lntu.edu.ua/index.php/jurnal32/article/download/1021/993",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

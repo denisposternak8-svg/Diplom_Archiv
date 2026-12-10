@@ -1,0 +1,152 @@
+{
+  "IDFE": "361",
+  "name": "Изменение температурного коэффициента сопротивления металловпри переходе в сверхпроводящее состояние",
+  "query": "Изменение температурного коэффициента сопротивления металловпри переходе в сверхпроводящее состояние",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25683/volbi.2023.63.640",
+      "title": "МОДЕЛИРОВАНИЕ КОЭФФИЦИЕНТА СОПРОТИВЛЕНИЯ ЭКОНОМИЧЕСКОЙ СРЕДЫ",
+      "authors": [
+        "С.Б. Кузнецов",
+        "Е.В. Кулигин"
+      ],
+      "journal": "Бизнес. Образование. Право",
+      "published": [
+        [
+          2023,
+          6,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.25683/volbi.2023.63.640",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэффиц",
+        "сопроти"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21662/mfs2023.3.072",
+      "title": "Оценка коэффициента сопротивления тороидальных пузырей",
+      "authors": [
+        "",
+        "Е.А. Чашников",
+        "В.В. Никулин"
+      ],
+      "journal": "Multiphase Systems",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21662/mfs2023.3.072",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэффиц",
+        "сопроти"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22227/1997-0935.2012.10.88-94",
+      "title": "ОЦЕНКА СПЕКТРАЛЬНОЙ ПЛОТНОСТИ \nАЭРОДИНАМИЧЕСКОГО КОЭФФИЦИЕНТА \nЛОБОВОГО СОПРОТИВЛЕНИЯ",
+      "authors": [
+        "L. V. Kir'yanova",
+        "A. R. Usmanov"
+      ],
+      "journal": "Vestnik MGSU",
+      "published": [
+        [
+          2012,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.22227/1997-0935.2012.10.88-94",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэффиц",
+        "сопроти"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36684/118-2026-1-9-13-18",
+      "title": "СОСТОЯНИЕ КОЭФФИЦИЕНТА ЗДОРОВЬЯ МУЖЧИН, КУРЯЩИХ ТАБАК",
+      "authors": [
+        "В.А. Анзоров",
+        "И.С. Зузаева",
+        "И.Т. Магомедова"
+      ],
+      "journal": "Научный бюллетень Чеченского государственного университета",
+      "published": [
+        [
+          2026,
+          4,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.36684/118-2026-1-9-13-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "коэффиц",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0016.193603e.0404",
+      "title": "Сверхпроводимость. Магнитные явления, сопровождающие переход в сверхпроводящее состояние",
+      "authors": [
+        "V. Meisner"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193603e.0404",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход",
+        "сверхпр",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

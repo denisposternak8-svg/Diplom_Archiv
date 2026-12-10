@@ -1,0 +1,219 @@
+{
+  "IDFE": "243",
+  "name": "Эффект Магнуса",
+  "text": "Эффект Магнуса - возникновение силы, действующей на вращающееся твердое тело в набегающем на него потоке жидкости (газа) в направлении перпендикулярном потоку. Если, например, цилиндр быстро вращается по часовой стрелке в потоке, движущемся перпендикулярно оси цилиндра (слева направо), сила F направлена снизу вверх (подъемная сила); при вертикальном расположении цилиндра относительно набегающего потока F имеет горизонтальное направление. Эффект обусловлен увеличением скорости жидкости (газа) в области, где направление потока совпадает с направлением линейной скорости точек поверхности цилиндра и уменьшением скорости в области, где они имеют противоположное направление. Увеличение скорости при этом сопровождается понижением давления в жидкости (газе), а ее уменьшение - увеличением давления. Разность давлений по обеим сторонам цилиндра создает силу F. При большой скорости потока, близкой к скорости звука в газе, возникает \"скачок скорости и давления\" перед телом.",
+  "textInp": "Вход 1. Угловая скорость твердого тела (м/с).Вход 2. Поток жидкости (газа). Постоянный. Скорость потока (м/с). Меньше скорости звука в газе.",
+  "textObj": "Вращающийся цилиндр (шар), обтекаемый потоком жидкости или газа.",
+  "textOut": "Силовое (механическое) воздействие. Постоянное. Сила (Н).",
+  "query": "Magnus effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/physreva.45.8204",
+      "title": "Optical Magnus effect",
+      "authors": [
+        "A. V. Dooghin",
+        "N. D. Kundikova",
+        "V. S. Liberman",
+        "B. Ya. Zel’dovich"
+      ],
+      "journal": "Physical Review A",
+      "published": [
+        [
+          1992,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physreva.45.8204",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1992,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1992-06-01T00:00:00Z",
+            "timestamp": 707356800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magnus"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0020-7225(99)00076-2",
+      "title": "Electromagnetic Magnus effect",
+      "authors": [
+        "Pierre Hillion"
+      ],
+      "journal": "International Journal of Engineering Science",
+      "published": [
+        [
+          2000,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0020-7225(99)00076-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2000-09-01T00:00:00Z",
+            "timestamp": 967766400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magnus"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.5109/7162100",
+      "title": "NEGATIVE MAGNUS EFFECT",
+      "authors": [
+        "Sadatoshi TANEDA"
+      ],
+      "journal": "Reports of Research Institute for Applied Mechanics",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.5109/7162100",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "magnus"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevd.98.024026",
+      "title": "Gravitational Magnus effect",
+      "authors": [
+        "L. Filipe O. Costa",
+        "Rita Franco",
+        "Vitor Cardoso"
+      ],
+      "journal": "Physical Review D",
+      "published": [
+        [
+          2018,
+          7,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevd.98.024026",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                7,
+                13
+              ]
+            ],
+            "date-time": "2018-07-13T00:00:00Z",
+            "timestamp": 1531440000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magnus"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1111/j.1559-3584.1925.tb00252.x",
+      "title": "THE MAGNUS EFFECT",
+      "authors": [],
+      "journal": "Journal of the American Society for Naval Engineers",
+      "published": [
+        [
+          1925,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1111/j.1559-3584.1925.tb00252.x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2009,
+                3,
+                18
+              ]
+            ],
+            "date-time": "2009-03-18T00:00:00Z",
+            "timestamp": 1237334400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 30726,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magnus"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

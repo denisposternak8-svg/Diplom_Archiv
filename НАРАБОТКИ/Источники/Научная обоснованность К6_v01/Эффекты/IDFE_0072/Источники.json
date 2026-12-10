@@ -1,0 +1,354 @@
+{
+  "IDFE": "72",
+  "name": "Действие магнитного поля на контур с током",
+  "text": "Магнитное поле оказывает ориентирующее действие на проводя щий контур с током. При пропускании постоянного тока через рамку (контур) она поворачивается под действием сил Ампера так, что ее плоскость располагается перпендикулярно векто ру магнитной индукции В и из конца вектора В ток в рамке виден идущим против часовой стрелки. Вращающий момент, дей ствующий на рамку с током в однородном магнитном поле, оп ределяется выражением: М=I*S*B*sin(a), где I - сила элект рического тока, S - площадь рамки, а - угол между вектора ми В и магнитного момента контура р(m). В общем случае вра щающий момент, действующий на контур с током произвольной геометрической формы, может быть выражен как векторное про изведение векторов р(m) и В: М=[p(m)*B]. Вращающий момент стремится повернуть контур с током в магнитном поле в сос тояние устойчивого равновесия. В случае, когда в однородном магнитном поле векторы р(m) и В параллельны (или антипарал лельны), силы Ампера, действующие со стороны магнитного по ля на замкнутый проводник с током, не стремятся повернуть или сдвинуть контур с места, а вызывают деформацию контура, растягивая или сжимая его. Поэтому в замкнутых проводниках, по которым идут очень большие токи, в очень сильных магнит ных полях возникают значительные внутренние механические напряжения, которые могут угрожать прочности проводника. В неоднородных магнитных полях незакрепленный контур с током втягивается в область более сильного поля, если угол между р(m) и В острый. При тупом угле контур выталкивается в об ласть более слабого поля, поворачивается под действием мо мента сил так, что угол становится острым и затем втягива ется в область более сильного поля.",
+  "textInp": "Вход1: Магнитное поле.Однородное. Hеоднородное. Постоян ное. Магнитная индукция (Тл). Увеличение. Вход2: Электрический ток. Постоянный. Сила электрическо го тока (А).",
+  "textObj": "Замкнутый проводник (контур) с током.",
+  "textOut": "Силовое (механическое) воздействие.Момент силы (Н*м). Увеличение.",
+  "query": "magnetic torque current loop",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/j.newton.2026.100408",
+      "title": "A magnetic torque without current",
+      "authors": [
+        "P. K. Johnny Wong"
+      ],
+      "journal": "Newton",
+      "published": [
+        [
+          2026,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.newton.2026.100408",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2026-03-01T00:00:00Z",
+            "timestamp": 1772323200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2026-03-01T00:00:00Z",
+            "timestamp": 1772323200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2026-03-01T00:00:00Z",
+            "timestamp": 1772323200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2026-03-01T00:00:00Z",
+            "timestamp": 1772323200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2026-03-01T00:00:00Z",
+            "timestamp": 1772323200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2026-03-01T00:00:00Z",
+            "timestamp": 1772323200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2026-03-01T00:00:00Z",
+            "timestamp": 1772323200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "current",
+        "torque"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevapplied.2.034003",
+      "title": "Current-Induced Spin-Torque Resonance of Magnetic Insulators",
+      "authors": [
+        "Takahiro Chiba",
+        "Gerrit E. W. Bauer",
+        "Saburo Takahashi"
+      ],
+      "journal": "Physical Review Applied",
+      "published": [
+        [
+          2014,
+          9,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevapplied.2.034003",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2014,
+                9,
+                3
+              ]
+            ],
+            "date-time": "2014-09-03T00:00:00Z",
+            "timestamp": 1409702400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "current",
+        "torque"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/te.1987.5570535",
+      "title": "A Note on the Torque on a Current Loop of Arbitrary Shape Placed in a Uniform Magnetic Field",
+      "authors": [
+        "Rajendra K. Arora"
+      ],
+      "journal": "IEEE Transactions on Education",
+      "published": [
+        [
+          1987,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1109/te.1987.5570535",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1987,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1987-05-01T00:00:00Z",
+            "timestamp": 546825600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "current",
+        "loop",
+        "torque"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.92.144411",
+      "title": "Current-induced spin torque resonance of a magnetic insulator",
+      "authors": [
+        "Michael Schreier",
+        "Takahiro Chiba",
+        "Arthur Niedermayr",
+        "Johannes Lotze",
+        "Hans Huebl",
+        "Stephan Geprägs",
+        "Saburo Takahashi",
+        "Gerrit E. W. Bauer",
+        "Rudolf Gross",
+        "Sebastian T. B. Goennenwein"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2015,
+          10,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.92.144411",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                10,
+                9
+              ]
+            ],
+            "date-time": "2015-10-09T00:00:00Z",
+            "timestamp": 1444348800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "current",
+        "torque"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.73.020403",
+      "title": "Current-induced magnetic vortex motion by spin-transfer torque",
+      "authors": [
+        "Junya Shibata",
+        "Yoshinobu Nakatani",
+        "Gen Tatara",
+        "Hiroshi Kohno",
+        "Yoshichika Otani"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2006,
+          1,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.73.020403",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                1,
+                4
+              ]
+            ],
+            "date-time": "2006-01-04T00:00:00Z",
+            "timestamp": 1136332800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "current",
+        "torque"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

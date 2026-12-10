@@ -1,0 +1,271 @@
+{
+  "IDFE": "319",
+  "name": "Эффект Поккельса",
+  "text": "Изменение показателя преломления света в кристаллах, помещенных в электрическое поле, пропорциональное напряжен ности приложенного поля.Как следствие эффекта в кристаллах появляется двойное лучепреломление или меняется его величи на.Hаблюдается только у пьезоэлектриков.",
+  "textInp": "Электрическое поле.Постоянное.Переменное.Напряженность эле ктрического поля (В/м).",
+  "textObj": "Пьезоэлектрик.",
+  "textOut": "Показатель преломления (безразмерная величина).Изменение. До 0.01.",
+  "query": "Pockels effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1364/ao.3.001500",
+      "title": "The Pockels Effect of Hexamethylenetetramine",
+      "authors": [
+        "Carl F. Buhrer",
+        "Lily Ho"
+      ],
+      "journal": "Applied Optics",
+      "published": [
+        [
+          1964,
+          12,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1364/ao.3.001500",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1964,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1964-12-01T00:00:00Z",
+            "timestamp": -160444800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1964,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1964-12-01T00:00:00Z",
+            "timestamp": -160444800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pockels"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1364/ao.8.002369",
+      "title": "The Pockels Effect in Hexamine",
+      "authors": [
+        "K. F. Rodgers"
+      ],
+      "journal": "Applied Optics",
+      "published": [
+        [
+          1969,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1364/ao.8.002369",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1969-11-01T00:00:00Z",
+            "timestamp": -5270400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1969-11-01T00:00:00Z",
+            "timestamp": -5270400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pockels"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0038-1098(79)91201-8",
+      "title": "Pockels effect in gallium selenide",
+      "authors": [
+        "A. Cingolani",
+        "M. Ferrara",
+        "M. Lugarà",
+        "F. Lévy"
+      ],
+      "journal": "Solid State Communications",
+      "published": [
+        [
+          1979,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0038-1098(79)91201-8",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1979,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1979-03-01T00:00:00Z",
+            "timestamp": 289094400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pockels"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/713818558",
+      "title": "Pockels' Effect in α-quartz",
+      "authors": [
+        "K. Veerabhadra Rao",
+        "T.S. Narasimhamurty"
+      ],
+      "journal": "Optica Acta: International Journal of Optics",
+      "published": [
+        [
+          1972,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1080/713818558",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "pockels"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1364/ao.2.000320",
+      "title": "The Pockels Effect of Hexamethylenetetramine",
+      "authors": [
+        "Richard W. McQuaid"
+      ],
+      "journal": "Applied Optics",
+      "published": [
+        [
+          1963,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1364/ao.2.000320",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1963,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1963-03-01T00:00:00Z",
+            "timestamp": -215827200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1963,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1963-03-01T00:00:00Z",
+            "timestamp": -215827200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pockels"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

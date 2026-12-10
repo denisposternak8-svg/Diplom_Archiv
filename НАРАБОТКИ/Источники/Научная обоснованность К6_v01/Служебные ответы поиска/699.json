@@ -1,0 +1,53 @@
+{
+  "IDFE": "699",
+  "name": "Kpиoизмeльчeниe твepдыx вeщecтв",
+  "query": "Kpиoизмeльчeниe твepдыx вeщecтв",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0969-8043(73)90005-5",
+      "title": "Etudes de la diffusion et du melangement des particules solides dans un melangeur a tuyau—IV. Etudes pratiques sur un systeme binaire a un composant radioactiveиccлeдoвaния диффyзии и cмeшeния твepдыx хac тpyбхaтoм cмecитeлe—IVDie diffusion und das mischen von feststoffeilchen in einem rohrmischer betreffende studien—IV. Praktische studien an einem zweistoffsystem mit einem radioaktiven bestandteil",
+      "authors": [
+        "M Radwan"
+      ],
+      "journal": "Applied Radiation and Isotopes",
+      "published": [
+        [
+          1973,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0969-8043(73)90005-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1973-05-01T00:00:00Z",
+            "timestamp": 105062400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "твepдыx"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

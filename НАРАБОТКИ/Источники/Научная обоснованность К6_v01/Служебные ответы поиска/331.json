@@ -1,0 +1,147 @@
+{
+  "IDFE": "331",
+  "name": "Зависимость фотостимулированной деформации сегнетоэлектри ков от частоты электромагнитного излучения",
+  "query": "Зависимость фотостимулированной деформации сегнетоэлектри ков от частоты электромагнитного излучения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s2304487x13020089",
+      "title": "Зависимость анизотропии раствора осесимметричных молекул от частоты электромагнитного поля",
+      "authors": [
+        "В. М. Дубовик",
+        "М. И. Рязанов"
+      ],
+      "journal": "Вестник НИЯУ МИФИ",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2304487x13020089",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "частоты",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403416120114",
+      "title": "Зависимость интенсивности лазерного излучения от упругой деформации вращающегося оптического диска с отражающим покрытием",
+      "authors": [
+        "В. О. Гладышев",
+        "Д. И. Портнов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403416120114",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа",
+        "излучен"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2079562915060123",
+      "title": "Нанокомпозиты для защиты от электромагнитного излучения",
+      "authors": [
+        "В. Ф. Петрунин"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562915060123",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2079562919050257",
+      "title": "Зависимость деформации экзотических ядер от периода полураспада",
+      "authors": [
+        "Ю. А. Зарипова",
+        "В. В. Дьячков",
+        "А. В. Юшков"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562919050257",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2019.06.47645.331-18",
+      "title": "Частотная зависимость коэффициента поглощения электромагнитного излучения в магнитной жидкости",
+      "authors": [
+        "К.Г. Гареев",
+        "В.В. Лучинин",
+        "Е.Н. Севостьянов",
+        "И.О. Тестов",
+        "О.А. Тестов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2019.06.47645.331-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

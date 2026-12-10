@@ -1,0 +1,154 @@
+{
+  "IDFE": "194",
+  "name": "Зависимость поглощения звука от свойств жидкости и газа",
+  "text": "Поглощение звука как явление необратимого перехода энергии звуковой волны в теплоту характеризуется коэффициентом поглощения а, который определяется как обратная величина расстояния, на котором амплитуда звука уменьшается в е раз. При распространении звука в среде, обладающей вязкостью и теплопроводностью, a=w**2/(2*r*c**3)*[4/3*n+Z+x*(1/C(V)-1/C(p))]. Здесь r - плотность среды, с - скорость звука в ней, w - циклическая частота волны, n и Z - коэффициенты сдвиговой и объемной вязкости соответственно, х-коэффициент теплопроводности, С(V) и C(p)-теплоемкости среды при V=const и p=const. На практике n,Z и х часто не зависят от w, тогда a ~ w**2.",
+  "textInp": "Упругие (акустические) волны. Звук. Частота колебаний (Гц).Увеличение.",
+  "textObj": "Материальная сплошная среда (жидкость, газ).",
+  "textOut": "Коэффициент поглощения звука (м**-1). Увеличение.",
+  "query": "Зависимость поглощения звука от свойств жидкости и газа",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.33622/0869-7019.2024.04.75-82",
+      "title": "Зависимость гидравлического сопротивления трубопроводной арматуры от физических свойств жидкости",
+      "authors": [
+        "Сергей Михайлович УСИКОВ",
+        "Дмитрий Юрьевич ЖЕЛДАКОВ"
+      ],
+      "journal": "Promyshlennoe i Grazhdanskoe Stroitel'stvo",
+      "published": [
+        [
+          2024,
+          4,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.33622/0869-7019.2024.04.75-82",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидкост",
+        "свойств"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023291220040102",
+      "title": "Зависимость краевого угла от давления газа",
+      "authors": [
+        "А. И. Русанов"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023291220040102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газа"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2019.06.47645.331-18",
+      "title": "Частотная зависимость коэффициента поглощения электромагнитного излучения в магнитной жидкости",
+      "authors": [
+        "К.Г. Гареев",
+        "В.В. Лучинин",
+        "Е.Н. Севостьянов",
+        "И.О. Тестов",
+        "О.А. Тестов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2019.06.47645.331-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидкост",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.07.44593.399",
+      "title": "Зависимость механических свойств сорбентов от размеров нанопор",
+      "authors": [
+        "А.С. Колесникова"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.07.44593.399",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "свойств"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48081/ialw5108",
+      "title": "ЗАВИСИМОСТЬ МАГНИТНЫХ ХАРАКТЕРИСТИК  ОТ ПРОЧНОСТНЫХ СВОЙСТВ СТАЛЬНЫХ ИЗДЕЛИЙ",
+      "authors": [
+        "А. Н. Жакупов",
+        "А. Т. Жакупова"
+      ],
+      "journal": "Science and Technology of Kazakhstan",
+      "published": [
+        [
+          2023,
+          6,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.48081/ialw5108",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "свойств"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

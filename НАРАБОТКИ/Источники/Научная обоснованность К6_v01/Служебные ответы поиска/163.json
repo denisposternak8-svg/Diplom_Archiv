@@ -1,0 +1,190 @@
+{
+  "IDFE": "163",
+  "name": "Скачкообразное изменение плотности при фазовом переходе",
+  "query": "Скачкообразное изменение плотности при фазовом переходе",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2021.02.50462.209",
+      "title": "Изменение свойств железа при ОЦК-ГЦК-фазовом переходе",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.02.50462.209",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "переход",
+        "фазовом"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453713060332",
+      "title": "Изменение оптических свойств сверхтонких пленок жидких кристаллов при фазовом переходе",
+      "authors": [
+        "В. Б. Зайцев",
+        "Н. Л. Левшин",
+        "С. В. Хлыбов",
+        "С. Г. Юдин"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453713060332",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "переход",
+        "фазовом"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352813010216",
+      "title": "Изменение оптических и электрофизических свойств ленгмюровских пленок жидких кристаллов при сегнетоэлектрическом фазовом переходе",
+      "authors": [
+        "В. Б. Зайцев",
+        "Н. Л. Левшин",
+        "С. В. Хлыбов",
+        "С. Г. Юдин"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования.",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352813010216",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "переход",
+        "фазовом"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1969.3.13",
+      "title": "ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ ТЕПЛОЕМКОСТИ ПРИ ВИБРОННОМ ФАЗОВОМ ПЕРЕХОДЕ",
+      "authors": [
+        "P. Konsin",
+        "Nikolai Kristoffel"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1969,
+          1,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1969.3.13",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1969-344-346_20230508175509.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                1,
+                4
+              ]
+            ],
+            "date-time": "1969-01-04T00:00:00Z",
+            "timestamp": -31276800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "фазовом"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32523/2616-7263-2022-139-2-102-110",
+      "title": "Математическая модель теплообмена при фазовом переходе теплоаккумулирующего материала",
+      "authors": [
+        "Р.Б. Кудабаев",
+        "А.А. Джумабаев",
+        "У.С. Сулейменов",
+        "М.А. Камбаров",
+        "Р.А. Риставлетов",
+        "Э.Н. Калшабекова"
+      ],
+      "journal": "Bulletin of L.N. Gumilyov Eurasian National University Technical Science and Technology Series",
+      "published": [
+        [
+          2022,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.32523/2616-7263-2022-139-2-102-110",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://bultech.enu.kz/index.php/main/article/download/358/263",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "фазовом"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

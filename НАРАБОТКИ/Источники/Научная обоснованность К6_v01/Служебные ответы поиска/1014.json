@@ -1,0 +1,157 @@
+{
+  "IDFE": "1014",
+  "name": "Катодолюминесценция алмаза",
+  "query": "Катодолюминесценция алмаза",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.32523/2616-6836-2018-122-1-8-12",
+      "title": "«Таза» кристалдардың импульстiк катодолюминесценция спектрлерi",
+      "authors": [
+        "А.Т. Акылбеков",
+        "С.Б. Бижанова",
+        "Г.М. Баубекова",
+        "Ж.Т. Карипбаев"
+      ],
+      "journal": "BULLETIN OF THE L.N. GUMILYOV EURASIAN NATIONAL UNIVERSITY. PHYSICS. ASTRONOMY SERIES",
+      "published": [
+        [
+          2022,
+          7,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.32523/2616-6836-2018-122-1-8-12",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://bulphysast.enu.kz/index.php/physast/article/download/84/52",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "катодол"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413050267",
+      "title": "Катодолюминесценция излучающих центров в широкозонных материалах",
+      "authors": [
+        "М. В. Заморянская",
+        "А. Н. Трофимов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413050267",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "катодол"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1992-4178.2022.216.5.50.61",
+      "title": "ПОТЕНЦИАЛ ОТЕЧЕСТВЕННОГО АЛМАЗА. ТЕПЛООТВОДЫ",
+      "authors": [
+        "А. Колядин",
+        "В. Лучинин",
+        "Ю. Ягудаев",
+        "О. Бохов",
+        "С. Ильин",
+        "И. Клепиков",
+        "А. Ножкина"
+      ],
+      "journal": "ELECTRONICS: SCIENCE, TECHNOLOGY, BUSINESS",
+      "published": [
+        [
+          2022,
+          6,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1992-4178.2022.216.5.50.61",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "алмаза"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0023476115050112",
+      "title": "Октаэдры алмаза и принцип кюри",
+      "authors": [
+        "В. И. Ракин"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023476115050112",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "алмаза"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0016752521110030",
+      "title": "Современные представления о генезисе алмаза",
+      "authors": [
+        "Ф. В. Каминский",
+        "С. А. Воропаев"
+      ],
+      "journal": "Геохимия",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0016752521110030",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "алмаза"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

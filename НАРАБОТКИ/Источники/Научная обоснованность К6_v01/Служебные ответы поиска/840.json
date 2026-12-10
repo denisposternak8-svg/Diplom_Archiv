@@ -1,0 +1,159 @@
+{
+  "IDFE": "840",
+  "name": "Явление превращения теплоты в электрическую энергию втвердых люминофорах посредством диссоциации молекул воды",
+  "query": "Явление превращения теплоты в электрическую энергию втвердых люминофорах посредством диссоциации молекул воды",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0040364416010051",
+      "title": "Повышение эффективности рабочего процесса поршневого двигателя путем прямого преобразования теплоты выпускных газов в электрическую энергию",
+      "authors": [
+        "А. И. Леонтьев",
+        "Р. З. Кавтарадзе",
+        "Д. О. Онищенко",
+        "А. С. Голосов",
+        "С. А. Панкратов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364416010051",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "теплоты",
+        "электри",
+        "энергию"
+      ],
+      "title_overlap_ratio": 0.273,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s2218117222050066",
+      "title": "БИПОЛЯРНАЯ МЕМБРАНА С ФОСФОРНОКИСЛОТНЫМ КАТАЛИЗАТОРОМ РЕАКЦИИ ДИССОЦИАЦИИ МОЛЕКУЛ ВОДЫ: ПОЛУЧЕНИЕ, ЭЛЕКТРОХИМИЧЕСКИЕ СВОЙСТВА И ПРИМЕНЕНИЕ",
+      "authors": [],
+      "journal": "Мембраны и мембранные технологии",
+      "published": [
+        [
+          2022,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2218117222050066",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "воды",
+        "диссоци",
+        "молекул"
+      ],
+      "title_overlap_ratio": 0.273,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37220/mit.2020.47.1.040",
+      "title": "Преобразование энергии ветровых волн в электрическую энергию",
+      "authors": [
+        "A.P. Senkov",
+        "A.A. Senkov"
+      ],
+      "journal": "MORSKIE INTELLEKTUAL`NYE TEHNOLOGII",
+      "published": [
+        [
+          2020,
+          2,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.37220/mit.2020.47.1.040",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "электри",
+        "энергию"
+      ],
+      "title_overlap_ratio": 0.182,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0040363614070029",
+      "title": "Трансформация углей в электрическую и тепловую энергию",
+      "authors": [
+        "Дубинин А.М.",
+        "Маврин С.П."
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040363614070029",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электри",
+        "энергию"
+      ],
+      "title_overlap_ratio": 0.182,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v26i1.496",
+      "title": "Модель гетерогенной реакции диссоциации молекул на металлических поверхностях",
+      "authors": [
+        "Г.Т. Рахманов",
+        "Т. Ахмаджанов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2024,
+          4,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v26i1.496",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.ufj.uz/index.php/ufj/article/download/496/387",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "диссоци",
+        "молекул"
+      ],
+      "title_overlap_ratio": 0.182,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

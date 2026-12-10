@@ -1,0 +1,235 @@
+{
+  "IDFE": "229",
+  "name": "Фоторефрактивный эффект",
+  "text": "При локальном освещении сегнетополупроводникового кристалла интенсивным проходящим светом в объеме кристалла внутри светового пучка имеет место обратимое изменение двулучепреломления за счет изменения показателя преломления необыкновенного луча (быстрое изменение оптических характеристик при освещении).",
+  "textInp": "Электромагнитное излучение. Видимое. Интенсивность излучения(Вт/м**2).",
+  "textObj": "Сегнетоэлектрики, например, LiNвO(3), LiTaO(3), SBN,BaTiO(3)",
+  "textOut": "Показатель преломления (величина безразмерная). Изменение.",
+  "query": "photorefractive effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/physrevlett.76.3798",
+      "title": "Photorefractive Gunn Effect",
+      "authors": [
+        "Mordechai Segev",
+        "Brandon Collings",
+        "David Abraham"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          1996,
+          5,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.76.3798",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1996,
+                5,
+                13
+              ]
+            ],
+            "date-time": "1996-05-13T00:00:00Z",
+            "timestamp": 831945600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photore"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.58.7046",
+      "title": "Photorefractive Gunn effect",
+      "authors": [
+        "Luis L. Bonilla",
+        "Manuel Kindelan",
+        "Pedro J. Hernando"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          1998,
+          9,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.58.7046",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1998,
+                9,
+                15
+              ]
+            ],
+            "date-time": "1998-09-15T00:00:00Z",
+            "timestamp": 905817600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photore"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1117/12.7972267",
+      "title": "The Photorefractive Effect",
+      "authors": [],
+      "journal": "Optical Engineering",
+      "published": [
+        [
+          1978,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1117/12.7972267",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "photore"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/scientificamerican1090-62",
+      "title": "The Photorefractive Effect",
+      "authors": [
+        "David M. Pepper",
+        "Jack Feinberg",
+        "Nicolai V. Kukhtarev"
+      ],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1990,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican1090-62",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photore"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/371476a0",
+      "title": "The photorefractive effect",
+      "authors": [
+        "W. E. M."
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1994,
+          10,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1038/371476a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/371476a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/371476a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1994,
+                10,
+                6
+              ]
+            ],
+            "date-time": "1994-10-06T00:00:00Z",
+            "timestamp": 781401600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1994,
+                10,
+                6
+              ]
+            ],
+            "date-time": "1994-10-06T00:00:00Z",
+            "timestamp": 781401600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photore"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

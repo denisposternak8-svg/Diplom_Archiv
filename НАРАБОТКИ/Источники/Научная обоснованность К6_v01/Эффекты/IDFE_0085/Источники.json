@@ -1,0 +1,221 @@
+{
+  "IDFE": "85",
+  "name": "Магнитный гистерезис",
+  "text": "Магнитный гистерезис заключается в неоднозначной зави симости намагниченности ферромагнитного образца от напря женности магнитного поля.При циклическом изменении поля на магниченность ферромагнетика будет все время отставать от величины напряженности магнитного поля.В результате кривая, характеризующая изменение намагниченности образца, образует петлю магнитного гистерезиса.",
+  "textInp": "Магнитное поле.Напряженность магнитного поля (А/м).Измене ние (циклическое).",
+  "textObj": "Ферромагнетик, например, железо, никель, кобальт.",
+  "textOut": "Намагниченность (А/м).Изменение (циклическое) от 0 до нама гниченности насыщения.",
+  "query": "magnetic hysteresis",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/s0016-0032(10)90977-0",
+      "title": "Magnetic hysteresis",
+      "authors": [
+        "Morton G. Lloyd"
+      ],
+      "journal": "Journal of the Franklin Institute",
+      "published": [
+        [
+          1910,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0016-0032(10)90977-0",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1910,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1910-07-01T00:00:00Z",
+            "timestamp": -1877817600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1910,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1910-07-01T00:00:00Z",
+            "timestamp": -1877817600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hystere"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1541/ieejjournal.137.530",
+      "title": "Magnetic Hysteresis Modeling",
+      "authors": [
+        "Tetsuji MATSUO",
+        "Kenji MIYATA"
+      ],
+      "journal": "The Journal of the Institute of Electrical Engineers of Japan; The Journal of The Institute of Electrical Engineers of Japan",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.1541/ieejjournal.137.530",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "hystere"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/tmag.1974.1058525",
+      "title": "Magnetic hysteresis model",
+      "authors": [
+        "S. Charap"
+      ],
+      "journal": "IEEE Transactions on Magnetics",
+      "published": [
+        [
+          1974,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1109/tmag.1974.1058525",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1974,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1974-12-01T00:00:00Z",
+            "timestamp": 155088000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hystere"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1541/ieejfms.134.243",
+      "title": "Magnetic Circuit Model Considering Magnetic Hysteresis",
+      "authors": [
+        "Hideaki Tanaka",
+        "Kenji Nakamura",
+        "Osamu Ichinokura"
+      ],
+      "journal": "IEEJ Transactions on Fundamentals and Materials",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.1541/ieejfms.134.243",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "hystere"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/eej.22733",
+      "title": "Magnetic Circuit Model Considering Magnetic Hysteresis",
+      "authors": [
+        "Hideaki Tanaka",
+        "Kenji Nakamura",
+        "Osamu Ichinokura"
+      ],
+      "journal": "Electrical Engineering in Japan",
+      "published": [
+        [
+          2015,
+          4,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1002/eej.22733",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                4,
+                15
+              ]
+            ],
+            "date-time": "2015-04-15T00:00:00Z",
+            "timestamp": 1429056000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "hystere"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "S09",
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,22 @@
+[
+    {
+        "name":  "Id_Role",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "Id_child",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "Id_parent",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "Class",
+        "type":  "System.String"
+    },
+    {
+        "name":  "Word",
+        "type":  "System.String"
+    }
+]

@@ -1,0 +1,167 @@
+{
+  "IDFE": "937",
+  "name": "Повышение износостойкости металлов с помощью высокодозовойионной имплантации",
+  "query": "Повышение износостойкости металлов с помощью высокодозовойионной имплантации",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25712/astu.1811-1416.2021.01.016",
+      "title": "ПОВЫШЕНИЕ ИЗНОСОСТОЙКОСТИ ИЗДЕЛИЙ ИЗ ВЫСОКОЛЕГИРОВАННЫХ ХОЛОДНОШТАМПОВЫХ СТАЛЕЙ С ПОМОЩЬЮ КРИОГЕННОЙ ОБРАБОТКИ",
+      "authors": [
+        "С.А. Земляков",
+        "М.А. Гурьев",
+        "А.М. Гурьев"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2021,
+          3,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2021.01.016",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "износос",
+        "повышен",
+        "помощью"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36622/1729-6501.2026.22.3.025",
+      "title": "Повышение износостойкости деталей экскаваторов",
+      "authors": [
+        "Лариса Степановна Печенкина"
+      ],
+      "journal": "ВЕСТНИК ВОРОНЕЖСКОГО ГОСУДАРСТВЕННОГО ТЕХНИЧЕСКОГО УНИВЕРСИТЕТА",
+      "published": [
+        [
+          2026,
+          10,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.36622/1729-6501.2026.22.3.025",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "износос",
+        "повышен"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0235711922020067",
+      "title": "Повышение износостойкости радиального подшиника скольжения с металлическим покрытием",
+      "authors": [
+        "Д. У. Хасьянова",
+        "М. А. Мукутадзе"
+      ],
+      "journal": "Проблемы машиностроения и надежности машин",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0235711922020067",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "износос",
+        "повышен"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s004418562370047x",
+      "title": "Повышение износостойкости среднеуглеродистой стали катодным электролитно-плазменным бороазотированием",
+      "authors": [
+        "С. А. Кусманов",
+        "И. В. Тамбовский",
+        "Т. Л. Мухачева",
+        "С. С. Кораблева",
+        "И. А. Кусманова",
+        "Р. Д. Белов"
+      ],
+      "journal": "Физикохимия поверхности и защита материалов",
+      "published": [
+        [
+          2023,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s004418562370047x",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0044-1856/article/viewFile/139730/117673",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "износос",
+        "повышен"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.2072-8921.2025.01.035",
+      "title": "ПОВЫШЕНИЕ ИЗНОСОСТОЙКОСТИ МОДЕЛЬНОЙ ОСНАСТКИ ИЗ ПОЛИМЕРНЫХ КОМПОЗИЦИОННЫХ МАТЕРИАЛОВ",
+      "authors": [
+        "Денис Владимирович Сухоруков",
+        "Евгений Сергеевич Прусов",
+        "Владислав Борисович Деев",
+        "Умар Шахидович Вахидов"
+      ],
+      "journal": "Ползуновский вестник",
+      "published": [
+        [
+          2025,
+          4,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.2072-8921.2025.01.035",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "износос",
+        "повышен"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "IDFE": "383",
+  "name": "Зависимость амплитуды поверхностных акустических волн отмощности лазерного излучения",
+  "text": "При воздействии сфокусированного на поверхность твердого тела лазерного излучения с гармонической модуляцией интенсивности возникают периодические поверхностные акустические волны (ПАВ). Амплитуда ПАВ в широком диапазоне прямо пропорциональна мощности лазерного излучения.",
+  "textInp": "Электромагнитное излучении. Лазерное. Импульсное (частотаимпульсов 76,4 мГц). Сфокусированное сферической или цилиндрической линзой на исследуемую поверхность. Мощность излучения (Вт). Увеличение от 10**3 до 10**7 Вт.",
+  "textObj": "Твердое тело.",
+  "textOut": "Периодические поверхностные акустические волны. Амплитудасмещений (м). Увеличение.",
+  "query": "Зависимость амплитуды поверхностных акустических волн отмощности лазерного излучения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0572329920040078",
+      "title": "Формализм Коши в теории акустических поверхностных волн",
+      "authors": [
+        "С. В. Кузнецов"
+      ],
+      "journal": "Известия Российской академии наук. Механика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0572329920040078",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич",
+        "волн",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20535/s0021347004050036",
+      "title": "Частотно-пространственная аподизация преобразователей поверхностных акустических волн",
+      "authors": [
+        "Евгений Андреевич Нелин"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          2004,
+          5,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s0021347004050036",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://radio.kpi.ua/article/download/S0021347004050036/117614",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2004,
+                5,
+                3
+              ]
+            ],
+            "date-time": "2004-05-03T00:00:00Z",
+            "timestamp": 1083542400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://radio.kpi.ua/about/subscriptionsLicence"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "акустич",
+        "волн",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.1811-1416.2020.03.002",
+      "title": "ТЕМПЕРАТУРНЫЕ СВОЙСТВА ПОВЕРХНОСТНЫХ АКУСТИЧЕСКИХ ВОЛН В КРИСТАЛЛАХ a-GeO2",
+      "authors": [
+        "Р.М. Тазиев"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2020,
+          9,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2020.03.002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "акустич",
+        "волн",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.1811-1416.2019.04.005",
+      "title": "ЧИСЛЕННОЕ ИССЛЕДОВАНИЕ СВОЙСТВ ПОВЕРХНОСТНЫХ АКУСТИЧЕСКИХ ВОЛН В МОНОКРИСТАЛЛЕ CaYAl3O7",
+      "authors": [
+        "Р.М. Тазиев"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2020,
+          1,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2019.04.005",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "акустич",
+        "волн",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20535/s0021347004060044",
+      "title": "Формирование характеристик преобразователей поверхностных акустических волн частотно-пространственной аподизацией",
+      "authors": [
+        "Евгений Андреевич Нелин"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          2004,
+          6,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s0021347004060044",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://radio.kpi.ua/article/download/S0021347004060044/118676",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2004,
+                6,
+                4
+              ]
+            ],
+            "date-time": "2004-06-04T00:00:00Z",
+            "timestamp": 1086307200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://radio.kpi.ua/about/subscriptionsLicence"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "акустич",
+        "волн",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,156 @@
+{
+  "IDFE": "352",
+  "name": "Возникновение электрического поля при амбиполярной (двупо лярной) диффузии",
+  "query": "Возникновение электрического поля при амбиполярной (двупо лярной) диффузии",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0207401x1606011x",
+      "title": "Возникновение электрического поля в мелкодисперсных диэлектриках при их взаимодействии с водородом",
+      "authors": [
+        "В. Ф. Харламов",
+        "В. О. Сергеев",
+        "А. А. Соколов"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x1606011x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возникн",
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0207401x2307004x",
+      "title": "Создание двумерной высокотемпературной сверхпроводимости при воздействии электрического поля",
+      "authors": [
+        "В. Л. Боднева",
+        "М. А. Кожушнер",
+        "Б. В. Лидский",
+        "В. С. Посвянский",
+        "Л. И. Трахтенберг"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2023,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0207401x2307004x",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0207-401X/article/viewFile/139923/117866",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/gig2019097",
+      "title": "О РЕГИСТРАЦИИ ВЕРТИКАЛЬНОЙ КОМПОНЕНТЫ ЭЛЕКТРИЧЕСКОГО ПОЛЯ ПРИ МАГНИТОТЕЛЛУРИЧЕСКОМ ЗОНДИРОВАНИИ",
+      "authors": [],
+      "journal": "Геология и геофизика",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.15372/gig2019097",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676515030461",
+      "title": "Роль среднего электрического поля при ускорении частиц ударными волнами",
+      "authors": [
+        "В. Н. Зиракашвили",
+        "В. С. Птускин"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676515030461",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676513120211",
+      "title": "Дифракционные характеристики ФПМ-ЖК фотонных структур при воздействии знакопеременного электрического поля",
+      "authors": [
+        "А. О. Семкин",
+        "С. Н. Шарангович"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513120211",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

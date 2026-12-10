@@ -1,0 +1,162 @@
+{
+  "IDFE": "121",
+  "name": "Зависимость магнитного потока, пронизывающего контур, отсилы тока",
+  "query": "Зависимость магнитного потока, пронизывающего контур, отсилы тока",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.56304/s2079562926010239",
+      "title": "Конфигурации магнитного потока и распределение вихрей по скоростям в ВТСП при протекании транспортного тока",
+      "authors": [
+        "В. П. Ленков",
+        "А. Н. Максимова",
+        "А. Н. Мороз",
+        "В. А. Кашурников"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2026
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s2079562926010239",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "потока",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30748/nitps.2017.29.03",
+      "title": "Контур тока для системы запуска газотурбинного двигателя вертолета с беcколлекторной электромашиной постоянного тока",
+      "authors": [
+        "А.И. Денисов",
+        "А.Л. Бурсала",
+        "Е.А. Бурсала",
+        "О.Л. Шаповалов",
+        "К.В. Башинский"
+      ],
+      "journal": "Наука і техніка Повітряних Сил Збройних Сил України",
+      "published": [
+        [
+          2017,
+          12,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.30748/nitps.2017.29.03",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "контур",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.tech.1962.4.03",
+      "title": "УСКОРЕНИЕ И ЭНЕРГЕТИКА НАРАСТАНИЯ МАГНИТНОГО ПОТОКА",
+      "authors": [
+        "V. Sarv"
+      ],
+      "journal": "Eesti NSV Teaduste Akadeemia Toimetised. Füüsikalis-Matemaatiliste ja Tehniliste Teaduste Seeria",
+      "published": [
+        [
+          1962,
+          12,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.tech.1962.4.03",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math.tech-4-1962-263-271_20230324160134.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн",
+        "потока"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.46573/2658-7459-2025-1-61-67",
+      "title": "ИНТЕРПРЕТАЦИЯ РЕЗУЛЬТАТОВ ИЗМЕРЕНИЯ КВАНТА МАГНИТНОГО ПОТОКА",
+      "authors": [
+        "В.Д. Павлов"
+      ],
+      "journal": "Вестник Тверского государственного технического университета. Серия Строительство. Электротехника и химические технологии",
+      "published": [
+        [
+          2025,
+          7,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.46573/2658-7459-2025-1-61-67",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "потока"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.56304/s2782375x23030063",
+      "title": "Накачка магнитного потока динамически вращающимся магнитным полем",
+      "authors": [
+        "Е. П. Красноперов",
+        "А. В. Прутков"
+      ],
+      "journal": "Вестник Военного инновационного технополиса «ЭРА»",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s2782375x23030063",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "потока"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

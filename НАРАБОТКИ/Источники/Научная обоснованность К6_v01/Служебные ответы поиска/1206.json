@@ -1,0 +1,148 @@
+{
+  "IDFE": "1206",
+  "name": "Зависимость твердости аморфных магнетиков от концентрацииаморфизатора",
+  "query": "Зависимость твердости аморфных магнетиков от концентрацииаморфизатора",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044453716060030",
+      "title": "Зависимость механических свойств быстрозакаленных аморфных сплавов Zr–Cu–Al от состава",
+      "authors": [
+        "Н. А. Арутюнян",
+        "А. И. Зайцев",
+        "С. Ф. Дунаев",
+        "К. Б. Калмыков",
+        "А. И. Плохих",
+        "Н. Л. Федотова"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453716060030",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0207352818090147",
+      "title": "Эмиссионная теория распыления аморфных материалов: зависимость коэффициента распыления от угла падения первичного ионного пучка",
+      "authors": [
+        "А. Н. Пустовит"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0207352818090147",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s001532302111005x",
+      "title": "Температурная зависимость импеданса аморфных упругодеформированных лент CoFeSiB",
+      "authors": [
+        "Д. А. Букреев",
+        "М. С. Деревянко",
+        "А. А. Моисеев",
+        "Г. В. Курляндская",
+        "А. В. Семиров"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s001532302111005x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676513100128",
+      "title": "Температурная зависимость ширины линии ЭПР одномерных магнетиков. Квазиклассическое приближение",
+      "authors": [
+        "М. А. Файзуллин",
+        "М. В. Еремин"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513100128",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнети"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v25i2.418",
+      "title": "Зависимость характеристик фотоэлемента от температуры",
+      "authors": [
+        "Г. Гулямов",
+        "Г.Н. Мажидова",
+        "Ф.Р. Мухитдинова",
+        "Б.Т. Абдулазизов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2023,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v25i2.418",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

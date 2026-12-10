@@ -1,0 +1,190 @@
+{
+  "IDFE": "507",
+  "name": "Температурная зависимость ионной проводимости суперионных проводников",
+  "text": "Суперионные проводники - это твердые тела, обладающие аномально высокой ионной проводимостью.По порядку величины проводимость и энергия активации подвижных ионов в суперио нных проводниках близки к значениям, характерным для распла вов и концентрированных растворов сильных электролитов. С увеличением температуры переход к суперионному состоянию происходит либо при строго фиксированной температуре, при этом ионная проводимость меняется скачком на несколько по рядков, либо постепенно в широком температурном диапазоне.",
+  "textInp": "Температура (К).Увеличение от 200 К до температуры плавле ния.",
+  "textObj": "Суперионный проводник.",
+  "textOut": "Удельная ионная проводимость (Ом**-1*см**-1).Увеличение от 10**-4 до 1 (Ом**-1*см**-1).",
+  "query": "Температурная зависимость ионной проводимости суперионных проводников",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftp.2021.06.50913.9631",
+      "title": "Температурная зависимость проводимости нитевидных кристаллов теллура",
+      "authors": [
+        "М.Р. Рабаданов",
+        "А.А. Степуренко",
+        "А.Э. Гумметов",
+        "А.М. Исмаилов"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2021.06.50913.9631",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "проводи",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2023.15.119",
+      "title": "ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ ПРОВОДИМОСТИ ПЛЕНКИ Cu:SnO2 НА ВОЗДУХЕ",
+      "authors": [
+        "Н.А. Клычков",
+        "В.В. Симаков",
+        "И.В. Синёв"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2023,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2023.15.119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "проводи",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1985.1.08",
+      "title": "АНИЗОТРОПИЯ И АНОМАЛЬНАЯ ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ ПРОВОДИМОСТИ СЕГНЕТОЭЛЕКТРИКОВ- ПОЛУПРОВОДНИКОВ AIV BVI",
+      "authors": [
+        "V. Altuhhov"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1985,
+          1,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1985.1.08",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-1-1985-53-61_20230425152629.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                1,
+                27
+              ]
+            ],
+            "date-time": "1985-01-27T00:00:00Z",
+            "timestamp": 475632000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "проводи",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044457x13060184",
+      "title": "Температурная зависимость констант ионной ассоциации в неводных растворах перхлоратов металлов",
+      "authors": [
+        "А. И. Мишустин"
+      ],
+      "journal": "Журнал неорганической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044457x13060184",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионной",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.54503/0002-3035-2025-60.2-232",
+      "title": "Температурная зависимость проводимости напеременном токе в легированных литием пленках оксида цинка",
+      "authors": [
+        "Р. К. Овсепян",
+        "Н. Р. Агамалян",
+        "А. А. Аракелян",
+        "Т. А. Вартанян",
+        "Е. А. Кафадарян",
+        "В. Г. Лазарян",
+        "Г. Г. Мнацаканян",
+        "С. И. Петросян",
+        "А. Р. Погосян"
+      ],
+      "journal": "Proceedings of NAS RA. Physics",
+      "published": [
+        [
+          2025,
+          7,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.54503/0002-3035-2025-60.2-232",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "проводи",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

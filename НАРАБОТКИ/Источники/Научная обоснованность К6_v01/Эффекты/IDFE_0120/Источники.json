@@ -1,0 +1,170 @@
+{
+  "IDFE": "120",
+  "name": "Зависимость магнитного потока, пронизывающего контур, отиндуктивности контура",
+  "text": "Ток, текущий в проводящем контуре, создает в окружающем пространстве магнитное поле. Магнитный поток, пронизывающий контур (сцепленный с ним), прямо пропорционален индуктивности контура.",
+  "textInp": "Индуктивность (Гн). Увеличение.",
+  "textObj": "Электрический контур (электрическая цепь).",
+  "textOut": "Магнитное поле. Поток магнитной индукции (Вб). Увеличение.",
+  "query": "Зависимость магнитного потока, пронизывающего контур, отиндуктивности контура",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.20535/s0021347007060064",
+      "title": "Параметрический контур как обобщение обычного колебательного контура",
+      "authors": [
+        "Николай Данилович Бирюк",
+        "Юрий Борисович Нечаев",
+        "Елена Владимировна Латышева"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          2007,
+          6,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s0021347007060064",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "контур",
+        "контура"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.tech.1962.4.03",
+      "title": "УСКОРЕНИЕ И ЭНЕРГЕТИКА НАРАСТАНИЯ МАГНИТНОГО ПОТОКА",
+      "authors": [
+        "V. Sarv"
+      ],
+      "journal": "Eesti NSV Teaduste Akadeemia Toimetised. Füüsikalis-Matemaatiliste ja Tehniliste Teaduste Seeria",
+      "published": [
+        [
+          1962,
+          12,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.tech.1962.4.03",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math.tech-4-1962-263-271_20230324160134.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн",
+        "потока"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.46573/2658-7459-2025-1-61-67",
+      "title": "ИНТЕРПРЕТАЦИЯ РЕЗУЛЬТАТОВ ИЗМЕРЕНИЯ КВАНТА МАГНИТНОГО ПОТОКА",
+      "authors": [
+        "В.Д. Павлов"
+      ],
+      "journal": "Вестник Тверского государственного технического университета. Серия Строительство. Электротехника и химические технологии",
+      "published": [
+        [
+          2025,
+          7,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.46573/2658-7459-2025-1-61-67",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "потока"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.56304/s2782375x23030063",
+      "title": "Накачка магнитного потока динамически вращающимся магнитным полем",
+      "authors": [
+        "Е. П. Красноперов",
+        "А. В. Прутков"
+      ],
+      "journal": "Вестник Военного инновационного технополиса «ЭРА»",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s2782375x23030063",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "потока"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37539/2782-3075.2023.17.5.003",
+      "title": "ЗАВИСИМОСТЬ ВЛИЯНИЯ МАГНИТНОГО ПОЛЯ НА ВЯЗКОСТЬ КРОВИ ПРИ РАЗЛИЧНЫХ ПАРАМЕТРАХ МАГНИТНОГО ПОЛЯ",
+      "authors": [
+        "Ю.Б. Захаров",
+        "Ю.М. Перов",
+        "Б.Л. Минасян",
+        "М.М. Скугарь",
+        "Э.А. Рефатов"
+      ],
+      "journal": "Нацразвитие. Наука и образование",
+      "published": [
+        [
+          2023,
+          7,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.37539/2782-3075.2023.17.5.003",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

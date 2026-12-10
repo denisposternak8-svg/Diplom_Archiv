@@ -1,0 +1,265 @@
+{
+  "IDFE": "248",
+  "name": "Эффект Ганна",
+  "query": "Gunn effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1109/t-ed.1968.16514",
+      "title": "Gunn effect bibliography",
+      "authors": [
+        "T.K. Gaylord",
+        "P.L. Shah",
+        "T.A. Rabson"
+      ],
+      "journal": "IEEE Transactions on Electron Devices",
+      "published": [
+        [
+          1968,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1109/t-ed.1968.16514",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1968-10-01T00:00:00Z",
+            "timestamp": -39484800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "gunn"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.58.7046",
+      "title": "Photorefractive Gunn effect",
+      "authors": [
+        "Luis L. Bonilla",
+        "Manuel Kindelan",
+        "Pedro J. Hernando"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          1998,
+          9,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.58.7046",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1998,
+                9,
+                15
+              ]
+            ],
+            "date-time": "1998-09-15T00:00:00Z",
+            "timestamp": 905817600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "gunn"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-460x(76)90689-1",
+      "title": "Gunn effect electronics",
+      "authors": [
+        "P.N. Robson"
+      ],
+      "journal": "Journal of Sound and Vibration",
+      "published": [
+        [
+          1976,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-460x(76)90689-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1976,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1976-06-01T00:00:00Z",
+            "timestamp": 202435200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "gunn"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/6.29344",
+      "title": "The Gunn effect",
+      "authors": [
+        "J. Voelcker"
+      ],
+      "journal": "IEEE Spectrum",
+      "published": [
+        [
+          1989,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1109/6.29344",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1989,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1989-07-01T00:00:00Z",
+            "timestamp": 615254400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1989,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1989-07-01T00:00:00Z",
+            "timestamp": 615254400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1989,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1989-07-01T00:00:00Z",
+            "timestamp": 615254400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "gunn"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.76.3798",
+      "title": "Photorefractive Gunn Effect",
+      "authors": [
+        "Mordechai Segev",
+        "Brandon Collings",
+        "David Abraham"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          1996,
+          5,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.76.3798",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1996,
+                5,
+                13
+              ]
+            ],
+            "date-time": "1996-05-13T00:00:00Z",
+            "timestamp": 831945600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "gunn"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "IDFE": "73",
+  "name": "Эффект Мейснера",
+  "query": "Meissner effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/physrev.111.1488",
+      "title": "Meissner Effect",
+      "authors": [
+        "Gregor Wentzel"
+      ],
+      "journal": "Physical Review",
+      "published": [
+        [
+          1958,
+          9,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrev.111.1488",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1958,
+                9,
+                15
+              ]
+            ],
+            "date-time": "1958-09-15T00:00:00Z",
+            "timestamp": -356486400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "meissne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevd.106.086005",
+      "title": "Holographic Meissner effect",
+      "authors": [
+        "Makoto Natsuume",
+        "Takashi Okamura"
+      ],
+      "journal": "Physical Review D",
+      "published": [
+        [
+          2022,
+          10,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevd.106.086005",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                10,
+                11
+              ]
+            ],
+            "date-time": "2022-10-11T00:00:00Z",
+            "timestamp": 1665446400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "meissne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s10948-011-1345-8",
+      "title": "Meissner Effect, Spin Meissner Effect and Charge Expulsion in Superconductors",
+      "authors": [
+        "J. E. Hirsch"
+      ],
+      "journal": "Journal of Superconductivity and Novel Magnetism",
+      "published": [
+        [
+          2011,
+          11,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s10948-011-1345-8",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s10948-011-1345-8.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                11,
+                9
+              ]
+            ],
+            "date-time": "2011-11-09T00:00:00Z",
+            "timestamp": 1320796800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "meissne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1023/a:1026467825612",
+      "title": "Paramagnetic Meissner Effect",
+      "authors": [
+        "I. A. Chaban"
+      ],
+      "journal": "Journal of Superconductivity",
+      "published": [
+        [
+          2000,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1023/a:1026467825612",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1023/A:1026467825612.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1023/A:1026467825612.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2000-12-01T00:00:00Z",
+            "timestamp": 975628800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2000-12-01T00:00:00Z",
+            "timestamp": 975628800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "meissne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3619850",
+      "title": "Meissner effect funneling",
+      "authors": [
+        "S. P. McNeil",
+        "M. H. Weber",
+        "K. G. Lynn"
+      ],
+      "journal": "Applied Physics Letters",
+      "published": [
+        [
+          2011,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3619850",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/apl/article-pdf/doi/10.1063/1.3619850/14458615/054101_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "meissne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

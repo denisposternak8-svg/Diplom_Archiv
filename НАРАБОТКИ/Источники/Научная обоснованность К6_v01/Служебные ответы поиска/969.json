@@ -1,0 +1,161 @@
+{
+  "IDFE": "969",
+  "name": "Влияние отжига на твердость субмикрокристаллических и нанокристаллических материалов",
+  "query": "Влияние отжига на твердость субмикрокристаллических и нанокристаллических материалов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.30906/mitom.2025.2.3-8",
+      "title": "Влияние режима циклического отжига на микроструктуру и твердость конструкционной стали 50ХФА",
+      "authors": [
+        "Иван Дмитриевич Поспелов",
+        "Дина Вагифовна Матвеева",
+        "Яна Дмитриевна Бунина"
+      ],
+      "journal": "Металловедение и термическая обработка металлов",
+      "published": [
+        [
+          2025,
+          3,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.30906/mitom.2025.2.3-8",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://mitom.folium.ru/index.php/mitom/article/viewFile/1691/889",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "отжига",
+        "твердос"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453713040158",
+      "title": "Влияние вакуумного отжига на размер частиц и фазовый состав нанокристаллических порошков WC",
+      "authors": [
+        "А. С. Курлов"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453713040158",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "нанокри",
+        "отжига"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.2072-8921.2021.04.022",
+      "title": "ВЛИЯНИЕ ПРИРОДЫ НАПОЛНИТЕЛЯ НА ТВЕРДОСТЬ И ИЗНОС ДИСПЕРСНО-НАПОЛНЕННЫХ КОМПОЗИЦИОННЫХ МАТЕРИАЛОВ НА ОСНОВЕ ЭПОКСИДНО-ДИАНОВОГО СВЯЗУЮЩЕГО",
+      "authors": [
+        "С.А. Хапёрских",
+        "Е.С. Ананьева"
+      ],
+      "journal": "Ползуновский вестник",
+      "published": [
+        [
+          2022,
+          1,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.2072-8921.2021.04.022",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "твердос"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-04-2023-498",
+      "title": "Влияние омагничивания на твердость быстрорежущих сталей",
+      "authors": [
+        "В.Н Пустовойт",
+        "Ю.В Долгачев",
+        "В.Е Жеволуков"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-04-2023-498",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "твердос"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044460x19100147",
+      "title": "СИНТЕЗ НАНОКРИСТАЛЛИЧЕСКИХ МАТЕРИАЛОВ НА ОСНОВЕ СИСТЕМЫ BI2O3-TIO2",
+      "authors": [
+        "",
+        "Н. А. ЛОМАНОВА",
+        "М. В. ТОМКОВИЧ",
+        "",
+        "А. В. ОСИПОВ",
+        ""
+      ],
+      "journal": "Журнал Общей Химии",
+      "published": [
+        [
+          2019,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044460x19100147",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "нанокри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

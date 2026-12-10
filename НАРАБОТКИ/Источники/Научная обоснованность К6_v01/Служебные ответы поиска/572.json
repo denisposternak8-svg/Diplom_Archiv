@@ -1,0 +1,169 @@
+{
+  "IDFE": "572",
+  "name": "Изменение длины тела при переходе в сверхпроводящее состояние",
+  "query": "Изменение длины тела при переходе в сверхпроводящее состояние",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0126.197809g.0152",
+      "title": "Изменение длины волны света при рассеянии",
+      "authors": [
+        "C.V. Raman"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1978
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0126.197809g.0152",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "длины",
+        "изменен"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2021.02.50462.209",
+      "title": "Изменение свойств железа при ОЦК-ГЦК-фазовом переходе",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.02.50462.209",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "переход"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18334/et.6.1.39743",
+      "title": "Изменение трудовых отношений при переходе к цифровой технологии",
+      "authors": [
+        "И.Т. Корогодин"
+      ],
+      "journal": "Russian Journal of Labor Economics",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.18334/et.6.1.39743",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2019-01-01T00:00:00Z",
+            "timestamp": 1546300800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "переход"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.46960/62045_2019_4_48",
+      "title": "ИЗМЕНЕНИЕ ФОРМЫ ТЕЛА ПРИ ДВИЖЕНИИ С ГИПЕРЗВУКОВОЙ СКОРОСТЬЮ В ГАЗЕ ПРИ НАЛИЧИИ РАЗРУШЕНИЯ ТЕЛА",
+      "authors": [
+        "Сергей Иванович Герасимов",
+        "Владимир Иванович Ерофеев",
+        "Василий Андреевич Кикеев",
+        "Вадим Анатольевич Кузьмин",
+        "Анатолий Павлович Фомкин",
+        "Борис Александрович Яненко",
+        "Алексей Николаевич Жаров",
+        "Илья Александрович Новиков"
+      ],
+      "journal": "Транспортные системы",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.46960/62045_2019_4_48",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2018.10.46527.112",
+      "title": "Изменение строения поверхности гетерогенного тела (ксенолита) при трении",
+      "authors": [
+        "В.И. Веттегрень",
+        "А.В. Пономарев",
+        "Р.И. Мамалимов",
+        "И.П. Щербаков",
+        "В.Б. Кулик",
+        "В.А. Ермаков"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.10.46527.112",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "тела"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

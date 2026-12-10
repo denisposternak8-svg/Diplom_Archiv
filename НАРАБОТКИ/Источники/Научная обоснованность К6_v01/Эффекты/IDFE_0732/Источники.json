@@ -1,0 +1,148 @@
+{
+  "IDFE": "732",
+  "name": "Эксимерные лазеры",
+  "text": "Эксимерные лазеры - газовые лазеры, работающие на переходах между электронными уровнями эксимерных молекул (молекул, существующих в виде прочных соединений только в возбужденных состояниях). Для лазеров характерны сложные процессы заселения верхних рабочих состояний, включающие обычно столкновительные и химические процессы и приводящие к передаче энергии от возбужденных атомов буферного и рабочего газа к эксимерным молекулам. Высокая мощность и эффективность преобразования энергии накачки в излучение (до 10%), малая длина волны и возможность перестройки делают их перспективными.",
+  "textInp": "Поток микрочастиц. Импульсный. Поток электронов (с**-1).",
+  "textObj": "Рабочее вещество лазера - молекулярный газ, например, (Xe)2, (Kr)2, (Ar)2, XeF, XeCl, KrF, XeBr, ArF, XeO и др. в буферном газе.",
+  "textOut": "Электромагнитное излучение. Импульсное. Лазерное. Видимое(свет), ультрафиолетовое. 1. Поток (мощность) излучения (Вт)2. Круговая (циклическая) частота (с**-1).",
+  "query": "Эксимерные лазеры",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0098.196906c.0295",
+      "title": "Инжекционные лазеры",
+      "authors": [
+        "M. Pilkun"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1969
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0098.196906c.0295",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазеры"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-05-2022-39",
+      "title": "СО2 - лазеры",
+      "authors": [
+        "Р.Ш. Суфиянов"
+      ],
+      "journal": "Тенденции развития науки и образования",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-05-2022-39",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "лазеры"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-06-2022-62",
+      "title": "Твердотельные лазеры",
+      "authors": [
+        "Р.Ш. Суфиянов"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-06-2022-62",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "лазеры"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0121.197702f.0331",
+      "title": "Рентгеновские лазеры",
+      "authors": [
+        "George Chapline",
+        "Lowell Wood"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1977
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0121.197702f.0331",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазеры"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0032816222010232",
+      "title": "КОМПАКТНЫЕ ПИКОСЕКУНДНЫЕ ДИОДНЫЕ ЛАЗЕРЫ",
+      "authors": [
+        "Е. С. Воропай",
+        "К. Ф. Ермалицкая",
+        "Ф. А. Ермалицкий",
+        "А. Е. Радько",
+        "Н. В. Ржеуцкий",
+        "М. П. Самцов"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0032816222010232",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазеры"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

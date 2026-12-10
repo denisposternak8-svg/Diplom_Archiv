@@ -1,0 +1,10 @@
+[
+    {
+        "name":  "Id",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "Name",
+        "type":  "System.String"
+    }
+]

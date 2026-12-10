@@ -1,0 +1,181 @@
+{
+  "IDFE": "953",
+  "name": "Самопереключение излучения с одной частоты на другую в средес квадратичной нелинейностью",
+  "query": "Самопереключение излучения с одной частоты на другую в средес квадратичной нелинейностью",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0044466920040183",
+      "title": "Задачи на полуоси для интегродифференциального уравнения с квадратичной нелинейностью",
+      "authors": [
+        "В. Л. Васкевич"
+      ],
+      "journal": "Журнал вычислительной математики и математической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044466920040183",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "квадрат",
+        "нелиней"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26583/vestnik.2024.321",
+      "title": "АНАЛИТИЧЕСКИЕ СВОЙСТВА РЕШЕНИЙ СЕМЕЙСТВА ТРЕХМЕРНЫХ  ДИНАМИЧЕСКИХ ДИССИПАТИВНЫХ ПЯТИЭЛЕМЕНТНЫХ СИСТЕМ  С ОДНОЙ КВАДРАТИЧНОЙ НЕЛИНЕЙНОСТЬЮ",
+      "authors": [
+        "В. В. Цегельник"
+      ],
+      "journal": "Вестник НИЯУ МИФИ",
+      "published": [
+        [
+          2024,
+          4,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.26583/vestnik.2024.321",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://vestnikmephi.elpub.ru/jour/article/viewFile/321/295",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                23
+              ]
+            ],
+            "date-time": "2024-04-23T00:00:00Z",
+            "timestamp": 1713830400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://vestnikmephi.elpub.ru/jour/about/editorialPolicies#openAccessPolicy"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "квадрат",
+        "нелиней",
+        "одной"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33048/mattrudy.2020.23.208",
+      "title": "Единственность решения одной системы интегральных уравнений на полуоси с выпуклой нелинейностью",
+      "authors": [
+        "H. S. Petrosyan",
+        "Ts. Eh. Terdzhyan",
+        "Kh. A. Khachatryan"
+      ],
+      "journal": "Matematicheskie trudy",
+      "published": [
+        [
+          2020,
+          11,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.33048/mattrudy.2020.23.208",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "нелиней",
+        "одной"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/aoo20260408",
+      "title": "ВЛИЯНИЕ ШУМОВ ИЗЛУЧЕНИЯ НА СТАБИЛИЗАЦИЮ ФАЗЫ НЕСУЩЕЙ ЧАСТОТЫ ОТНОСИТЕЛЬНО ОГИБАЮЩЕЙ ИМПУЛЬСОВ",
+      "authors": [
+        "Г.В. КУПЦОВ",
+        "А.В. КИРПИЧНИКОВ",
+        "В.В. ПЕТРОВ",
+        "В.А. ПЕТРОВ",
+        "А.О. КУПЦОВА",
+        "В.И. ТРУНОВ"
+      ],
+      "journal": "Optika atmosfery i okeana",
+      "published": [
+        [
+          2026,
+          4,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.15372/aoo20260408",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "частоты"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.54503/0002-3043-2022.57.5-65-80",
+      "title": "Об одной системе интегральных уравнений на всей прямой с выпуклой и монотонной нелинейностью",
+      "authors": [
+        "А. Х. Хачатрян",
+        "Х. А. Хачатрян"
+      ],
+      "journal": "Proceedings of NAS RA. Mathematics",
+      "published": [
+        [
+          2022,
+          9,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.54503/0002-3043-2022.57.5-65-80",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "нелиней",
+        "одной"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

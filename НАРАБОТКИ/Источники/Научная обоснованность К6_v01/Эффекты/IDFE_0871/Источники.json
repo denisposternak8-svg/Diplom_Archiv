@@ -1,0 +1,176 @@
+{
+  "IDFE": "871",
+  "name": "Изменение прочностных характеристик поверхности кристалловпри дислокационно-динамической диффузии",
+  "text": "При пластическом деформировании кристаллических тел вН\nгазообразных и жидких средах атомы (молекулы) среды проника-Н\nют на несколько микрон в твердые тела и прочно удерживаютсяН\nв их поверхностном слое. Установлено, что процесс проникно-Н\nвения частиц среды в деформируемый кристалл не зависит отН\nтемпературы и определяется только захватом атомов (молекул)Н\nсреды движущимися и зарождающимися дислокациями (дислокаци-Н\nонно-динамическая диффузия). При этом найдено, что в зависи-Н\nмости от типа среды, с которой контактируют кристаллы в про-Н\nцессе деформации, их поверхностный слой может либо разупроч-Н\nняться (среда жидкого и газообразного гелия, влажного возду-Н\nха), либо наоборот, упрочняться (среда тяжелой и обычной во-Н\nды, жидкого и газообразного азота, сухого воздуха).",
+  "textInp": "Относительная деформация (безразмернаяя величина).",
+  "textObj": "Кристаллические твердые тела, деформированные в газооб-Н\nразных или жидких средах, например, щелочно-галоидные крис-Н\nталлы, деформированные в среде жидкого и газообразного ге-Н\nлия; металлы с различной исходной структурой (Al, Cu, Pb,Н\nZn, In), деформированные в среде жидкого гелия; кристаллыН\nLiF, деформированные в среде тяжелой воды.",
+  "textOut": "Предел текучести (Па). Изменение.",
+  "query": "Изменение прочностных характеристик поверхности кристалловпри дислокационно-динамической диффузии",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.32523/2616-6836-2026-154-1-84-103",
+      "title": "Роль реакционных фазовых трансформаций в композитных керамиках в изменение прочностных и теплофизических характеристик",
+      "authors": [
+        "Елшибеков Р"
+      ],
+      "journal": "BULLETIN OF THE L.N. GUMILYOV EURASIAN NATIONAL UNIVERSITY. PHYSICS. ASTRONOMY SERIES",
+      "published": [
+        [
+          2026,
+          3,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.32523/2616-6836-2026-154-1-84-103",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://bulphysast.enu.kz/index.php/physast/article/download/515/365",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "прочнос",
+        "характе"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.46418/1990-8997_2020_4(60)_126",
+      "title": "АНАЛИЗ ПРОЧНОСТНЫХ ХАРАКТЕРИСТИК ШТУРМОВЫХ ЩИТОВ",
+      "authors": [
+        "Н.Р. Туркина",
+        "Ю.В. Ким",
+        "М.Г. Гогуадзе"
+      ],
+      "journal": "Design. Materials. Technology",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.46418/1990-8997_2020_4(60)_126",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "прочнос",
+        "характе"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32523/2616-6836-2025-153-4-149-165",
+      "title": "Роль формирования буферных V2O5 включений в составе композитных ZrO2 – Al2O3 керамик на изменение прочностных характеристик",
+      "authors": [
+        "Artem Kozlovskiy"
+      ],
+      "journal": "BULLETIN OF THE L.N. GUMILYOV EURASIAN NATIONAL UNIVERSITY. PHYSICS. ASTRONOMY SERIES",
+      "published": [
+        [
+          2025,
+          12,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.32523/2616-6836-2025-153-4-149-165",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://bulphysast.enu.kz/index.php/physast/article/download/492/343",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "прочнос",
+        "характе"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33764/2618-981x-2023-8-2-208-214",
+      "title": "Сравнение прочностных характеристик материалов для оптоволокна",
+      "authors": [
+        "Ю. Б. Корчун",
+        "Е. Г. Бобылева"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2023,
+          5,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2023-8-2-208-214",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "прочнос",
+        "характе"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0040363622060078",
+      "title": "Исследование влияния струйного кавитационного воздействия на изменение характеристик поверхности конструкционных сталей 30Л и 20ГЛ",
+      "authors": [
+        "А. Б. Тхабисимов",
+        "О. С. Зилова",
+        "К. Д. Скобелев",
+        "О. В. Калакуцкая"
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040363622060078",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "поверхн",
+        "характе"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

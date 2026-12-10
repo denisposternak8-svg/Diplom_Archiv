@@ -1,0 +1,182 @@
+{
+  "IDFE": "748",
+  "name": "Увеличение скорости звука в металлах и газах при высокомдавлении",
+  "text": "Под действием высокого давления механические свойства веществ существенно меняются. В твердых телах и газах в отсутствии фазовых превращений при увеличении давления скорость звука монотонно возрастает (в жидкостях наблюдаются более сложные зависимости). В металлах, например, при увеличении давления до 1 ГПа скорость звука возрастает на 10%, в ионных кристаллах - до 30%, в газах - в несколько раз. В твердых телах рост скорости звука связан с увеличением плотности и модулей упругости, у газов - с уплотнением.",
+  "textInp": "Вход 1. Упругие (акустические) волны. Звук. Частота колебаний (Гц).Вход 2. Силовое (механическое) воздействие. Давление (Па).Статическое. Высокое. Увеличение.",
+  "textObj": "Металл, газ.",
+  "textOut": "Упругие (акустические) волны. Звук. Фазовая скорость (м/с).Увеличение.",
+  "query": "Увеличение скорости звука в металлах и газах при высокомдавлении",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s086956520000755-3",
+      "title": "Увеличение скорости кристаллизации при выращивании монокристаллов кварца",
+      "authors": [
+        "В. Н. Белан",
+        "М. Н. Данчевская",
+        "А. Д. Изотов",
+        "И.В. Козерожец",
+        "Г.П. Панасюк",
+        "Е. А. Семенов"
+      ],
+      "journal": "Доклады Академии Наук",
+      "published": [
+        [
+          2018,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s086956520000755-3",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "скорост",
+        "увеличе"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0320791924010047",
+      "title": "О скорости звука в многофазных системах",
+      "authors": [
+        "С. О. Гладков"
+      ],
+      "journal": "Akustičeskij žurnal",
+      "published": [
+        [
+          2024,
+          7,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0320791924010047",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0320-7919/article/viewFile/260044/238769",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791915060040",
+      "title": "Матричные функции Грина и их использование при анализе рассеяния на неоднородности плотности и скорости звука",
+      "authors": [
+        "К. В. Дмитриев"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791915060040",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791917030030",
+      "title": "О МЕТРОЛОГИИ СКОРОСТИ ЗВУКА В ЖИДКОСТИ, \"Акустический журнал\"",
+      "authors": [
+        "В.И. Бабий"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791917030030",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2017-01-01T00:00:00Z",
+            "timestamp": 1483228800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://www.libnauka.ru/biblioteka/polzovatelskoe-soglashenie/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676521010294",
+      "title": "Измерение скорости звука в тканях эмбрионов костистых рыб",
+      "authors": [
+        "С. А. Титов",
+        "А. Б. Бурлаков",
+        "П. В. Зинин",
+        "А. Н. Богаченков"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676521010294",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

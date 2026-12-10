@@ -1,0 +1,159 @@
+{
+  "IDFE": "829",
+  "name": "Вольтамперная характеристика (ВАХ) высокоомных полупроводников при протекании инжекционного тока",
+  "query": "Вольтамперная характеристика (ВАХ) высокоомных полупроводников при протекании инжекционного тока",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25712/astu.1811-1416.2024.03.008",
+      "title": "ДЕГРАДАЦИЯ КОНТАКТНЫХ МАТЕРИАЛОВ НА ОСНОВЕ Pd–Cu ПРИ ПРОТЕКАНИИ ЭЛЕКТРИЧЕСКОГО ТОКА",
+      "authors": [
+        "И.Н. Сачков",
+        "О.М. Огордникова",
+        "И.И. Огородников"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2024,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2024.03.008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "протека",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.1811-1416.2024.04.011",
+      "title": "КОМПЬЮТЕРНОЕ МОДЕЛИРОВАНИЕ ЭФФЕКТОВ ОБРАЗОВАНИЯ АНИЗОТРОПНЫХ СТРУКТУР ПРИ ПРОТЕКАНИИ ТОКА ЧЕРЕЗ ПОРОШКОВЫЕ МАТЕРИАЛЫ",
+      "authors": [
+        "И.Н. Сачков",
+        "О.М. Огородникова",
+        "И.И. Огородников"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2024,
+          12,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2024.04.011",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "протека",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2079562915060044",
+      "title": "Исследование электродов при протекании субмикросекундного импульса тока с линейной плотностью до 3 МА/см",
+      "authors": [
+        "А. В. Браницкий",
+        "Е. В. Грабовский",
+        "В. В. Джангобегов",
+        "Я. Н. Лаухин",
+        "К. Н. Митрофанов",
+        "Г. М. Олейник",
+        "П. В. Сасоров",
+        "С. И. Ткаченко",
+        "И. Н. Фролов"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562915060044",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "протека",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.56304/s2079562926010239",
+      "title": "Конфигурации магнитного потока и распределение вихрей по скоростям в ВТСП при протекании транспортного тока",
+      "authors": [
+        "В. П. Ленков",
+        "А. Н. Максимова",
+        "А. Н. Мороз",
+        "В. А. Кашурников"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2026
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s2079562926010239",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "протека",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023476121040226",
+      "title": "Исследования широкозонных полупроводников методом наведенного тока",
+      "authors": [
+        "Е. Б. Якимов"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023476121040226",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полупро",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

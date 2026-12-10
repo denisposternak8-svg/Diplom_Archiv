@@ -1,0 +1,183 @@
+{
+  "IDFE": "305",
+  "name": "Автоэлектронная эмиссия",
+  "query": "field electron emission",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1002/pssa.2211080127",
+      "title": "Secondary electron field emission",
+      "authors": [
+        "H.-J. Fitting",
+        "D. Hecht"
+      ],
+      "journal": "Physica Status Solidi (a)",
+      "published": [
+        [
+          1988,
+          7,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.1002/pssa.2211080127",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2015-09-01T00:00:00Z",
+            "timestamp": 1441065600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 9908,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/oxfordjournals.jmicro.a049870",
+      "title": "Field Emission Electron Microscope",
+      "authors": [],
+      "journal": "Journal of Electron Microscopy",
+      "published": [
+        [
+          1973
+        ]
+      ],
+      "url": "https://doi.org/10.1093/oxfordjournals.jmicro.a049870",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.5940/jcrsj.22.263",
+      "title": "Electron Holography by Field Emission Electron Microscope",
+      "authors": [
+        "Akira TONOMURA",
+        "Tsuyoshi MATSUDA",
+        "Junji ENDO"
+      ],
+      "journal": "Nihon Kessho Gakkaishi",
+      "published": [
+        [
+          1980
+        ]
+      ],
+      "url": "https://doi.org/10.5940/jcrsj.22.263",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3724/j.issn.1000-3045.2026z104041",
+      "title": "Field Emission Scanning Electron Microscope",
+      "authors": [],
+      "journal": "Bulletin of Chinese Academy of Sciences",
+      "published": [
+        [
+          2026,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.3724/j.issn.1000-3045.2026z104041",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.sciengine.com/sci-open/api/v1/open/file/pdf/DE1A4ED625864E619A794CEFE79D89F1",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0042-207x(68)92559-1",
+      "title": "Field electron emission from alloys",
+      "authors": [],
+      "journal": "Vacuum",
+      "published": [
+        [
+          1968,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0042-207x(68)92559-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1968-03-01T00:00:00Z",
+            "timestamp": -57974400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "emissio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

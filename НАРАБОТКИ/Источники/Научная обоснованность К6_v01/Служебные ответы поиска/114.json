@@ -1,0 +1,198 @@
+{
+  "IDFE": "114",
+  "name": "Излучение ускоренно движущегося заряда",
+  "query": "accelerating charge radiation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1142/s0217751x23500057",
+      "title": "Radiation reaction on an accelerating point charge",
+      "authors": [
+        "Jerrold Franklin"
+      ],
+      "journal": "International Journal of Modern Physics A",
+      "published": [
+        [
+          2023,
+          1,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1142/s0217751x23500057",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "acceler",
+        "charge",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1140/epja/i2014-14060-7",
+      "title": "Illusory flow in radiation from accelerating charge",
+      "authors": [
+        "Tamás S. Biró",
+        "Zsuzsanna Szendi",
+        "Zsolt Schram"
+      ],
+      "journal": "The European Physical Journal A",
+      "published": [
+        [
+          2014,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1140/epja/i2014-14060-7",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1140/epja/i2014-14060-7.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2014,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2014-03-01T00:00:00Z",
+            "timestamp": 1393632000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acceler",
+        "charge",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1142/s0217751x22500968",
+      "title": "Radiation reaction force on an accelerating point charge",
+      "authors": [
+        "Jerrold Franklin"
+      ],
+      "journal": "International Journal of Modern Physics A",
+      "published": [
+        [
+          2022,
+          5,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.1142/s0217751x22500968",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "acceler",
+        "charge",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/4lvr-ssjh",
+      "title": "Once more about radiation from a uniformly accelerating charge",
+      "authors": [
+        "E. T. Akhmedov",
+        "M. N. Milovanova"
+      ],
+      "journal": "Physical Review D",
+      "published": [
+        [
+          2025,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.1103/4lvr-ssjh",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                6,
+                25
+              ]
+            ],
+            "date-time": "2025-06-25T00:00:00Z",
+            "timestamp": 1750809600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acceler",
+        "charge",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1142/s0217751x23930016",
+      "title": "Notice of Retraction: Radiation reaction force on an accelerating point charge",
+      "authors": [
+        "Jerrold Franklin"
+      ],
+      "journal": "International Journal of Modern Physics A",
+      "published": [
+        [
+          2023,
+          1,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1142/s0217751x23930016",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "acceler",
+        "charge",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "IDFE": "119",
+  "name": "Зависимость угловой скорости прецессии гироскопа от моментавнешней силы",
+  "query": "Зависимость угловой скорости прецессии гироскопа от моментавнешней силы",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2017.08.44751.24",
+      "title": "Зависимость коэрцитивной силы от скорости развертки магнитного поля в сплавах (PrDy)(FeCo)B",
+      "authors": [
+        "Е.И. Куницына",
+        "О.В. Коплак",
+        "В.В. Кучеряев",
+        "Д.В. Королев",
+        "В.П. Пискорский",
+        "А. Безверхний",
+        "Р.Б. Моргунов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.08.44751.24",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "силы",
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51194/inasan.2025.10.4.012",
+      "title": "Зависимость шкалы радиовеличины от скорости метеоров",
+      "authors": [
+        "М. Нарзиев"
+      ],
+      "journal": "Научные труды Института астрономии РАН",
+      "published": [
+        [
+          2025,
+          12,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.51194/inasan.2025.10.4.012",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.08.52365.19076",
+      "title": "Зависимость скорости удаления диэлектриков от формы катода",
+      "authors": [
+        "А.А. Зарипов",
+        "Х.Б. Ашуров"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.08.52365.19076",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0033849413070085",
+      "title": "Вибрационная ошибка угловой скорости волоконно-оптического гироскопа и методы ее подавления",
+      "authors": [
+        "А. М. Курбатов",
+        "Р. А. Курбатов"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0033849413070085",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "гироско",
+        "скорост",
+        "угловой"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18101/2306-2363-2016-2-3-40-46",
+      "title": "ЗАВИСИМОСТЬ ТЕМПЕРАТУРЫ СТЕКЛОВАНИЯ ОТ СКОРОСТИ ОХЛАЖДЕНИЯ РАСПЛАВА",
+      "authors": [
+        "",
+        "Машанов А. А.",
+        "Бадмаев С. С.",
+        "Сандитов Д. С."
+      ],
+      "journal": "Chemistry Physics",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.18101/2306-2363-2016-2-3-40-46",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

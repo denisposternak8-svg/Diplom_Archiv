@@ -1,0 +1,159 @@
+{
+  "IDFE": "462",
+  "name": "Влияние лазерного излучения высокой частоты на показатель преломления газовой плазмы",
+  "query": "Влияние лазерного излучения высокой частоты на показатель преломления газовой плазмы",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2019.02.47218.17491",
+      "title": "Высокоэффективное преобразование лазерного излучения высокой плотности",
+      "authors": [
+        "А.Н. Паньчак",
+        "П.В. Покровский",
+        "Д.А. Малевский",
+        "В.Р. Ларионов",
+        "М.З. Шварц"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.02.47218.17491",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "высокой",
+        "излучен",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17586/1023-5086-2024-91-11-71-81",
+      "title": "Влияние поверхностного слоя частиц алмаза на показатель преломления их золей",
+      "authors": [],
+      "journal": "Оптический журнал",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.17586/1023-5086-2024-91-11-71-81",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "показат",
+        "преломл"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2022.12.54083.3034-22",
+      "title": "Влияние поляризации лазерного излучения на эффективность фотоионизации лютеция",
+      "authors": [
+        "А.Б. Дьячков",
+        "А.А. Горкунов",
+        "А.В. Лабозин",
+        "С.М. Миронов",
+        "В.А. Фирсов",
+        "Г.О. Цветков",
+        "В.Я. Панченко"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2022.12.54083.3034-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25802/sb.2020.26.84.007",
+      "title": "ВЛИЯНИЕ ЛАЗЕРНОГО ИЗЛУЧЕНИЯ НА ВРЕДОНОСНОСТЬ БОЛЕЗНЕЙ САХАРНОЙ СВЕКЛЫ",
+      "authors": [
+        "О.А. Подвигина",
+        "О.И. Стогниенко",
+        "Е.С. Стогниенко"
+      ],
+      "journal": "Сахарная свекла",
+      "published": [
+        [
+          2020,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25802/sb.2020.26.84.007",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48012/1817-5457_2025_3_179-186",
+      "title": "ВЛИЯНИЕ НИЗКОИНТЕНСИВНОГО ЛАЗЕРНОГО ИЗЛУЧЕНИЯ НА ПРОДУКТИВНОСТЬ И ЗДОРОВЬЕ ОВЕЦ",
+      "authors": [
+        "Е.И. Рубцова",
+        "М.А. Афанасьев",
+        "И.А. Боголюбова",
+        "С.И. Любая",
+        "Л.Ф. Маслова"
+      ],
+      "journal": "The Bulletin of Izhevsk State Agricultural Academy",
+      "published": [
+        [
+          2025,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.48012/1817-5457_2025_3_179-186",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "IDFE": "206",
+  "name": "Дисперсия света",
+  "text": "Зависимость абсолютного показателя преломления вещества от частоты света (или от длины волны в вакууме) называется дисперсией света.Под действием электрического поля световой волны электроны атомов или молекул совершают вынужденные колебания с частотой,равной частоте приходящей волны.При приближении частоты световой волны к частоте собственных колебаний электронов возникает явление резонанса. Hаличие собственной частоты колебаний приводит к немонотонной зависимости показателя преломления n от длины волны l в вакууме с максимумом и минимумом. Уменьшение n с ростом l называется нормальной дисперсией, обратная зависимость - аномальной дисперсией.",
+  "textInp": "Электромагнитное излучение. Оптический диапазон. Длинаволны (м). Увеличение.",
+  "textObj": "Вещество.",
+  "textOut": "Показатель преломления (безразмерная величина). Немонотонноеизменение с максимумом и минимумом.",
+  "query": "optical dispersion",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/revmodphys.4.471",
+      "title": "Optical Dispersion",
+      "authors": [
+        "S. A. Korff",
+        "G. Breit"
+      ],
+      "journal": "Reviews of Modern Physics",
+      "published": [
+        [
+          1932,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/revmodphys.4.471",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1932,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1932-07-01T00:00:00Z",
+            "timestamp": -1183507200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dispers",
+        "optical"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.5059/yukigoseikyokaishi.20.615",
+      "title": "Optical Rotatory Dispersion",
+      "authors": [
+        "Makoto SUZUKI"
+      ],
+      "journal": "Journal of Synthetic Organic Chemistry, Japan",
+      "published": [
+        [
+          1962
+        ]
+      ],
+      "url": "https://doi.org/10.5059/yukigoseikyokaishi.20.615",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dispers",
+        "optical"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/cen-v039n034.p088",
+      "title": "OPTICAL ROTATORY DISPERSION",
+      "authors": [],
+      "journal": "Chemical &amp; Engineering News Archive",
+      "published": [
+        [
+          1961,
+          8,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.1021/cen-v039n034.p088",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dispers",
+        "optical"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/117786b0",
+      "title": "Optical Rotatory Dispersion",
+      "authors": [
+        "T. S. PATTERSON"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1926,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1038/117786b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/117786b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/117786b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1926,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1926-06-01T00:00:00Z",
+            "timestamp": -1375488000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dispers",
+        "optical"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1126/science.134.3480.649",
+      "title": "Optical Rotatory Dispersion",
+      "authors": [
+        "Carl Djerassi"
+      ],
+      "journal": "Science",
+      "published": [
+        [
+          1961,
+          9,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1126/science.134.3480.649",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dispers",
+        "optical"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

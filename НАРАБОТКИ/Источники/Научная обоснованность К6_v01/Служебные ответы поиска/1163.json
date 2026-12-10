@@ -1,0 +1,146 @@
+{
+  "IDFE": "1163",
+  "name": "Разгрузка от напряжений выбросоопасных угольных пластовдегазацией",
+  "query": "Разгрузка от напряжений выбросоопасных угольных пластовдегазацией",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.38098/proceedings_2026_06_03_09",
+      "title": "КОГНИТИВНАЯ РАЗГРУЗКА КАК МЕХАНИЗМ ЗАВИСИМОСТИ ОТ ГЕНЕРАТИВНОГО ИСКУССТВЕННОГО ИНТЕЛЛЕКТА",
+      "authors": [
+        "А.В. Толстых"
+      ],
+      "journal": "Ученые записки Института психологи РАН",
+      "published": [
+        [
+          2026,
+          9,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.38098/proceedings_2026_06_03_09",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "разгруз"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30686/1609-9192-2018-3-139-35-39",
+      "title": "Оценка импортозависимости российских угольных компаний от закупок зарубежного оборудования",
+      "authors": [
+        "Л.С. Плакиткина",
+        "Ю.А. Плакиткин",
+        "К.И. Дьяченко"
+      ],
+      "journal": "Mining Industry Journal",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.30686/1609-9192-2018-3-139-35-39",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "угольны"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676514020045",
+      "title": "Зависимость степени метастабильности магнитных состояний двухфазных наночастиц от механических напряжений",
+      "authors": [
+        "Л. Л. Афремов",
+        "Ю. В. Кириенко",
+        "И. Г. Ильюшин"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514020045",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/gipr20260313",
+      "title": "МОДЕЛИРОВАНИЕ РАСПРОСТРАНЕНИЯ ГАЗООБРАЗНОЙ ЭЛЕМЕНТАРНОЙ РТУТИ ОТ УГОЛЬНЫХ ТЭЦ ИРКУТСКО-ЧЕРЕМХОВСКОГО ПРОМЫШЛЕННОГО КОМПЛЕКСА",
+      "authors": [
+        "Е.С. ЛУЦКИН",
+        "В.Л. МАКУХИН"
+      ],
+      "journal": "География и природные ресурсы",
+      "published": [
+        [
+          2026,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.15372/gipr20260313",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "угольны"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2021.1.9",
+      "title": "ОПРЕДЕЛЕНИЕ РАДИУСА ЗОНЫ ТРЕЩИНОВАТОСТИ ОТ ОДИНОЧНОГО ШПУРОВОГО ЗАРЯДА С РАДИАЛЬНЫМ ЗАЗОРОМ ПРИ ТОРПЕДИРОВАНИИ ВЫБРОСООПАСНЫХ ПЛАСТОВ",
+      "authors": [
+        "В.М. Мальцев",
+        "В.В. Аникин"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2021.1.9",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выбросо",
+        "пластов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

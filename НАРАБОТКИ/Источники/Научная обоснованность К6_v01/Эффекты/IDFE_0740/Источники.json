@@ -1,0 +1,176 @@
+{
+  "IDFE": "740",
+  "name": "Лазерный отжиг",
+  "text": "При лазерном отжиге в приповерхностных слоях твердых тел под действием облучения происходят структурные изменения. Имеют место два режима лазерного отжига - импульсный, при котором температура отжига больше температуры плавления и непрерывный - режим теплового потока. При мощном импульсном воздействии в слое происходят быстрые фазовые превращения: плавление - отвердевание и фазовые переходы: аморфное твердое тело - кристалл и кристалл - аморфное твердое тело. Двумя скрещивающимися лазерными пучками осуществляется интерференционный импульсный отжиг, позволяющий создать в приповерхностном слое периодическую поверхностную структуру (решетку).",
+  "textInp": "Электромагнитное излучение. Непрерывное. Импульсное. Лазерное. Видимое (свет), ультрафиолетовое. 1. Интенсивность излучения (Вт). 2. Круговая (циклическая) частота (с**-1).",
+  "textObj": "Полупроводник, металл.",
+  "textOut": "Скорость перемещения теплового фронта вглубь тела (м/с).",
+  "query": "Лазерный отжиг",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.26456/pcascnn/2026.18.714",
+      "title": "Лазерный отжиг легированных аморфных плёнок кремния, полученных высокочастотным распылением",
+      "authors": [
+        "Г.А. Мустафаев",
+        "Н.В. Черкесова",
+        "А.Г. Мустафаев"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2026,
+          11,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2026.18.714",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазерны",
+        "отжиг"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2019.02.47094.8899",
+      "title": "Лазерный отжиг тонких пленок ITO на гибких органических подложках",
+      "authors": [
+        "Л.С. Паршина",
+        "О.А. Новодворский",
+        "О.Д. Храмова",
+        "А.А. Лотин",
+        "М.Д. Хоменко",
+        "П.А. Щур"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2019.02.47094.8899",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "лазерны",
+        "отжиг"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-7296.fros.2026.20.5.342.349",
+      "title": "Лазерный отжиг карбида кремния для формирования омических контактов Ni/SiC",
+      "authors": [
+        "А.А. Афонюшкин",
+        "А.С. Кровяков",
+        "В.С. Бондарев",
+        "Д.М. Черкашина",
+        "В.В. Жданов"
+      ],
+      "journal": "Photonics Russia",
+      "published": [
+        [
+          2026,
+          8,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-7296.fros.2026.20.5.342.349",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "лазерны",
+        "отжиг"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2020.11.49499.18201",
+      "title": "Фемтосекундный лазерный отжиг многослойных тонкопленочных структур на основе аморфных германия и кремния",
+      "authors": [
+        "А.В. Колчин",
+        "Д.В. Шулейко",
+        "А.В. Павликов",
+        "С.В. Заботнов",
+        "Л.А. Головань",
+        "Д.Е. Преснов",
+        "В.А. Володин",
+        "Г.К. Кривякин",
+        "А.А. Попов",
+        "П.К. Кашкаров"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2020.11.49499.18201",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "лазерны",
+        "отжиг"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0032816213040204",
+      "title": "Краснокаменский лазерный деформограф",
+      "authors": [
+        "Г. И. Долгих",
+        "И. Ю. Рассказов",
+        "В. А. Луговой",
+        "П. А. Аникин",
+        "Д. И. Цой",
+        "В. А. Швец",
+        "С. В. Яковенко"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032816213040204",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазерны"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

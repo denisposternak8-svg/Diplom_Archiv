@@ -1,0 +1,175 @@
+{
+  "IDFE": "323",
+  "name": "Движение жидкости в электромагнитном поле (электромагнитный расходомер)",
+  "text": "При движении жидкости по участку трубопровода, располо женного в магнитном поле, силовые линии которого перпенди кулярны оси требопровода, на противоположных концах соотве тствующего диаметра трубы по закону электромагнитной индук ции образуется ЭДС. Величина ЭДС прямо пропорциональна объ емному расходу жидкости.",
+  "textInp": "Вход 1.Поток жидкости.Объемный расход (м**3/с).Увеличение. Вход 2.Магнитное поле.Перпендикулярное оси трубопровода. Магнитная индукция (Тл).",
+  "textObj": "Жидкости и пульпы (цементные, угольные и т.д.) с удельной электропроводностью порядка 10**-3 - 10**-5 См/м, протека ющие по трубопроводу.",
+  "textOut": "Электрическое поле.Электродвижущая сила (В).Увеличение.",
+  "query": "Движение жидкости в электромагнитном поле (электромагнитный расходомер)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.4213/kvant4692",
+      "title": "Движение в гравитационном поле",
+      "authors": [],
+      "journal": "Квант; Kvant",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.4213/kvant4692",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "движени",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s086956521402011x",
+      "title": "Движение жидкости и твердого ядра в сферической полости, вращающейся во внешнем силовом поле",
+      "authors": [
+        "В. Г. Козлов",
+        "Н. В. Козлов",
+        "С. В. Субботин"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s086956521402011x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "движени",
+        "жидкост",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/kvant20250706",
+      "title": "Движение в гравитационном поле",
+      "authors": [
+        "K Ryb"
+      ],
+      "journal": "Квант; Kvant",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.4213/kvant20250706",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "движени",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20535/s002134700506004x",
+      "title": "Нелинейная динамика электронов во вращающемся электромагнитном поле",
+      "authors": [
+        "Юрий Васильевич Кириченко"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          2005,
+          6,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s002134700506004x",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://radio.kpi.ua/article/download/S002134700506004X/66051",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2005,
+                6,
+                14
+              ]
+            ],
+            "date-time": "2005-06-14T00:00:00Z",
+            "timestamp": 1118707200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://radio.kpi.ua/about/subscriptionsLicence"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "поле",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/kvant20180904",
+      "title": "Движение тел в гравитационном поле",
+      "authors": [
+        "B Mukushev"
+      ],
+      "journal": "Квант; Kvant",
+      "published": [
+        [
+          2018,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.4213/kvant20180904",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "движени",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

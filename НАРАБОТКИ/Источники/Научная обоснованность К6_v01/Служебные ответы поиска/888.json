@@ -1,0 +1,163 @@
+{
+  "IDFE": "888",
+  "name": "Hеравновесный разогрев фононной системы нелинейного диэлектрика (2)",
+  "query": "Hеравновесный разогрев фононной системы нелинейного диэлектрика (2)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.20535/s0021347006080048",
+      "title": "Возбуждение нелинейного вибратора Герца в слое диэлектрика на металле",
+      "authors": [
+        "В. А. Костюков",
+        "Борис Михайлович Петров"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          2006,
+          8,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s0021347006080048",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                8,
+                4
+              ]
+            ],
+            "date-time": "2006-08-04T00:00:00Z",
+            "timestamp": 1154649600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://radio.kpi.ua/about/subscriptionsLicence"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "диэлект",
+        "нелиней"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14357/20718594180106",
+      "title": "Метод нелинейного обучения нейро-нечеткой системы вывода",
+      "authors": [],
+      "journal": "Искусственный интеллект и принятие решений",
+      "published": [
+        [
+          2018,
+          3,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.14357/20718594180106",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "нелиней",
+        "системы"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565216140061",
+      "title": "К структурной идентификации нелинейного регулятора нестационарной гиперболической системы",
+      "authors": [
+        "А. В. Лакеев",
+        "Ю. Э. Линке",
+        "В. А. Русанов"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565216140061",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "нелиней",
+        "системы"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s2686953520030024",
+      "title": "Разогрев полиэтилентерефталата в полосах сдвига",
+      "authors": [
+        "С. Л. Баженов",
+        "И. В. Сосновский",
+        "А. С. Кечекьян"
+      ],
+      "journal": "Доклады Российской академии наук. Химия, науки о материалах",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2686953520030024",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "разогре"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0507547513060020",
+      "title": "Разогрев полимеров при распространении шейки",
+      "authors": [
+        "С. Л. Баженов",
+        "А. С. Кечекьян"
+      ],
+      "journal": "Высокомолекулярные соединения",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0507547513060020",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "разогре"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

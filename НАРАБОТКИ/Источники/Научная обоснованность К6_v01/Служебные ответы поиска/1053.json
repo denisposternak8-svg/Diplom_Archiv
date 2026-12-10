@@ -1,0 +1,161 @@
+{
+  "IDFE": "1053",
+  "name": "Разгрузка напряженно-деформированных состояний горных породлокальным способом низконапорного увлажнения",
+  "query": "Разгрузка напряженно-деформированных состояний горных породлокальным способом низконапорного увлажнения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25558/vostnii.2019.10.2.008",
+      "title": "ВЛИЯНИЕ НИЗКОНАПОРНОГО УВЛАЖНЕНИЯ УГОЛЬНЫХ ПЛАСТОВ НА ГАЗОВЫДЕЛЕНИЕ В ГОРНЫЕ ВЫРАБОТКИ",
+      "authors": [
+        "В.С. Зыков",
+        "В.В. Иванов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2019,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2019.10.2.008",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "низкона",
+        "увлажне"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36535/0869-4176-2025-02-2",
+      "title": "ФИЗИЧЕСКИЕ ЯВЛЕНИЯ В ДИАГНОСТИКЕ ДЕФОРМИРОВАННЫХ И ПРЕДЕЛЬНЫХ СОСТОЯНИЙ МЕТАЛЛОВ",
+      "authors": [
+        "Николай Андреевич Махутов",
+        "Геннадий Викторович Москвитин",
+        "Максим Сергеевич Пугачев"
+      ],
+      "journal": "Проблемы безопасности и чрезвычайных ситуаций",
+      "published": [
+        [
+          2025,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.36535/0869-4176-2025-02-2",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформи",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2018.1-2018.12476",
+      "title": "РАЗРУШЕНИЕ ГОРНЫХ ПОРОД ЭЛЕКТРОИМПУЛЬСНЫМ споСОБОМ в технологиях шахтного строительства",
+      "authors": [
+        "И.Л. Абрамов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2018,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2018.1-2018.12476",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "способо"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48498/minmag.2023.213.1.004",
+      "title": "Технологии крепления горных выработок на основе управления напряженно-деформированным состоянием",
+      "authors": [
+        "A. Zhumabekova",
+        "V. Demin",
+        "E. Abeuov",
+        "G. Tanekeyeva"
+      ],
+      "journal": "Горный журнал Казахстана",
+      "published": [
+        [
+          2023,
+          1,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.48498/minmag.2023.213.1.004",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "деформи",
+        "напряже",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22227/1997-0935.2012.4.108-115",
+      "title": "моделирование напряженно-деформированного состояния контура выработки\nв трещиноватых горных массивах",
+      "authors": [
+        "D. N. Nizomov",
+        "A. A. Hodzhiboev",
+        "O. A. Hodzhiboev"
+      ],
+      "journal": "Vestnik MGSU",
+      "published": [
+        [
+          2012,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.22227/1997-0935.2012.4.108-115",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "деформи",
+        "напряже",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.444,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

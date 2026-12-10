@@ -1,0 +1,200 @@
+{
+  "IDFE": "46",
+  "name": "Коронный разряд",
+  "query": "corona discharge",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1108/eb042337",
+      "title": "Corona discharge treatment",
+      "authors": [],
+      "journal": "Pigment &amp; Resin Technology",
+      "published": [
+        [
+          1987,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1108/eb042337",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1987,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1987-03-01T00:00:00Z",
+            "timestamp": 541555200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.emerald.com/insight/site-policies"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "corona",
+        "dischar"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1662715",
+      "title": "Corona discharge photography",
+      "authors": [
+        "David G. Boyers",
+        "William A. Tiller"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1973,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1662715",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/44/7/3102/18364964/3102_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "corona",
+        "dischar"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/27.125038",
+      "title": "Corona discharge processes",
+      "authors": [
+        "J.-S. Chang",
+        "P.A. Lawless",
+        "T. Yamamoto"
+      ],
+      "journal": "IEEE Transactions on Plasma Science",
+      "published": [
+        [
+          1991
+        ]
+      ],
+      "url": "https://doi.org/10.1109/27.125038",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1991,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1991-01-01T00:00:00Z",
+            "timestamp": 662688000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "corona",
+        "dischar"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3813/aaa.919190",
+      "title": "Corona Discharge Velocimeter",
+      "authors": [
+        "Philippe Béquin",
+        "Vincent Joly",
+        "Philippe Herzog"
+      ],
+      "journal": "Acta Acustica united with Acustica",
+      "published": [
+        [
+          2018,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.3813/aaa.919190",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "corona",
+        "dischar"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.341512",
+      "title": "Flow-enhanced corona discharge: The corona torch",
+      "authors": [
+        "I. Maezono",
+        "Jen-Shih Chang"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1988,
+          9,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.341512",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/64/6/3322/18619443/3322_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "corona",
+        "dischar"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

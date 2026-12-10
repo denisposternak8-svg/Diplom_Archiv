@@ -1,0 +1,172 @@
+{
+  "IDFE": "715",
+  "name": "Изменение электропроводности при структурных изменениях серы",
+  "query": "Изменение электропроводности при структурных изменениях серы",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0207401x13060034",
+      "title": "Изменение структурных параметров и молекулярной динамики смесевой композиции полигидроксибутирата с хитозаном при внешних воздействиях",
+      "authors": [
+        "С. Г. Карпова",
+        "А. Л. Иорданский",
+        "Н. С. Кленина",
+        "А. А. Попов",
+        "С. М. Ломакин",
+        "Н. Г. Шилкина",
+        "А. В. Ребров"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x13060034",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "структу"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0023119316060176",
+      "title": "Изменение структурных и проводящих характеристик нанотрубок цинка при облучении тяжелыми ионами Хe+, \"Химия высоких энергий\"",
+      "authors": [
+        "Д.И. Шлимас",
+        "А.Л. Козловский",
+        "М.В. Здоровец",
+        "А.А. Машенцева",
+        "К.К. Кадыржанов"
+      ],
+      "journal": "Химия высоких энергий",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023119316060176",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "структу"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0453881119050083",
+      "title": "ИЗМЕНЕНИЕ УДЕЛЬНОЙ ЭЛЕКТРОПРОВОДНОСТИ РАСТВОРОВ ВЫСОКОВАНАДИЕВЫХ ГЕТЕРОПОЛИКИСЛОТ В РЕДОКС-ПРОЦЕССАХ",
+      "authors": [
+        "Ю. А. Родикова",
+        "Е. Г. Жижина"
+      ],
+      "journal": "Кинетика и катализ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0453881119050083",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25806/uu42023262-271",
+      "title": "О СТРУКТУРНЫХ ИЗМЕНЕНИЯХ УПРАВЛЕНЧЕСКОГО УЧЕТА В КОНТЕКСТЕ ЦИФРОВОЙ ТРАНСФОРМАЦИИ БИЗНЕС-ПРОЦЕССОВ",
+      "authors": [
+        "А.А. Палагин"
+      ],
+      "journal": "Management Accounting",
+      "published": [
+        [
+          2023,
+          4,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.25806/uu42023262-271",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "структу"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.70413/ejmns-v02-i12-s8966",
+      "title": "МОРФОЛОГИЧЕСКИЕ ИЗМЕНЕНИЕ ПРИ ЖЕЛЧЕКАМЕННОЙ БОЛЕЗНИ",
+      "authors": [
+        "Ф.Х. Ахмедов",
+        "М.М. Жумаева"
+      ],
+      "journal": "Eurasian Journal of Medical and Natural Sciences",
+      "published": [
+        [
+          2022,
+          11,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.70413/ejmns-v02-i12-s8966",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                11,
+                29
+              ]
+            ],
+            "date-time": "2022-11-29T00:00:00Z",
+            "timestamp": 1669680000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "IDFE": "686",
+  "name": "Магнитоакустический резонанс",
+  "text": "Магнитоакустический резонанс-резкая зависимость коэффициента поглощения ультразвука в металлах, помещенных в постоянное магнитное поле,от величины поля.Магнитоакустический резонанс обусловлен эффективным взаимодействием свободных электронов с звуковой волной в условиях,когда на характерном размере орбиты электрона в магнитном поле укладывается целое число длин звуковой волны.Величина магнитного резонанса максимальна,когда направление распространения волны,вектор индукции магнитного поля и направление открытой траектории(в простран стве импульсов)взаимно ортогональны.Наличие открытых траекто рий опр-ет значительную анизотропию акустического поглощения",
+  "textInp": "Вход1. Магнитное поле. Постоянное. Магнитная индукция (Тл). Увеличение, уменьшение.Вход2. Упругие (акустические) волны. Ультразвук. Круговая (циклическая) частота (с**-1).",
+  "textObj": "Металл, например, кадмий, таллий и др.",
+  "textOut": "Коэффициент поглощения акустических волн (м**-1). Скачкообразное изменение на резонансной частоте.",
+  "query": "Магнитоакустический резонанс",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0059.195607e.0553",
+      "title": "Циклотронный резонанс",
+      "authors": [
+        "V.N. Lazukin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1956
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0059.195607e.0553",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0111.197310q.0387",
+      "title": "Электронный парамагнитный резонанс",
+      "authors": [
+        "M.F. Deigen"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1973
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0111.197310q.0387",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0113.197405k.0188",
+      "title": "Электронный парамагнитный резонанс",
+      "authors": [
+        "E.K. Zavoiskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1974
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0113.197405k.0188",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0093.196711l.0523",
+      "title": "Электронный парамагнитный резонанс",
+      "authors": [
+        "Evgenii K. Zavoiskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1967,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0093.196711l.0523",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0083.196406d.0299",
+      "title": "Ядерный магнитный резонанс",
+      "authors": [
+        "R. Richards"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1964
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0083.196406d.0299",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "резонан"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

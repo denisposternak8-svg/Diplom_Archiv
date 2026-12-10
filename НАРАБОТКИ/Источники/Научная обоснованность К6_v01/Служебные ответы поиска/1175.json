@@ -1,0 +1,156 @@
+{
+  "IDFE": "1175",
+  "name": "Упрочнение угольного массива замораживанием при насыщенииводой",
+  "query": "Упрочнение угольного массива замораживанием при насыщенииводой",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.15372/ftprpi20240211",
+      "title": "МОДЕЛИРОВАНИЕ ХАРАКТЕРА ЭНЕРГОПОГЛОЩЕНИЯ УГОЛЬНОГО МАССИВА В ОКРЕСТНОМ ЗАБОЕ ПРИ УДАРНОЙ НАГРУЗКЕ",
+      "authors": [
+        "С. ЛЯНЬМАНЬ",
+        "Л. ЮАНЬХАО",
+        "Я. ФЭНШО",
+        "Л. ХУНБИНЬ",
+        "М. ЮФЭЙ",
+        "Л. НА",
+        "В. ХУНЯН",
+        "Я. ВЭЙТИН",
+        "Ц. СИНЬЦЗЯНЬ"
+      ],
+      "journal": "Физико-технические проблемы разработки полезных ископаемых",
+      "published": [
+        [
+          2024,
+          5,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.15372/ftprpi20240211",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "массива",
+        "угольно"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2024.56.53.001",
+      "title": "Течение реагирующего газа в фильтрационном канале угольного массива",
+      "authors": [
+        "С.В. Черданцев",
+        "П.А. Шлапаков",
+        "Е.А. Шлапаков",
+        "К.С. Лебедев",
+        "А.Ю. Ерастов",
+        "В.В. Колыхалов",
+        "С.А. Хаймин"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2024,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2024.56.53.001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "массива",
+        "угольно"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21455/si2025.4-5",
+      "title": "Моделирование массива пневмоисточников при проектировании морских сейсморазведочных работ",
+      "authors": [],
+      "journal": "СЕЙСМИЧЕСКИЕ ПРИБОРЫ",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.21455/si2025.4-5",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "массива"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2020.01.48749.541",
+      "title": "Влияние ангармонизма на тепловыделение и упрочнение металлов при квазистатическом растяжении",
+      "authors": [
+        "Ю.В. Судьенков"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.01.48749.541",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "упрочне"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34987/vestnik.sibpsa.2022.27.51.019",
+      "title": "Влияние граничащих участков лесного массива при прогнозировании пожаров",
+      "authors": [
+        "Широухов А.В.",
+        "Иванов К.С."
+      ],
+      "journal": "Сибирский пожарно-спасательный вестник",
+      "published": [
+        [
+          2022,
+          7,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.34987/vestnik.sibpsa.2022.27.51.019",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "массива"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

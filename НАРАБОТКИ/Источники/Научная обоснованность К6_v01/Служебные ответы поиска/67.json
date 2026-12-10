@@ -1,0 +1,215 @@
+{
+  "IDFE": "67",
+  "name": "Закон Кулона",
+  "query": "Coulomb law",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21275/sr211020172727",
+      "title": "The Coulomb Law Misconception",
+      "authors": [
+        "Ilija Lakicevic"
+      ],
+      "journal": "International Journal of Science and Research (IJSR)",
+      "published": [
+        [
+          2021,
+          10,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.21275/sr211020172727",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "coulomb"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/319177b0",
+      "title": "Materials science: Limits to Coulomb' law",
+      "authors": [
+        "Robert W. Cahn"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1986,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1038/319177b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/319177b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/319177b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1986,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1986-01-01T00:00:00Z",
+            "timestamp": 504921600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "coulomb"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1051/meca/2014075",
+      "title": "Few problems with regularized Coulomb law",
+      "authors": [
+        "Jean-Louis Ligier",
+        "Philippe Bonhôte"
+      ],
+      "journal": "Mechanics &amp; Industry",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.1051/meca/2014075",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "coulomb"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf00894910",
+      "title": "Coulomb law and hypercomplex approach to electrodynamics",
+      "authors": [
+        "A. L. Smolin"
+      ],
+      "journal": "Soviet Physics Journal",
+      "published": [
+        [
+          1990,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00894910",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00894910.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1990,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1990-09-01T00:00:00Z",
+            "timestamp": 652147200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "coulomb"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevd.90.124057",
+      "title": "Finsler-type modification of the Coulomb law",
+      "authors": [
+        "Yakov Itin",
+        "Claus Lämmerzahl",
+        "Volker Perlick"
+      ],
+      "journal": "Physical Review D",
+      "published": [
+        [
+          2014,
+          12,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevd.90.124057",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2014,
+                12,
+                19
+              ]
+            ],
+            "date-time": "2014-12-19T00:00:00Z",
+            "timestamp": 1418947200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "coulomb"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

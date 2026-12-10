@@ -1,0 +1,155 @@
+{
+  "IDFE": "869",
+  "name": "Дислокационно-динамическая диффузия (1)",
+  "text": "При пластическом деформировании кристаллических тел вН\nгазообразных или жидких средах атомы (молекулы) среды прони-Н\nкают на несколько микрон в твердые тела и прочно удерживают-Н\nся в их поверхностном слое. Hапример, для монокристалличес-Н\nких LiF, которые деформировались сжатием в среде жидкого иН\nгазообразного гелия (Т=0,3-300 К), количество внедренногоН\nгелия равно 10^11- 5*10^12 ат/см^2 (количество гелия отне-Н\nсено к единице площади поверхности, контактирующей с гели-Н\nем). В недеформированных и предварительно деформированных вН\nвакууме при 300 К образцах, находящихся в гелиевой ванне,Н\nколичество внедренного гелия на несколько порядков меньшеН\n(10^7- 10^8 ат/см ), т.е. частицы среды проникают в кристал-Н\nлы только в процессе их деформирования. Количество внед-Н\nренного в деформируемые кристаллы гелия зависит от степениН\nдеформации образцов eps.. Зависимость от eps имеет вид кри-Н\nвой с насыщением. При увеличении eps. примерно до 1% коли-Н\nчество гелия растет, при больших eps. рост прекращается.Ана-Н\nлогичные эффекты получены и на других кристаллах. Н\nУстановлено, что процесс проникновения частиц среды в крис-Н\nталл осуществляется по зарождающимся и движущимся дисло-Н\nкациям (дислокационно-динамическая диффузия). Н",
+  "textInp": "Относительная деформация (безразмернаяя величина). Увеличение от 0,2 до 4 %.",
+  "textObj": "Кристаллические твердые тела, деформированные в газооб-Н\nразных или жидких средах, например,щелочно-галоидные крис-Н\nталлы, деформированные в среде жидкого и газообразного ге-Н\nлия; металлы с различной исходной структурой (Al, Cu, Pb,Н\nZn, In), деформированные в среде жидкого гелия; кристаллыН\nLiF, деформированные в среде тяжелой воды.",
+  "textOut": "Относительная концентрация примеси (безразмерная величина).Резкое увеличение до предельного значения.",
+  "query": "Дислокационно-динамическая диффузия (1)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0105.197110p.0384",
+      "title": "Диффузия в кристаллах",
+      "authors": [
+        "B.I. Boltaks"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1971
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0105.197110p.0384",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51217/npsyresearch_2024_04_03_04",
+      "title": "Опросник «Динамическая устойчивость личности»",
+      "authors": [
+        "Н.В. Гришина",
+        "C.Н. Костромина",
+        "М.М. Одинцова"
+      ],
+      "journal": "New Psychological Research",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.51217/npsyresearch_2024_04_03_04",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "динамич"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0019.193804c.0492",
+      "title": "Диффузия в твердых металлах",
+      "authors": [
+        "R.F. Mehl"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1938
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0019.193804c.0492",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/kvant20181204",
+      "title": "Диффузия: кого, куда и вообще",
+      "authors": [
+        "Leonid Aleksandrovich Ashkinazi"
+      ],
+      "journal": "Квант; Kvant",
+      "published": [
+        [
+          2018,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.4213/kvant20181204",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диффузи"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34185/1991-7848.2018.01.05",
+      "title": "Динамическая модель вибропрессовой установки",
+      "authors": [
+        "Alexander Krivoruchko",
+        "Svyatoslav Kadilnikov"
+      ],
+      "journal": "Modern Problems of Metalurgy",
+      "published": [
+        [
+          2019,
+          11,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.34185/1991-7848.2018.01.05",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.nmetau.edu.ua/index.php/mpm/article/download/124/55",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "динамич"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

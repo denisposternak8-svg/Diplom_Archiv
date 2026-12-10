@@ -1,0 +1,146 @@
+{
+  "IDFE": "920",
+  "name": "Явление термического намагничивания магнитоодноосных высокоанизотропных ферромагнетиков",
+  "text": "При нагреве частично или полностью размагниченного отри-Н\nцательным магнитным полем ферромагнетика происходит рост егоН\nнамагниченности в отсутствии внешнего магнитного поля. РостН\nнамагниченности обусловлен взаимодействием магнитных полейН\nмикрообъемов, размер и расположение которых связаны с меха-Н\nнизмом перемагничивания материала, путем возникновения и ро-Н\nста зародышей обратной намагниченности. Термическое намагни-Н\nчивание наблюдается на целом ряде материалов для постоянныхН\nмагнитов. В частности, на образцах из сплава SmCo5 увеличе-Н\nние намагниченности при нагреве в отсутствии внешнего поляН\nдостигала 85 % от величины остаточной намагниченности. Пере-Н\nход от сплошного образца к порошку резко уменьшает величинуН\nтермического намагничивания, поскольку резко уменьшается от-Н\nрицательное взаимодействие между цепочками частиц.",
+  "textInp": "Температура (К). Увеличение от 0 К до температуры Кюриферромагнетика.",
+  "textObj": "Ферромагнетик, например, сплавы SmCo(5), (Sm-Za)Co(5),Н\nFe-Nd-B и бариевые ферриты.",
+  "textOut": "Hамагниченность (А/м). Увеличение. До 85 % от величиныостаточной намагниченности.",
+  "query": "Явление термического намагничивания магнитоодноосных высокоанизотропных ферромагнетиков",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s036767651907024x",
+      "title": "Феноменологический подход к анализу процессов перемагничивания одноосных высокоанизотропных ферромагнетиков",
+      "authors": [
+        "А. С. Лилеев",
+        "В. В. Пинкас"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s036767651907024x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "высокоа",
+        "феррома"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7498/aps.19.103",
+      "title": "К ТЕОРИИ СВЕРХПРОВОДИМОСТИ ФЕРРОМАГНЕТИКОВ",
+      "authors": [
+        "吴杭生"
+      ],
+      "journal": "Acta Physica Sinica",
+      "published": [
+        [
+          1963
+        ]
+      ],
+      "url": "https://doi.org/10.7498/aps.19.103",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "феррома"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0041.195008b.0452",
+      "title": "Физическая теория доменной структуры ферромагнетиков",
+      "authors": [
+        "K. Kittel'"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1950,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0041.195008b.0452",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "феррома"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2019.10.48249.448",
+      "title": "Динамика импульсного перемагничивания магнитоодноосных наночастиц",
+      "authors": [
+        "А.М. Шутый",
+        "Д.И. Семенцов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2019.10.48249.448",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнито"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

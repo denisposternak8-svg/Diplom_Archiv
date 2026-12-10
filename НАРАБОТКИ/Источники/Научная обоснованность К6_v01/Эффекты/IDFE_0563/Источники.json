@@ -1,0 +1,163 @@
+{
+  "IDFE": "563",
+  "name": "Изменение вязкости жидкого металла при изменении его температуры",
+  "text": "Практически во всех случаях динамическая вязкость жидких металлов уменьшается с ростом температуры. Большое число экспериментальных результатов можно описать экспоненциальной зависимостью. Однако, для ряда металлов (например, Hg, Ga, Si, Ge и др.) изменение вязкости с температурой носит более сложный характер.",
+  "textInp": "Температура (К). Увеличение от 373 до 1973 К.",
+  "textObj": "Жидкий металл.",
+  "textOut": "Динамическая вязкость (Па*с). Уменьшение от 0.8 до 10**-2Па*с.",
+  "query": "Изменение вязкости жидкого металла при изменении его температуры",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s057232991903005x",
+      "title": "ДЕФОРМАЦИЯ ПОЛЗУЧЕСТИ ПРИ ИЗМЕНЕНИИ ТЕМПЕРАТУРЫ",
+      "authors": [
+        "М. Я. Бровман"
+      ],
+      "journal": "Известия Российской академии наук. Механика твердого тела",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s057232991903005x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1234567821110094",
+      "title": "ПЕРЕКЛЮЧЕНИЕ МОДЫ СОБСТВЕННЫХ НИЗКОЧАСТОТНЫХ КОЛЕБАНИЙ ВИРУСА ТАБАЧНОЙ МОЗАИКИ ПРИ ИЗМЕНЕНИИ ТЕМПЕРАТУРЫ ЕГО ВОДНОЙ СУСПЕНЗИИ",
+      "authors": [
+        "А. Ф. БУНКИН",
+        "М. А. ДАВЫДОВ",
+        "А. Н. ФЕДОРОВ",
+        "М. В. АРХИПЕНКО",
+        "В. Б. ОШУРКО",
+        "С. М. ПЕРШИН"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567821110094",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "его",
+        "изменен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s004036441505004x",
+      "title": "Пульсации температуры в МГД-потоке жидкого металла в горизонтальной неоднородно обогреваемой трубе",
+      "authors": [
+        "И. А. Беляев",
+        "Ю. П. Ивочкин",
+        "Я. И. Листратов",
+        "Н. Г. Разуванов",
+        "В. Г. Свиридов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s004036441505004x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкого",
+        "металла",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2019.20.48391.17944",
+      "title": "Изменение температуры Дебая при аморфизации однокомпонентного вещества",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.20.48391.17944",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34077/rcsp2021-152",
+      "title": "Влияние величины изгиба флип-чип фотоприёмника на его разрушение при\nмногократных циклах охлаждения до температуры жидкого азота",
+      "authors": [
+        "А.Р. Новоселов",
+        "П. А. Алдохин",
+        "П.П. Добровольский"
+      ],
+      "journal": "ФОТОНИКА-2021 : ТЕЗИСЫ ДОКЛАДОВ РОССИЙСКОЙ КОНФЕРЕНЦИИ И ШКОЛЫ МОЛОДЫХ УЧЕНЫХ ПО АКТУАЛЬНЫМ ПРОБЛЕМАМ ПОЛУПРОВОДНИКОВОЙ ФОТОЭЛЕКТРОНИКИ",
+      "published": [
+        [
+          2021,
+          9,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.34077/rcsp2021-152",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "его",
+        "жидкого",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

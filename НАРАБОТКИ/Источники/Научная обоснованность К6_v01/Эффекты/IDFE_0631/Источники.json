@@ -1,0 +1,156 @@
+{
+  "IDFE": "631",
+  "name": "Зависимость тангенса угла диэлектрических потерь от частотыв ионных кристаллах, содержащих иновалентную примесь",
+  "text": "Тангенс угла диэлектрических потерь чистого ионного кристал-Н\nла монотонно уменьшается с ростом частоты колебаний электромагнитного поля.Для кристалла, содержащего иновалентную примесь, эта зависимость имеет характерный максимум на определенной частоте, зависящей от количества примеси. Haличие максимума связано с образованием комплексов дефектов из ионовН\nпримеси и вакансий атомов ионного кристалла.",
+  "textInp": "Электромагнитное излучение. Частота колебаний (Гц). Увеличение от 10**3 до 10**7 Гц.",
+  "textObj": "Ионный кристалл с примесью.",
+  "textOut": "Тангенс угла диэлектрических потерь (безразмерная величина).Немонотонное изменение.",
+  "query": "Зависимость тангенса угла диэлектрических потерь от частотыв ионных кристаллах, содержащих иновалентную примесь",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.36508/rsatu.2025.21.49.023",
+      "title": "ОПРЕДЕЛЕНИЕ ТАНГЕНСА УГЛА ДИЭЛЕКТРИЧЕСКИХ ПОТЕРЬ КОМПОНЕНТОВ СЕМЯН КЛЕЩЕВИНЫ",
+      "authors": [
+        "А.Б. Чебанов",
+        "Н.И. Стручаев",
+        "С.В. Адамова",
+        "Д.А. Милько"
+      ],
+      "journal": "VESTNIK RIAZANSKOGO GOSUDARSTVENNOGO AGROTEHNOLOGICHESKOGO UNIVERSITETA IM P A KOSTYCHEVA",
+      "published": [
+        [
+          2025,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.36508/rsatu.2025.21.49.023",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "диэлект",
+        "потерь",
+        "тангенс",
+        "угла"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2018.05.45781.08d",
+      "title": "Частотная зависимость угла диэлектрических потерь в неупорядоченных полупроводниках в терагерцовой области частот-=SUP=-*-=/SUP=-",
+      "authors": [
+        "М.А. Ормонт",
+        "И.П. Звягин"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.05.45781.08d",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "диэлект",
+        "потерь",
+        "угла"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023291220040102",
+      "title": "Зависимость краевого угла от давления газа",
+      "authors": [
+        "А. И. Русанов"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023291220040102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "угла"
+      ],
+      "title_overlap_ratio": 0.1,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034580425060084",
+      "title": "ЗАВИСИМОСТЬ ДОЛГОВЕЧНОСТИ ЗУБЧАТЫХ ПЕРЕДАЧ ОТ УГЛА ПЕРЕКОСА В ЗАЦЕПЛЕНИИ",
+      "authors": [
+        "F.G. Nahatakan",
+        "D.F. Nahatakan"
+      ],
+      "journal": "Проблемы машиностроения и надежности машин / Journal of Machinery Manufacture and Reliability",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034580425060084",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "угла"
+      ],
+      "title_overlap_ratio": 0.1,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s004036362102003x",
+      "title": "Расчет потерь от угла атаки в турбинной решетке",
+      "authors": [
+        "Б. И. Мамаев",
+        "А. В. Стародумов"
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s004036362102003x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "потерь",
+        "угла"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

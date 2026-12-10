@@ -1,0 +1,155 @@
+{
+  "IDFE": "620",
+  "name": "Эффект Гантмахера (радиочастотный размерный эффект)",
+  "query": "Эффект Гантмахера (радиочастотный размерный эффект)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0869590314030066",
+      "title": "Размерный эффект в метастабильной воде",
+      "authors": [
+        "К. И. Шмулович",
+        "Л. Меркури"
+      ],
+      "journal": "Петрология",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869590314030066",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "размерн"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044453722040082",
+      "title": "Размерный эффект при расслаивании трехкомпонентных растворов",
+      "authors": [
+        "В. Б. Федосеев"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044453722040082",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "размерн"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2014.6.101",
+      "title": "Размерный эффект температуры контактного плавления низкоразмерных фаз",
+      "authors": [
+        "О.В. Гудиева",
+        "Д.А. Камболов",
+        "П.К. Коротков",
+        "В.А. Созаев"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2014,
+          11,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2014.6.101",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "размерн"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2026.18.007",
+      "title": "Размерный эффект при формировании фрактальных пленок никеля",
+      "authors": [
+        "В.А. Анофриев",
+        "А.С. Антонов",
+        "Е.М. Семенова",
+        "М.С. Афанасьев",
+        "Н.Ю. Сдобняков"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2026,
+          11,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2026.18.007",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "размерн"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2024.16.532",
+      "title": "Структурные превращения в бинарных наночастицах Ti-V: размерный эффект и эффект изменения состава",
+      "authors": [
+        "К.Г. Савина",
+        "А.Д. Веселов",
+        "Р.Е. Григорьев",
+        "С.А. Вересов",
+        "П.М. Ершов",
+        "Д.Р. Зорин",
+        "Н.Ю. Сдобняков"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2024,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2024.16.532",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "размерн"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "IDFE": "122",
+  "name": "Зависимость индуктивности контура от магнитной проницаемос ти среды",
+  "query": "Зависимость индуктивности контура от магнитной проницаемос ти среды",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.56304/s2079562923030156",
+      "title": "Зависимость характеристик излучения импульсного разряда от состава плазмообразующей среды",
+      "authors": [
+        "С. В. Гавриш"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s2079562923030156",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "среды"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26117/2079-6641-2021-34-1-114-121",
+      "title": "Зависимость компоненты космического луча на фоне поверхности атмосферы от солнечной магнитной активности",
+      "authors": [
+        "A.S. Zelinskiy",
+        "G.A. Yakovlev"
+      ],
+      "journal": "Вестник КРАУНЦ. Физико-математические науки",
+      "published": [
+        [
+          2021,
+          4,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.26117/2079-6641-2021-34-1-114-121",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0024114820040087",
+      "title": "Зависимость дыхания стволов дуба разных классов роста от условий окружающей среды",
+      "authors": [
+        "А. Г. Молчанов"
+      ],
+      "journal": "Лесоведение",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0024114820040087",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "среды"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1234567820230020",
+      "title": "ЗАВИСИМОСТЬ ОБЪЕМА СОБСТВЕННЫХ МОД ОДНОМЕРНОГО СЛУЧАЙНОГО ЛАЗЕРА ОТ ИНВЕРСНОЙ НАСЕЛЕННОСТИ АКТИВНОЙ СРЕДЫ",
+      "authors": [
+        "Ю. В. ЮАНОВ",
+        "А. А. ЗЯБЛОВСКИЙ",
+        "Е. С. АНДРИАНОВ",
+        "И. В. ДОРОНИН",
+        "А. А. ПУХОВ",
+        "А. П. ВИНОГРАДОВ",
+        "А. А. ЛИСЯНСКИЙ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567820230020",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "среды"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0544126922020090",
+      "title": "Зависимость магнитной индукции внутри тонкой цилиндрической проволоки из металла от механизма поверхностного рассеяния электронов",
+      "authors": [
+        "Э. В. Завитаев",
+        "О. В. Русаков",
+        "А. И. Уткин",
+        "К. Е. Харитонов"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0544126922020090",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

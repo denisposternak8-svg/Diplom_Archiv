@@ -1,0 +1,14 @@
+[
+    {
+        "name":  "Id",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "Role",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "VVO",
+        "type":  "System.Int16"
+    }
+]

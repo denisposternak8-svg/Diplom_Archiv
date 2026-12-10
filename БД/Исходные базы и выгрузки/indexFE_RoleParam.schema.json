@@ -1,0 +1,10 @@
+[
+    {
+        "name":  "Id_Role",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "Id_Param",
+        "type":  "System.String"
+    }
+]

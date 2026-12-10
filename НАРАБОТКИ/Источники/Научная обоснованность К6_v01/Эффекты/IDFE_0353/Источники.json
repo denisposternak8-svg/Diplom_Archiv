@@ -1,0 +1,168 @@
+{
+  "IDFE": "353",
+  "name": "Температурная зависимость теплопроводности облученного тве рдого тела",
+  "text": "Увеличение температуры предварительно облученного высо коэнергетическим потоком твердого тела приводит к уменьше нию теплового сопротивления, вызванного облучением, или к увеличению коэффициента теплопроводности.",
+  "textInp": "Температура (К).Увеличение.",
+  "textObj": "Кристаллическое твердое тело, облученное потоком высокоэне ргетических частиц ( нейтроны, дейтроны, протоны и др.)",
+  "textOut": "Коэффициент теплопроводности (Вт/(м*К)).Увеличение.",
+  "query": "Температурная зависимость теплопроводности облученного тве рдого тела",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.52304/.v20i2.37",
+      "title": "ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ ТЕПЛОПРОВОДНОСТИ ИЗОБУТАНОЛА И ЦИКЛОГЕКСАНОЛА",
+      "authors": [
+        "С.З. Мирзаев",
+        "Ф.Р. Ахмеджанов",
+        "В.Н. Авдиевич",
+        "О.З. Султанов",
+        "С.К. Теляев"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2018,
+          3,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v20i2.37",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.ufj.uz/index.php/ufj/article/download/37/18",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера",
+        "теплопр"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044453719020298",
+      "title": "Температурная зависимость теплоемкости моноэтаноламина",
+      "authors": [
+        "А. В. Тюрин",
+        "И. А. Солонина",
+        "М. Н. Родникова"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044453719020298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453713050026",
+      "title": "Температурная зависимость поверхностного натяжения индия",
+      "authors": [
+        "Б. Б. Алчагиров",
+        "Р. Х. Дадашев",
+        "Ф. Ф. Дышекова",
+        "Дж. З. Элимханов"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453713050026",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0207401x21100046",
+      "title": "Температурная зависимость чувствительности инфракрасного фурье-спектрометра",
+      "authors": [
+        "И. Л. Фуфурин",
+        "П. Е. Шлыгин",
+        "А. А. Позвонков",
+        "И. Б. Винтайкин",
+        "С. И. Светличный",
+        "Д. А. Бархатов",
+        "О. А. Небритова",
+        "А. Н. Морозов"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0207401x21100046",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453713090288",
+      "title": "Температурная зависимость динамической вязкости жидкой ртути",
+      "authors": [
+        "А. М. Турдукожаева"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453713090288",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

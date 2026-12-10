@@ -1,0 +1,191 @@
+{
+  "IDFE": "1018",
+  "name": "Зависимость ммкротвердости алмазоподобных пленок от температуры осаждения",
+  "text": "Пленки получены из газовой среды в тлеющем разряде. При увеличении температуры осаждения от 430 К микротвердость пленки нелинейно увеличивается приблизительно от 2.5*10**10 H/м**2, достигает максимального значения при 470 К (около 9.3*10**10 H/м**2) и нелинейно уменьшается до исходной величины при 500 К. Измерения твердости производились по Виккерсу (по восстановленному отпечатку), поэтому истинные значения должны быть несколько меньше. Прогрев пленок при 773 К в течение 30 минут приводит к увеличению твердости и уменьшению электрического сопротивления. Пленки устойчивы к взаимодействию с концентрированной кислотой. Структуру низкотемпературных пленок можно представить как поликластерную, в которой кристаллы гексагонального алмаза соединены алмазными и графитовыми связями. Пленки, полученные из смеси метана с водородом в соотношении 1:10 по той же технологии, но при высоких температурах осаждения (1173 - 1373 К) имеют микротвердость до 5*10**6 H/м**2 Пленки состоят из частиц алмаза и карбина; кристаллическая структура графита не обнаружена. Эффективная энергия активации роста пленки (40 кДж/моль) близка к значениям для высокотемпературного осаждения алмаза.",
+  "textInp": "Температура синтеза пленки (К). Увеличение от 430 до 500 К.",
+  "textObj": "Алмазоподобная пленка, например, из адамантана или метана на подложке (молибден, кремний, нержавеющая сталь).",
+  "textOut": "Твердость пленки (Н/м**2). Hемонотонное изменение (криваяс максимумом).",
+  "query": "Зависимость ммкротвердости алмазоподобных пленок от температуры осаждения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.52304/.v25i2.418",
+      "title": "Зависимость характеристик фотоэлемента от температуры",
+      "authors": [
+        "Г. Гулямов",
+        "Г.Н. Мажидова",
+        "Ф.Р. Мухитдинова",
+        "Б.Т. Абдулазизов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2023,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v25i2.418",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665124010058",
+      "title": "Зависимость микротвердости стекол от температуры",
+      "authors": [
+        "Юрий Станиславович Тверьянович"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665124010058",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0132-6651/article/viewFile/261831/240593",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22353/physics.v29i518.1180",
+      "title": "Зависимость газодинамического явления от температуры и давления",
+      "authors": [
+        "Г. Шилагарди",
+        "П Түвшинтур",
+        "Т Отгончимэг",
+        "Д Улам-Оргих",
+        "С Мөнхцэцэг"
+      ],
+      "journal": "Физик сэтгүүл",
+      "published": [
+        [
+          2022,
+          10,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.22353/physics.v29i518.1180",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journal.num.edu.mn/physics/article/download/1180/1086",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                10,
+                13
+              ]
+            ],
+            "date-time": "2022-10-13T00:00:00Z",
+            "timestamp": 1665619200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18101/2306-2363-2016-2-3-40-46",
+      "title": "ЗАВИСИМОСТЬ ТЕМПЕРАТУРЫ СТЕКЛОВАНИЯ ОТ СКОРОСТИ ОХЛАЖДЕНИЯ РАСПЛАВА",
+      "authors": [
+        "",
+        "Машанов А. А.",
+        "Бадмаев С. С.",
+        "Сандитов Д. С."
+      ],
+      "journal": "Chemistry Physics",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.18101/2306-2363-2016-2-3-40-46",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676514020033",
+      "title": "Зависимость температуры Кюри от толщины ультратонкой пленки",
+      "authors": [
+        "Л. Л. Афремов",
+        "Ю. В. Кириенко",
+        "А. А. Петров"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514020033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

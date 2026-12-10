@@ -1,0 +1,256 @@
+{
+  "IDFE": "217",
+  "name": "Эффект Нернста",
+  "text": "Эффект Hернста - возникновение в проводнике с током в поперечном однородном магнитном поле градиента температуры, направленного вдоль вектора плотности тока. Градиент не меняет знак при изменении направления магнитного поля на противоположное (четный эффект), но меняет знак при изменении направления тока. Эффект объясняется тем, что при движении электронов в однородном магнитном поле, перпендикулярном скорости движения v, их траектории искривляются. Радиус кривизны определяется выражением r=m*v/(q*B), где m и q -масса и заряд электрона; В - магнитная индукция. Быстрые электроны в магнитном поле \"закручиваются\" слабее, чем медленные, поэтому одна из граней пластины обогащается быстрыми электронами и нагревается, а противоположная - обогащается медленными и охлаждается. В результате вдоль тока устанавливается градиент температуры. Эффект Hернста является продольным, в отличие от эффекта Эттингсхаузена, при котором градиент температуры в проводнике с током в поперечном магнитном поле возникает в направлении перпендикулярном вектору плотности тока.",
+  "textInp": "Вход1: Магнитное поле. Постоянное. Однородное. Магнитнаяиндукция (Тл). Перпендикулярно вектору плотности тока.Вход2: Электрический ток. Постоянный. Электронный. Плотность тока (А/м**2).",
+  "textObj": "Металлическая или полупроводниковая пластина.",
+  "textOut": "Градиент температуры в проводнике (К/м). Вдоль направлениявектора плотности тока.",
+  "query": "Nernst effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/j.ssc.2005.05.036",
+      "title": "Quantum Nernst effect",
+      "authors": [
+        "Hiroaki Nakamura",
+        "Naomichi Hatano",
+        "Ryōen Shirasaki"
+      ],
+      "journal": "Solid State Communications",
+      "published": [
+        [
+          2005,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.ssc.2005.05.036",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2005,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2005-08-01T00:00:00Z",
+            "timestamp": 1122854400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2005,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2005-08-01T00:00:00Z",
+            "timestamp": 1122854400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "nernst"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/nnano.2017.239",
+      "title": "Spin Nernst effect",
+      "authors": [
+        "Giacomo Prando"
+      ],
+      "journal": "Nature Nanotechnology",
+      "published": [
+        [
+          2017,
+          12,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1038/nnano.2017.239",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/nnano.2017.239.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/nnano.2017.239.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                12,
+                6
+              ]
+            ],
+            "date-time": "2017-12-06T00:00:00Z",
+            "timestamp": 1512518400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "nernst"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1142/s0217984915502462",
+      "title": "Magnetic Nernst effect",
+      "authors": [
+        "Sylvain D. Brechet",
+        "Jean-Philippe Ansermet"
+      ],
+      "journal": "Modern Physics Letters B",
+      "published": [
+        [
+          2015,
+          12,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.1142/s0217984915502462",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "nernst"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.78.045302",
+      "title": "Spin Nernst effect and Nernst effect in two-dimensional electron systems",
+      "authors": [
+        "Shu-guang Cheng",
+        "Yanxia Xing",
+        "Qing-feng Sun",
+        "X. C. Xie"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2008,
+          7,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.78.045302",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                7,
+                2
+              ]
+            ],
+            "date-time": "2008-07-02T00:00:00Z",
+            "timestamp": 1214956800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "nernst"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.2.40",
+      "title": "Oscillatory Ettinghausen-Nernst Effect",
+      "authors": [
+        "C. J. Bergeron",
+        "C. G. Grenier",
+        "J. M. Reynolds"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          1959,
+          1,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.2.40",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1959,
+                1,
+                15
+              ]
+            ],
+            "date-time": "1959-01-15T00:00:00Z",
+            "timestamp": -345945600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "nernst"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

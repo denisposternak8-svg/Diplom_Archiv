@@ -1,0 +1,199 @@
+{
+  "IDFE": "170",
+  "name": "Ударные волны в твердых телах",
+  "query": "shock waves solids",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/scientificamerican0569-82",
+      "title": "Shock Waves in Solids",
+      "authors": [
+        "Ronald K. Linde",
+        "Richard C. Crewdson"
+      ],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1969,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican0569-82",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "shock",
+        "solids",
+        "waves"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3934/dcdsb.2007.7.573",
+      "title": "On shock waves in solids",
+      "authors": [
+        "James K. Knowles"
+      ],
+      "journal": "Discrete and Continuous Dynamical Systems - B",
+      "published": [
+        [
+          2007
+        ]
+      ],
+      "url": "https://doi.org/10.3934/dcdsb.2007.7.573",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "shock",
+        "solids",
+        "waves"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-3697(78)90129-4",
+      "title": "Simulations of shock waves in solids",
+      "authors": [
+        "Arthur Paskin",
+        "A. Gohar",
+        "G.J. Dienes"
+      ],
+      "journal": "Journal of Physics and Chemistry of Solids",
+      "published": [
+        [
+          1978
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-3697(78)90129-4",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1978,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1978-01-01T00:00:00Z",
+            "timestamp": 252460800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "shock",
+        "solids",
+        "waves"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0022-3719/10/19/002",
+      "title": "Simulations of shock waves in solids",
+      "authors": [
+        "A Paskin",
+        "A Gohar",
+        "G J Dienes"
+      ],
+      "journal": "Journal of Physics C: Solid State Physics",
+      "published": [
+        [
+          1977,
+          10,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0022-3719/10/19/002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "shock",
+        "solids",
+        "waves"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/228612b0",
+      "title": "Solids: X-rays and Shock Waves",
+      "authors": [],
+      "journal": "Nature",
+      "published": [
+        [
+          1970,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1038/228612b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/228612b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/228612b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1970,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1970-11-01T00:00:00Z",
+            "timestamp": 26265600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "shock",
+        "solids",
+        "waves"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

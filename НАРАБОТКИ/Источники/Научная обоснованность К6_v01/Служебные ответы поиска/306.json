@@ -1,0 +1,151 @@
+{
+  "IDFE": "306",
+  "name": "Стоячая волна Рентгена",
+  "query": "Стоячая волна Рентгена",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.54503/0571-7132-2022.65.4-603",
+      "title": "Мистическая Волна Рэдклиффа",
+      "authors": [
+        "В. В. Бобылев",
+        "А. Т. Байкова",
+        "Ю. Н. Мишуров"
+      ],
+      "journal": "Astrophysics",
+      "published": [
+        [
+          2022,
+          12,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.54503/0571-7132-2022.65.4-603",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волна"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.5840/eps200713331",
+      "title": "Не субстанция, а «волна»...",
+      "authors": [
+        "М. А. Розов",
+        ""
+      ],
+      "journal": "Epistemology &amp; Philosophy of Science",
+      "published": [
+        [
+          2007
+        ]
+      ],
+      "url": "https://doi.org/10.5840/eps200713331",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волна"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33876/2224-9680/2020-2-20/01",
+      "title": "COVID-19: вторая волна",
+      "authors": [
+        "Валентина Ивановна Харитонова"
+      ],
+      "journal": "Медицинская антропология и биоэтика",
+      "published": [
+        [
+          2020,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.33876/2224-9680/2020-2-20/01",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волна"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37953/2079-0341-2025-4-1-696-710",
+      "title": "«Воронежская волна»: от концептуализма к необарокко",
+      "authors": [
+        "Елизавета Сергеевна Круглова"
+      ],
+      "journal": "Academia",
+      "published": [
+        [
+          2025,
+          12,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.37953/2079-0341-2025-4-1-696-710",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://academiarah.ru/magazines/2025/4/voronezhskaya-volna-ot-kontseptualizma-k-neobarokko",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волна"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s004445101810019x",
+      "title": "ВОЛНА РИМАНА КОНЕЧНОЙ АПЕРТУРЫ",
+      "authors": [
+        "ПЯТНИЦКИЙ Л.Н."
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s004445101810019x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волна"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

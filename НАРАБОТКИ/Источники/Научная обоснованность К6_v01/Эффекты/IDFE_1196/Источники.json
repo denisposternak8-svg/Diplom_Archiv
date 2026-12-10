@@ -1,0 +1,151 @@
+{
+  "IDFE": "1196",
+  "name": "Отжиг аморфных сплавов в магнитном поле",
+  "text": "Отжиг аморфных сплавов в поперечном магнитном поле формирует доменную структуру с поперечными доменами. В продольном магнитном поле в таком сплаве наблюдается эффект вращения доменов (преобразование магнитной энергии в механическую. Путем отжига в поперечном магнитном поле коэффициент магнитно-механической связи может быть повышен до 0,96, что позволяет достичь высокой эффективности преобразования магнитной энергии в механическую и обратно. У кристаллических отожженных образцов Ni-Co; Fe-Ni; Ni коэффициент составляет 0,51; 0,40 и 0,31.",
+  "textInp": "Вход 1. Температура (К). Немонотонное изменение (увеличение постоянство-уменьшение).Вход 2. Магнитное поле. Поперечное. Напряженность магнитного поля (А/м).",
+  "textObj": "Аморфный сплав , например Fe(81,5)B(13)Si(3,5)С(2) и др.",
+  "textOut": "Коэффициент магнитно-механической связи (безразмерная величина). Увеличение до 0,96.",
+  "query": "Отжиг аморфных сплавов в магнитном поле",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2020.10.49899.095",
+      "title": "Влияние отжига в постоянном магнитном поле на магнитные свойства сплавов железо--галлий",
+      "authors": [
+        "В.А. Лукшина",
+        "Д.А. Шишкин",
+        "А.Р. Кузнецов",
+        "H.В. Ершов",
+        "Ю.Н. Горностырев"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.10.49899.095",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн",
+        "поле",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676519100211",
+      "title": "Эффекты травления аморфных сплавов",
+      "authors": [
+        "И. Е. Пермякова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519100211",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/kvant4691",
+      "title": "Торможение в магнитном поле",
+      "authors": [],
+      "journal": "Квант; Kvant",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.4213/kvant4691",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0044.195108h.0616",
+      "title": "О магнитном поле Земли",
+      "authors": [
+        "V.L."
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1951,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0044.195108h.0616",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0015323020070104",
+      "title": "Моно- и мультистадийная кристаллизация аморфных сплавов",
+      "authors": [
+        "С. В. Терехов"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0015323020070104",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

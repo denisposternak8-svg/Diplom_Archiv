@@ -1,0 +1,168 @@
+{
+  "IDFE": "531",
+  "name": "Зависимость термоэлектрической активности халькогенидов ме ди и серебра от состава",
+  "query": "Зависимость термоэлектрической активности халькогенидов ме ди и серебра от состава",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0016794019010024",
+      "title": "Зависимость геомагнитной активности от структуры магнитных облаков",
+      "authors": [
+        "Н. А. Бархатов",
+        "Д. С. Долгова",
+        "Е. А. Ревунова"
+      ],
+      "journal": "Геомагнетизм и аэрономия",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0016794019010024",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "активно"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0869605521030102",
+      "title": "Зависимость формы кристаллов корунда от состава примесей",
+      "authors": [
+        "Е. С. Сорокина"
+      ],
+      "journal": "Zapiski RMO (Proceedings of the Russian Mineralogical Society)",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0869605521030102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "состава"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023117720020103",
+      "title": "ЗАВИСИМОСТЬ СМАЧИВАЕМОСТИ ПОВЕРХНОСТИ УГЛЕЙ ОТ ПЕТРОГРАФИЧЕСКОГО СОСТАВА",
+      "authors": [
+        "С. А. Семенова",
+        "Ю. Ф. Патраков",
+        "С. Ю. Лырщиков"
+      ],
+      "journal": "Химия твердого топлива",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023117720020103",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "состава"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/hum.soc.sci.1973.1.02",
+      "title": "ЗАВИСИМОСТЬ ПОТРЕБИТЕЛЬСКИХ РАСХОДОВ ОТ ВОЗРАСТНОГО СОСТАВА СЕМЕЙ",
+      "authors": [
+        "T. Luks"
+      ],
+      "journal": "Proceedings of the Estonian Academy of Sciences. Humanities and Social Sciences",
+      "published": [
+        [
+          1973,
+          5,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.3176/hum.soc.sci.1973.1.02",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/proc.hum.soc.sci-1973-1-13-17_20240515143012.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                5,
+                15
+              ]
+            ],
+            "date-time": "1973-05-15T00:00:00Z",
+            "timestamp": 106272000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "состава"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.2072-8921.2019.04.011",
+      "title": "ЗАВИСИМОСТЬ ФУНКЦИОНАЛЬНО-ТЕХНОЛОГИЧЕСКИХСВОЙСТВ СОЕВЫХ БЕЛКОВ ОТ ИХ СОСТАВА",
+      "authors": [
+        "К.И. Спиридонов",
+        "Е.К. Туниева"
+      ],
+      "journal": "Ползуновский вестник",
+      "published": [
+        [
+          2019,
+          12,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.2072-8921.2019.04.011",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "состава"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

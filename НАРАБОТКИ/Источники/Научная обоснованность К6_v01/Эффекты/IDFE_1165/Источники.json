@@ -1,0 +1,196 @@
+{
+  "IDFE": "1165",
+  "name": "Предотвращение выбросов угля и газа вибровоздействиями различных частот",
+  "text": "Для выбросоопасного угольного пласта определяют эффективный радиус зоны разгрузки и резонансную частоту колебаний. Производят виброобработку пласта знакопеременными нагрузками на частоте ниже резонансной, равной 150-200 Гц и амплитудой динамических напряжений 2 мПа до образования разгрузочной зоны радиусом 1 м. Затем осуществляют вибровоздействие на резонансной с обрабатываемым массивом частоте (600-1200 Гц). Воздействие продолжают до тех пор, пока давление газа в контрольных шпурах не снизится до величины менее 1 мПа, что является критерием получения зоны разгрузки эффективного радиуса.",
+  "textInp": "Силовое (механическое) воздействие. Колебания. 1).Сила (Н).2).Частота колебаний (Гц). Увеличение от частоты ниже резонансной частоты массива до резонансной.",
+  "textObj": "Массив горных пород, например, крутопадающий выбросоопасный угольный пласт.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Уменьшение.",
+  "query": "Предотвращение выбросов угля и газа вибровоздействиями различных частот",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25558/vostnii.2023.49.88.006",
+      "title": "ПРОГРАММНОЕ ОБЕСПЕЧЕНИЕ РАСЧЕТА ВЫБРОСОВ МЕТАНА И УГЛЕКИСЛОГО ГАЗА ПРИ ДОБЫЧЕ УГЛЯ",
+      "authors": [
+        "О.В. Тайлаков",
+        "А.В. Чернецкая",
+        "А.А. Тайлаков",
+        "Д.С. Михалев",
+        "А.В. Черкасов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2023,
+          12,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2023.49.88.006",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выбросо",
+        "газа",
+        "угля"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2020.2.17",
+      "title": "ПРЕДОТВРАЩЕНИЕ ВЫБРОСОВ ПОРОДЫ И ГАЗА ПРИ ПРОХОДКЕ ПОДГОТОВИТЕЛЬНЫХ ВЫРАБОТОК В ДОЛОМИТОВЫХ ПОРОДАХ НА БОЛЬШИХ ГЛУБИНАХ",
+      "authors": [
+        "С.С. Андрейко"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2020.2.17",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выбросо",
+        "газа",
+        "предотв"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18321/cpc549",
+      "title": "Плазменная газификация угля в различных средах",
+      "authors": [
+        "В.Е. Мессерле",
+        "К.А. Умбеткалиев",
+        "А.Б. Устименко"
+      ],
+      "journal": "Горение и Плазмохимия",
+      "published": [
+        [
+          2022,
+          9,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.18321/cpc549",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://cpc-journal.kz/index.php/cpcj/article/download/47/36",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                9,
+                12
+              ]
+            ],
+            "date-time": "2022-09-12T00:00:00Z",
+            "timestamp": 1662940800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "различн",
+        "угля"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34755/irok.2021.72.46.037",
+      "title": "Налоговое стимулирование сокращения выбросов углекислого газа автотранспортом",
+      "authors": [
+        "В.В. Коростелева",
+        "Дж.Дж. Магарамов"
+      ],
+      "journal": "Актуальные вопросы современной экономики",
+      "published": [
+        [
+          2021,
+          6,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.34755/irok.2021.72.46.037",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выбросо",
+        "газа"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26726/1812-7096-2023-6-92-99",
+      "title": "МОДЕЛИ СНИЖЕНИЯ ВЫБРОСОВ УГЛЕКИСЛОГО ГАЗА В РОССИИ",
+      "authors": [
+        "Ольга Юрьевна Худякова",
+        "Марина Федоровна Ткаченко"
+      ],
+      "journal": "Региональные проблемы преобразования экономики",
+      "published": [
+        [
+          2023,
+          11,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.26726/1812-7096-2023-6-92-99",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.rppe.ru/new/index.php/rppe/article/download/2228/2057",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выбросо",
+        "газа"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

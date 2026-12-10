@@ -1,0 +1,148 @@
+{
+  "IDFE": "247",
+  "name": "Двойной эффект Доплера в оптике",
+  "query": "Двойной эффект Доплера в оптике",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0023291218060022",
+      "title": "Двойной электрический слой между сферическими частицами. Эффект размера ионов",
+      "authors": [
+        "А. И. Долинный"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0023291218060022",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "двойной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292118020129",
+      "title": "ШИРОКОПОЛОСНАЯ И ШИРОКОУГОЛЬНАЯ ГЕНЕРАЦИЯ ВТОРОЙ ГАРМОНИКИ ЭЛЕКТРОМАГНИТНОЙ ВОЛНЫ В МАГНИТОАКТИВНОЙ ПЛАЗМЕ: ДВОЙНОЙ РЕЗОНАНСНЫЙ ЭФФЕКТ, \"Физика плазмы\"",
+      "authors": [
+        "А.Б. Шварцбург",
+        "Н.С. Ерохин"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292118020129",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "двойной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17323/usp93202442-51",
+      "title": "Экоорганизации в оптике энвайронментализма",
+      "authors": [
+        "Екатерина Антоновна Ляпкина"
+      ],
+      "journal": "Городские исследования и практики",
+      "published": [
+        [
+          2024,
+          10,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.17323/usp93202442-51",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://usp.hse.ru/article/download/23790/20005",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "оптике"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48081/uarb2997",
+      "title": "НАЦИОНАЛЬНАЯ ИДЕНТИЧНОСТЬ В ОПТИКЕ СОВРЕМЕННОСТИ",
+      "authors": [
+        "Жулдыз Дюсенбаевна Кабиденова",
+        "Айгуль Мухаметхановна Турлыбекова"
+      ],
+      "journal": "Bulletin of Toraighyrov University. Humanities  series",
+      "published": [
+        [
+          2021,
+          3,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.48081/uarb2997",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "оптике"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30884/jfio/2021.04.05",
+      "title": "Интеллигенция в оптике гетеротопии",
+      "authors": [
+        "Е. Н. Болотникова"
+      ],
+      "journal": "Философия и общество",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.30884/jfio/2021.04.05",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "оптике"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

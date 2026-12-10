@@ -1,0 +1,157 @@
+{
+  "IDFE": "411",
+  "name": "Температурная зависимость поворота плоскости поляризацииЭМИ оптически активными полупроводниками",
+  "text": "Hагревание кристаллического оптически активного полупроводника приводит к увеличению угла поворота плоскости поляризации ЭМИ, прошедшего через полупроводник.",
+  "textInp": "Вход1: Электромагнитное излучение. Линейно-поляризованное.Монохроматическое. Длина волны (м). Больше длины волны резонансного поглощения.Вход2: Температура (К). Увеличение от 100 до 700 К.",
+  "textObj": "Оптически активный полупроводник, например, ZnP(2).",
+  "textOut": "Постоянная вращения (град/м). Увеличение.",
+  "query": "Температурная зависимость поворота плоскости поляризацииЭМИ оптически активными полупроводниками",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0044453719020298",
+      "title": "Температурная зависимость теплоемкости моноэтаноламина",
+      "authors": [
+        "А. В. Тюрин",
+        "И. А. Солонина",
+        "М. Н. Родникова"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044453719020298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453713050026",
+      "title": "Температурная зависимость поверхностного натяжения индия",
+      "authors": [
+        "Б. Б. Алчагиров",
+        "Р. Х. Дадашев",
+        "Ф. Ф. Дышекова",
+        "Дж. З. Элимханов"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453713050026",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0207401x21100046",
+      "title": "Температурная зависимость чувствительности инфракрасного фурье-спектрометра",
+      "authors": [
+        "И. Л. Фуфурин",
+        "П. Е. Шлыгин",
+        "А. А. Позвонков",
+        "И. Б. Винтайкин",
+        "С. И. Светличный",
+        "Д. А. Бархатов",
+        "О. А. Небритова",
+        "А. Н. Морозов"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0207401x21100046",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453713090288",
+      "title": "Температурная зависимость динамической вязкости жидкой ртути",
+      "authors": [
+        "А. М. Турдукожаева"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453713090288",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676520050099",
+      "title": "Температурная зависимость сопротивления тонких пленок полидифениленфталида",
+      "authors": [
+        "А. Ф. Галиев",
+        "А. Н. Лачинов",
+        "В. М. Корнилов",
+        "Р. М. Гадиев"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676520050099",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

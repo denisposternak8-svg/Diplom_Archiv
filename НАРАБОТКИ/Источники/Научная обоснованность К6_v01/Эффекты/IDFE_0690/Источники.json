@@ -1,0 +1,147 @@
+{
+  "IDFE": "690",
+  "name": "Скачкообразная деформация",
+  "text": "У большинства металлов и сплавов при растяжении в области температур, близких к абсолютному нулю, на зависимости деформации от напряжения наблюдаются скачки. Скачки обнаруживаются только после значительной деформации образцов, при высоком уровне напряжений. Их амплитуда и число увеличиваются с ростом деформации. Скачкообразная деформация начинается при определенной критической температуре и при ее понижении усиливается. У Al, Ti, Ta, Cd скачки возникают при понижении температуры от 4.2 до 1.6 К, у меди и сплавов (латунь, сталь Ст2, сплав В-95) - при температуре 4.2 К, у сплава Al-Mg при температуре 10 К. Важную роль играет скорость деформации При малой скорости деформации скачки отсутствуют. Эффект зависит от размеров образцов (уменьшение толщины и ширины образцов приводит к снижению числа скачков и даже к их исчезновению), а также от микроструктуры вещества, ориентации кристаллов, количества примесей, термической обработки.",
+  "textInp": "Вход 1. Температура (К). Ниже определенной критической температуры.Вход 2. Силовое (механическое) воздействие. Напряжение (Па).Увеличение.",
+  "textObj": "Металл (медь, серебро, алюминий, никель и др.), сплав.",
+  "textOut": "Относительная деформация. Немонотонное изменение (скачки).",
+  "query": "Скачкообразная деформация",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7498/aps.14.449",
+      "title": "ДЕФОРМАЦИЯ ЛЕГКИХ ЯДЕР",
+      "authors": [
+        ""
+      ],
+      "journal": "Acta Physica Sinica",
+      "published": [
+        [
+          1958
+        ]
+      ],
+      "url": "https://doi.org/10.7498/aps.14.449",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14498/vsgtu696",
+      "title": "Криогенная деформация меди",
+      "authors": [
+        "Татьяна Николаевна Конькова",
+        "Tat'yana Nikolaevna Kon'kova",
+        "Сергей Юрьевич Миронов",
+        "Sergey Yur'evich Mironov",
+        "Александр Вениаминович Корзников",
+        "Alexandr Veniaminovich Korznikov"
+      ],
+      "journal": "Вестник Самарского государственного технического университета. Серия «Физико-математические науки»; Vestnik Samarskogo Gosudarstvennogo Tekhnicheskogo Universiteta. Seriya Fiziko-Matematicheskie Nauki",
+      "published": [
+        [
+          2009
+        ]
+      ],
+      "url": "https://doi.org/10.14498/vsgtu696",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0014.193404j.0524",
+      "title": "Сила и деформация",
+      "authors": [
+        "L. Leibenzon"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1934
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0014.193404j.0524",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034580425030052",
+      "title": "Импульсная деформация пластины",
+      "authors": [
+        "А. М. Попов"
+      ],
+      "journal": "Проблемы машиностроения и надежности машин / Journal of Machinery Manufacture and Reliability",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034580425030052",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "деформа"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0008.192806d.0738",
+      "title": "Деформация, разрыв и упрочнение кристаллов",
+      "authors": [
+        "M. Polanyi"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1928
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0008.192806d.0738",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "деформа"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

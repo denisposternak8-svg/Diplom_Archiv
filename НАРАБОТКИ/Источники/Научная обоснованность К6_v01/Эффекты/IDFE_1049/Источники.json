@@ -1,0 +1,175 @@
+{
+  "IDFE": "1049",
+  "name": "Предупреждение горных ударов путем электротермическогоослабления массива токопроводящих горных пород и руд",
+  "text": "В стенках горной выработке(ГВ),бурят продольные ряды скважин (С),в которые помещают электроды(Э).На Э подают пробойное эл.напряжение,создавая в массиве горных пород(ГП) между смежными С зону трещиноватости(Т),интенсивность трещин и их высоту регулируют уменьшением количества подводимой электроэсоту регулируют уменьшением количества подводимой электроэтью.При выходе на контур ГВ первых визуально видимых трещин подачу ЭЭ прекращают и Э устанавливают в следующей по ходу работы С.Оптимальная глубина зоны Т должна составлять 1/2 ширины ГВ,а max высота зоны трещин 1/4 ее глубины.При этом предотвращая горные удары,не ослабляется контур ГВ.",
+  "textInp": "Электрическое поле. Пробойное электрическое напряжение (В).",
+  "textObj": "Горный массив с горной выработкой.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Уменьшение.",
+  "query": "Предупреждение горных ударов путем электротермическогоослабления массива токопроводящих горных пород и руд",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25635/2313-1586.2021.04.055",
+      "title": "ИЗУЧЕНИЕ ИЗМЕНЕНИЙ МАССИВА ГОРНЫХ ПОРОД В ОБЛАСТИ ВЛИЯНИЯ ПОДЗЕМНЫХ ГОРНЫХ ВЫРАБОТОК",
+      "authors": [
+        "Максим Дмитриевич Шевченко"
+      ],
+      "journal": "Проблемы недропользования",
+      "published": [
+        [
+          2022,
+          1,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.25635/2313-1586.2021.04.055",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "массива",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2022.91.58.001",
+      "title": "ПРИМЕНЕНИЕ НА ПРАКТИКЕ ТЕХНОГЕННОЙ СТРУКТУРИЗАЦИИ МАССИВА ГОРНЫХ ПОРОД",
+      "authors": [
+        "Е.Н. Козырева",
+        "М.В. Шинкевич"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2022,
+          4,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2022.91.58.001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "массива",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2021.90.58.002",
+      "title": "ОЦЕНКА ТРЕЩИНОВАТОСТИ И ФИЛЬТРАЦИОННЫХ СВОЙСТВ МАССИВА ГОРНЫХ ПОРОД",
+      "authors": [
+        "А.Е. Майоров",
+        "И.Л. Абрамов",
+        "Д.П. Кулик"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2021,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2021.90.58.002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "массива",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25635/2313-1586.2024.04.031",
+      "title": "ЗАКОНОМЕРНОСТИ ИЗМЕНЕНИЯ ПРОЧНОСТИ ОБРАЗЦОВ И МАССИВА ГОРНЫХ ПОРОД",
+      "authors": [
+        "В.А. Антонов"
+      ],
+      "journal": "Проблемы недропользования",
+      "published": [
+        [
+          2024,
+          12,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.25635/2313-1586.2024.04.031",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "массива",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18799/24131830/2022/7/3421",
+      "title": "ИССЛЕДОВАНИЕ ТЕМПЕРАТУРЫ МАССИВА ГОРНЫХ ПОРОД БЕРЕЗОВСКОГО РУДНИКА ОАО «БЕЛАРУСЬКАЛИЙ»",
+      "authors": [
+        "Артем Вячеславович Зайцев",
+        "Дмитрий Алексеевич Бородавкин",
+        "Сергей Анатольевич Бублик",
+        "Ксения Михайловна Агеева"
+      ],
+      "journal": "Bulletin of the Tomsk Polytechnic University Geo Assets Engineering",
+      "published": [
+        [
+          2022,
+          7,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.18799/24131830/2022/7/3421",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya.tpu.ru/archive/article/download/3421/2747",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "массива",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

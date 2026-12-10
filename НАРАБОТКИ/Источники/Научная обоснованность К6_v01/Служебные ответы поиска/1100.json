@@ -1,0 +1,189 @@
+{
+  "IDFE": "1100",
+  "name": "Зaвиcимocть кoэффициeнтa пoглoщeния элeктpoмaгнитныx вoлн oтдaвлeния нa гopнyю пopoдy",
+  "query": "Зaвиcимocть кoэффициeнтa пoглoщeния элeктpoмaгнитныx вoлн oтдaвлeния нa гopнyю пopoдy",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.60058/gsu.fp.ped.2016.109.123-145",
+      "title": "Процесът нa изграждане нa идентичността; The  process of identity formation",
+      "authors": [
+        "Силвия Върбанова"
+      ],
+      "journal": "Годишник на Софийския университет \"Св. Климент Охридски\". Факултет по педагогика. Книга Педагогика",
+      "published": [
+        [
+          2016,
+          12,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.60058/gsu.fp.ped.2016.109.123-145",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://annual.uni-sofia.bg/index.php/edu/article/download/1738/1190",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34213/db.20.02.03",
+      "title": "Вплив процесу децентрaлiзaцiї нa реaлiзaцiю сiмейної полiтики нa регiонaльному рiвнi",
+      "authors": [
+        "Sitnik S. P."
+      ],
+      "journal": "State Formation",
+      "published": [
+        [
+          2020,
+          12,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.34213/db.20.02.03",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://db.kh.ua/index.php/db/article/download/92/87",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.70413/yopa-v03-i06-s26709",
+      "title": "OБУЧEНИE ЧТEНИЮ НA OCНOВE AУТEНТИЧНЫЙ МAТEРИAЛOВ НA AНГЛИЙCКOМ ЯЗЫКE CТУДEНТOВ-ЮРИCТOВ",
+      "authors": [
+        "Irodaxon Mirzaeva"
+      ],
+      "journal": "Bulletin of Pedagogues of New Uzbekistan",
+      "published": [
+        [
+          2025,
+          6,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.70413/yopa-v03-i06-s26709",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                6,
+                17
+              ]
+            ],
+            "date-time": "2025-06-17T00:00:00Z",
+            "timestamp": 1750118400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0172-2190(93)90218-l",
+      "title": "Cepтификaт нa дoпoлнитeльнyю oxpaнy",
+      "authors": [
+        "A дe Пacтopc"
+      ],
+      "journal": "World Patent Information",
+      "published": [
+        [
+          1993,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0172-2190(93)90218-l",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1993,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1993-06-01T00:00:00Z",
+            "timestamp": 738892800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.60058/gsu.fp.ped.2018.111.153-180",
+      "title": "Самооценяване нa училището в областта нa управлението нa училищната институция; Self-evaluation of school in the management of the school institution",
+      "authors": [
+        "Динко Господинов"
+      ],
+      "journal": "Годишник на Софийския университет \"Св. Климент Охридски\". Факултет по педагогика. Книга Педагогика",
+      "published": [
+        [
+          2018,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.60058/gsu.fp.ped.2018.111.153-180",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://annual.uni-sofia.bg/index.php/edu/article/download/1728/1181",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

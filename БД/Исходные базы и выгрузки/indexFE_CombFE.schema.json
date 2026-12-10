@@ -1,0 +1,14 @@
+[
+    {
+        "name":  "IdFE",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "IdNum",
+        "type":  "System.Int16"
+    },
+    {
+        "name":  "IdComb",
+        "type":  "System.Int16"
+    }
+]

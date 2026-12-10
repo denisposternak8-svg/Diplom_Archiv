@@ -1,0 +1,155 @@
+{
+  "IDFE": "444",
+  "name": "Эффект Вина (второй)",
+  "text": "Электропроводность слабых электролитов при высоких на пряженностях электрического поля (порядка 10**7 В/м) увели чивается вследствие увеличения электролитической диссоциа ции.Относительное изменение электропроводности достигает 20 %.",
+  "textInp": "Электрическое поле.Импульсное.Напряженность электрического поля (В/м).Увеличение.",
+  "textObj": "Слабый электролит.",
+  "textOut": "Электрическая проводимость (См).Увеличение.",
+  "query": "second Wien effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1021/ic50007a053",
+      "title": "Second Wien Effect in Aqueous Mercuric Chloride Solution",
+      "authors": [
+        "Manfred Eigen",
+        "Edward M. Eyring"
+      ],
+      "journal": "Inorganic Chemistry",
+      "published": [
+        [
+          1963,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ic50007a053",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "second",
+        "wien"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1152/ajplegacy.1975.229.6.1725",
+      "title": "Letter: Wien effect",
+      "authors": [
+        "DG Davies",
+        "GH Gurtner"
+      ],
+      "journal": "American Journal of Physiology-Legacy Content",
+      "published": [
+        [
+          1975,
+          12,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1152/ajplegacy.1975.229.6.1725",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "wien"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ja01127a502",
+      "title": "Wien Effect in Polyelectrolytes",
+      "authors": [
+        "Frederick E. Bailey",
+        "Andrew Patterson",
+        "Raymond M. Fuoss"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "published": [
+        [
+          1952,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ja01127a502",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "wien"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/cen-v044n043.p036a",
+      "title": "Wien effect in nervous system",
+      "authors": [],
+      "journal": "Chemical &amp; Engineering News Archive",
+      "published": [
+        [
+          1966,
+          10,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.1021/cen-v044n043.p036a",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "wien"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ja00817a048",
+      "title": "Second Wien effect in nonaqueous solutions of dichloro-1,1,7,7-tetraethyldiethylenetriaminenickel(II) and of sodium tetraphenylborate",
+      "authors": [
+        "Hideo Hirohara",
+        "Kenneth J. Ivin",
+        "John J. McGarvey"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "published": [
+        [
+          1974,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ja00817a048",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "second",
+        "wien"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

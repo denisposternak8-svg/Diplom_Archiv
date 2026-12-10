@@ -1,0 +1,161 @@
+{
+  "IDFE": "51",
+  "name": "Поглощение света",
+  "query": "light absorption",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1063/1.1703787",
+      "title": "Absorption of Light by Light",
+      "authors": [
+        "Howard R. Reiss"
+      ],
+      "journal": "Journal of Mathematical Physics",
+      "published": [
+        [
+          1962,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1703787",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jmp/article-pdf/3/1/59/19079538/59_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "absorpt",
+        "light"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ac60261a024",
+      "title": "Light absorption spectrometry",
+      "authors": [
+        "David F. Boltz",
+        "Melvin G. Mellon"
+      ],
+      "journal": "Analytical Chemistry",
+      "published": [
+        [
+          1968,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ac60261a024",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "absorpt",
+        "light"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ac60341a030",
+      "title": "Light absorption spectrometry",
+      "authors": [
+        "D. F. Boltz",
+        "M. G. Mellon"
+      ],
+      "journal": "Analytical Chemistry",
+      "published": [
+        [
+          1974,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ac60341a030",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "absorpt",
+        "light"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ac60287a009",
+      "title": "Light absorption spectrometry",
+      "authors": [
+        "David F. Boltz",
+        "Melvin G. Mellon"
+      ],
+      "journal": "Analytical Chemistry",
+      "published": [
+        [
+          1970,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ac60287a009",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "absorpt",
+        "light"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ac60369a013",
+      "title": "Light absorption spectrometry",
+      "authors": [
+        "D. F. Boltz",
+        "M. G. Mellon"
+      ],
+      "journal": "Analytical Chemistry",
+      "published": [
+        [
+          1976,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ac60369a013",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "absorpt",
+        "light"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+    {
+        "name":  "Step_1",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "Step_2",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "Step_3",
+        "type":  "System.Int32"
+    }
+]

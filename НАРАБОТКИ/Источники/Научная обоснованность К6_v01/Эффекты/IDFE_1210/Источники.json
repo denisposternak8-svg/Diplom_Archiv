@@ -1,0 +1,163 @@
+{
+  "IDFE": "1210",
+  "name": "Зависимость температуры Кюри некоторых аморфных сплавов отдавления",
+  "text": "Для некоторых сплавов РЗМ с переходными металлами температура Кюри с увеличением давления уменьшается. Изменение обусловлено усилением электронных переходов при уменьшении расстояния между атомами.",
+  "textInp": "Давление (Па). Увеличение.",
+  "textObj": "Аморфный сплав РЗМ-ПМ (редкоземельный металл-переходный металл), например Co(71)Fe(29); Ho-Fe; Y-Fe.",
+  "textOut": "Температура Кюри (К). Уменьшение.",
+  "query": "Зависимость температуры Кюри некоторых аморфных сплавов отдавления",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0015323014020119",
+      "title": "О зависимости точки Кюри аморфных сплавов от температуры отжига",
+      "authors": [
+        "Б. А. Корниенков",
+        "М. А. Либман",
+        "Э. И. Эстрин"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014020119",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кюри",
+        "сплавов",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676514020033",
+      "title": "Зависимость температуры Кюри от толщины ультратонкой пленки",
+      "authors": [
+        "Л. Л. Афремов",
+        "Ю. В. Кириенко",
+        "А. А. Петров"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514020033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кюри",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676514020252",
+      "title": "Высокочастотный импеданс магнитомягких аморфных лент на основе кобальта вблизи температуры Кюри",
+      "authors": [
+        "А. В. Семиров",
+        "М. С. Деревянко",
+        "Д. А. Букреев",
+        "А. А. Моисеев",
+        "Г. В. Курляндская"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514020252",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кюри",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453716060030",
+      "title": "Зависимость механических свойств быстрозакаленных аморфных сплавов Zr–Cu–Al от состава",
+      "authors": [
+        "Н. А. Арутюнян",
+        "А. И. Зайцев",
+        "С. Ф. Дунаев",
+        "К. Б. Калмыков",
+        "А. И. Плохих",
+        "Н. Л. Федотова"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453716060030",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676519100211",
+      "title": "Эффекты травления аморфных сплавов",
+      "authors": [
+        "И. Е. Пермякова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519100211",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

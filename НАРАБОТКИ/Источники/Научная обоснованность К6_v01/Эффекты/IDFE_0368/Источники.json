@@ -1,0 +1,154 @@
+{
+  "IDFE": "368",
+  "name": "Ионно-электронная эмиссия",
+  "text": "При бомбардировке поверхности твердого тела ионами в вакуум испускаются электроны. Если к поверхности твердого тела подходит медленный ион, то электрон твердого тела может перейти к нему и нейтрализовать его. Такой переход сопровождается выделением энергии. При бомбардировке быстрыми ионами происходит интенсивный электронный обмен, при котором электрон может перейти из валентной зоны в зону проводимости, а затем в вакуум.",
+  "textInp": "Поток ионов. 1.Поток частиц (с**-1). 2.Скорость частицы(м/с)",
+  "textObj": "Поверхность твердого тела.",
+  "textOut": "Поток электронов. Поток частиц (с**-1).",
+  "query": "Ионно-электронная эмиссия",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0016.193604d.0467",
+      "title": "Вторичная электронная эмиссия",
+      "authors": [
+        "N.S. Khlebnikov",
+        "V.V. Nalimov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193604d.0467",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электро",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0015.193507h.0934",
+      "title": "Электронная эмиссия и явления адсорбции",
+      "authors": [
+        "N.A. Kaptsov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1935
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0015.193507h.0934",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электро",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1028096022030062",
+      "title": "Ионно-электронная эмиссия и эрозия поверхности наноструктурного никеля при высокодозном облучении ионами аргона с энергией 30 кэВ",
+      "authors": [
+        "А. М. Борисов",
+        "Е. С. Машкова",
+        "М. А. Овчинников",
+        "Р. Х. Хисамов",
+        "Р. Р. Мулюков"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1028096022030062",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионно",
+        "электро",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2017.11.45138.2260",
+      "title": "Полевая электронная эмиссия с иридиевого острия, покрытого углеродом",
+      "authors": [
+        "Д.П. Бернацкий",
+        "В.Г. Павлов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2017.11.45138.2260",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электро",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0016.193606b.0730",
+      "title": "Вторично-электронная эмиссия металлов при их бомбардировке электронами",
+      "authors": [
+        "N.D. Morgulis"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193606b.0730",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электро",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

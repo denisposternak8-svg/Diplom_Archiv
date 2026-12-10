@@ -1,0 +1,183 @@
+{
+  "IDFE": "432",
+  "name": "Эффект возрастания восприимчивости жидкого (3)He при понижении температуры",
+  "query": "Эффект возрастания восприимчивости жидкого (3)He при понижении температуры",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0367676519110103",
+      "title": "АСМ-исследование кристаллов кислого сульфата калия-аммония при понижении температуры",
+      "authors": [
+        "Р. В. Гайнутдинов",
+        "А. Л. Толстихина",
+        "Е. В. Селезнева",
+        "И. П. Макарова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519110103",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "понижен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2014.6.101",
+      "title": "Размерный эффект температуры контактного плавления низкоразмерных фаз",
+      "authors": [
+        "О.В. Гудиева",
+        "Д.А. Камболов",
+        "П.К. Коротков",
+        "В.А. Созаев"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2014,
+          11,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2014.6.101",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044451017120185",
+      "title": "ЭКСПОНЕНЦИАЛЬНОЕ ВОЗРАСТАНИЕ СОПРОТИВЛЕНИЯ ПРИ ПОНИЖЕНИИ ТЕМПЕРАТУРЫ И СВЕРХПРОВОДИМОСТЬ В Pb0.45Sn0.55Te, ЛЕГИРОВАННОМ ИНДИЕМ, \"Журнал экспериментальной и теоретической физики\"",
+      "authors": [
+        "О. Андрианов Р. В. а Г.",
+        "Ю. М. Гальперин",
+        "В.И. Козуб",
+        "Н.Ю. Михайлин",
+        "А Парфеньев",
+        "Д.В. Шамшур",
+        "А.В. Черняев"
+      ],
+      "journal": "Журнал экспериментальной и теоретической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044451017120185",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возраст",
+        "понижен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34077/rcsp2021-152",
+      "title": "Влияние величины изгиба флип-чип фотоприёмника на его разрушение при\nмногократных циклах охлаждения до температуры жидкого азота",
+      "authors": [
+        "А.Р. Новоселов",
+        "П. А. Алдохин",
+        "П.П. Добровольский"
+      ],
+      "journal": "ФОТОНИКА-2021 : ТЕЗИСЫ ДОКЛАДОВ РОССИЙСКОЙ КОНФЕРЕНЦИИ И ШКОЛЫ МОЛОДЫХ УЧЕНЫХ ПО АКТУАЛЬНЫМ ПРОБЛЕМАМ ПОЛУПРОВОДНИКОВОЙ ФОТОЭЛЕКТРОНИКИ",
+      "published": [
+        [
+          2021,
+          9,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.34077/rcsp2021-152",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидкого",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1976.2.09",
+      "title": "О ВОСПРИИМЧИВОСТИ ЦТМП ПРИ ПЕРЕМАГНИЧИВАНИИ ВДОЛЬ OTH ",
+      "authors": [
+        "H. Vallaste"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1976,
+          1,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1976.2.09",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-2-1976-166-170_20230428165144.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1976,
+                1,
+                17
+              ]
+            ],
+            "date-time": "1976-01-17T00:00:00Z",
+            "timestamp": 190684800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "восприи"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

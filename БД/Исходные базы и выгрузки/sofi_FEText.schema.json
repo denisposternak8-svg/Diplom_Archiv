@@ -1,0 +1,34 @@
+[
+    {
+        "name":  "IDFE",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "name",
+        "type":  "System.String"
+    },
+    {
+        "name":  "text",
+        "type":  "System.String"
+    },
+    {
+        "name":  "textInp",
+        "type":  "System.String"
+    },
+    {
+        "name":  "textOut",
+        "type":  "System.String"
+    },
+    {
+        "name":  "textObj",
+        "type":  "System.String"
+    },
+    {
+        "name":  "textApp",
+        "type":  "System.String"
+    },
+    {
+        "name":  "textLit",
+        "type":  "System.String"
+    }
+]

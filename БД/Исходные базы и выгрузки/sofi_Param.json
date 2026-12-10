@@ -1,0 +1,2757 @@
+[
+    {
+        "id":  "MONO",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "MONOFAZ",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "NODE_TYPE",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "NODE_TYPE_NO",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "NODE_TYPE_UN",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "NODE_TYPE_YES",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "O",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "O1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "O2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "O3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "O4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "O5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "PARAMETERS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "PAR_DESC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "PAR_TREE",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "PEREHOD",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "PERIODIC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "POLY",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "POLYFAZ",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "POLYGARMONIC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "ROOT",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "SERVICE",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "STRUCTOBJECT",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "TREE_AND",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "TREE_LEAF",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "TREE_OR",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOCBL",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_AND"
+    },
+    {
+        "id":  "VOZ1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_AND"
+    },
+    {
+        "id":  "VOZ10",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_AND"
+    },
+    {
+        "id":  "VOZ10_FIZVEL",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_FIZVEL_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_FIZVEL_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_FIZVEL_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_FIZVEL_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_FIZVEL_5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_FIZVEL_6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_PROS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_PROS1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_PROS2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_SPEC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_SPEC1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_SPEC2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_SPEC3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_VREM",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_VREM1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_VREM2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_VREM3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_VREM4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_VREM5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_VREM6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ10_VREM7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_AND"
+    },
+    {
+        "id":  "VOZ11_FIZVEL",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_10",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_11",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_12",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_13",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_14",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_15",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_16",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_17",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_18",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_19",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_20",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_21",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_22",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_23",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_24",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_25",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_26",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_27",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_28",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_29",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_30",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_31",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_32",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_33",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_34",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_35",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_36",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_37",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_38",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_39",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_40",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_41",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_42",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_43",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_44",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R1_9",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_10",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_11",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_12",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_13",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_14",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_15",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_16",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_17",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_18",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_19",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_20",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_21",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_22",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_23",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_24",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_25",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_26",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_27",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_28",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_29",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_30",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_31",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_32",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_33",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_34",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_35",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_36",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_37",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_38",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_39",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_40",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_41",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_42",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_43",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_44",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_45",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_46",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_47",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_48",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R2_9",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_10",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_11",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_12",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_13",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_14",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_15",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_16",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_17",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_18",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_19",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_20",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_21",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_22",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_23",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_24",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_25",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_26",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_27",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_28",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R3_9",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4_5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4_6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R4_7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_10",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_11",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_12",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_13",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ11_FIZVEL_R5_9",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ12",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_AND"
+    },
+    {
+        "id":  "VOZ12_FIZVEL",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ12_FIZVEL_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ12_FIZVEL_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ12_FIZVEL_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ12_FIZVEL_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ12_PROS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ12_PROS1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ12_PROS2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ12_SPEC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ12_SPEC1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ13",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_AND"
+    },
+    {
+        "id":  "VOZ13_FIZVEL",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ13_FIZVEL_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ13_FIZVEL_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ13_FIZVEL_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ13_FIZVEL_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ13_PROS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ13_PROS1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ13_PROS2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ13_SPEC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ13_SPEC1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_FIZVEL",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_FIZVEL_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_FIZVEL_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_FIZVEL_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_FIZVEL_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_FIZVEL_5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_FIZVEL_6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_FIZVEL_7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_PROS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_PROS1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_PROS2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_SPEC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_SPEC1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_SPEC2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_SPEC3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_VREM",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_VREM1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_VREM2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_VREM3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_VREM4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_VREM5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ1_VREM6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_AND"
+    },
+    {
+        "id":  "VOZ2_FIZVEL",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_FIZVEL_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_FIZVEL_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_FIZVEL_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_FIZVEL_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_PROS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_PROS1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_PROS2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_PROS3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_PROS4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_PROS5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_SPEC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_SPEC1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_VREM",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_VREM1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_VREM2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ2_VREM3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_AND"
+    },
+    {
+        "id":  "VOZ3_FIZVEL",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ3_FIZVEL_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ3_FIZVEL_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ3_FIZVEL_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ3_PROS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ3_PROS1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ3_PROS2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ3_VREM",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ3_VREM1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ3_VREM2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_AND"
+    },
+    {
+        "id":  "VOZ4_FIZVEL",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4_FIZVEL_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4_FIZVEL_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4_FIZVEL_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4_FIZVEL_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4_FIZVEL_5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4_FIZVEL_6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4_FIZVEL_7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4_PROS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4_PROS1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4_PROS2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4_VREM",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4_VREM1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4_VREM2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ4_VREM3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_AND"
+    },
+    {
+        "id":  "VOZ5_FIZVEL",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_FIZVEL_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_FIZVEL_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_FIZVEL_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_FIZVEL_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_FIZVEL_5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_FIZVEL_6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_PROS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_PROS1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_PROS2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_SPEC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_SPEC1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_SPEC2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_VREM",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_VREM1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ5_VREM2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_AND"
+    },
+    {
+        "id":  "VOZ6_FIZVEL",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ6_FIZVEL_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ6_FIZVEL_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ6_FIZVEL_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ6_FIZVEL_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ6_PROS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ6_PROS1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ6_PROS2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ6_VREM",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ6_VREM1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ6_VREM2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_AND"
+    },
+    {
+        "id":  "VOZ7_FIZVEL",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_FIZVEL_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_FIZVEL_10",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_FIZVEL_11",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_FIZVEL_12",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_FIZVEL_13",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_FIZVEL_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_FIZVEL_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_FIZVEL_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_FIZVEL_5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_FIZVEL_6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "2CONFAZ",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "2CONFAZ1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "2CONFAZ2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "2MIXFAZ",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "3CONFAZ",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "3CONFAZ1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "3MIXFAZ",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "ACTIONS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "ALLACTIONS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "APERIODIC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C10",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C11",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C12",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C13",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C14",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C15",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C16",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C17",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C18",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C19",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C20",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "C9",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "CD",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "CE",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "CHANGE",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "CHARACTER",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "CM",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "CO",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "CONST",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "CONTACT",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "COP",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "COS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "CP",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "CPF",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "CR",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "CS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "D",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "D1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "D2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "D3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "D4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "D5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "D6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "D7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "D8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "DEC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "DECDEG",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "DECLINE",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "DECVIP",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "DECVOG",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "DESCOBJECT",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "E",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "E1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "E10",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "E11",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "E12",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "E2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "E3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "E4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "E5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "E6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "E7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "E8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "E9",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "EXT_ACTIONS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "F",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "F1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "F10",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "F11",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "F2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "F3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "F4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "F5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "F6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "F7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "F8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "F9",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "GARMONIC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "INC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "INCDEG",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "INCLINE",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "INCVIP",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "INCVOG",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "INT_ACTIONS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "LPERIODIC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "M",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "M1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "M2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "M3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "M4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  null,
+        "parid":  "dd",
+        "value":  null
+    },
+    {
+        "id":  "мс",
+        "parid":  "44",
+        "value":  "см"
+    },
+    {
+        "id":  "M5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "MIXTURE",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_FIZVEL_7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_FIZVEL_8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_FIZVEL_9",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_PROS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_PROS1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_PROS2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_SPEC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_SPEC1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_SPEC2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_SPEC3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_SPEC4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_SPEC5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_SPEC6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_SPEC7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_SPEC8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_VREM",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_VREM1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ7_VREM2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_AND"
+    },
+    {
+        "id":  "VOZ8_FIZVEL",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_FIZVEL_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_FIZVEL_10",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_FIZVEL_11",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_FIZVEL_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_FIZVEL_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_FIZVEL_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_FIZVEL_5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_FIZVEL_6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_FIZVEL_7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_FIZVEL_8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_FIZVEL_9",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS10",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS11",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS12",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS13",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS14",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_PROS9",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_SPEC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_SPEC1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_SPEC2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_SPEC3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_SPEC4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_SPEC5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_SPEC6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_SPEC7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_VREM",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_VREM1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ8_VREM2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_AND"
+    },
+    {
+        "id":  "VOZ9_FIZVEL",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_10",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_11",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_12",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_13",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_14",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_15",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_16",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_17",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_18",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_19",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_20",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_21",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_22",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_23",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_24",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_25",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_26",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_27",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_28",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_29",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_30",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_31",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_32",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_33",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_FIZVEL_9",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_PROS",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_PROS1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_PROS10",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_PROS2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_PROS3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_PROS4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_PROS5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_PROS6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_PROS7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_PROS8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_PROS9",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_SPEC",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_SPEC1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_SPEC10",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_SPEC2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_SPEC3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_SPEC4",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_SPEC5",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_SPEC6",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_SPEC7",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_SPEC8",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_SPEC9",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_VREM",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "VOZ9_VREM1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "X",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "X1",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "X2",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    },
+    {
+        "id":  "X3",
+        "parid":  "PAR_TREE",
+        "value":  "TREE_OR"
+    }
+]

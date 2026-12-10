@@ -1,0 +1,253 @@
+{
+  "IDFE": "521",
+  "name": "Аномальное (незеркальное) отражение звука",
+  "text": "Для ряда дискретных углов падения звуковой волны на уп ругое тело, соответствующих возбуждению в нем изгибных или продольных волн, в рассеивании звука наблюдаются отклонения от законов геометрической акустики.В частности, появляется заметная отраженная волна в направлении, противоположном направлению падающей волны.",
+  "textInp": "Упругие (акустические) волны.Звук.Угол падения (рад).",
+  "textObj": "Упругое тело (пластина, оболочка).",
+  "textOut": "Упругие (акустические) волны.Звук.Угол отражения (рад).",
+  "query": "Аномальное (незеркальное) отражение звука",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/bf03158041",
+      "title": "Незеркальное отражение звука тонкими огранигенными пластинками в жидкости",
+      "authors": [
+        "Л. М. Лямшев"
+      ],
+      "journal": "Acta Physica Academiae Scientiarum Hungaricae",
+      "published": [
+        [
+          1956,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf03158041",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF03158041.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1956,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1956-08-01T00:00:00Z",
+            "timestamp": -423446400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "незерка",
+        "отражен"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01696246",
+      "title": "АНОМАЛЬНОЕ ПОГЛОЩЕН ИЕ ЗВУКА ПРИ ФАЗОВОМ ПЕРЕХОДЕ ВТОРОГО РОДА",
+      "authors": [
+        "А. Г. Смагин"
+      ],
+      "journal": "Czechoslovak Journal of Physics",
+      "published": [
+        [
+          1966,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01696246",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01696246.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1966-05-01T00:00:00Z",
+            "timestamp": -115862400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "аномаль",
+        "звука"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22405/2226-8383-2025-26-3-406-415",
+      "title": "Отражение звука от плоской поверхности с цилиндрическим выступом",
+      "authors": [
+        "Лев Алексеевич Толоконников",
+        "Сергей Львович Толоконников"
+      ],
+      "journal": "Чебышевский сборник",
+      "published": [
+        [
+          2025,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.22405/2226-8383-2025-26-3-406-415",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.chebsbornik.ru/jour/article/viewFile/2028/1341",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2025-11-01T00:00:00Z",
+            "timestamp": 1761955200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.chebsbornik.ru/jour/about/editorialPolicies#openAccessPolicy"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "звука",
+        "отражен"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22405/2226-8383-2020-21-4-354-368",
+      "title": "Определение законов неоднородности покрытия цилиндра, находящегося в плоском волноводе, для обеспечения минимального отражение звука",
+      "authors": [
+        "Лев Алексеевич Толоконников",
+        "Антон Эдуардович Белкин"
+      ],
+      "journal": "Чебышевский сборник",
+      "published": [
+        [
+          2020,
+          12,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.22405/2226-8383-2020-21-4-354-368",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.chebsbornik.ru/jour/article/viewFile/909/737",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                12,
+                25
+              ]
+            ],
+            "date-time": "2020-12-25T00:00:00Z",
+            "timestamp": 1608854400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.chebsbornik.ru/jour/about/editorialPolicies#openAccessPolicy"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "звука",
+        "отражен"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044451015020017",
+      "title": "НЕЗЕРКАЛЬНОЕ ОТРАЖЕНИЕ СВЕТА НА НЕОДНОРОДНОЙ ГРАНИЦЕ РАЗДЕЛА ДВУХ СРЕД И В НАНОСТРУКТУРНОМ СЛОЕ С БЛИЗКИМ К НУЛЮ ПОКАЗАТЕЛЕМ ПРЕЛОМЛЕНИЯ",
+      "authors": [
+        "О. Н. Гадомский",
+        "И. В. Гадомская"
+      ],
+      "journal": "Журнал Экспериментальной и Теоретической Физики",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044451015020017",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "незерка",
+        "отражен"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,156 @@
+{
+  "IDFE": "823",
+  "name": "Эффект замедления растворения твердого поляризованноготела",
+  "query": "Эффект замедления растворения твердого поляризованноготела",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0002337x18060040",
+      "title": "РАЗМЕРНЫЙ ЭФФЕКТ ПРИ РАССЛАИВАНИИ  ТВЕРДОГО РАСТВОРА CR-W, \"Неорганические материалы\"",
+      "authors": [
+        "А. В. Шишулин",
+        "В.Б. Федосеев"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x18060040",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "раствор",
+        "твердог"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2017.11.44694.16611",
+      "title": "Концентрационный эффект при неизотермической нуклеации в условиях нагрева твердого раствора",
+      "authors": [
+        "А.Л. Ашкалунин",
+        "П.М. Валов",
+        "О.Ю. Деркачева",
+        "В.И. Лейман",
+        "В.М. Максимов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2017.11.44694.16611",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "раствор",
+        "твердог"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.09.44856.273",
+      "title": "Неизотермическая нуклеация в твердом растворе CuCl в стекле: концентрационный эффект при нагреве твердого раствора",
+      "authors": [
+        "В.И. Лейман",
+        "А.Л. Ашкалунин",
+        "О.Ю. Деркачева",
+        "В.М. Максимов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.09.44856.273",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "раствор",
+        "твердог"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17308/sorpchrom.2017.17/366",
+      "title": "Эффект твердофазной адсорбции в диффузионной кинетике селективного растворения сплавов; Solid-phase adsorption effect in the diffusion kinetics of selective dissolution of alloys",
+      "authors": [
+        "А. В. Введенский",
+        "О. А. Козадеров",
+        "В. Ф. Селеменев"
+      ],
+      "journal": "Сорбционные и хроматографические процессы",
+      "published": [
+        [
+          2018,
+          2,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.17308/sorpchrom.2017.17/366",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.vsu.ru/sorpchrom/article/download/366/338",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "раствор"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

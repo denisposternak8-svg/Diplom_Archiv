@@ -1,0 +1,38 @@
+{
+  "source_tables": 68,
+  "physical_source_tables": 62,
+  "source_rows": 32093,
+  "effects": 1067,
+  "thesaurus": 549,
+  "matching_stats": [
+    [
+      "DB_FE",
+      "db_fe",
+      900,
+      1,
+      899
+    ],
+    [
+      "DB_FE",
+      "new_FE",
+      2382,
+      0,
+      2382
+    ],
+    [
+      "PhEfDB",
+      "FEText",
+      1067,
+      1067,
+      0
+    ],
+    [
+      "sofi",
+      "FEText",
+      1067,
+      1067,
+      0
+    ]
+  ],
+  "checks": "All source table values, SQLite integrity, foreign keys, text search and source hashes verified."
+}

@@ -1,0 +1,192 @@
+{
+  "IDFE": "219",
+  "name": "Зависимость времени переполяризации сегнетоэлектриков типаТGS и ВаТiО(3) от толщины образца",
+  "query": "Зависимость времени переполяризации сегнетоэлектриков типаТGS и ВаТiО(3) от толщины образца",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676514020033",
+      "title": "Зависимость температуры Кюри от толщины ультратонкой пленки",
+      "authors": [
+        "Л. Л. Афремов",
+        "Ю. В. Кириенко",
+        "А. А. Петров"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514020033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "толщины"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01673015",
+      "title": "Зависимостъ послесв ечения люминесценци и от толщины образца",
+      "authors": [
+        "Ivan Soudek"
+      ],
+      "journal": "Czechoslovak Journal of Physics",
+      "published": [
+        [
+          1958,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01673015",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01673015.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1958,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1958-05-01T00:00:00Z",
+            "timestamp": -368323200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "образца",
+        "толщины"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01557359",
+      "title": "The thickness dependence of the domain structure of magnetoplumbite; ЗАВИСИМОСТЬ ДОМЕННО Й СТРУКТУРЫ МАГНИТОП ЛУМБИТА ОТ ТОЛЩИНЫ ОБРАЗЦА",
+      "authors": [
+        "J. Kaczér",
+        "B. Gemperle"
+      ],
+      "journal": "Czechoslovak Journal of Physics",
+      "published": [
+        [
+          1960,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01557359",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01557359.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1960,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1960-07-01T00:00:00Z",
+            "timestamp": -299894400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "образца",
+        "толщины"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0016794020050144",
+      "title": "Экваториальные плазменные пузыри: зависимость вероятности наблюдения от местного времени",
+      "authors": [
+        "Л. Н. Сидорова"
+      ],
+      "journal": "Геомагнетизм и аэрономия",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0016794020050144",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "времени"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676520070170",
+      "title": "Вспышечная зависимость фотопроводимости наноструктурированных пленок CdZnS от времени возбуждения",
+      "authors": [
+        "Т. Л. Майорова",
+        "В. Г. Клюев",
+        "А. И. Звягин"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676520070170",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "времени"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

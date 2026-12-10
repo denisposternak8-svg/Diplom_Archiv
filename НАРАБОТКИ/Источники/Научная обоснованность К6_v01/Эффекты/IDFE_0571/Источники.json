@@ -1,0 +1,155 @@
+{
+  "IDFE": "571",
+  "name": "Влияние давления на температуру перехода в сверхпроводящеесостояние",
+  "text": "Изменение давления, под которым находится сверхпроводящий материал, приводит к изменению температуры перехода в сверхпроводящее состояние. С увеличением давления у некоторых сверхпроводников уменьшается температура перехода в сверхпроводящее состояние. Существуют, однако, сверхпроводящие материалы, у которых наблюдается противоположный эффект (например, Ti, Zr, V, La, U и др.).",
+  "textInp": "Силовое (механическое) воздействие. Давление (Па). Увеличение от 0 до 10**9 Па.",
+  "textObj": "Сверхпроводник (металлический).",
+  "textOut": "Критическая температура (К). Изменение.",
+  "query": "Влияние давления на температуру перехода в сверхпроводящеесостояние",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.26456/pcascnn/2016.8.259",
+      "title": "Влияние внешнего давления на температуру фазовых переходов в биметаллических серебросодержащих наночастицах",
+      "authors": [
+        "Мясниченко В.С.",
+        "Кулагин В.В.",
+        "Соколов Д.Н.",
+        "Сдобняков Н.Ю.",
+        "Кирилов Л."
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2016,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2016.8.259",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени",
+        "переход",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2022.11.53335.422",
+      "title": "Влияние степени размытия фазового перехода на температуру деполяризации в релаксорах разного типа",
+      "authors": [
+        "Л.С. Камзина"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2022.11.53335.422",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676521030091",
+      "title": "Влияние микроклимата на температуру искусственных поверхностей",
+      "authors": [
+        "В. И. Демин",
+        "Б. В. Козелов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676521030091",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676521090210",
+      "title": "Влияние размера на температуру плавления наночастиц",
+      "authors": [
+        "А. Г. Кузамишев",
+        "М. А. Шебзухова",
+        "А. А. Шебзухов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676521090210",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0019.193802e.0217",
+      "title": "Влияние давления на спектральные линии",
+      "authors": [
+        "G. Margenau",
+        "V.V. Uotson"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1938
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0019.193802e.0217",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

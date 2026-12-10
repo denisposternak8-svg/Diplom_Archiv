@@ -1,0 +1,156 @@
+{
+  "IDFE": "1071",
+  "name": "Предотвращение газодинамических явлений в горных породахвоздействием охлажденной эмульсии",
+  "query": "Предотвращение газодинамических явлений в горных породахвоздействием охлажденной эмульсии",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7242/echo.2022.1.21",
+      "title": "ОЦЕНКА ВОЗМОЖНОСТИ РАЗВИТИЯ ГАЗОДИНАМИЧЕСКИХ ЯВЛЕНИЙ ИЗ ПОРОД ПОЧВЫ ГОРНЫХ ВЫРАБОТОК IV КАЛИЙНОГО ГОРИЗОНТА",
+      "authors": [
+        "Н.А. Литвиновская"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2022.1.21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газодин",
+        "горных",
+        "явлений"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2020.3.10",
+      "title": "АНАЛИЗ ВЛИЯНИЯ РАСПОЛОЖЕНИЯ ВЫРАБОТКИ НА ОПАСНОСТЬ РЕАЛИЗАЦИИ ГАЗОДИНАМИЧЕСКИХ ЯВЛЕНИЙ",
+      "authors": [
+        "А.К. Федосеев"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2020.3.10",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газодин",
+        "явлений"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2024.2.10",
+      "title": "МЕТОД ПРОГНОЗИРОВАНИЯ ГАЗОДИНАМИЧЕСКИХ ЯВЛЕНИЙ НА ОСНОВЕ ДИНАМИЧЕСКОГО АНАЛИЗА СЕЙСМОРАЗВЕДОЧНЫХ ДАННЫХ",
+      "authors": [
+        "К.Б. Фатькин"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2024,
+          8,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2024.2.10",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journal.permsc.ru/index.php/echo/article/download/2918/2356",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "газодин",
+        "явлений"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2020.2.21",
+      "title": "МЕХАНИЗМ ОБРАЗОВАНИЯ ОЧАГОВ ГАЗОДИНАМИЧЕСКИХ ЯВЛЕНИЙ В СКЛАДЧАТЫХ СТРУКТУРАХ КАЛИЙНЫХ ПЛАСТОВ",
+      "authors": [
+        "Е.В. Лукьянец",
+        "Д.А. Бобров"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2020.2.21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газодин",
+        "явлений"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2020.55.73.009",
+      "title": "О КРИТИЧЕСКИХ ПАРАМЕТРАХ ТЕПЛОФИЗИЧЕСКИХ И ГАЗОДИНАМИЧЕСКИХ ПРОЦЕССОВВ АТМОСФЕРЕ ГОРНЫХ ВЫРАБОТОК",
+      "authors": [
+        "С.В. Черданцев",
+        "П.А. Шлапаков",
+        "Е.А. Шлапаков",
+        "Г.А. Липина"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2020,
+          4,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2020.55.73.009",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "газодин",
+        "горных"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

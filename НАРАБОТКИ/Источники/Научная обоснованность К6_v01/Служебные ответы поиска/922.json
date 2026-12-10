@@ -1,0 +1,146 @@
+{
+  "IDFE": "922",
+  "name": "Генерация звуковых волн в газовом разряде",
+  "query": "Генерация звуковых волн в газовом разряде",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0059.195608c.0603",
+      "title": "О возможности создания термоядерных реакций в газовом разряде",
+      "authors": [
+        "I. Kurchatov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1956
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0059.195608c.0603",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газовом",
+        "разряде"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791916010032",
+      "title": "Затухание звуковых волн в пене",
+      "authors": [
+        "В. Т. Фаерман"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791916010032",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "звуковы"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0044.195105f.0070",
+      "title": "Визуализация пространственно-модулированных звуковых волн",
+      "authors": [
+        "S.N. Rzhevkin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1951,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0044.195105f.0070",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "звуковы"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2017.02.44130.1816",
+      "title": "Структура углеродных дендритов, полученных в газовом разряде атмосферного давления",
+      "authors": [
+        "М.П. Данилаев",
+        "Е.А. Богослов",
+        "Ю.Е. Польский",
+        "А.Р. Насыбуллин",
+        "М.С. Пудовкин",
+        "А.Р. Хадиев"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2017.02.44130.1816",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газовом",
+        "разряде"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/kvant20250105",
+      "title": "Неоднородность среды и преломление звуковых волн",
+      "authors": [
+        "Sergei Dmitrievich Varlamov"
+      ],
+      "journal": "Квант; Kvant",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.4213/kvant20250105",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "звуковы"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

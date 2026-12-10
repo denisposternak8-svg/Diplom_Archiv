@@ -1,0 +1,225 @@
+{
+  "IDFE": "17",
+  "name": "Гидростатическое давление",
+  "query": "hydrostatic pressure",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/s0140-6736(62)92529-1",
+      "title": "INTRAUTERINE HYDROSTATIC PRESSURE",
+      "authors": [
+        "E.A. Williams",
+        "R.C. Humphreys"
+      ],
+      "journal": "The Lancet",
+      "published": [
+        [
+          1962,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0140-6736(62)92529-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1962,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1962-06-01T00:00:00Z",
+            "timestamp": -239414400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hydrost",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31895/hcptbn.16.3-4.3",
+      "title": "High Hydrostatic pressure",
+      "authors": [
+        "Marko Škegro",
+        "Sven Karlović",
+        "Damir Ježek",
+        "Tomislav Bosiljkov",
+        "Mladen Brnčić",
+        "Marko Marelja",
+        "Filip Dujmić"
+      ],
+      "journal": "Hrvatski časopis za prehrambenu tehnologiju, biotehnologiju i nutricionizam",
+      "published": [
+        [
+          2021,
+          12,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.31895/hcptbn.16.3-4.3",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "hydrost",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/371383b0",
+      "title": "Crab hydrostatic pressure sensors",
+      "authors": [
+        "Peter J. Fraser",
+        "Alister G. Macdonald"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1994,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1038/371383b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/371383b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/371383b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1994,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1994-09-01T00:00:00Z",
+            "timestamp": 778377600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hydrost",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.4.1218",
+      "title": "Piezoelectricity under Hydrostatic Pressure",
+      "authors": [
+        "James W. F. Woo"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          1971,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.4.1218",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1971,
+                8,
+                15
+              ]
+            ],
+            "date-time": "1971-08-15T00:00:00Z",
+            "timestamp": 51062400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hydrost",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.2350947",
+      "title": "LITTLE STINKERS: Hydrostatic Pressure",
+      "authors": [],
+      "journal": "The Physics Teacher",
+      "published": [
+        [
+          1966,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.2350947",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/4/3/133/11722453/133_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "hydrost",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

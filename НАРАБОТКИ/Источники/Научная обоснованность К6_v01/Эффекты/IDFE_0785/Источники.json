@@ -1,0 +1,143 @@
+{
+  "IDFE": "785",
+  "name": "Светоэлектрический эффект (увлечение фотонами)",
+  "text": "Распространяющийся в полупроводнике свет действует на носители заряда,приводя их к переносу в направлении распространения света.Между контактом на лицевой стороне образца,через которую свет входит и контактом на противоположной стороне, где свет выходит из образца,возникает разность потенциалов, которая называется светоэлектрической или ЭДС фотонного увлечения.Hапример,в Ge,InSb,GaAS при комнатной температуре и при значении интенсивности падающего света I=10**5 Вт/см**2, получаемой от лазера C(O)2 с модулированной добротностью на длине волны 10,6 мкм наблюдалась разность потенциалов в направлении распространения света V=10**-3 В.",
+  "textInp": "Электромагнитное излучение. Видимое (свет). Лазерное. Интенсивность излучения (Вт/м**2).",
+  "textObj": "Полупроводник, например, Ge, InSb, GaAs и др.",
+  "textOut": "Электрическое поле. ЭДС фотонного увлечения (В).",
+  "query": "Светоэлектрический эффект (увлечение фотонами)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0045.195111h.0469",
+      "title": "Звёзды, образованные фотонами высокой энергии",
+      "authors": [
+        "G.I."
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1951,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0045.195111h.0469",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фотонам"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034576625120213",
+      "title": "Квантовое кулоновское увлечение куперовских пар",
+      "authors": [
+        "A. Latysev",
+        "A.G. Semenov",
+        "A.D. Zaikin"
+      ],
+      "journal": "Письма в Журнал экспериментальной и теоретической физики / JETP Letters (Journal of Experimental and Theoretical Physics Letters)",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034576625120213",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "увлечен"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0042.195010e.0313",
+      "title": "Доказательство рождения фотонами нейтральных мезонов",
+      "authors": [
+        "Yu. Khokhlov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1950,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0042.195010e.0313",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фотонам"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0005.192501e.0080",
+      "title": "Эффект Зеемана",
+      "authors": [
+        "S.E. Frish"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1925
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0005.192501e.0080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

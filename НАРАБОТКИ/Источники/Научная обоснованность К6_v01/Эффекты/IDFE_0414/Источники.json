@@ -1,0 +1,164 @@
+{
+  "IDFE": "414",
+  "name": "Влияние электрического поля на оптическую плотность растворов дихроичных красителей в нематических жидких кристаллах",
+  "text": "Электрическое поле с напряжением выше порогового значения, приложенное к нематическому жидкому кристаллу ( К), содержащему дихроичный краситель, увеличивает коэффициент пропускания света, поляризованного вдоль исходного направления директора К.",
+  "textInp": "Вход1: Электромагнитное излучение. Линейно-поляризованное.Видимое. Интенсивность излучения (Вт/м**2).Вход2: Электрическое поле. Электрическое напряжение (В).Увеличение.",
+  "textObj": "Heматический жидкий кристалл.",
+  "textOut": "Электромагнитное излучение. Видимое. Интенсивность излучения(Вт/м**2). Увеличение.",
+  "query": "Влияние электрического поля на оптическую плотность растворов дихроичных красителей в нематических жидких кристаллах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2022.01.51834.200",
+      "title": "Влияние электрического поля на водородоподобные состояния в кристаллах моноклинного дифосфида цинка",
+      "authors": [
+        "И.Г. Стамов",
+        "Д.В. Ткаченко"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2022.01.51834.200",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "кристал",
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453715070031",
+      "title": "Влияние электрического поля и температуры на структуру жидких кристаллов в присутствии углеродной нанотрубки",
+      "authors": [
+        "М. Е. Агельменев",
+        "З. М. Мулдахметов",
+        "С. М. Братухин",
+        "В. В. Поликарпов",
+        "Г. С. Бектасова"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453715070031",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидких",
+        "кристал",
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413070027",
+      "title": "Особенности диффузии света в нематических жидких кристаллах",
+      "authors": [
+        "Е. В. Аксенова",
+        "Д. И. Кокорин",
+        "В. П. Романов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413070027",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидких",
+        "кристал",
+        "нематич"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51790/2712-9942-2024-5-4-12",
+      "title": "Моделирование ориентационной термоупругости в нематических жидких кристаллах",
+      "authors": [
+        "И. В. Смолехо"
+      ],
+      "journal": "Успехи кибернетики / Russian Journal of Cybernetics",
+      "published": [
+        [
+          2024,
+          12,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.51790/2712-9942-2024-5-4-12",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидких",
+        "кристал",
+        "нематич"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2021.09.51294.24",
+      "title": "Влияние электрического поля на движущийся экситон в GaAs",
+      "authors": [
+        "Д.К. Логинов",
+        "П.А. Белов",
+        "И.Я. Герловин",
+        "И.В. Игнатьев"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2021.09.51294.24",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

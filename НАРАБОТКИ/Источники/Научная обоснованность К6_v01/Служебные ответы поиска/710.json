@@ -1,0 +1,143 @@
+{
+  "IDFE": "710",
+  "name": "Детонация",
+  "query": "Детонация",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0040364419020224",
+      "title": "Управляемая пузырьковая детонация",
+      "authors": [
+        "А. И. Сычев"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040364419020224",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "детонац"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0014.193406p.0825",
+      "title": "Горение и детонация в газах",
+      "authors": [
+        "P. Panyutin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1934
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0014.193406p.0825",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "детонац"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30826/ce26190111",
+      "title": "НИЗКОСКОРОСТНАЯ ДЕТОНАЦИЯ ВЗРЫВЧАТОГО ВЕЩЕСТВА ТАТБ",
+      "authors": [
+        ""
+      ],
+      "journal": "Gorenie i vzryv (Moskva) - Combustion and Explosion",
+      "published": [
+        [
+          2026,
+          2,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.30826/ce26190111",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "детонац"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565215010090",
+      "title": "Трехмерная ячеистая детонация в цилиндрических каналах",
+      "authors": [
+        "В. А. Левин",
+        "И. С. Мануйлович",
+        "В. В. Марков"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565215010090",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "детонац"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207401x14050136",
+      "title": "Детонация взрывного проппанта – гексогенсодержащего водонасыщенного песка",
+      "authors": [
+        "А. А. Сулимов",
+        "Б. С. Ермолаев",
+        "С. Б. Турунтаев",
+        "А. А. Борисов",
+        "М. К. Сукоян"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x14050136",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "детонац"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

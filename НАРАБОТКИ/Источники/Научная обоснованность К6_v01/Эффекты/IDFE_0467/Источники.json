@@ -1,0 +1,193 @@
+{
+  "IDFE": "467",
+  "name": "Зависимость обратного тормозного поглощения лазерного излу чения от электронной температуры",
+  "text": "При облучении лазерным излучением происходит поглощение этого излучения, которое характеризуется поглощательной способностью плазмы.Основной механизм поглощения - это сто лкновения электронов и ионов, которые характеризуются час тотой.По мере увеличения мощности излучения происходит уве личение электронной температуры и уменьшение частоты столк новений, что в свою очередь, приводит к уменьшению поглоща тельной способности плазмы.",
+  "textInp": "Температура (электронная)(К).Увеличение от 10**50 до 10**80 К.",
+  "textObj": "Газовая плазма.Плазменная корона, образованная лазерным облучением мишени.",
+  "textOut": "Поглощательная способность (величина безразмерная).Уменьше ние от 1 до 0.1.",
+  "query": "Зависимость обратного тормозного поглощения лазерного излу чения от электронной температуры",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s3034641x25100143",
+      "title": "ЗАВИСИМОСТЬ ОТ ВРЕМЕНИ ЭНЕРГИИ ЛАЗЕРНОГО ИЗЛУЧЕНИЯ, ПОГЛОЩЕННОГО ЗА СЧЕТ ОБРАТНОГО ТОРМОЗНОГО МЕХАНИЗМА В ПЛАЗМЕ ПРИ ПЛОСКОЙ, ЦИЛИНДРИЧЕСКОЙ И СФЕРИЧЕСКОЙ ГЕОМЕТРИЯХ РАЗЛЕТА",
+      "authors": [
+        "S. U. Gus&apos;kov"
+      ],
+      "journal": "Журнал экспериментальной и теоретической физики / Journal of Experimental and Theoretical Physics",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034641x25100143",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "лазерно",
+        "обратно",
+        "поглоще",
+        "тормозн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v25i2.418",
+      "title": "Зависимость характеристик фотоэлемента от температуры",
+      "authors": [
+        "Г. Гулямов",
+        "Г.Н. Мажидова",
+        "Ф.Р. Мухитдинова",
+        "Б.Т. Абдулазизов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2023,
+          6,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v25i2.418",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665124010058",
+      "title": "Зависимость микротвердости стекол от температуры",
+      "authors": [
+        "Юрий Станиславович Тверьянович"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665124010058",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0132-6651/article/viewFile/261831/240593",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/80207401x17040070",
+      "title": "Микроочаговая модель с учетом зависимости коэффициента эффективности поглощения лазерного импульса от температуры, \"Химическая физика\"",
+      "authors": [
+        "А.В. Каленский",
+        "А.А. Звеков",
+        "А.П. Никитин"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/80207401x17040070",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазерно",
+        "поглоще",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22353/physics.v29i518.1180",
+      "title": "Зависимость газодинамического явления от температуры и давления",
+      "authors": [
+        "Г. Шилагарди",
+        "П Түвшинтур",
+        "Т Отгончимэг",
+        "Д Улам-Оргих",
+        "С Мөнхцэцэг"
+      ],
+      "journal": "Физик сэтгүүл",
+      "published": [
+        [
+          2022,
+          10,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.22353/physics.v29i518.1180",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journal.num.edu.mn/physics/article/download/1180/1086",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                10,
+                13
+              ]
+            ],
+            "date-time": "2022-10-13T00:00:00Z",
+            "timestamp": 1665619200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

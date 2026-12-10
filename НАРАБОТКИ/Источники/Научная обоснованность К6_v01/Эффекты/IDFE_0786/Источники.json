@@ -1,0 +1,161 @@
+{
+  "IDFE": "786",
+  "name": "Ультразвуковое газовое распыление аморфных сплавов",
+  "text": "В данной технологии тонкая струя жидкого металла при высокой скорости сталкивается с газовой струей.Газ при этом выполняет двойную функцию:разделяет струю металла на отдельные капли и служит для них закалочной средой.Принципиальное отличие ультразвукового способа газового распыления состоит в том, что газовые струи являются пульситующими(частота пульсаций около 8*10**4 Гц).При этом предполагается,что под действием ультразвуковых импульсов отдельные капли жидкого металла вырываются из его струи.При использовании газообразного гелия (давление 8,1*10**6 Па),например,получен аморфный порошок из сплава Cu(60)Ir(40) c размером частиц меньше 5*10**-5 м.",
+  "textInp": "Вход1. Поток вещества. Газ. Давление (Па).Вход2. Упругие (акустические) волны. Ультразвук. Частота ко лебаний (Гц). Около 8*10**4 Гц.",
+  "textObj": "Тонкая струя жидкого металла, например, Cu(60)Ir(40) и др.",
+  "textOut": "Отношение площади свободной поверхности металла в порошке кобъему (м**-1). Увеличение.",
+  "query": "Ультразвуковое газовое распыление аморфных сплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0367676519100211",
+      "title": "Эффекты травления аморфных сплавов",
+      "authors": [
+        "И. Е. Пермякова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519100211",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0015323020070104",
+      "title": "Моно- и мультистадийная кристаллизация аморфных сплавов",
+      "authors": [
+        "С. В. Терехов"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0015323020070104",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2022.12.53761.141-22",
+      "title": "Преимущественное распыление при облучении сплавов газовыми кластерными ионами",
+      "authors": [
+        "В.С. Черныш",
+        "А.Е. Иешкин",
+        "Д.С. Киреев",
+        "Д.К. Миннебаев",
+        "Е.А. Скрылева",
+        "Б.Р. Сенатулин"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2022.12.53761.141-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "распыле",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14498/vsgtu298",
+      "title": "Влияние микролегирования на механические свойства аморфных сплавов",
+      "authors": [
+        "А П Семин",
+        "A P Semin",
+        "Александр Маркович Глезер",
+        "Aleksandr Markovich Glezer",
+        "В Е Громов",
+        "V E Gromov",
+        "С В Коновалов",
+        "S V Konovalov"
+      ],
+      "journal": "Вестник Самарского государственного технического университета. Серия Физико-математические науки; Vestnik Samarskogo Gosudarstvennogo Tekhnicheskogo Universiteta. Seriya \"Fiziko-Matematicheskie Nauki\"",
+      "published": [
+        [
+          2004
+        ]
+      ],
+      "url": "https://doi.org/10.14498/vsgtu298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1028096021110169",
+      "title": "Поверхность и структура аморфных сплавов после барической обработки",
+      "authors": [
+        "Е. Ю. Постнова",
+        "Г. Е. Абросимова",
+        "А. С. Аронин"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1028096021110169",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

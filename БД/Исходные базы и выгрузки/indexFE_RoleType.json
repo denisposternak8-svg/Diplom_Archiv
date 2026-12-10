@@ -1,0 +1,1762 @@
+[
+    {
+        "Id_Role":  1,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  2,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  3,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  4,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  5,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  6,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  7,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  8,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  9,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  10,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  11,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  12,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  13,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  14,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  20,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  21,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  22,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  23,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  24,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  25,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  26,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  27,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  28,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  29,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  30,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  31,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  32,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  33,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  34,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  35,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  36,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  37,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  38,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  39,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  40,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  41,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  42,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  43,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  44,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  45,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  46,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  47,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  48,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  49,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  50,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  51,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  52,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  53,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  54,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  55,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  56,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  57,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  58,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  59,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  60,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  61,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  62,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  63,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  64,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  65,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  66,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  67,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  68,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  69,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  70,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  71,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  72,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  73,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  74,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  75,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  76,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  77,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  78,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  79,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  80,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  81,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  82,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  83,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  84,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  85,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  86,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  87,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  88,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  89,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  90,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  91,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  92,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  93,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  94,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  95,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  96,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  97,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  98,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  99,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  100,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  101,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  102,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  103,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  104,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  105,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  106,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  107,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  108,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  109,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  110,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  111,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  112,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  113,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  114,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  115,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  116,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  117,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  118,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  119,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  120,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  121,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  122,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  123,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  124,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  125,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  126,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  127,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  128,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  129,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  130,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  131,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  132,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  133,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  134,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  135,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  136,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  137,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  138,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  139,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  140,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  141,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  142,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  143,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  144,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  145,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  146,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  147,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  148,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  149,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  150,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  151,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  152,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  153,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  154,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  155,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  156,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  157,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  158,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  159,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  160,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  161,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  162,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  163,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  164,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  165,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  166,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  167,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  168,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  169,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  170,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  171,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  172,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  173,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  174,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  175,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  176,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  177,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  178,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  179,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  180,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  181,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  182,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  183,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  184,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  185,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  186,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  187,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  188,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  189,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  190,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  336,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  337,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  338,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  339,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  400,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  401,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  402,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  403,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  404,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  405,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  406,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  407,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  408,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  409,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  410,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  411,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  412,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  413,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  414,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  415,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  416,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  417,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  418,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  419,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  420,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  421,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  422,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  423,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  424,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  425,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  426,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  427,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  428,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  429,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  430,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  431,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  432,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  433,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  434,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  435,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  436,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  437,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  438,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  439,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  440,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  441,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  442,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  443,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  444,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  445,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  446,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  447,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  448,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  449,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  450,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  451,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  452,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  453,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  454,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  455,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  456,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  457,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  458,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  460,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  461,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  462,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  463,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  464,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  465,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  466,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  467,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  468,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  469,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  470,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  471,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  472,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  473,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  474,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  475,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  476,
+        "RoleType":  "VF"
+    },
+    {
+        "Id_Role":  620,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  621,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  622,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  623,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  624,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  625,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  626,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  627,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  628,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  629,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  630,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  631,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  632,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  633,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  634,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  635,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  637,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  638,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  639,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  640,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  641,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  642,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  644,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  645,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  646,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  647,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  648,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  649,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  650,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  651,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  652,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  653,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  654,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  655,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  656,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  657,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  658,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  659,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  660,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  661,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  662,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  663,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  664,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  665,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  666,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  667,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  668,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  669,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  670,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  671,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  672,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  673,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  674,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  675,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  676,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  677,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  678,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  679,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  680,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  681,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  682,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  683,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  684,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  685,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  686,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  687,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  688,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  689,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  690,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  691,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  692,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  693,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  694,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  695,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  696,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  697,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  698,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  699,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  700,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  701,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  702,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  703,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  704,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  705,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  706,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  707,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  708,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  709,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  710,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  711,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  712,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  713,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  714,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  715,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  716,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  717,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  718,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  719,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  720,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  721,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  722,
+        "RoleType":  "V0"
+    },
+    {
+        "Id_Role":  723,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  724,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  725,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  726,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  727,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  728,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  729,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  730,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  731,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  732,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  733,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  734,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  735,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  736,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  737,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  738,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  739,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  740,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  741,
+        "RoleType":  "C"
+    },
+    {
+        "Id_Role":  742,
+        "RoleType":  "I"
+    },
+    {
+        "Id_Role":  743,
+        "RoleType":  "I"
+    },
+    {
+        "Id_Role":  744,
+        "RoleType":  "I"
+    },
+    {
+        "Id_Role":  745,
+        "RoleType":  "I"
+    },
+    {
+        "Id_Role":  746,
+        "RoleType":  "I"
+    },
+    {
+        "Id_Role":  747,
+        "RoleType":  "D"
+    },
+    {
+        "Id_Role":  748,
+        "RoleType":  "D"
+    },
+    {
+        "Id_Role":  749,
+        "RoleType":  "D"
+    },
+    {
+        "Id_Role":  750,
+        "RoleType":  "D"
+    },
+    {
+        "Id_Role":  751,
+        "RoleType":  "D"
+    },
+    {
+        "Id_Role":  752,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  753,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  754,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  755,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  756,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  757,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  758,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  759,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  760,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  761,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  762,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  763,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  764,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  765,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  766,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  767,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  768,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  769,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  770,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  771,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  772,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  773,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  774,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  775,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  776,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  777,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  778,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  779,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  780,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  781,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  782,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  783,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  784,
+        "RoleType":  "O"
+    },
+    {
+        "Id_Role":  785,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  786,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  787,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  788,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  789,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  790,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  791,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  792,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  793,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  794,
+        "RoleType":  "VR"
+    },
+    {
+        "Id_Role":  795,
+        "RoleType":  "O0"
+    },
+    {
+        "Id_Role":  796,
+        "RoleType":  "VR"
+    }
+]

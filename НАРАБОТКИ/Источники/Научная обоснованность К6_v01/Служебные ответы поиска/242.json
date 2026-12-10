@@ -1,0 +1,347 @@
+{
+  "IDFE": "242",
+  "name": "Акустооптическая рефракция",
+  "query": "acousto optic refraction",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0022-460x(76)90454-5",
+      "title": "Whole field measurements of acousto-optic refraction",
+      "authors": [
+        "J.A. Clark"
+      ],
+      "journal": "Journal of Sound and Vibration",
+      "published": [
+        [
+          1976,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-460x(76)90454-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1976,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1976-05-01T00:00:00Z",
+            "timestamp": 199756800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousto",
+        "optic",
+        "refract"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/1742-6596/2127/1/012039",
+      "title": "Acousto-optic devices using acoustic waves refraction",
+      "authors": [
+        "N V Polikarpova",
+        "I K Chizh"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "published": [
+        [
+          2021,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1742-6596/2127/1/012039",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1742-6596/2127/1/012039/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1742-6596/2127/1/012039/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1742-6596/2127/1/012039/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2021-11-01T00:00:00Z",
+            "timestamp": 1635724800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/3.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2021-11-01T00:00:00Z",
+            "timestamp": 1635724800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "acousto",
+        "optic",
+        "refract"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3103/s1062873811120173",
+      "title": "Effect of parametric refraction upon acousto-optic interaction",
+      "authors": [
+        "G. A. Knyazev",
+        "A. V. Mescheryakov",
+        "A. P. Sukhorukov"
+      ],
+      "journal": "Bulletin of the Russian Academy of Sciences: Physics",
+      "published": [
+        [
+          2011,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.3103/s1062873811120173",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.3103/S1062873811120173.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.3103/S1062873811120173.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2011-12-01T00:00:00Z",
+            "timestamp": 1322697600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2011-12-01T00:00:00Z",
+            "timestamp": 1322697600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousto",
+        "optic",
+        "refract"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/jqe.1974.1068358",
+      "title": "Acousto-optic nonlinearities in multifrequency acousto-optic diffraction",
+      "authors": [
+        "D. Hecht"
+      ],
+      "journal": "IEEE Journal of Quantum Electronics",
+      "published": [
+        [
+          1974,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1109/jqe.1974.1068358",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1974,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1974-09-01T00:00:00Z",
+            "timestamp": 147225600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1974,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1974-09-01T00:00:00Z",
+            "timestamp": 147225600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1974,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1974-09-01T00:00:00Z",
+            "timestamp": 147225600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousto",
+        "optic"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1140/epjd/e2018-90122-y",
+      "title": "Acousto-optic interaction in Raman–Nath acousto-optic diffraction",
+      "authors": [
+        "Weng Cuncheng",
+        "He Youwu"
+      ],
+      "journal": "The European Physical Journal D",
+      "published": [
+        [
+          2019,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1140/epjd/e2018-90122-y",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1140/epjd/e2018-90122-y.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1140/epjd/e2018-90122-y.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2019-01-01T00:00:00Z",
+            "timestamp": 1546300800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "acousto",
+        "optic"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

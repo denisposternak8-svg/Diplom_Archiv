@@ -1,0 +1,218 @@
+{
+  "IDFE": "15",
+  "name": "Тлеющий разряд",
+  "text": "Один из видов стационарного самостоятельного разряда в газах Происходит при низких давлениях (порядка сотых и десятых долей мм. рт. ст.). Характеризуется сравнительно малой плотностью тока на катоде (<10**2 А/см**2) и большим (порядка сотен В) катодным падением потенциала.",
+  "textInp": "Вход1: Электрическое поле. Постоянное. Разность потенциалов (В). Больше 100 В.Вход2: Давление (Па). Порядка 1.1-13 Па.",
+  "textObj": "Газ.",
+  "textOut": "Электрический ток. Сила электрического тока (А).",
+  "query": "glow discharge",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1063/1.1716769",
+      "title": "Directed Glow Discharge",
+      "authors": [
+        "Morris Liebson"
+      ],
+      "journal": "Review of Scientific Instruments",
+      "published": [
+        [
+          1959,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1716769",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/rsi/article-pdf/30/9/833/19041173/833_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "glow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1684369",
+      "title": "Glow Discharge Microphone",
+      "authors": [
+        "Wayne R. Babcock",
+        "Robert W. Hermsen"
+      ],
+      "journal": "Review of Scientific Instruments",
+      "published": [
+        [
+          1970,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1684369",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/rsi/article-pdf/41/11/1659/19260504/1659_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "glow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0079-6816(76)90002-2",
+      "title": "Glow discharge sputtering",
+      "authors": [
+        "W.D. Westwood"
+      ],
+      "journal": "Progress in Surface Science",
+      "published": [
+        [
+          1976,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0079-6816(76)90002-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1976,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1976-01-01T00:00:00Z",
+            "timestamp": 189302400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "glow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/pol.1981.230160104",
+      "title": "Glow discharge polymerization",
+      "authors": [
+        "H. Yasuda"
+      ],
+      "journal": "Journal of Polymer Science: Macromolecular Reviews",
+      "published": [
+        [
+          1981,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1002/pol.1981.230160104",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                3,
+                11
+              ]
+            ],
+            "date-time": "2003-03-11T00:00:00Z",
+            "timestamp": 1047340800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 8104,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "glow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0042-207x(67)90220-5",
+      "title": "Glow discharge pump",
+      "authors": [],
+      "journal": "Vacuum",
+      "published": [
+        [
+          1967,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0042-207x(67)90220-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1967,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1967-09-01T00:00:00Z",
+            "timestamp": -73699200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "glow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

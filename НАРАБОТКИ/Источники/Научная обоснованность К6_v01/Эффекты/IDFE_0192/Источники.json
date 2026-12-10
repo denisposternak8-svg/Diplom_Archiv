@@ -1,0 +1,215 @@
+{
+  "IDFE": "192",
+  "name": "Нагревание тел при деформации",
+  "text": "Свойство твердых тел необратимо превращать в теплоту механическую энергию, сообщенную телу в процессе его деформирования, определяется внутренним трением. Одним из проявлений внутреннего трения в твердых телах является упругий гистерезис. При циклическом повторении нагрузки и разгрузки тела диаграмма, изображающая напряжение как функцию деформации, дает петлю гистерезиса, площадь которой пропорциональна доле энергии упругости, перешедшей в теплоту.",
+  "textInp": "Относительная деформация (безразмерная величина). Увеличение.",
+  "textObj": "Твердое тело.",
+  "textOut": "Температура (К). Увеличение.",
+  "query": "deformation heating",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1115/1.1447934",
+      "title": "Ultrafast Deformation in Femtosecond Laser Heating",
+      "authors": [
+        "D. Y. Tzou",
+        "J. E. Beraun",
+        "J. K. Chen"
+      ],
+      "journal": "Journal of Heat Transfer",
+      "published": [
+        [
+          2001,
+          9,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1115/1.1447934",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://asmedigitalcollection.asme.org/heattransfer/article-pdf/124/2/284/5749423/284_1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "deforma",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2207/qjjws1943.60.592",
+      "title": "Deformation Simulation due to Flame Heating.",
+      "authors": [
+        "Toshiharu Nomoto"
+      ],
+      "journal": "Journal of the Japan Welding Society",
+      "published": [
+        [
+          1991
+        ]
+      ],
+      "url": "https://doi.org/10.2207/qjjws1943.60.592",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "deforma",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01282079",
+      "title": "Deformation features of ceramics during heating",
+      "authors": [
+        "G. A. Gogotsi",
+        "D. Yu. Ostrovoi"
+      ],
+      "journal": "Refractories",
+      "published": [
+        [
+          1992,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01282079",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01282079.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1992,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1992-01-01T00:00:00Z",
+            "timestamp": 694224000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "deforma",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.5957/jspd.160033",
+      "title": "Effect of Heating Spacing on Deformation Distribution of Line Heating Process",
+      "authors": [
+        "Xiaoshuang Han",
+        "Bo Zhou",
+        "Soon-Keat Tan"
+      ],
+      "journal": "Journal of Ship Production and Design",
+      "published": [
+        [
+          2019,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.5957/jspd.160033",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://onepetro.org/JSPD/article-pdf/35/01/1/2205221/sname-jspd-2019-35-1-1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "deforma",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0927-0256(96)00063-8",
+      "title": "Modelling adiabatic heating during high-speed deformation",
+      "authors": [
+        "W. Pantleon",
+        "D. Francke",
+        "P. Klimanek"
+      ],
+      "journal": "Computational Materials Science",
+      "published": [
+        [
+          1996,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0927-0256(96)00063-8",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1996,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1996-12-01T00:00:00Z",
+            "timestamp": 849398400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "deforma",
+        "heating"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

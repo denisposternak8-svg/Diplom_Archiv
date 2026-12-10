@@ -1,0 +1,147 @@
+{
+  "IDFE": "213",
+  "name": "Длинноволновый фотовольтаический эффект",
+  "query": "Длинноволновый фотовольтаический эффект",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0023476115020162",
+      "title": "Фотовольтаический эффект в органическом полупроводнике, управляемый полимерным сегнетоэлектриком",
+      "authors": [
+        "В. В. Лазарев",
+        "Л. М. Блинов",
+        "С. Г. Юдин",
+        "С. П. Палто"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023476115020162",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фотовол"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2019.11.48457.9190",
+      "title": "Противодействующий фотовольтаический эффект в верхней межгенераторной части трехпереходных GaInP/GaAs/Ge солнечных элементов",
+      "authors": [
+        "М.А. Минтаиров",
+        "В.В. Евстропов",
+        "С.А. Минтаиров",
+        "М.З. Шварц",
+        "Н.А. Калюжный"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2019.11.48457.9190",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "фотовол"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0424857020100035",
+      "title": "Устойчивый фотовольтаический эффект на обогащенном азотом нитриде углерода (CN\n            <sub/>\n            ), приготовленном методом реактивного магнетронного напыления",
+      "authors": [
+        "Дж. К. Байерс",
+        "К. Дэлуи",
+        "А. Пайере",
+        "О. А. Семенихин"
+      ],
+      "journal": "Электрохимия",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0424857020100035",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фотовол"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0544126913040030",
+      "title": "Фотовольтаический эффект в структуре на основе аморфного и нанопористого кремния, сформированной методом плазменно-иммерсионной ионной имплантации",
+      "authors": [
+        "А. В. Мяконьких",
+        "А. Е. Рогожин",
+        "К. В. Руденко",
+        "В. Ф. Лукичев"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0544126913040030",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фотовол"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

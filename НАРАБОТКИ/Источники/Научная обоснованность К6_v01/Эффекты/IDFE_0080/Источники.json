@@ -1,0 +1,195 @@
+{
+  "IDFE": "80",
+  "name": "Эффект Керра",
+  "text": "Под воздействием однородного электрического поля неко торые жидкости и аморфные твердые тела становятся анизот ропными. Вещество приобретает свойства одноосного кристал ла. Мерой возникающей оптической анизотропии являеется раз ность показателей преломления обыкновенного и необыкновен ного лучей. При прохождении света через анизотропное вещес тво наблюдается двойное лучепреломление.",
+  "textInp": "Вход 1.Электрическое поле.Однородное.Напряженность электри ческого поля (В/м). Вход 2.Электромагнитное излучение.Линейно-поляризованное. Монохроматическое.Видимое (свет).Длина волны (м).",
+  "textObj": "Оптически изотропное вещество (твердое тело, жидкость).",
+  "textOut": "Разность показателей преломления обыкновенного и необыкно венного лучей (величина безразмерная).",
+  "query": "Kerr effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1524/zpch.1996.194.part_1.132",
+      "title": "Dynamic Kerr Effect",
+      "authors": [
+        "F. Kremer"
+      ],
+      "journal": "Zeitschrift für Physikalische Chemie",
+      "published": [
+        [
+          1996,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1524/zpch.1996.194.part_1.132",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "kerr"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1364/on.12.10.000028",
+      "title": "The Kerr effect",
+      "authors": [
+        "Bruce A. Garetz"
+      ],
+      "journal": "Optics News",
+      "published": [
+        [
+          1986,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1364/on.12.10.000028",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "kerr"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/nphoton.2010.14",
+      "title": "Terahertz Kerr effect",
+      "authors": [
+        "Eric Freysz",
+        "Jérôme Degert"
+      ],
+      "journal": "Nature Photonics",
+      "published": [
+        [
+          2010,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1038/nphoton.2010.14",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/nphoton.2010.14.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/nphoton.2010.14.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2010-03-01T00:00:00Z",
+            "timestamp": 1267401600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "kerr"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3271520",
+      "title": "Terahertz Kerr effect",
+      "authors": [
+        "Matthias C. Hoffmann",
+        "Nathaniel C. Brandt",
+        "Harold Y. Hwang",
+        "Ka-Lo Yeh",
+        "Keith A. Nelson"
+      ],
+      "journal": "Applied Physics Letters",
+      "published": [
+        [
+          2009,
+          12,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3271520",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/apl/article-pdf/doi/10.1063/1.3271520/13129003/231105_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "kerr"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1143/jpsj.67.658",
+      "title": "Kerr Effect of Some New Organic Kerr Solutions",
+      "authors": [
+        "Krishnamurthy Rajagopal",
+        "Tetali A. Prasada Rao",
+        "Balasubramaniam Viswanathan"
+      ],
+      "journal": "Journal of the Physical Society of Japan",
+      "published": [
+        [
+          1998,
+          2,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1143/jpsj.67.658",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "kerr"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

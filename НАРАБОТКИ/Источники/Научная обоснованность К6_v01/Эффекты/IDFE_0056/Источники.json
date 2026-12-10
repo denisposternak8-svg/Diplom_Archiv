@@ -1,0 +1,277 @@
+{
+  "IDFE": "56",
+  "name": "Зависимость объема от температуры при изобарном процессе",
+  "text": "Объем данной массы идеального газа при постоянном давлении прямо пропорционален температуре. Зависимость выражается законом Гей-Люссака: V=V(0)*(1+t/273), где V - объем газа, t - температура в градусах Цельсия, V(0) - объем газа при t=0. Для реальных газов зависимость объема от температуры в изобарном процессе носит сложный характер и может быть получена из уравнения Ван-дер-Ваальса",
+  "textInp": "Температура (К).Увеличение от температуры конденсации до температуры ионизации.",
+  "textObj": "Газ при постоянном давлении.",
+  "textOut": "Объем (м**3).Увеличение.",
+  "query": "isobaric volume temperature",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/j.physb.2004.11.090",
+      "title": "Temperature dependence of elastic moduli and isobaric volume expansion of ionic solids",
+      "authors": [
+        "B.P. Singh",
+        "H. Chandra"
+      ],
+      "journal": "Physica B: Condensed Matter",
+      "published": [
+        [
+          2005,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.physb.2004.11.090",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2005,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2005-04-01T00:00:00Z",
+            "timestamp": 1112313600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "isobari",
+        "volume"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.physb.2007.01.010",
+      "title": "Analysis of temperature and isobaric volume expansion dependence of elastic moduli of solids",
+      "authors": [
+        "Ling-Ling Xing",
+        "Xue-Cheng Peng",
+        "Zheng-Hua Fang"
+      ],
+      "journal": "Physica B: Condensed Matter",
+      "published": [
+        [
+          2007,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.physb.2007.01.010",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2007,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2007-04-01T00:00:00Z",
+            "timestamp": 1175385600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "isobari",
+        "volume"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.jnoncrysol.2010.07.055",
+      "title": "Isobaric and isothermal glass transition of PMMA: pressure-volume-temperature experiments and modelling predictions",
+      "authors": [
+        "Luigi Grassia",
+        "Alberto D'Amore"
+      ],
+      "journal": "Journal of Non-Crystalline Solids",
+      "published": [
+        [
+          2011,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.jnoncrysol.2010.07.055",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2011-01-01T00:00:00Z",
+            "timestamp": 1293840000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2011-01-01T00:00:00Z",
+            "timestamp": 1293840000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "isobari",
+        "volume"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1023/a:1022565830645",
+      "title": "Isobaric vacancy formation volume in bcc 3He",
+      "authors": [
+        "V.V. Boiko",
+        "N.V. Zuev",
+        "N.E. Dyumin",
+        "V.N. Grigor'ev"
+      ],
+      "journal": "Journal of Low Temperature Physics",
+      "published": [
+        [
+          1998,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1023/a:1022565830645",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1023/A:1022565830645.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1023/A:1022565830645.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1998,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1998-12-01T00:00:00Z",
+            "timestamp": 912470400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1998,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1998-12-01T00:00:00Z",
+            "timestamp": 912470400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "isobari",
+        "volume"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1143/jpsj.50.1603",
+      "title": "Temperature Dependence of Isobaric T.D. Factor by Column",
+      "authors": [
+        "S. Acharyya",
+        "A. K. Das",
+        "P. Acharyya",
+        "S. K. Datta",
+        "I. L. Saha"
+      ],
+      "journal": "Journal of the Physical Society of Japan",
+      "published": [
+        [
+          1981,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1143/jpsj.50.1603",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "isobari"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

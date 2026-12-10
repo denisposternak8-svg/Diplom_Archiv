@@ -1,0 +1,166 @@
+{
+  "IDFE": "397",
+  "name": "Влияние радиационного воздействия на электрическое сопротивление сплавов",
+  "query": "Влияние радиационного воздействия на электрическое сопротивление сплавов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0040364420040080",
+      "title": "Влияние температуры нагрева на электрическое сопротивление пиролитического графита",
+      "authors": [
+        "А. В. Костановский",
+        "М. Г. Зеодинов",
+        "М. Е. Костановская",
+        "А. А. Пронкин"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364420040080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-07-2023-309",
+      "title": "Влияние фторопластов на удельное электрическое сопротивление газодиффузионных слоев",
+      "authors": [
+        "В.В. Марценюк"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-07-2023-309",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2021.08.51100.28-21",
+      "title": "Электрическое сопротивление и магнитная восприимчивость сплавов CoFeSiBNb + REM при высоких температурах",
+      "authors": [
+        "Б.А. Русанов",
+        "В.Е. Сидоров",
+        "В.А. Михайлов",
+        "P. Svec Sr.",
+        "D. Janickovic"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2021.08.51100.28-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "сплавов",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2023.07.55744.72-23",
+      "title": "Влияние радиационного воздействия на магнитные свойства пленок ферромагнетик/IrMn с обменным сдвигом",
+      "authors": [
+        "Д.О. Кривулин",
+        "И.Ю. Пашенькин",
+        "Р.В. Горев",
+        "П.А. Юнин",
+        "M.В. Сапожников",
+        "А.В. Грунин",
+        "С.А. Захарова",
+        "В.Н. Леонтьев"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2023.07.55744.72-23",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс",
+        "радиаци"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30906/mitom.2025.6.28-33",
+      "title": "Влияние алмазного выглаживания на сопротивление усталости легкосплавных бурильных труб из сплавов Д16Т и 1953Т1",
+      "authors": [
+        "О. В. Швецов",
+        "Б. С. Ермаков",
+        "С. Ю. Кондратьев"
+      ],
+      "journal": "Металловедение и термическая обработка металлов",
+      "published": [
+        [
+          2025,
+          9,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.30906/mitom.2025.6.28-33",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://mitom.folium.ru/index.php/mitom/article/viewFile/1976/933",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

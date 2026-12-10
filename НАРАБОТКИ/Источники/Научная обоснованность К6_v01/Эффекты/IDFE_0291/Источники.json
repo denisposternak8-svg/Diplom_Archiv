@@ -1,0 +1,220 @@
+{
+  "IDFE": "291",
+  "name": "Сверхпластичность",
+  "text": "При высоких гомологических температурах под влиянием напряжений, величина которых зависит от скорости деформа ции,металлы проявляют способность к большим пластическим деформациям без нарушения внутренней сущности.",
+  "textInp": "Скорость относительной деформации (с**-1).Изменение.От 10**-5 до 10**-1 с**-1.",
+  "textObj": "Металлы.",
+  "textOut": "Механическое напряжение (Па).Изменение.От 10**6 до 10**7 Па",
+  "query": "superplasticity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.2320/materia.38.429",
+      "title": "Another Superplasticity-Internal Stress Superplasticity.",
+      "authors": [
+        "Koichi Kitazono",
+        "Eiichi Sato"
+      ],
+      "journal": "Materia Japan",
+      "published": [
+        [
+          1999
+        ]
+      ],
+      "url": "https://doi.org/10.2320/materia.38.429",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "superpl"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0079-6425(76)90005-0",
+      "title": "Superplasticity",
+      "authors": [
+        "J.W. Edington",
+        "K.N. Melton",
+        "C.P. Cutler"
+      ],
+      "journal": "Progress in Materials Science",
+      "published": [
+        [
+          1976,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0079-6425(76)90005-0",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1976,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1976-01-01T00:00:00Z",
+            "timestamp": 189302400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "superpl"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf02743996",
+      "title": "Superplasticity",
+      "authors": [
+        "K Srinivasa Raghavan"
+      ],
+      "journal": "Bulletin of Materials Science",
+      "published": [
+        [
+          1984,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02743996",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02743996.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1984,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1984-09-01T00:00:00Z",
+            "timestamp": 462844800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "superpl"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1179/imr.1970.15.1.115",
+      "title": "Superplasticity",
+      "authors": [
+        "R. H. Johnson"
+      ],
+      "journal": "International Materials Reviews",
+      "published": [
+        [
+          1970,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1179/imr.1970.15.1.115",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "superpl"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/219224b0",
+      "title": "Superplasticity",
+      "authors": [
+        ""
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1968,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1038/219224b0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/219224b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/219224b0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1968-07-01T00:00:00Z",
+            "timestamp": -47433600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "superpl"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

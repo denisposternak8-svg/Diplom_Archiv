@@ -1,0 +1,273 @@
+{
+  "IDFE": "379",
+  "name": "Тепловая дефокусировка света",
+  "text": "При прохождении лазерного луча через исследуемое вещество происходит его дефокусировка. Эффект дефокусировки является следствием изменения показателя преломления, индуцированного тепловым нагревом среды лазерным лучом. Как показывает эксперимент, расходимость лазерного луча линейно растет с увеличением его мощности.",
+  "textInp": "Электромагнитное излучение. Линейно-поляризованное. ЛазерноеПоток излучения (Вт). Увеличение.",
+  "textObj": "Жидкость, газ, жидкий кристалл.",
+  "textOut": "Электромагнитное излучение. Угол расхождения (град). Увеличение.",
+  "query": "thermal defocusing",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1364/ol.19.000673",
+      "title": "Thermal-defocusing/scattering optical limiter",
+      "authors": [
+        "B. L. Justus",
+        "A. J. Campillo",
+        "A. L. Huston"
+      ],
+      "journal": "Optics Letters",
+      "published": [
+        [
+          1994,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1364/ol.19.000673",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1994,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1994-05-01T00:00:00Z",
+            "timestamp": 767750400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1994,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1994-05-01T00:00:00Z",
+            "timestamp": 767750400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "defocus"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1654587",
+      "title": "Thermal self-defocusing of laser beams",
+      "authors": [
+        "A.K. Ghatak",
+        "S.K. Sharma"
+      ],
+      "journal": "Applied Physics Letters",
+      "published": [
+        [
+          1973,
+          2,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1654587",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/apl/article-pdf/22/4/141/18427297/141_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "defocus"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1364/ol.32.002260",
+      "title": "Surface waves in defocusing thermal media",
+      "authors": [
+        "Yaroslav V. Kartashov",
+        "Fangwei Ye",
+        "Victor A. Vysloukh",
+        "Lluis Torner"
+      ],
+      "journal": "Optics Letters",
+      "published": [
+        [
+          2007,
+          7,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.1364/ol.32.002260",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2007,
+                7,
+                30
+              ]
+            ],
+            "date-time": "2007-07-30T00:00:00Z",
+            "timestamp": 1185753600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2007,
+                7,
+                30
+              ]
+            ],
+            "date-time": "2007-07-30T00:00:00Z",
+            "timestamp": 1185753600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "defocus"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0030-4018(69)90006-6",
+      "title": "Thermal defocusing of brief laser pulses",
+      "authors": [
+        "D.R. Skinner"
+      ],
+      "journal": "Optics Communications",
+      "published": [
+        [
+          1969,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0030-4018(69)90006-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1969-05-01T00:00:00Z",
+            "timestamp": -21168000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "defocus"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01057948",
+      "title": "Compensation of laser beam thermal defocusing",
+      "authors": [
+        "D. P. Krindach",
+        "V. S. Sidorin",
+        "V. N. Sokolov",
+        "A. P. Sukhorukov"
+      ],
+      "journal": "Radiophysics and Quantum Electronics",
+      "published": [
+        [
+          1989,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01057948",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01057948.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1989,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1989-05-01T00:00:00Z",
+            "timestamp": 609984000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "defocus"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

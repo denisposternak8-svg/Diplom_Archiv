@@ -1,0 +1,208 @@
+{
+  "IDFE": "84",
+  "name": "Вихревые токи (токи Фуко)",
+  "query": "eddy currents",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1119/1.4868926",
+      "title": "Eddy currents",
+      "authors": [
+        "Robert C. Hilborn"
+      ],
+      "journal": "The Physics Teacher",
+      "published": [
+        [
+          2014,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.4868926",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/52/4/197/10092407/197_2_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "current",
+        "eddy"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1049/ep.1967.0250",
+      "title": "Eddy Currents",
+      "authors": [
+        "E.R. Laithwaite"
+      ],
+      "journal": "Electronics and Power",
+      "published": [
+        [
+          1967
+        ]
+      ],
+      "url": "https://doi.org/10.1049/ep.1967.0250",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "current",
+        "eddy"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1111/j.1949-8594.1942.tb05553.x",
+      "title": "EDDY CURRENTS DEMONSTRATION",
+      "authors": [
+        "F. W. Moody"
+      ],
+      "journal": "School Science and Mathematics",
+      "published": [
+        [
+          1942,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1111/j.1949-8594.1942.tb05553.x",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fj.1949-8594.1942.tb05553.x",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                3,
+                17
+              ]
+            ],
+            "date-time": "2010-03-17T00:00:00Z",
+            "timestamp": 1268784000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 24912,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "current",
+        "eddy"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0016-0032(73)90167-1",
+      "title": "A.C.-induced Eddy currents",
+      "authors": [
+        "D. Schieber"
+      ],
+      "journal": "Journal of the Franklin Institute",
+      "published": [
+        [
+          1973,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0016-0032(73)90167-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1973-03-01T00:00:00Z",
+            "timestamp": 99792000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "current",
+        "eddy"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0029-1021(76)90042-6",
+      "title": "Eddy currents made simple",
+      "authors": [],
+      "journal": "Non-Destructive Testing",
+      "published": [
+        [
+          1976,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0029-1021(76)90042-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1976,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1976-02-01T00:00:00Z",
+            "timestamp": 191980800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "current",
+        "eddy"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

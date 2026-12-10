@@ -1,0 +1,167 @@
+{
+  "IDFE": "345",
+  "name": "Изменение температуры жидких кристаллов при добавлении изо меров",
+  "text": "Добавление к жидким холестерическим кристаллам различ ных изомеров приводит к изменению их температуры.",
+  "textInp": "Молярная концентрация изомера (моль/м**3).",
+  "textObj": "Холестерический жидкий кристалл.",
+  "textOut": "Температура (К).Изменение.",
+  "query": "Изменение температуры жидких кристаллов при добавлении изо меров",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044453713060332",
+      "title": "Изменение оптических свойств сверхтонких пленок жидких кристаллов при фазовом переходе",
+      "authors": [
+        "В. Б. Зайцев",
+        "Н. Л. Левшин",
+        "С. В. Хлыбов",
+        "С. Г. Юдин"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453713060332",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидких",
+        "изменен",
+        "кристал"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352813010216",
+      "title": "Изменение оптических и электрофизических свойств ленгмюровских пленок жидких кристаллов при сегнетоэлектрическом фазовом переходе",
+      "authors": [
+        "В. Б. Зайцев",
+        "Н. Л. Левшин",
+        "С. В. Хлыбов",
+        "С. Г. Юдин"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования.",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352813010216",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидких",
+        "изменен",
+        "кристал"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2019.20.48391.17944",
+      "title": "Изменение температуры Дебая при аморфизации однокомпонентного вещества",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.20.48391.17944",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25633/etn.2024.02.07",
+      "title": "ИЗМЕНЕНИЕ МИКРОБИОЛОГИЧЕСКОЙ ОБСЕМЕНЕННОСТИ ЙОГУРТА КЛАССИЧЕСКОГО ПРИ ДОБАВЛЕНИИ LAURUS NOBILIS L.",
+      "authors": [
+        "Л.А. Минченко",
+        "Е.А. Скороходов",
+        "М.Е. Спивак",
+        "Л.В. Андреенко",
+        "И.А. Бочкова",
+        "Е.В. Гагарина"
+      ],
+      "journal": "Естественные и технические науки",
+      "published": [
+        [
+          2024,
+          3,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.25633/etn.2024.02.07",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "добавле",
+        "изменен"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26297/0579-3009.2024.4.3",
+      "title": "ИЗМЕНЕНИЕ ФИЗИКО-ХИМИЧЕСКИХ ПОКАЗАТЕЛЕЙ НИЗКОЖИРНОГО МОЛОЧНОГО СЫРЬЯ ПРИ ДОБАВЛЕНИИ СОЛЕЙ МАРГАНЦА",
+      "authors": [
+        "А.Л. НОВОКШАНОВА",
+        "А.А. АБАБКОВА",
+        "О.В. ОКСЕНЕНКО",
+        "К.Б. СУХАРЕВ"
+      ],
+      "journal": "Известия вузов. Пищевая технология",
+      "published": [
+        [
+          2024,
+          12,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.26297/0579-3009.2024.4.3",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "добавле",
+        "изменен"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

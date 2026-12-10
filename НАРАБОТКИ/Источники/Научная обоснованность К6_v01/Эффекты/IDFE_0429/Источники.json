@@ -1,0 +1,270 @@
+{
+  "IDFE": "429",
+  "name": "Гидравлический удар",
+  "text": "Резкое повышение давления в трубопроводе с движущейся жидкостью, возникающее при быстром перекрытии запорных устройств, которое распространяется по трубопроводу в виде упругой волны. Увеличение давления прямо пропорционально изменению скорости.",
+  "textInp": "Скорость (м/с). Быстрое изменение.",
+  "textObj": "Жидкость, текущая по трубопроводу.",
+  "textOut": "Давление (Па). Резкое увеличение.",
+  "query": "water hammer",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1111/j.1559-3584.1909.tb04490.x",
+      "title": "WATER HAMMER",
+      "authors": [],
+      "journal": "Journal of the American Society for Naval Engineers",
+      "published": [
+        [
+          1909,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1111/j.1559-3584.1909.tb04490.x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2009,
+                3,
+                18
+              ]
+            ],
+            "date-time": "2009-03-18T00:00:00Z",
+            "timestamp": 1237334400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 36570,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hammer",
+        "water"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3126/jacem.v8i2.55949",
+      "title": "Water Hammer",
+      "authors": [
+        "Bharat Raj Pandey"
+      ],
+      "journal": "Journal of Advanced College of Engineering and Management",
+      "published": [
+        [
+          2023,
+          6,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.3126/jacem.v8i2.55949",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nepjol.info/index.php/JACEM/article/download/55949/41815",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "hammer",
+        "water"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/j.1551-8833.1945.tb17459.x",
+      "title": "Water Hammer",
+      "authors": [
+        "J. C. Stevens"
+      ],
+      "journal": "Journal AWWA",
+      "published": [
+        [
+          1945,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1002/j.1551-8833.1945.tb17459.x",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fj.1551-8833.1945.tb17459.x",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1945,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1945-01-01T00:00:00Z",
+            "timestamp": -788918400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hammer",
+        "water"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/j.1551-8833.1951.tb19075.x",
+      "title": "Water Hammer Control",
+      "authors": [
+        "S. Logan Kerr"
+      ],
+      "journal": "Journal AWWA",
+      "published": [
+        [
+          1951,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1002/j.1551-8833.1951.tb19075.x",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fj.1551-8833.1951.tb19075.x",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1951,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1951-12-01T00:00:00Z",
+            "timestamp": -570758400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hammer",
+        "water"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/1811495a0",
+      "title": "Water-Hammer Analysis",
+      "authors": [
+        "T. M. CHARLTON"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1958,
+          5,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.1038/1811495a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/1811495a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/1811495a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1958,
+                5,
+                31
+              ]
+            ],
+            "date-time": "1958-05-31T00:00:00Z",
+            "timestamp": -365731200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1958,
+                5,
+                31
+              ]
+            ],
+            "date-time": "1958-05-31T00:00:00Z",
+            "timestamp": -365731200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hammer",
+        "water"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

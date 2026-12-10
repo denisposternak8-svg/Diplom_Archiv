@@ -1,0 +1,143 @@
+{
+  "IDFE": "975",
+  "name": "Получение интенсивных кластерных пучков",
+  "query": "Получение интенсивных кластерных пучков",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0177.200709b.0953",
+      "title": "Фемтосекундное возбуждение кластерных пучков",
+      "authors": [
+        "Владимир П. Крайнов",
+        "Борис М. Смирнов",
+        "Михаил Б. Смирнов"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          2007
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0177.200709b.0953",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кластер",
+        "пучков"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0023.194001e.0074",
+      "title": "Условия получения интенсивных ионных пучков",
+      "authors": [
+        "N.S. Khlebnikov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1940
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0023.194001e.0074",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "интенси",
+        "получен",
+        "пучков"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676514100044",
+      "title": "Резонансное возбуждение интенсивных акустических пучков в кристаллах различных сингоний",
+      "authors": [
+        "Д. А. Бессонов",
+        "В. И. Альшиц",
+        "В. Н. Любимов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514100044",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "интенси",
+        "пучков"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0056.195506d.0215",
+      "title": "Влияние объёмного заряда при распространении интенсивных пучков заряженных частиц",
+      "authors": [
+        "M.D. Gabovich"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1955
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0056.195506d.0215",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "интенси",
+        "пучков"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18500/0869-6632-2012-20-5-112-120",
+      "title": "МАГНИТНАЯ ФОКУСИРУЮЩАЯ СИСТЕМА ИНТЕНСИВНЫХ ЭЛЕКТРОННЫХ ПУЧКОВ ДЛЯ КЛИНОТРОНОВ СУБМИЛЛИМЕТРОВОГО ДИАПАЗОНА",
+      "authors": [],
+      "journal": "Applied nonlinear dynamics. Izvestiya VUZ",
+      "published": [
+        [
+          2012
+        ]
+      ],
+      "url": "https://doi.org/10.18500/0869-6632-2012-20-5-112-120",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "интенси",
+        "пучков"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

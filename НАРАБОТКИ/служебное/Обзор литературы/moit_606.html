@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  
+    <meta charset="UTF-8">
+    <!--    <meta name="viewport" content="user-scalable=no, width=device-width, initial-scale=1, maximum-scale=1, minimal-ui" />-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="copyright" content="moitvivt.ru">
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(87351421, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/87351421" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+    <title>МЕТОД АНАЛИЗА ИННОВАЦИОННЫХ ТЕНДЕНЦИЙ НА ОСНОВЕ ДАННЫХ ПАТЕНТНОГО МАССИВА</title>
+
+    <link href="/assets/caa37650/css/bootstrap.css" rel="stylesheet">
+<link href="/css/style.css?v1.34" rel="stylesheet">
+<link href="/css/plugins/font-awesome.min.css?v=0.22" rel="stylesheet">
+</head>
+
+<body>
+                         <div class="dangen-lable"  style="background: #f9fbc1;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="dangen-lable__container">
+                            <span class="dangen-lable__icon">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M14 25.6667C7.55672 25.6667 2.33337 20.4434 2.33337 14C2.33337 7.55672 7.55672 2.33337 14 2.33337C20.4434 2.33337 25.6667 7.55672 25.6667 14C25.6667 20.4434 20.4434 25.6667 14 25.6667ZM12.8334 8.16671V15.1667H15.1667V8.16671H12.8334ZM14 19.8334C13.1946 19.8334 12.5417 19.1805 12.5417 18.375C12.5417 17.5696 13.1946 16.9167 14 16.9167C14.8055 16.9167 15.4584 17.5696 15.4584 18.375C15.4584 19.1805 14.8055 19.8334 14 19.8334Z"
+                                    fill="#721C24" />
+                                </svg>
+                            </span>
+                            <span class="dangen-lable__content">Работая с сайтом, я даю свое согласие на использование файлов cookie. Это необходимо для
+            нормального функционирования сайта, показа целевой рекламы и анализа трафика.
+            Статистика использования сайта обрабатывается системой Яндекс.Метрика</span>
+                            <div class="dangen-lable__btn btn-small btn-green mt-2 mr-2" id="btn_cookie" style="cursor: pointer">Принять</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+                 
+    
+    <header class="header">
+        <div class="container">
+            <div class="row align-items-end">
+                <div class="col-xl-10 col-lg-9 col-md-12">
+                    <div class="header__left">
+                        <a class="header__left-logo" href="http://moitvivt.ru/"><img src="/images/logo.svg" alt="" /></a>
+                        <div class="header__left-name"><span class="name-top">Научный журнал Моделирование, оптимизация и информационные технологии</span><span class="name-bottom">The scientific journal Modeling, Optimization and Information Technology</span></div>
+                        <div class="header__menu-mobile">
+                                             <a href="/en/journal/article?id=606&amp;class=country-mobile"><img src="/images/icon/uk.svg" alt="" /></a>             
+                            <a class="lk-mobile" href="/lk"> <img src="/images/icon/user.svg" alt="" /></a>
+                                                          
+                            <div class="burger-mobile article-card" data-order="2">
+                                <div class="burger-mobile__item"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-2 col-lg-3">
+                    <div class="header__right">
+                        <div class="header__right-title">cетевое издание <br /> issn 2310-6018</div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-xl-10 col-lg-12 col-md-12">
+                    <div class="header__nav">
+                        <!-- <div class="header__nav-menu article-card" data-order="2">
+                            <div class="burger"> </div>
+                        </div> -->
+                        <a class="header__nav-item" href="http://moitvivt.ru/">Главная</a>
+                        <a class="header__nav-item" href="/about">О журнале                        <a class="header__nav-item" href="/journal">Текущий выпуск </a>
+                        <a class="header__nav-item" href="/archive">Архив</a>
+                        <a class="header__nav-item" href="/authors-guide">Авторам</a>
+                        <a class="header__nav-item" href="/editorial-board">Редакционная коллегия</a>
+                         
+                            <div class="header__nav-left"><span class="age">12+</span>
+                                <a href="/en/journal/article?id=606&amp;class=country"><img src="/images/icon/uk.svg" alt="" /></a>                                
+                                <a class="lk" href="/lk" tooltip="Войти в личный кабинет" flow="down"> <img src="/images/icon/user.svg" alt="" /></a>
+                          
+                     
+                                
+                                
+                            </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-xl-10 col-lg-9">
+                    <div class="header__search">
+                        <form id="w0" class="" action="/journal/search" method="get" style="">                        <button class="icon-search" type="submit"> <img src="/images/icon/search.svg" alt="" /></button>
+                                                 <input type="text" class="form-control" name="text" required="required">
+                        
+                        </form>
+                    </div>
+                </div>
+                <div class="col-xl-2 col-lg-3">
+                                        <div class="header__article"><a class="btn-header" href="/lk/articles">отправить<br />статью 
+                             </a></div>
+                                    </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="popup" data-order="2">
+        <div class="popup-inner">
+            <div class="popup-content">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="menu-header">
+                                <div class="menu-header__logo"><img src="/images/logo.svg" alt="http://moitvivt.ru/" /></div>
+                                <div class="menu-header__close">
+                                    <div class="popup-cross"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-list">
+                        <div class="row">
+                            <div class="col-xl-6 col-lg-6 col-md-12">
+                                <a class="menu-list__item" href="/editorial-board/editor-in-chief">Главный редактор</a>
+                                <a class="menu-list__item" href="/about">О журнале</a>
+                                <a class="menu-list__item" href="/authors-guide">Авторам</a></div>
+                            <div class="col-xl-6 col-lg-6 col-md-12"><a class="menu-list__item" href="/journal">Текущий выпуск </a>
+                                <a class="menu-list__item" href="/editorial-board">Редакционная коллегия</a>
+                                <a class="menu-list__item" href="/archive">Архив</a></div>
+<!--                                <a class="menu-list__item" href="/journal/metadata">Метаданные статей за 2 года</a>-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+                    </div>
+    
+<div class="wrapper">
+    <section class="article">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-xl-9 col-lg-9">
+
+
+
+                    <h1 class="article-caption"><strong>
+                                                            <h3><strong>МЕТОД АНАЛИЗА ИННОВАЦИОННЫХ ТЕНДЕНЦИЙ НА ОСНОВЕ ДАННЫХ ПАТЕНТНОГО МАССИВА</strong></h3>
+                                                    </strong></h1>
+                    <div class="article__id">
+                                                            <span class="name"> Фоменкова М.А.,&nbsp; </span> 
+                                                                        <span class="name"> Коробкин Д.М.,&nbsp; </span> 
+                                                                        <span class="name"> Фоменков С.А.,&nbsp; </span> 
+                                                                        <span class="name"> Колесников С.Г.&nbsp; </span> 
+                                    
+                    </div>
+                    <div class="article__udk">
+                        <p><strong>УДК 004.83<br/>DOI: 10.26102/2310-6018/2019.25.2.018</strong></p>
+                    </div>
+                                             
+                    <div class="article__tabs">
+                        <ul class="tabs">
+                            <li class="active" rel="tab1">Аннотация</li>
+                            <li rel="tab2">Список литературы</li>
+                            <li rel="tab3">Об авторах</li>
+                        </ul>
+                        <div class="tab_container">
+                            <div class="d_active tab_drawer_heading" rel="tab1"></div>
+                            <div class="tab_content" id="tab1">
+                                                                <p style="text-align: justify">Развитие методов обработки естественного языка позволило использовать
+структуры SAO (Subject-Action-Object, Субъект-Действие-Объект) в качестве мощного
+инструмента для выявления связанных понятий в текстовых данных. В данной статье
+представлен метод анализа инновационных тенденций посредством детектирования и
+анализа патентной активности, выявления новых технологических возможностей,
+ключевых современных технологии и изобретений на основе извлеченных из патентного
+массива SAO структур. Был разработан пятиэтапный алгоритм подбора патентов,
+выделения SAO структур, их расширения, кластеризации, а также построения
+технологических карт. Данные карты визуализируют развитие подклассов патентов,
+выявленных посредством кластерного анализа, и технологий с течением времени.
+Помимо выявления технологических возможностей описанный подход может быть
+применен для построения карт для изучения тенденций развития конкурентов. В
+отличие от карты трендов, разработанной с использованием патентов всех
+заявителей, эта карта конкурентов ограничивает свое внимание одной организацией.
+Карта для каждой компании визуализирует акцент развития технологий в компании,
+позволяя проводить сравнительный анализ между компаниями. На основе этой карты
+компания может определить конкурентов, обладающих дополнительными
+технологиями, и понять технологические преимущества и недостатки целевой
+области.</p>
+                                
+                            </div>
+                            <div class="tab_drawer_heading" rel="tab2"> </div>
+                            <div class="tab_content" id="tab2" style="word-wrap: break-word;" >
+                                                                            <p>1. Фоменкова М.А., Коробкин Д.М., Кравец А.Г., Фоменков С.А. Методика
+идентификации SАО структур. Математические методы в технике и
+технологиях - ММТТ. 2017. Т. 5. С. 85-88.
+</p>
+                                        
+                                                                                    <p>2. Lee, J., Kim, C., &amp; Shin, J. (2017). Technology opportunity discovery to R&amp;D
+planning: Key technological performance analysis. Technological Forecasting
+and Social Change, 119, 53–63.
+</p>
+                                        
+                                                                                    <p>3. Lee, J., Kim, C., &amp; Shin, J. (2017). Technology opportunity Guo, J., Wang, X., Li, Q., &amp; Zhu, D. (2016). Subject–action–object-based
+morphology analysis for determining the direction of technological change.
+Technological Forecasting and Social Change, 105, 27–40.
+</p>
+                                        
+                                                                                    <p>4. Moehrle, M. G., Walter, L., Geritz, A., &amp; Muller, S. (2005). Patent-based
+inventor profiles as a basis for human resource decisions in research and
+development. R&amp;D Management, 35(5), 513–524. No, H. J., &amp; Lim, H.
+(2009). Exploration of nanobiotechnologies using patent data. The Journal of
+Intellectual Property, 4(3), 109–129.
+</p>
+                                        
+                                                                                    <p>5. Park, H., Yoon, J., &amp; Kim, K. (2011). Identifying patent infringement using
+SAO based semantic technological similarities. Scientometrics, 90(2), 515–
+529.</p>
+                                        
+                                                                                    <p>6. Wang, X., Wang, Z., Huang, Y., Liu, Y., Zhang, J., Heng, X., et al. (2017).
+Identifying R&amp;D partners through subject–action–object semantic analysis in
+a problem &amp; solution pattern. Technology Analysis &amp; Strategic Management,
+29, 1–14.
+</p>
+                                        
+                                                                                    <p>7. Wich, Y., Warschat, J., Spath, D., Ardilio, A., König-Urban, K., &amp; Uhlmann,
+E. (2013, July). Using a text mining tool for patent analyses: Development of a new method for the repairing of gas turbines. In 2013 Proceedings of
+PICMET’13 Technology Management in the IT-Driven Services (PICMET)
+(pp. 1010–1016). IEEE.</p>
+                                        
+                                                                                    <p>8. Yoon, J., &amp; Kim, K. (2011b). Identifying rapidly evolving technological trends
+for R&amp;D planning using SAO-based semantic patent networks.
+Scientometrics, 88(1), 213–228.
+</p>
+                                        
+                                                                                    <p>9. Zhang, Y., Zhou, X., Porter, A. L., &amp; Gomila, J. M. V. (2014). How to combine
+term clumping and technology roadmapping for newly emerging science &amp;
+technology competitive intelligence: “Problem &amp; solution” pattern based
+semantic TRIZ tool and case study. Scientometrics, 101(2), 1375–1389.</p>
+                                        
+                                                                                    <p>10. Yoon, J., &amp; Kim, K. (2012a). Detecting signals of new technological
+opportunities using semantic patent analysis and outlier detection.
+Scientometrics, 90(2), 445–461.</p>
+                                        
+                                                                                    <p>11. Yoon, B., Park, I., &amp;Coh, B. Y. (2014). Exploring technological opportunities
+by linking technology and products: Application of morphology analysis and
+text mining. Technological Forecasting and Social Change, 86, 287–303.</p>
+                                        
+                                                                                    <p>12. Коробкин Д.М., Гордеев Н.А., Фоменков С.А., Дыков М.А. Метод
+выявления патентных трендов на основе описаний технических функций.
+Известия Волгоградского государственного технического университета.
+2018. № 5 (215). С. 56-60.
+</p>
+                                        
+                                                                                    <p>13. Korobkin D.M., Fomenkov S.A., Kolesnikov S.G., Al&#039;-Hadsha F.A.H.
+Sintezianalizfizicheskihprincipovdejstviyatekhnicheskihsistem s
+ispol&#039;zovaniemsetej Petri.
+IzvestiyaVolgogradskogogosudarstvennogotekhnicheskogouniversiteta.
+2018. № 8 (218). S. 83-88.</p>
+                                        
+                                        
+                            </div>
+                            <div class="tab_drawer_heading" rel="tab3"></div>
+                            <div class="tab_content" id="tab3">
+                                                                            <div class="tab-item-author">
+                                                <p> <strong>Фоменкова Марина Александровна</strong><br/>                                                     <br>Email: mfa92@yandex.ru                                                </p>
+                                                <p>
+                                                                                                                                                                                                                                                                </p>
+                                                <p>Волгоградский государственный технический университет <br></p>
+                                                Волгоград, Российская Федерация</p>
+                                            </div>
+
+                                            <p> 
+
+                                            
+                                                                                        <div class="tab-item-author">
+                                                <p> <strong>Коробкин Дмитрий Михайлович</strong><br/>кандидат технических наук                                                     <br>Email: dkorobkin80@mail.ru                                                </p>
+                                                <p>
+                                                                                                                                                                                                                                                                </p>
+                                                <p>Волгоградский государственный технический университет <br></p>
+                                                Волгоград, Российская Федерация</p>
+                                            </div>
+
+                                            <p> 
+
+                                            
+                                                                                        <div class="tab-item-author">
+                                                <p> <strong>Фоменков Сергей Алексеевич</strong><br/>доктор технических наук                                                     <br>Email: saf550@yandex.ru                                                </p>
+                                                <p>
+                                                                                                                                                                                                                                                                </p>
+                                                <p>Волгоградский государственный технический университет <br></p>
+                                                Волгоград, Российская Федерация</p>
+                                            </div>
+
+                                            <p> 
+
+                                            
+                                                                                        <div class="tab-item-author">
+                                                <p> <strong>Колесников Сергей Григорьевич</strong><br/>                                                     <br>Email: sk375@bk.ru                                                </p>
+                                                <p>
+                                                                                                                                                                                                                                                                </p>
+                                                <p>Волгоградский государственный технический университет <br></p>
+                                                Волгоград, Российская Федерация</p>
+                                            </div>
+
+                                            <p> 
+
+                                            
+                                                                        </div>
+                        </div>
+                    </div>
+
+
+
+
+
+<div class="article__article">
+                        <article>
+                            <p style="text-align: justify"><strong> Ключевые слова:</strong> 
+                                технологические возможности, обработка естественного текста, sао, патенты                          
+                        </p>
+                        
+                                                                                              
+                                                        
+                     
+                        
+                        </article>
+                    </div>
+
+                    <div class="article__article">
+                        <article>
+                            <p style="text-align: justify"><strong> Для цитирования:</strong> 
+                                                            Фоменкова М.А., Коробкин Д.М., Фоменков С.А., Колесников С.Г. МЕТОД АНАЛИЗА ИННОВАЦИОННЫХ ТЕНДЕНЦИЙ НА ОСНОВЕ ДАННЫХ ПАТЕНТНОГО МАССИВА. Моделирование, оптимизация и информационные технологии. 2019;7(2). URL: https://moit.vivt.ru/wp-content/uploads/2019/05/FomenkovaSoavtori_2_19_1.pdf DOI: 10.26102/2310-6018/2019.25.2.018                                     
+                                                        </p>
+                       
+                          <span class="name"> © Фоменкова М.А., Коробкин Д.М., Фоменков С.А., Колесников С.Г.   Статья опубликована на условиях лицензии <a href="https://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NS 4.0)</a></span> 
+                        </article>
+                    </div>
+                    <div class="article__icon"><span class="article__icon-eye"><svg width="30" height="22" viewBox="0 0 30 22" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.198692 10.1294C3.46035 3.3911 8.39068 0 15 0C21.6128 0 26.5397 3.3911 29.8013 10.1328C29.9321 10.4045 30 10.7012 30 11.0017C30 11.3021 29.9321 11.5989 29.8013 11.8706C26.5397 18.6089 21.6093 22 15 22C8.38724 22 3.46035 18.6089 0.198692 11.8672C-0.0662308 11.3206 -0.0662308 10.6862 0.198692 10.1294ZM15 19.5706C20.5496 19.5706 24.6129 16.8104 27.4789 11C24.6129 5.18957 20.5496 2.42945 15 2.42945C9.45038 2.42945 5.38707 5.18957 2.52107 11C5.38363 16.8104 9.44694 19.5706 15 19.5706ZM15.1376 5.06135C18.4819 5.06135 21.193 7.72025 21.193 11C21.193 14.2798 18.4819 16.9387 15.1376 16.9387C11.7934 16.9387 9.08224 14.2798 9.08224 11C9.08224 7.72025 11.7934 5.06135 15.1376 5.06135ZM15.1376 14.7791C17.2673 14.7791 18.9911 13.0887 18.9911 11C18.9911 8.91135 17.2673 7.22086 15.1376 7.22086C13.0079 7.22086 11.2842 8.91135 11.2842 11C11.2842 13.0887 13.0079 14.7791 15.1376 14.7791Z" fill="#0047FF"></path></svg>
+                            <span class="number">1200</span></span>
+                    </div>
+                                            <div class="article__next">
+                            <p><a href="/journal/pdf?id=606" >Полный текст статьи в PDF</a></p>
+                           <p> <a href="/journal/jats?id=606">Скачать JATS XML</a></p>
+
+                        </div>
+                                                                   <p>Опубликована 30.06.2019</p>
+                       
+                                             
+                </div>
+                <div class="col-xl-3 col-lg-3">
+                    <div class="sidebar-nav">
+
+                        <div class="sidebar-nav">
+                            <a class="sidebar-nav__item" href="/journal">Текущий выпуск</a>
+                            <a class="sidebar-nav__item" href="/archive">предыдущие выпуски</a>
+                            <a class="sidebar-nav__item" href="/journal/all">все публикации</a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+</div>
+
+
+
+    <footer class="footer">
+        <div class="footer__top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-3 col-lg-5 col-md-6 col-sm-6 col-xs-12">
+                        <div class="footer__top-logo"><img src="/images/logo-footer.svg" alt="" /></div>
+                        <div class="footer__top-adress">
+                                                     <span class="info-adress">394043, г. Воронеж, <br /> ул. Ленина, 73а</span>
+                                                    
+                        
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-7 col-md-6 col-sm-6 col-xs-12">
+                        <div class="flex-order">
+                            <div class="footer__top-icon">
+                                
+                            </div>
+                            <div class="footer__top-phone"><a class="email" href="">moit@vivt.ru</a><a class="phone" href="">8 (473) 20-20-420, доб. 6131</a></div>
+                        </div>
+                    </div>
+                    <div class="col-xl-6 col-gl-12">
+                        <div class="footer__top-logo-partner">
+                            <div class="logo-partner__top">
+                                <div class="logo-partner__top-item"><img src="/images/logo/1.png" alt="" /></div>
+                                <div class="logo-partner__top-item"><img src="/images/logo/7.png" alt="" width="100px" /></div>
+                                <div class="logo-partner__top-item"><img src="/images/logo/3.png" alt="" /></div>
+                            </div>
+                            <div class="logo-partner__bottom">
+                                <div class="logo-partner__bottom-item"><img src="/images/logo/4.png" alt="" /></div>
+                                <div class="logo-partner__bottom-item"><img src="/images/logo/5.png" alt="" /></div>
+                                <div class="logo-partner__bottom-item"><img src="/images/logo/6.png" alt="" /></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row" style = "margin-top:30px;">
+                    <div class="col-md-12">
+                                                    <p><a href="/downloads/politika_pers_moit.pdf" style = "margin-top:200px; color: #ffffff">Политика в отношении обработки персональных данных научного журнала «Моделирование, оптимизация и информационные технологии»</a></p>
+                                                 
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-12 col-gl-12">
+                                                 <div class="footer__bottom-copirate">Все права защищены. © 2013-2026 Научный журнал "Моделирование, оптимизация и информационные технологии" - Сетевое издание</div>
+                                                      
+                             
+
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/assets/2f14cac2/jquery.js"></script>
+<script src="/assets/2b078493/yii.js"></script>
+<script src="/js/main.js?v0.52"></script>
+<script src="/js/plugins/slick/slick.js?v0.01"></script>
+<script src="/js/plugins/jquery.waterwheelCarousel.min.js?v0.01"></script>
+<script src="/js/plugins/jquery.cookie.js"></script>
+<script src="/assets/2b078493/yii.activeForm.js"></script>
+<script>jQuery(function ($) {
+                
+
+            $("#btn_cookie").click(function() {
+         $.cookie("moit_cookie","moit_cookie", { expires: 365 });
+   
+            $(".dangen-lable").hide();
+        });
+jQuery('#w0').yiiActiveForm([], []);
+});</script>
+</body>
+
+</html>

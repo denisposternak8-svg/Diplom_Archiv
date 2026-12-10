@@ -1,0 +1,288 @@
+{
+  "IDFE": "1",
+  "name": "Скин-эффект",
+  "text": "Затухание электромагнитных волн по мере их проникновения в глубь проводящей среды. В результате - неоднородное распределение переменного высокочастотного тока по сечению проводника. Ток течет, в основном, в узком поверхностном слое (скин слое) проводника и практически отсутствует в глубине. Чем больше частота тока, тем меньше толщина скин-слоя.",
+  "textInp": "Электрическое поле. Высокочастотное. Напряженность электрического поля (В/м).",
+  "textObj": "Проводящая среда.",
+  "textOut": "Электрический ток. Неоднородный. Высокочастотный. Плотностьэлектрического тока (А/м**2).",
+  "query": "skin effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/1.1829341",
+      "title": "Inverse skin effect",
+      "authors": [
+        "N. I. Kuskova"
+      ],
+      "journal": "Technical Physics Letters",
+      "published": [
+        [
+          2004,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1134/1.1829341",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/1.1829341.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1134/1.1829341.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2004,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2004-11-01T00:00:00Z",
+            "timestamp": 1099267200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2004,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2004-11-01T00:00:00Z",
+            "timestamp": 1099267200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "skin"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1136/bmj.2.4741.1173",
+      "title": "Hyaluronidase Skin Spreading Effect",
+      "authors": [
+        "E. J. Holborow",
+        "M. K. Keech"
+      ],
+      "journal": "BMJ",
+      "published": [
+        [
+          1951,
+          11,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.1136/bmj.2.4741.1173",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1951,
+                11,
+                17
+              ]
+            ],
+            "date-time": "1951-11-17T00:00:00Z",
+            "timestamp": -571968000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.bmj.com/company/legal-information/terms-conditions/legal-information/tdm-licencepolicy"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "skin"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevresearch.7.l012068",
+      "title": "Non-Markovian skin effect",
+      "authors": [
+        "Po-Chen Kuo",
+        "Shen-Liang Yang",
+        "Neill Lambert",
+        "Jhen-Dong Lin",
+        "Yi-Te Huang",
+        "Franco Nori",
+        "Yueh-Nan Chen"
+      ],
+      "journal": "Physical Review Research",
+      "published": [
+        [
+          2025,
+          3,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevresearch.7.l012068",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                3,
+                12
+              ]
+            ],
+            "date-time": "2025-03-12T00:00:00Z",
+            "timestamp": 1741737600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "skin"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/jrproc.1960.287649",
+      "title": "Skin Effect in Semiconductors",
+      "authors": [
+        "A. Frei",
+        "M. O. Strutt"
+      ],
+      "journal": "Proceedings of the IRE",
+      "published": [
+        [
+          1960,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1109/jrproc.1960.287649",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1960,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1960-07-01T00:00:00Z",
+            "timestamp": -299894400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "skin"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1098/rspa.1952.0226",
+      "title": "The anomalous skin effect",
+      "authors": [
+        "R. G. Chambers"
+      ],
+      "journal": "Proceedings of the Royal Society of London. Series A. Mathematical and Physical Sciences",
+      "published": [
+        [
+          1952,
+          12,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.1098/rspa.1952.0226",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1952.0226",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://royalsocietypublishing.org/rspa/article-pdf/215/1123/481/46213/rspa.1952.0226.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1952,
+                12,
+                22
+              ]
+            ],
+            "date-time": "1952-12-22T00:00:00Z",
+            "timestamp": -537321600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://royalsociety.org/journals/ethics-policies/data-sharing-mining/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "skin"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "S01",
+    "S11"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

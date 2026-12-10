@@ -1,0 +1,212 @@
+{
+  "IDFE": "92",
+  "name": "Закон Ампера",
+  "query": "Ampere force law",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0016-0032(55)90875-9",
+      "title": "On the ampere force",
+      "authors": [
+        "Parry Moon",
+        "Domina Eberle Spencer"
+      ],
+      "journal": "Journal of the Franklin Institute",
+      "published": [
+        [
+          1955,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0016-0032(55)90875-9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1955,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1955-10-01T00:00:00Z",
+            "timestamp": -449798400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1955,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1955-10-01T00:00:00Z",
+            "timestamp": -449798400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "ampere",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.24200/sci.2019.52725.2858",
+      "title": "Designing and analyzing two non-invasive current sensors using Ampere Force Law (AFL)",
+      "authors": [
+        "M. Reza Zamani Kouhpanji"
+      ],
+      "journal": "Scientia Iranica",
+      "published": [
+        [
+          2019,
+          11,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.24200/sci.2019.52725.2858",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ampere",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4028/www.scientific.net/amr.403-408.1326",
+      "title": "On the Relations between Ampere Force and Lorentz Force",
+      "authors": [
+        "Yi Peng Liu"
+      ],
+      "journal": "Advanced Materials Research",
+      "published": [
+        [
+          2011,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.4028/www.scientific.net/amr.403-408.1326",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                11,
+                29
+              ]
+            ],
+            "date-time": "2011-11-29T00:00:00Z",
+            "timestamp": 1322524800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 28,
+          "URL": "https://www.scientific.net/PolicyAndEthics/PublishingPolicies"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                11,
+                29
+              ]
+            ],
+            "date-time": "2011-11-29T00:00:00Z",
+            "timestamp": 1322524800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 28,
+          "URL": "https://www.scientific.net/license/TDM_Licenser.pdf"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "ampere",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/20.42597",
+      "title": "Calculation of the sixfold integrals of the Ampere force law in a closed circuit",
+      "authors": [
+        "P.G. Moyssides"
+      ],
+      "journal": "IEEE Transactions on Magnetics",
+      "published": [
+        [
+          1989
+        ]
+      ],
+      "url": "https://doi.org/10.1109/20.42597",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ampere",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/scientificamerican08101878-2169lsupp",
+      "title": "Law of Avogadro and of Ampere",
+      "authors": [
+        "M. A. Wurtz"
+      ],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1878,
+          8,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican08101878-2169lsupp",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ampere"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

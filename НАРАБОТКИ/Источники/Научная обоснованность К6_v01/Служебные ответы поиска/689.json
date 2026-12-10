@@ -1,0 +1,151 @@
+{
+  "IDFE": "689",
+  "name": "Магнитный круговой дихроизм",
+  "query": "Магнитный круговой дихроизм",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676517030243",
+      "title": "Рентгеновский круговой магнитный дихроизм при сильных спиновых флуктуациях, \"Известия Российской академии наук. Серия физическая\"",
+      "authors": [
+        "Т. В. Кузнецова",
+        "В. И. Гребенников"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676517030243",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "дихроиз",
+        "кругово",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413050231",
+      "title": "Магнитный круговой дихроизм ионов Pr<sup>3+</sup>в кристаллах иттрий-алюминиевого граната",
+      "authors": [
+        "У. В. Валиев",
+        "J. B. Gruber",
+        "М. Е. Малышева",
+        "Н. И. Жураева"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413050231",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "дихроиз",
+        "кругово",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0023476119030305",
+      "title": "Круговой дихроизм в холестерических жидких кристаллах",
+      "authors": [
+        "Б. А. Уманский",
+        "И. В. Симдянкин"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0023476119030305",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "дихроиз",
+        "кругово"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0023476118020029",
+      "title": "ПЕРВЫЙ РОССИЙСКИЙ КРИСТАЛЛОГРАФИЧЕСКИЙ КОНГРЕСС РЕНТГЕНОВСКИЙ ЕСТЕСТВЕННЫЙ КРУГОВОЙ ДИХРОИЗМ  В КРИСТАЛЛЕ ЛАНГАСИТА ВБЛИЗИ КРАЕВ ПОГЛОЩЕНИЯ  ГАЛЛИЯ И ЛАНТАНА, \"Кристаллография\"",
+      "authors": [
+        "А.П. Орешко",
+        "Б.В. Милль",
+        "Е.Н. Овчинникова",
+        "А. Рогалев",
+        "Ф. Вилхелм",
+        "В.Е. Дмитриенко"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023476118020029",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "дихроиз",
+        "кругово"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0111.197311r.0563",
+      "title": "Магнитный резонанс в металлах",
+      "authors": [
+        "G.V. Skrotskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1973
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0111.197311r.0563",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

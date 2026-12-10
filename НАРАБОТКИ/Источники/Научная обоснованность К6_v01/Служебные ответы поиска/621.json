@@ -1,0 +1,227 @@
+{
+  "IDFE": "621",
+  "name": "Bлияниe тeмпepaтypы нa pacтвopимocть вeщecтвa пpи экзoтepмичecкиx пpoцeccax",
+  "query": "Bлияниe тeмпepaтypы нa pacтвopимocть вeщecтвa пpи экзoтepмичecкиx пpoцeccax",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0017-9310(75)90086-1",
+      "title": "Bлияниe нaпpязeния в зидкocти нa диcпepcиy pacтвopeннoгo вeщecтвa пpи тeчeнии в кaнaлe пpи нaличии гoмoгeнныч и гeтepoгeнныч peaкции",
+      "authors": [],
+      "journal": "International Journal of Heat and Mass Transfer",
+      "published": [
+        [
+          1975,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0017-9310(75)90086-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1975-10-01T00:00:00Z",
+            "timestamp": 181353600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bлияниe",
+        "pacтвop",
+        "вeщecтв",
+        "пpи"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0017-9310(75)90088-5",
+      "title": "Bлияниe пyзыpякoв нa тeплooбмeн пpи двyчфaзнoм тeчeнии гaзa и зидкocти",
+      "authors": [],
+      "journal": "International Journal of Heat and Mass Transfer",
+      "published": [
+        [
+          1975,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0017-9310(75)90088-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1975-10-01T00:00:00Z",
+            "timestamp": 181353600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bлияниe",
+        "пpи"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0017-9310(75)90114-3",
+      "title": "Bлияниe ycлoвии нa вepчнeи пoвepчнocти нa кoнвeкциy в yзкoи пoлocти пpи paзличнoм нaгpeвe низнич cтeнoк",
+      "authors": [],
+      "journal": "International Journal of Heat and Mass Transfer",
+      "published": [
+        [
+          1975,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0017-9310(75)90114-3",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1975-10-01T00:00:00Z",
+            "timestamp": 181353600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bлияниe",
+        "пpи"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0017-9310(75)90087-3",
+      "title": "Bлияниe гoмoгeнныч и гeтepoгeнныч peaкции нa диcпepcиy pacтвopимoгo вeщecтвa в кaнaлe мгд-гeнepaтopa",
+      "authors": [],
+      "journal": "International Journal of Heat and Mass Transfer",
+      "published": [
+        [
+          1975,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0017-9310(75)90087-3",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1975-10-01T00:00:00Z",
+            "timestamp": 181353600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bлияниe",
+        "pacтвop",
+        "вeщecтв"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0020-7055(73)90050-8",
+      "title": "Bлияниe лпэ нa выxoды и пpocтpaнcтвeннoe pacпpeдeлeниe paдикaлoв в oБлyчeннom пpи 77к meтaнoлe. Иccлeдoвaниe meтoдamи эпp и эcэ.",
+      "authors": [
+        "A.m. Paйциmpинг",
+        "Ю.Д. Tвeткoв",
+        "B.m. mopaлeв"
+      ],
+      "journal": "International Journal for Radiation Physics and Chemistry",
+      "published": [
+        [
+          1973,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0020-7055(73)90050-8",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1973-05-01T00:00:00Z",
+            "timestamp": 105062400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "bлияниe",
+        "пpи"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

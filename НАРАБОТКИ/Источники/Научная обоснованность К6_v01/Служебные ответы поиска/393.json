@@ -1,0 +1,155 @@
+{
+  "IDFE": "393",
+  "name": "Влияние радиационного воздействия на остаточное электрическое сопротивление металлов",
+  "query": "Влияние радиационного воздействия на остаточное электрическое сопротивление металлов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0040364420040080",
+      "title": "Влияние температуры нагрева на электрическое сопротивление пиролитического графита",
+      "authors": [
+        "А. В. Костановский",
+        "М. Г. Зеодинов",
+        "М. Е. Костановская",
+        "А. А. Пронкин"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364420040080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-07-2023-309",
+      "title": "Влияние фторопластов на удельное электрическое сопротивление газодиффузионных слоев",
+      "authors": [
+        "В.В. Марценюк"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-07-2023-309",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2023.07.55744.72-23",
+      "title": "Влияние радиационного воздействия на магнитные свойства пленок ферромагнетик/IrMn с обменным сдвигом",
+      "authors": [
+        "Д.О. Кривулин",
+        "И.Ю. Пашенькин",
+        "Р.В. Горев",
+        "П.А. Юнин",
+        "M.В. Сапожников",
+        "А.В. Грунин",
+        "С.А. Захарова",
+        "В.Н. Леонтьев"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2023.07.55744.72-23",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс",
+        "радиаци"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48498/minmag.2026.250.2.002",
+      "title": "ВЛИЯНИЕ АНТРОПОГЕННОГО ВОЗДЕЙСТВИЯ НА СОДЕРЖАНИЕ ТЯЖЕЛЫХ МЕТАЛЛОВ В ПОЧВАХ ГОРОДОВ ТУРКЕСТАН И КЕНТАУ",
+      "authors": [
+        "Д.К. Сунакбаева",
+        "Д.Х. Юлдашбек",
+        "К.У. Айтекова",
+        "Н.Ш. Омирзак"
+      ],
+      "journal": "Горный журнал Казахстана",
+      "published": [
+        [
+          2026,
+          3,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.48498/minmag.2026.250.2.002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс",
+        "металло"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034610x25060145",
+      "title": "УДЕЛЬНОЕ ЭЛЕКТРИЧЕСКОЕ СОПРОТИВЛЕНИЕ НАНОПОРОШКА КАРБИДА КРЕМНИЯ",
+      "authors": [
+        "A.V. Kostanovskij"
+      ],
+      "journal": "Теплофизика высоких температур / High Temperature",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034610x25060145",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

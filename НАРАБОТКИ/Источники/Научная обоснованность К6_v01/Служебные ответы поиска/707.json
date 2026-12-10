@@ -1,0 +1,145 @@
+{
+  "IDFE": "707",
+  "name": "Зависимость фазовой скорости волн Лэмба от частоты",
+  "query": "Зависимость фазовой скорости волн Лэмба от частоты",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.30546/670832.2026.013.1056",
+      "title": "ЗАВИСИМОСТЬ СОБСТВЕННОЙ ЧАСТОТЫ КОЛЕБАНИЙ ТРУБЧАТОГО РЕЗОНАТОРА ВИБРАЦИОННО-ЧАСТОТНОГО ПЛОТНОМЕРА ОТ СКОРОСТИ ПРОТЕКАЮЩЕЙ ЖИДКОСТИ",
+      "authors": [
+        "T. Гадирова"
+      ],
+      "journal": "AVTOMATİKA, RABİTƏ VƏ İNFORMASİYA TEXNOLOGİYALARI",
+      "published": [
+        [
+          2026,
+          9,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.30546/670832.2026.013.1056",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "скорост",
+        "частоты"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51194/inasan.2025.10.4.012",
+      "title": "Зависимость шкалы радиовеличины от скорости метеоров",
+      "authors": [
+        "М. Нарзиев"
+      ],
+      "journal": "Научные труды Института астрономии РАН",
+      "published": [
+        [
+          2025,
+          12,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.51194/inasan.2025.10.4.012",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.08.52365.19076",
+      "title": "Зависимость скорости удаления диэлектриков от формы катода",
+      "authors": [
+        "А.А. Зарипов",
+        "Х.Б. Ашуров"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.08.52365.19076",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18101/2306-2363-2016-2-3-40-46",
+      "title": "ЗАВИСИМОСТЬ ТЕМПЕРАТУРЫ СТЕКЛОВАНИЯ ОТ СКОРОСТИ ОХЛАЖДЕНИЯ РАСПЛАВА",
+      "authors": [
+        "",
+        "Машанов А. А.",
+        "Бадмаев С. С.",
+        "Сандитов Д. С."
+      ],
+      "journal": "Chemistry Physics",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.18101/2306-2363-2016-2-3-40-46",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0016794019010073",
+      "title": "Корреляция радиальной и меридиональной компонент ММП и скорости солнечного ветра: зависимость от времени и частоты флуктуаций",
+      "authors": [
+        "Д. В. Ерофеев"
+      ],
+      "journal": "Геомагнетизм и аэрономия",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0016794019010073",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "скорост",
+        "частоты"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

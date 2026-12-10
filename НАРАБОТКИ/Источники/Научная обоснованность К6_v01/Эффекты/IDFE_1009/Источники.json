@@ -1,0 +1,178 @@
+{
+  "IDFE": "1009",
+  "name": "Диод Шоттки на алмазе",
+  "text": "Диоды Шоттки с рабочей температурой до 973 К созданы на синтетических кристаллах алмаза. Единичный диод имеет размеры 50 на 50 мкм, диодная матрица сформирована на поверхности (100) с применением трехслойного покрытия Au/Ti/W с толщиной слоя соответственно 100, 20 и 30 нм. При комнатной темпераре напряжение пробоя диодов достигает 120 - 350 В без дополнительных мер защиты, последовательное сопротивление диодов составляет 1 - 2 кОм, высота барьера при 853 К 2.1*10**-19 Дж, коэффициент идеальности диода m = 2. Hа вольт-амперной характеристике диода Шоттки (Т = 973 К), например, на воздухе при прямом включении зависимость электрического тока от напряжения в области 0 - 20 В имеет линейный характер; при обратном смещении ( 0 - 120 В ) ток отсутствует. Для диода Шоттки на природном алмазе типа IIа, имплантированного ионами бора, при Т выше 623 К зависимость тока от напряжения при прямом смещении носит нелинейный характер, а I = 0 до напряжения 70 В ( при обратном включении), далее идет увеличение тока.",
+  "textInp": "Электрическое поле. Постоянное. Разность потенциалов (В).",
+  "textObj": "Диодная структура на кристалле полупроводникового алмаза, например р(+) - р с барьером Шоттки.",
+  "textOut": "Электрический ток. Постоянный. Сила электрического тока (А).",
+  "query": "Диод Шоттки на алмазе",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.70413/ejar-v04-i07-s6004",
+      "title": "ФОТОЭЛЕМЕНТЫ НА ОСНОВЕ Si C МИКРОБАРЬЕРАМИ ШОТТКИ",
+      "authors": [
+        "Н.Ф. Зикриллаев",
+        "Р.П. Бабаходжаев",
+        "Э.Б. Саитов",
+        "О. Жураев"
+      ],
+      "journal": "Eurasian Journal of Academic Research",
+      "published": [
+        [
+          2024,
+          7,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.70413/ejar-v04-i07-s6004",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                7,
+                31
+              ]
+            ],
+            "date-time": "2024-07-31T00:00:00Z",
+            "timestamp": 1722384000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "шоттки"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0544126913030083",
+      "title": "Квантовая память на ансамблевых состояниях NV-центров в алмазе",
+      "authors": [
+        "А. В. Цуканов"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0544126913030083",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "алмазе"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.15.53127.19229",
+      "title": "Сверхвысокочастотные диоды Шоттки на основе одиночных нитевидных нанокристаллов GaN",
+      "authors": [
+        "К.Ю. Шугуров",
+        "А.М. Можаров",
+        "Г.А. Сапунов",
+        "В.В. Фёдоров",
+        "Э.И. Моисеев",
+        "С.А. Блохин",
+        "А.Г. Кузьменков",
+        "И.С. Мухин"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.15.53127.19229",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "шоттки"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2021.11.51006.18650",
+      "title": "Барьер Шоттки на контакте магнитного 3d-металла с полупроводником",
+      "authors": [
+        "С.Ю. Давыдов",
+        "О.В. Посредник"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2021.11.51006.18650",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "шоттки"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0544126913050086",
+      "title": "Формирование барьеров Шоттки на основе никель-платинового силицидного сплава",
+      "authors": [
+        "В. А. Солодуха",
+        "А. С. Турцевич",
+        "Я. А. Соловьев",
+        "Ф. Ф. Комаров",
+        "О. В. Мильчанин",
+        "Т. Б. Ковалева",
+        "С. В. Гапоненко"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0544126913050086",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "шоттки"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

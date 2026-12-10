@@ -1,0 +1,181 @@
+{
+  "IDFE": "872",
+  "name": "Структурный максимум пластичности двухфазных поликристаллических материалов (1)",
+  "query": "Структурный максимум пластичности двухфазных поликристаллических материалов (1)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.37972/chgpu.2025.63.1.005",
+      "title": "Математическая модель пластичности ортотропных композиционных материалов в условиях неизотермического нагружения",
+      "authors": [
+        "В.Н. Зимин",
+        "Д.Р. Рахимов",
+        "И.Ю. Савельева"
+      ],
+      "journal": "Вестник Чувашского государственного педагогического университета им. И.Я. Яковлева. Серия: Механика предельного состояния",
+      "published": [
+        [
+          2025,
+          6,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.37972/chgpu.2025.63.1.005",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "пластич"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22405/2226-8383-2018-19-2-163-171",
+      "title": "Свойства уравнений теории пластичности дилатирующих материалов в концепции пластического газа",
+      "authors": [
+        "Эдуард Сергеевич Макаров",
+        "Геннадий Модестович Журавлев",
+        "Александр Евгеньевич Гвоздев",
+        "Сергей Владимирович Сапожников",
+        "Александр Николаевич Сергеев"
+      ],
+      "journal": "Чебышевский сборник",
+      "published": [
+        [
+          2018,
+          12,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.22405/2226-8383-2018-19-2-163-171",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.chebsbornik.ru/jour/article/viewFile/469/398",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                12,
+                20
+              ]
+            ],
+            "date-time": "2018-12-20T00:00:00Z",
+            "timestamp": 1545264000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.chebsbornik.ru/jour/about/editorialPolicies#openAccessPolicy"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "пластич"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2021.02.50361.35-20",
+      "title": "Автоволновое описание пластичности материалов с нестабильной фазовой структурой на макромасштабном уровне",
+      "authors": [
+        "В.И. Данилов",
+        "Л.Б. Зуев",
+        "В.В. Горбатенко",
+        "Л.В. Данилова",
+        "Д.В. Орлова"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2021.02.50361.35-20",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "пластич",
+        "структу"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2022.06.52394.295",
+      "title": "Моделирование акустической эмиссии и разрушения поликристаллических гетерогенных материалов методом дискретных элементов",
+      "authors": [
+        "В.Л. Гиляров",
+        "Е.Е. Дамаскинская"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2022.06.52394.295",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "поликри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0023476116030036",
+      "title": "Исследование методами электронной микроскопии влияния параметров эксперимента на вычисление полюсных фигур поликристаллических материалов",
+      "authors": [
+        "А. О. Антонова",
+        "Т. И. Савелова"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023476116030036",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "поликри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

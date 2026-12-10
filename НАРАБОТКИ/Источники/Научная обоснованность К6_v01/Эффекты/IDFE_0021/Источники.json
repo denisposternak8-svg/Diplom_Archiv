@@ -1,0 +1,184 @@
+{
+  "IDFE": "21",
+  "name": "Пироэлектрический эффект",
+  "text": "Возникновение электрических зарядов на поверхности некоторых кристаллических диэлектриков (пироэлектриков) при их нагревании или охлаждении. Один конец пироэлектрика при нагревании заряжается положительно, а при охлаждении отрицательно, другой - наоборот. Появление зарядов на поверхности пироэлектрика связано с изменением существующей в нем поляризации при изменении температуры.",
+  "textInp": "Температура (К). Изменение.",
+  "textObj": "Пироэлектрик.",
+  "textOut": "Поверхностная плотность заряда (Кл/м**2). Изменение.",
+  "query": "pyroelectric effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1080/00150190590965947",
+      "title": "Anomalous Pyroelectric Effect",
+      "authors": [
+        "M. Marvan",
+        "J. Fousek"
+      ],
+      "journal": "Ferroelectrics",
+      "published": [
+        [
+          2005,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00150190590965947",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "pyroele"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34133/research.1048",
+      "title": "Flexo-Pyroelectric Effect",
+      "authors": [
+        "Weihao Gao",
+        "Shuhai Liu",
+        "Yong Qin"
+      ],
+      "journal": "Research",
+      "published": [
+        [
+          2026,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.34133/research.1048",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "pyroele"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/07315178808200680",
+      "title": "Pyroelectric effect in BCCD",
+      "authors": [
+        "J. L. Ribeiro",
+        "M. R. Chaves",
+        "A. Almeida",
+        "J. Albers",
+        "A. Klopperpieper",
+        "H. E. Muser"
+      ],
+      "journal": "Ferroelectrics Letters Section",
+      "published": [
+        [
+          1988,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1080/07315178808200680",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "pyroele"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/pssa.2210490115",
+      "title": "Pyroelectric effect in PTS",
+      "authors": [
+        "H. Kiess",
+        "R. Clarke"
+      ],
+      "journal": "Physica Status Solidi (a)",
+      "published": [
+        [
+          1978,
+          9,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.1002/pssa.2210490115",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2015-09-01T00:00:00Z",
+            "timestamp": 1441065600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 13499,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pyroele"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00150198808229444",
+      "title": "Pyroelectric effect in benzil",
+      "authors": [
+        "Abilio Almeida",
+        "M. Lopes Dos Santos",
+        "M. Renata Chaves",
+        "M. Helena Amaral",
+        "J. C. Toledano",
+        "A. Perigaud",
+        "H. Savary"
+      ],
+      "journal": "Ferroelectrics",
+      "published": [
+        [
+          1988,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00150198808229444",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "pyroele"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "S10"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

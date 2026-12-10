@@ -1,0 +1,2152 @@
+[
+    {
+        "Id":  1,
+        "Param":  "VOZ1",
+        "VlozhenWord":  "ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  2,
+        "Param":  "VOZ2",
+        "VlozhenWord":  "ПОЛЕ]МАГНИТНЫЙ]"
+    },
+    {
+        "Id":  3,
+        "Param":  "VOZ3",
+        "VlozhenWord":  "ПОЛЕ]ГРАВИТАЦИОННЫЙ]"
+    },
+    {
+        "Id":  4,
+        "Param":  "VOZ4",
+        "VlozhenWord":  "ВОЗДЕЙСТВИЕ]МЕХАНИЧЕСКИЙ]"
+    },
+    {
+        "Id":  5,
+        "Param":  "VOZ5",
+        "VlozhenWord":  "ПОТОК]ВЕЩЕСТВО]"
+    },
+    {
+        "Id":  6,
+        "Param":  "VOZ6",
+        "VlozhenWord":  "ПОТОК]ТЕПЛО]"
+    },
+    {
+        "Id":  7,
+        "Param":  "VOZ7",
+        "VlozhenWord":  "ПОТОК]МИКРОЧАСТИЦА]"
+    },
+    {
+        "Id":  8,
+        "Param":  "VOZ8",
+        "VlozhenWord":  "ВОЛНА]АКУСТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  9,
+        "Param":  "VOZ9",
+        "VlozhenWord":  "ИЗЛУЧЕНИЕ]ЭЛЕКТРОМАГНИТНЫЙ]"
+    },
+    {
+        "Id":  10,
+        "Param":  "VOZ10",
+        "VlozhenWord":  "ТОК]ЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  11,
+        "Param":  "VOZ12",
+        "VlozhenWord":  "ВОЛНА]ПЛАЗМЕННЫЙ]ЭЛЕКТРОННЫЙ]"
+    },
+    {
+        "Id":  12,
+        "Param":  "VOZ13",
+        "VlozhenWord":  "ВОЛНА]ИОННО-ЗВУКОВОЙ]ПЛАЗМЕННЫЙ]"
+    },
+    {
+        "Id":  13,
+        "Param":  "VOZ4",
+        "VlozhenWord":  "ВОЗДЕЙСТВИЕ]СИЛОВОЙ]"
+    },
+    {
+        "Id":  14,
+        "Param":  "VOZ8",
+        "VlozhenWord":  "ВОЛНА]УПРУГИЙ]"
+    },
+    {
+        "Id":  20,
+        "Param":  "E6",
+        "VlozhenWord":  "ПОЛУПРОВОДНИК]"
+    },
+    {
+        "Id":  21,
+        "Param":  "E1",
+        "VlozhenWord":  "ПРОВОДНИК]"
+    },
+    {
+        "Id":  22,
+        "Param":  "F5",
+        "VlozhenWord":  "ТЕЛО]ТВЕРДЫЙ]"
+    },
+    {
+        "Id":  23,
+        "Param":  "F4",
+        "VlozhenWord":  "ТЕЛО]ТВЕРДЫЙ]КРИСТАЛЛИЧЕСКИЙ]"
+    },
+    {
+        "Id":  24,
+        "Param":  "F2",
+        "VlozhenWord":  "ЖИДКОСТЬ]"
+    },
+    {
+        "Id":  25,
+        "Param":  "F1",
+        "VlozhenWord":  "ГАЗ]"
+    },
+    {
+        "Id":  26,
+        "Param":  "F3",
+        "VlozhenWord":  "ПЛАЗМА]"
+    },
+    {
+        "Id":  27,
+        "Param":  "F6",
+        "VlozhenWord":  "ТЕЛО]ТВЕРДЫЙ]АМОРФНЫЙ]"
+    },
+    {
+        "Id":  28,
+        "Param":  "F7",
+        "VlozhenWord":  "ТЕЛО]ТВЕРДЫЙ]МОНОКРИСТАЛЛИЧЕСКИЙ]"
+    },
+    {
+        "Id":  29,
+        "Param":  "F8",
+        "VlozhenWord":  "ТЕЛО]ТВЕРДЫЙ]ПОЛИКРИСТАЛЛИЧЕСКИЙ]"
+    },
+    {
+        "Id":  30,
+        "Param":  "F9",
+        "VlozhenWord":  "ЖИДКОСТЬ]НОРМАЛЬНЫЙ]"
+    },
+    {
+        "Id":  31,
+        "Param":  "F10",
+        "VlozhenWord":  "ЖИДКОСТЬ]КВАНТОВЫЙ]"
+    },
+    {
+        "Id":  32,
+        "Param":  "F11",
+        "VlozhenWord":  "КРИСТАЛЛ]ЖИДКИЙ]"
+    },
+    {
+        "Id":  33,
+        "Param":  "M1",
+        "VlozhenWord":  "ДИАМАГНЕТИК]"
+    },
+    {
+        "Id":  34,
+        "Param":  "M2",
+        "VlozhenWord":  "ПАРАМАГНЕТИК]"
+    },
+    {
+        "Id":  35,
+        "Param":  "M3",
+        "VlozhenWord":  "ФЕРРОМАГНЕТИК]"
+    },
+    {
+        "Id":  36,
+        "Param":  "M4",
+        "VlozhenWord":  "АНТИФЕРРОМАГНЕТИК]"
+    },
+    {
+        "Id":  37,
+        "Param":  "M5",
+        "VlozhenWord":  "ФЕРРИМАГНЕТИК]"
+    },
+    {
+        "Id":  38,
+        "Param":  "E2",
+        "VlozhenWord":  "ПРОВОДНИК]МЕТАЛЛИЧЕСКИЙ]"
+    },
+    {
+        "Id":  39,
+        "Param":  "E3",
+        "VlozhenWord":  "ЭЛЕКТРОЛИТ]"
+    },
+    {
+        "Id":  40,
+        "Param":  "E5",
+        "VlozhenWord":  "СВЕРХПРОВОДНИК]"
+    },
+    {
+        "Id":  41,
+        "Param":  "E9",
+        "VlozhenWord":  "ДИЭЛЕКТРИК]"
+    },
+    {
+        "Id":  42,
+        "Param":  "E10",
+        "VlozhenWord":  "ПЬЕЗОЭЛЕКТРИК]"
+    },
+    {
+        "Id":  43,
+        "Param":  "E11",
+        "VlozhenWord":  "ПИРОЭЛЕКТРИК]"
+    },
+    {
+        "Id":  44,
+        "Param":  "E12",
+        "VlozhenWord":  "СЕГНЕТОЭЛЕКТРИК]"
+    },
+    {
+        "Id":  45,
+        "Param":  "E7",
+        "VlozhenWord":  "ПОЛУПРОВОДНИК]С]ПРОВОДИМОСТЬ]СОБСТВЕННЫЙ]"
+    },
+    {
+        "Id":  46,
+        "Param":  "E8",
+        "VlozhenWord":  "ПОЛУПРОВОДНИК]С]ПРОВОДИМОСТЬ]НЕСОБСТВЕННЫЙ]"
+    },
+    {
+        "Id":  47,
+        "Param":  "E4",
+        "VlozhenWord":  "ПРОВОДНИК]СО]ПРОВОДИМОСТЬЮ]СМЕШАННОЙ]"
+    },
+    {
+        "Id":  48,
+        "Param":  "C16",
+        "VlozhenWord":  "ПОВЕРХНОСТЬ]"
+    },
+    {
+        "Id":  49,
+        "Param":  "C17",
+        "VlozhenWord":  "ПЛЕНКА]ТОНКИЙ]"
+    },
+    {
+        "Id":  50,
+        "Param":  "VOZ11_FIZVEL_R2_14",
+        "VlozhenWord":  "МАССА]"
+    },
+    {
+        "Id":  51,
+        "Param":  "VOZ11_FIZVEL_R1_2",
+        "VlozhenWord":  "МОМЕНТ]ИНЕРЦИЯ]"
+    },
+    {
+        "Id":  52,
+        "Param":  "VOZ11_FIZVEL_R1_3",
+        "VlozhenWord":  "РАЗМЕР]ЛИНЕЙНЫЙ]"
+    },
+    {
+        "Id":  53,
+        "Param":  "VOZ11_FIZVEL_R1_4",
+        "VlozhenWord":  "ПЛОЩАДЬ]"
+    },
+    {
+        "Id":  54,
+        "Param":  "VOZ11_FIZVEL_R1_5",
+        "VlozhenWord":  "ОБЪЕМ]"
+    },
+    {
+        "Id":  55,
+        "Param":  "VOZ11_FIZVEL_R2_15",
+        "VlozhenWord":  "ПЛОТНОСТЬ]"
+    },
+    {
+        "Id":  56,
+        "Param":  "VOZ11_FIZVEL_R1_7",
+        "VlozhenWord":  "СКОРОСТЬ]"
+    },
+    {
+        "Id":  57,
+        "Param":  "VOZ11_FIZVEL_R1_8",
+        "VlozhenWord":  "УСКОРЕНИЕ]"
+    },
+    {
+        "Id":  58,
+        "Param":  "VOZ11_FIZVEL_R1_9",
+        "VlozhenWord":  "ГРАДИЕНТ]СКОРОСТЬ]"
+    },
+    {
+        "Id":  59,
+        "Param":  "VOZ11_FIZVEL_R1_10",
+        "VlozhenWord":  "УГОЛ]ПЛОСКИЙ]"
+    },
+    {
+        "Id":  60,
+        "Param":  "VOZ11_FIZVEL_R1_11",
+        "VlozhenWord":  "СКОРОСТЬ]УГЛОВОЙ]"
+    },
+    {
+        "Id":  61,
+        "Param":  "VOZ11_FIZVEL_R1_12",
+        "VlozhenWord":  "УСКОРЕНИЕ]УГЛОВОЙ]"
+    },
+    {
+        "Id":  62,
+        "Param":  "VOZ11_FIZVEL_R1_13",
+        "VlozhenWord":  "ПЕРЕМЕЩЕНИЕ]"
+    },
+    {
+        "Id":  63,
+        "Param":  "VOZ11_FIZVEL_R1_14",
+        "VlozhenWord":  "ИМПУЛЬС]"
+    },
+    {
+        "Id":  64,
+        "Param":  "VOZ11_FIZVEL_R1_15",
+        "VlozhenWord":  "МОМЕНТ]ИМПУЛЬС]"
+    },
+    {
+        "Id":  65,
+        "Param":  "VOZ11_FIZVEL_R1_16",
+        "VlozhenWord":  "МОДУЛЬ]ЮНГ]"
+    },
+    {
+        "Id":  66,
+        "Param":  "VOZ11_FIZVEL_R1_17",
+        "VlozhenWord":  "МОДУЛЬ]СДВИГ]"
+    },
+    {
+        "Id":  67,
+        "Param":  "VOZ11_FIZVEL_R1_18",
+        "VlozhenWord":  "ДЕФОРМАЦИЯ]ОТНОСИТЕЛЬНЫЙ]"
+    },
+    {
+        "Id":  68,
+        "Param":  "VOZ11_FIZVEL_R1_19",
+        "VlozhenWord":  "ОБЪЕМ]ОТНОСИТЕЛЬНЫЙ]"
+    },
+    {
+        "Id":  69,
+        "Param":  "VOZ11_FIZVEL_R1_20",
+        "VlozhenWord":  "СКОРОСТЬ]ДЕФОРМАЦИЯ]ОТНОСИТЕЛЬНЫЙ]"
+    },
+    {
+        "Id":  70,
+        "Param":  "VOZ11_FIZVEL_R1_21",
+        "VlozhenWord":  "УДЛИНЕНИЕ]АБСОЛЮТНЫЙ]"
+    },
+    {
+        "Id":  71,
+        "Param":  "VOZ11_FIZVEL_R1_21",
+        "VlozhenWord":  "СЖАТИЕ]АБСОЛЮТНЫЙ]"
+    },
+    {
+        "Id":  72,
+        "Param":  "VOZ11_FIZVEL_R1_22",
+        "VlozhenWord":  "НАТЯЖЕНИЕ]ПОВЕРХНОСТНЫЙ]"
+    },
+    {
+        "Id":  73,
+        "Param":  "VOZ11_FIZVEL_R1_23",
+        "VlozhenWord":  "ПРЕДЕЛ]ПРОЧНОСТЬ]"
+    },
+    {
+        "Id":  74,
+        "Param":  "VOZ11_FIZVEL_R1_24",
+        "VlozhenWord":  "ПРЕДЕЛ]ТЕКУЧЕСТЬ]"
+    },
+    {
+        "Id":  75,
+        "Param":  "VOZ11_FIZVEL_R1_25",
+        "VlozhenWord":  "ВЯЗКОСТЬ]ДИНАМИЧЕСКИЙ]"
+    },
+    {
+        "Id":  76,
+        "Param":  "VOZ11_FIZVEL_R1_26",
+        "VlozhenWord":  "ВЯЗКОСТЬ]КИНЕМАТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  77,
+        "Param":  "VOZ11_FIZVEL_R1_27",
+        "VlozhenWord":  "ТВЕРДОСТЬ]"
+    },
+    {
+        "Id":  78,
+        "Param":  "VOZ11_FIZVEL_R1_28",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]СОПРОТИВЛЕНИЕ]ГИДРОДИНАМИЧЕСКИЙ]"
+    },
+    {
+        "Id":  79,
+        "Param":  "VOZ11_FIZVEL_R1_29",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ПОГЛОЩЕНИЕ]ВОЛНА]АКУСТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  80,
+        "Param":  "VOZ11_FIZVEL_R1_30",
+        "VlozhenWord":  "КРИВИЗНА]ПОВЕРХНОСТЬ]"
+    },
+    {
+        "Id":  81,
+        "Param":  "VOZ11_FIZVEL_R1_31",
+        "VlozhenWord":  "ПЛОТНОСТЬ]ДИСЛОКАЦИЯ]"
+    },
+    {
+        "Id":  82,
+        "Param":  "VOZ11_FIZVEL_R1_32",
+        "VlozhenWord":  "СКОРОСТЬ]ДЕФОРМАЦИЯ]"
+    },
+    {
+        "Id":  83,
+        "Param":  "VOZ11_FIZVEL_R1_33",
+        "VlozhenWord":  "СКОРОСТЬ]ПОЛЗУЧЕСТЬ]"
+    },
+    {
+        "Id":  84,
+        "Param":  "VOZ11_FIZVEL_R1_34",
+        "VlozhenWord":  "ВЯЗКОСТЬ]УДАРНЫЙ]"
+    },
+    {
+        "Id":  85,
+        "Param":  "VOZ11_FIZVEL_R1_35",
+        "VlozhenWord":  "КОЛИЧЕСТВО]ТРЕЩИНА]В]ЕДИНИЦА]ОБЪЕМ]"
+    },
+    {
+        "Id":  86,
+        "Param":  "VOZ11_FIZVEL_R1_36",
+        "VlozhenWord":  "ПОКАЗАТЕЛЬ]ПОРИСТОСТЬ]ОБЩИЙ]"
+    },
+    {
+        "Id":  87,
+        "Param":  "VOZ11_FIZVEL_R1_37",
+        "VlozhenWord":  "ЧАСТОТА]ВРАЩЕНИЕ]"
+    },
+    {
+        "Id":  88,
+        "Param":  "VOZ11_FIZVEL_R1_38",
+        "VlozhenWord":  "КПД]"
+    },
+    {
+        "Id":  89,
+        "Param":  "VOZ11_FIZVEL_R2_1",
+        "VlozhenWord":  "ТЕМПЕРАТУРА]"
+    },
+    {
+        "Id":  90,
+        "Param":  "VOZ11_FIZVEL_R2_2",
+        "VlozhenWord":  "ГРАДИЕНТ]ТЕМПЕРАТУРА]"
+    },
+    {
+        "Id":  91,
+        "Param":  "VOZ11_FIZVEL_R2_3",
+        "VlozhenWord":  "РАЗНОСТЬ]ТЕМПЕРАТУРА]"
+    },
+    {
+        "Id":  92,
+        "Param":  "VOZ11_FIZVEL_R2_4",
+        "VlozhenWord":  "ТЕМПЕРАТУРА]НЕОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  93,
+        "Param":  "VOZ11_FIZVEL_R2_5",
+        "VlozhenWord":  "СКОРОСТЬ]ИЗМЕНЕНИЕ]ТЕМПЕРАТУРА]"
+    },
+    {
+        "Id":  94,
+        "Param":  "VOZ11_FIZVEL_R2_6",
+        "VlozhenWord":  "ТЕМПЕРАТУРА]ПЕРЕХОД]ФАЗОВЫЙ]"
+    },
+    {
+        "Id":  95,
+        "Param":  "VOZ11_FIZVEL_R2_7",
+        "VlozhenWord":  "ТЕМПЕРАТУРА]ПЛАВЛЕНИЕ]"
+    },
+    {
+        "Id":  96,
+        "Param":  "VOZ11_FIZVEL_R2_8",
+        "VlozhenWord":  "ТЕМПЕРАТУРА]КИПЕНИЕ]"
+    },
+    {
+        "Id":  97,
+        "Param":  "VOZ11_FIZVEL_R2_9",
+        "VlozhenWord":  "ТЕМПЕРАТУРА]ПЕРЕХОД]В]СОСТОЯНИЕ]СВЕРХПРОВОДЯЩИЙ]"
+    },
+    {
+        "Id":  98,
+        "Param":  "VOZ11_FIZVEL_R2_10",
+        "VlozhenWord":  "ТЕМПЕРАТУРА]КЮРИ]"
+    },
+    {
+        "Id":  99,
+        "Param":  "VOZ11_FIZVEL_R2_11",
+        "VlozhenWord":  "ТЕМПЕРАТУРА]ЭЛЕКТРОННЫЙ]"
+    },
+    {
+        "Id":  100,
+        "Param":  "VOZ11_FIZVEL_R2_12",
+        "VlozhenWord":  "ТЕМПЕРАТУРА]ШУМОВОЙ]"
+    },
+    {
+        "Id":  101,
+        "Param":  "VOZ11_FIZVEL_R2_16",
+        "VlozhenWord":  "ДАВЛЕНИЕ]"
+    },
+    {
+        "Id":  102,
+        "Param":  "VOZ4_FIZVEL_2",
+        "VlozhenWord":  "РАЗНОСТЬ]ДАВЛЕНИЕ]"
+    },
+    {
+        "Id":  103,
+        "Param":  "VOZ11_FIZVEL_R2_18",
+        "VlozhenWord":  "ГРАДИЕНТ]ДАВЛЕНИЕ]"
+    },
+    {
+        "Id":  104,
+        "Param":  "VOZ11_FIZVEL_R2_19",
+        "VlozhenWord":  "ТЕПЛОЕМКОСТЬ]МОЛЯРНЫЙ]"
+    },
+    {
+        "Id":  105,
+        "Param":  "VOZ11_FIZVEL_R2_20",
+        "VlozhenWord":  "ТЕПЛОЕМКОСТЬ]УДЕЛЬНЫЙ]"
+    },
+    {
+        "Id":  106,
+        "Param":  "VOZ11_FIZVEL_R2_21",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ТЕПЛОПРОВОДНОСТЬ]"
+    },
+    {
+        "Id":  107,
+        "Param":  "VOZ11_FIZVEL_R2_22",
+        "VlozhenWord":  "КОНЦЕНТРАЦИЯ]"
+    },
+    {
+        "Id":  108,
+        "Param":  "VOZ11_FIZVEL_R2_23",
+        "VlozhenWord":  "КОНЦЕНТРАЦИЯ]МАССОВЫЙ]"
+    },
+    {
+        "Id":  109,
+        "Param":  "VOZ11_FIZVEL_R2_24",
+        "VlozhenWord":  "КОНЦЕНТРАЦИЯ]МОЛЯРНЫЙ]"
+    },
+    {
+        "Id":  110,
+        "Param":  "VOZ11_FIZVEL_R2_25",
+        "VlozhenWord":  "КОНЦЕНТРАЦИЯ]ОТНОСИТЕЛЬНЫЙ]"
+    },
+    {
+        "Id":  111,
+        "Param":  "VOZ11_FIZVEL_R2_25",
+        "VlozhenWord":  "КОНЦЕНТРАЦИЯ]ДОЛЕВОЙ]"
+    },
+    {
+        "Id":  112,
+        "Param":  "VOZ11_FIZVEL_R2_26",
+        "VlozhenWord":  "ГРАДИЕНТ]КОНЦЕНТРАЦИЯ]"
+    },
+    {
+        "Id":  113,
+        "Param":  "VOZ11_FIZVEL_R2_27",
+        "VlozhenWord":  "РАЗНОСТЬ]КОНЦЕНТРАЦИЯ]"
+    },
+    {
+        "Id":  114,
+        "Param":  "VOZ11_FIZVEL_R2_28",
+        "VlozhenWord":  "СКОРОСТЬ]ИЗМЕНЕНИЕ]КОНЦЕНТРАЦИЯ]МАССОВЫЙ]"
+    },
+    {
+        "Id":  115,
+        "Param":  "VOZ11_FIZVEL_R2_29",
+        "VlozhenWord":  "СКОРОСТЬ]ИЗМЕНЕНИЕ]КОНЦЕНТРАЦИЯ]"
+    },
+    {
+        "Id":  116,
+        "Param":  "VOZ11_FIZVEL_R2_30",
+        "VlozhenWord":  "СПОСОБНОСТЬ]АДСОРБЦИОННЫЙ]"
+    },
+    {
+        "Id":  117,
+        "Param":  "VOZ11_FIZVEL_R2_31",
+        "VlozhenWord":  "ТЕПЛОТА]МОЛЯРНЫЙ]АДСОРБЦИЯ]"
+    },
+    {
+        "Id":  118,
+        "Param":  "VOZ11_FIZVEL_R2_32",
+        "VlozhenWord":  "РАСТВОРИМОСТЬ]"
+    },
+    {
+        "Id":  119,
+        "Param":  "VOZ11_FIZVEL_R2_33",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]РАСПЫЛЕНИЕ]"
+    },
+    {
+        "Id":  120,
+        "Param":  "VOZ11_FIZVEL_R2_34",
+        "VlozhenWord":  "СТЕПЕНЬ]ПОРЯДОК]ДАЛЬНИЙ]"
+    },
+    {
+        "Id":  121,
+        "Param":  "VOZ11_FIZVEL_R2_35",
+        "VlozhenWord":  "РАЗНОСТЬ]МАССА]МОЛЯРНЫЙ]"
+    },
+    {
+        "Id":  122,
+        "Param":  "VOZ11_FIZVEL_R2_36",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ТЕРМОСТОЙКОСТЬ]"
+    },
+    {
+        "Id":  123,
+        "Param":  "VOZ11_FIZVEL_R2_37",
+        "VlozhenWord":  "АКТИВНОСТЬ]"
+    },
+    {
+        "Id":  124,
+        "Param":  "VOZ11_FIZVEL_R2_38",
+        "VlozhenWord":  "СТЕПЕНЬ]НЕСТЕХИОМЕТРИЧНОСТЬ]"
+    },
+    {
+        "Id":  125,
+        "Param":  "VOZ11_FIZVEL_R2_39",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ДИФФУЗИЯ]"
+    },
+    {
+        "Id":  126,
+        "Param":  "VOZ11_FIZVEL_R2_40",
+        "VlozhenWord":  "ЭНТРОПИЯ]"
+    },
+    {
+        "Id":  127,
+        "Param":  "VOZ11_FIZVEL_R2_41",
+        "VlozhenWord":  "АКТИВНОСТЬ]КАТАЛИТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  128,
+        "Param":  "VOZ11_FIZVEL_R2_42",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ТЕМПЕРАТУРНЫЙ]РАСШИРЕНИЕ]ЛИНЕЙНЫЙ]"
+    },
+    {
+        "Id":  129,
+        "Param":  "VOZ11_FIZVEL_R2_43",
+        "VlozhenWord":  "КОНЦЕНТРАЦИЯ]ДЕФЕКТ]"
+    },
+    {
+        "Id":  130,
+        "Param":  "VOZ11_FIZVEL_R2_44",
+        "VlozhenWord":  "РАСТВОРИМОСТЬ]ОТНОСИТЕЛЬНЫЙ]"
+    },
+    {
+        "Id":  131,
+        "Param":  "VOZ11_FIZVEL_R2_45",
+        "VlozhenWord":  "СТЕПЕНЬ]ПЕРЕСЫЩЕНИЕ]РАСТВОР]"
+    },
+    {
+        "Id":  132,
+        "Param":  "VOZ11_FIZVEL_R2_46",
+        "VlozhenWord":  "ОБЪЕМ]АТОМНЫЙ]"
+    },
+    {
+        "Id":  133,
+        "Param":  "VOZ11_FIZVEL_R2_47",
+        "VlozhenWord":  "ДОЗА]КРИТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  134,
+        "Param":  "VOZ11_FIZVEL_R2_48",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ТЕМПЕРАТУРОПРОВОДНОСТЬ]"
+    },
+    {
+        "Id":  135,
+        "Param":  "VOZ11_FIZVEL_R3_1",
+        "VlozhenWord":  "ЗАРЯД]ЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  136,
+        "Param":  "VOZ11_FIZVEL_R3_2",
+        "VlozhenWord":  "ПЛОТНОСТЬ]ПОВЕРХНОСТНЫЙ]ЗАРЯД]"
+    },
+    {
+        "Id":  137,
+        "Param":  "VOZ11_FIZVEL_R3_3",
+        "VlozhenWord":  "МОМЕНТ]ЭЛЕКТРИЧЕСКИЙ]ДИПОЛЬ]"
+    },
+    {
+        "Id":  138,
+        "Param":  "VOZ11_FIZVEL_R3_4",
+        "VlozhenWord":  "ПОЛЯРИЗОВАННОСТЬ]"
+    },
+    {
+        "Id":  139,
+        "Param":  "VOZ11_FIZVEL_R3_5",
+        "VlozhenWord":  "ПРОНИЦАЕМОСТЬ]ДИЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  140,
+        "Param":  "VOZ11_FIZVEL_R3_6",
+        "VlozhenWord":  "ВОСПРИИМЧИВОСТЬ]ДИЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  141,
+        "Param":  "VOZ11_FIZVEL_R3_7",
+        "VlozhenWord":  "ЕМКОСТЬ]ЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  142,
+        "Param":  "VOZ11_FIZVEL_R3_8",
+        "VlozhenWord":  "СОПРОТИВЛЕНИЕ]ЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  143,
+        "Param":  "VOZ11_FIZVEL_R3_9",
+        "VlozhenWord":  "ПРОВОДИМОСТЬ]ЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  144,
+        "Param":  "VOZ11_FIZVEL_R3_10",
+        "VlozhenWord":  "СОПРОТИВЛЕНИЕ]ЭЛЕКТРИЧЕСКИЙ]УДЕЛЬНЫЙ]"
+    },
+    {
+        "Id":  145,
+        "Param":  "VOZ11_FIZVEL_R3_11",
+        "VlozhenWord":  "ПРОВОДИМОСТЬ]ЭЛЕКТРИЧЕСКИЙ]УДЕЛЬНЫЙ]"
+    },
+    {
+        "Id":  146,
+        "Param":  "VOZ11_FIZVEL_R3_12",
+        "VlozhenWord":  "ПОТЕНЦИАЛ]ИОНИЗАЦИЯ]"
+    },
+    {
+        "Id":  147,
+        "Param":  "VOZ11_FIZVEL_R3_13",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ИОНИЗАЦИИ]"
+    },
+    {
+        "Id":  148,
+        "Param":  "VOZ11_FIZVEL_R3_14",
+        "VlozhenWord":  "СТЕПЕНЬ]ИОНИЗАЦИЯ]ПОВЕРХНОСТНЫЙ]"
+    },
+    {
+        "Id":  149,
+        "Param":  "VOZ11_FIZVEL_R3_15",
+        "VlozhenWord":  "КОНСТАНТА]ХОЛЛ]"
+    },
+    {
+        "Id":  150,
+        "Param":  "VOZ11_FIZVEL_R3_16",
+        "VlozhenWord":  "СОПРОТИВЛЕНИЕ]ХОЛЛ]"
+    },
+    {
+        "Id":  151,
+        "Param":  "VOZ11_FIZVEL_R3_17",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ТЕМПЕРАТУРНЫЙ]СОПРОТИВЛЕНИЕ]"
+    },
+    {
+        "Id":  152,
+        "Param":  "VOZ11_FIZVEL_R3_19",
+        "VlozhenWord":  "ПЛОТНОСТЬ]НОСИТЕЛЬ]ТОК]"
+    },
+    {
+        "Id":  153,
+        "Param":  "VOZ11_FIZVEL_R3_20",
+        "VlozhenWord":  "ЭФФЕКТИВНОСТЬ]ТЕРМОЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  154,
+        "Param":  "VOZ11_FIZVEL_R3_21",
+        "VlozhenWord":  "ДОЛЯ]ПРОВОДИМОСТЬ]ЭЛЕКТРОННЫЙ]"
+    },
+    {
+        "Id":  155,
+        "Param":  "VOZ11_FIZVEL_R3_21",
+        "VlozhenWord":  "ДОЛЯ]ПРОВОДИМОСТЬ]ИОННЫЙ]"
+    },
+    {
+        "Id":  156,
+        "Param":  "VOZ11_FIZVEL_R3_22",
+        "VlozhenWord":  "СЕЧЕНИЕ]РАССЕЯНИЕ]ЭФФЕКТИВНЫЙ]"
+    },
+    {
+        "Id":  157,
+        "Param":  "VOZ11_FIZVEL_R3_23",
+        "VlozhenWord":  "ТАНГЕНС]УГОЛ]ПОТЕРЬ]ДИЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  158,
+        "Param":  "VOZ11_FIZVEL_R3_24",
+        "VlozhenWord":  "КОНЦЕНТРАЦИЯ]ЭКСИТОН]"
+    },
+    {
+        "Id":  159,
+        "Param":  "VOZ11_FIZVEL_R3_25",
+        "VlozhenWord":  "ПРОЧНОСТЬ]ЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  160,
+        "Param":  "VOZ11_FIZVEL_R4_1",
+        "VlozhenWord":  "ПРОНИЦАЕМОСТЬ]МАГНИТНЫЙ]"
+    },
+    {
+        "Id":  161,
+        "Param":  "VOZ11_FIZVEL_R4_2",
+        "VlozhenWord":  "ВОСПРИИМЧИВОСТЬ]МАГНИТНЫЙ]"
+    },
+    {
+        "Id":  162,
+        "Param":  "VOZ11_FIZVEL_R4_3",
+        "VlozhenWord":  "МОМЕНТ]МАГНИТНЫЙ]ДИПОЛЬНЫЙ]"
+    },
+    {
+        "Id":  163,
+        "Param":  "VOZ11_FIZVEL_R4_4",
+        "VlozhenWord":  "НАМАГНИЧЕННОСТЬ]"
+    },
+    {
+        "Id":  164,
+        "Param":  "VOZ11_FIZVEL_R4_5",
+        "VlozhenWord":  "ИНДУКТИВНОСТЬ]"
+    },
+    {
+        "Id":  165,
+        "Param":  "VOZ11_FIZVEL_R4_5",
+        "VlozhenWord":  "ИНДУКТИВНОСТЬ]ВЗАИМНЫЙ]"
+    },
+    {
+        "Id":  166,
+        "Param":  "VOZ11_FIZVEL_R4_6",
+        "VlozhenWord":  "ВОСПРИИМЧИВОСТЬ]МАГНИТНЫЙ]"
+    },
+    {
+        "Id":  167,
+        "Param":  "VOZ11_FIZVEL_R4_7",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ТЕМПЕРАТУРНЫЙ]ВОСПРИИМЧИВОСТЬ]"
+    },
+    {
+        "Id":  168,
+        "Param":  "VOZ11_FIZVEL_R5_1",
+        "VlozhenWord":  "ПОКАЗАТЕЛЬ]ПРЕЛОМЛЕНИЕ]"
+    },
+    {
+        "Id":  169,
+        "Param":  "VOZ11_FIZVEL_R5_2",
+        "VlozhenWord":  "РАЗНОСТЬ]ПОКАЗАТЕЛЬ]ПРЕЛОМЛЕНИЕ]"
+    },
+    {
+        "Id":  170,
+        "Param":  "VOZ11_FIZVEL_R5_3",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ПОГЛОЩЕНИЕ]"
+    },
+    {
+        "Id":  171,
+        "Param":  "VOZ11_FIZVEL_R5_4",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ЛИНЕЙНЫЙ]ПОГЛОЩЕНИЕ]"
+    },
+    {
+        "Id":  172,
+        "Param":  "VOZ11_FIZVEL_R5_5",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ОТРАЖЕНИЕ]"
+    },
+    {
+        "Id":  173,
+        "Param":  "VOZ11_FIZVEL_R5_6",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ПРОПУСКАНИЕ]"
+    },
+    {
+        "Id":  174,
+        "Param":  "VOZ11_FIZVEL_R5_7",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]РАССЕЯНИЕ]"
+    },
+    {
+        "Id":  175,
+        "Param":  "VOZ11_FIZVEL_R5_8",
+        "VlozhenWord":  "СПОСОБНОСТЬ]ИСПУСКАТЕЛЬНЫЙ]"
+    },
+    {
+        "Id":  176,
+        "Param":  "VOZ11_FIZVEL_R5_9",
+        "VlozhenWord":  "КОНСТАНТА]ВРАЩЕНИЕ]"
+    },
+    {
+        "Id":  177,
+        "Param":  "VOZ11_FIZVEL_R5_10",
+        "VlozhenWord":  "ГРАНИЦА]КРАСНЫЙ]ФОТОЭФФЕКТ]"
+    },
+    {
+        "Id":  178,
+        "Param":  "VOZ11_FIZVEL_R5_11",
+        "VlozhenWord":  "КРАЙ]ПОГЛОЩЕНИЕ]СОБСТВЕННЫЙ]"
+    },
+    {
+        "Id":  179,
+        "Param":  "VOZ11_FIZVEL_R5_12",
+        "VlozhenWord":  "СКОРОСТЬ]РЕКОМБИНАЦИЯ]"
+    },
+    {
+        "Id":  180,
+        "Param":  "VOZ11_FIZVEL_R5_13",
+        "VlozhenWord":  "СЕЧЕНИЕ]ПОПЕРЕЧНЫЙ]ПОГЛОЩЕНИЕ]"
+    },
+    {
+        "Id":  181,
+        "Param":  "VOZ11_FIZVEL_R1_39",
+        "VlozhenWord":  "ПЬЕЗОМОДУЛЬ]"
+    },
+    {
+        "Id":  182,
+        "Param":  "VOZ11_FIZVEL_R1_40",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ТРЕНИЕ]"
+    },
+    {
+        "Id":  183,
+        "Param":  "VOZ11_FIZVEL_R1_41",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ЖЕСТКОСТЬ]ИЗНОС]"
+    },
+    {
+        "Id":  184,
+        "Param":  "VOZ11_FIZVEL_R1_42",
+        "VlozhenWord":  "ПОРИСТОСТЬ]"
+    },
+    {
+        "Id":  185,
+        "Param":  "VOZ11_FIZVEL_R1_43",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ПРОНИЦАЕМОСТЬ]"
+    },
+    {
+        "Id":  186,
+        "Param":  "VOZ11_FIZVEL_R1_44",
+        "VlozhenWord":  "ВЛАЖНОСТЬ]ОТНОСИТЕЛЬНЫЙ]"
+    },
+    {
+        "Id":  187,
+        "Param":  "VOZ11_FIZVEL_R3_27",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ИНТЕГРАЛЬНЫЙ]ЭМИССИЯ]ИОННО-ИОННЫЙ]"
+    },
+    {
+        "Id":  188,
+        "Param":  "VOZ11_FIZVEL_R3_26",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ИНТЕГРАЛЬНЫЙ]ЭМИССИЯ]ИОННО–ЭЛЕКТРОННЫЙ]"
+    },
+    {
+        "Id":  189,
+        "Param":  "VOZ11_FIZVEL_R3_28",
+        "VlozhenWord":  "КОЭФФИЦИЕНТ]ИНТЕГРАЛЬНЫЙ]ЭМИССИЯ]ЭЛЕКТРОННО–ЭЛЕКТРОННЫЙ]"
+    },
+    {
+        "Id":  190,
+        "Param":  "VOZ11_FIZVEL_R3_18",
+        "VlozhenWord":  "ВРЕМЯ]ПЕРЕПОЛЯРИЗАЦИЯ]"
+    },
+    {
+        "Id":  336,
+        "Param":  "VOZ1_FIZVEL_1",
+        "VlozhenWord":  "НАПРЯЖЕННОСТЬ]ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  337,
+        "Param":  "VOZ1_FIZVEL_2",
+        "VlozhenWord":  "РАЗНОСТЬ]ПОТЕНЦИАЛ]"
+    },
+    {
+        "Id":  338,
+        "Param":  "VOZ1_FIZVEL_3",
+        "VlozhenWord":  "СИЛА]ЭЛЕКТРОДВИЖУЩИЙ]"
+    },
+    {
+        "Id":  339,
+        "Param":  "VOZ1_FIZVEL_4",
+        "VlozhenWord":  "ДЛИТЕЛЬНОСТЬ]ИМПУЛЬС]"
+    },
+    {
+        "Id":  400,
+        "Param":  "VOZ1_FIZVEL_5",
+        "VlozhenWord":  "ЧАСТОТА]КОЛЕБАНИЕ]ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  401,
+        "Param":  "VOZ1_FIZVEL_6",
+        "VlozhenWord":  "МОЩНОСТЬ]ИМПУЛЬС]"
+    },
+    {
+        "Id":  402,
+        "Param":  "VOZ1_FIZVEL_7",
+        "VlozhenWord":  "ГРАДИЕНТ]НАПРЯЖЕННОСТЬ]ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  403,
+        "Param":  "VOZ2_FIZVEL_1",
+        "VlozhenWord":  "ИНДУКЦИЯ]МАГНИТНЫЙ]"
+    },
+    {
+        "Id":  404,
+        "Param":  "VOZ2_FIZVEL_2",
+        "VlozhenWord":  "НАПРЯЖЕННОСТЬ]ПОЛЕ]МАГНИТНЫЙ]"
+    },
+    {
+        "Id":  405,
+        "Param":  "VOZ2_FIZVEL_3",
+        "VlozhenWord":  "ПОТОК]ИНДУКЦИЯ]МАГНИТНЫЙ]"
+    },
+    {
+        "Id":  406,
+        "Param":  "VOZ2_FIZVEL_4",
+        "VlozhenWord":  "ГРАДИЕНТ]НАПРЯЖЕННОСТЬ]ПОЛЕ]МАГНИТНЫЙ]"
+    },
+    {
+        "Id":  407,
+        "Param":  "VOZ3_FIZVEL_1",
+        "VlozhenWord":  "НАПРЯЖЕННОСТЬ]ПОЛЕ]ГРАВИТАЦИОННЫЙ]"
+    },
+    {
+        "Id":  408,
+        "Param":  "VOZ3_FIZVEL_2",
+        "VlozhenWord":  "РАЗНОСТЬ]ПОТЕНЦИАЛ]ПОЛЕ]ГРАВИТАЦИОННЫЙ]"
+    },
+    {
+        "Id":  409,
+        "Param":  "VOZ3_FIZVEL_3",
+        "VlozhenWord":  "ГРАДИЕНТ]ПОТЕНЦИАЛ]ПОЛЕ]ГРАВИТАЦИОННЫЙ]"
+    },
+    {
+        "Id":  410,
+        "Param":  "VOZ4_FIZVEL_1",
+        "VlozhenWord":  "СИЛА]"
+    },
+    {
+        "Id":  411,
+        "Param":  "VOZ4_FIZVEL_1",
+        "VlozhenWord":  "РАЗНОСТЬ]СИЛА]"
+    },
+    {
+        "Id":  412,
+        "Param":  "VOZ4_FIZVEL_3",
+        "VlozhenWord":  "НАПРЯЖЕНИЕ]"
+    },
+    {
+        "Id":  413,
+        "Param":  "VOZ4_FIZVEL_4",
+        "VlozhenWord":  "МОМЕНТ]СИЛА]"
+    },
+    {
+        "Id":  414,
+        "Param":  "VOZ4_FIZVEL_6",
+        "VlozhenWord":  "МОЩНОСТЬ]"
+    },
+    {
+        "Id":  415,
+        "Param":  "VOZ4_FIZVEL_7",
+        "VlozhenWord":  "ЧАСТОТА]ИМПУЛЬС]"
+    },
+    {
+        "Id":  416,
+        "Param":  "VOZ5_FIZVEL_1",
+        "VlozhenWord":  "РАСХОД]ОБЪЕМНЫЙ]"
+    },
+    {
+        "Id":  417,
+        "Param":  "VOZ5_FIZVEL_2",
+        "VlozhenWord":  "РАСХОД]МАССОВЫЙ]"
+    },
+    {
+        "Id":  418,
+        "Param":  "VOZ5_FIZVEL_3",
+        "VlozhenWord":  "ПЛОТНОСТЬ]РАСХОД]ОБЪЕМНЫЙ]"
+    },
+    {
+        "Id":  419,
+        "Param":  "VOZ5_FIZVEL_4",
+        "VlozhenWord":  "ПЛОТНОСТЬ]РАСХОД]МАССОВЫЙ]"
+    },
+    {
+        "Id":  420,
+        "Param":  "VOZ5_FIZVEL_6",
+        "VlozhenWord":  "СКОРОСТЬ]ПОТОК]"
+    },
+    {
+        "Id":  421,
+        "Param":  "VOZ6_FIZVEL_1",
+        "VlozhenWord":  "КОЛИЧЕСТВО]ТЕПЛОТА]"
+    },
+    {
+        "Id":  422,
+        "Param":  "VOZ6_FIZVEL_2",
+        "VlozhenWord":  "ПОТОК]ТЕПЛОВОЙ]"
+    },
+    {
+        "Id":  423,
+        "Param":  "VOZ6_FIZVEL_3",
+        "VlozhenWord":  "ПЛОТНОСТЬ]ПОТОК]ПОВЕРХНОСТНЫЙ]"
+    },
+    {
+        "Id":  424,
+        "Param":  "VOZ6_FIZVEL_4",
+        "VlozhenWord":  "ПЛОТНОСТЬ]ОБЪЕМНЫЙ]ПОТОК]ТЕПЛОВОЙ]"
+    },
+    {
+        "Id":  425,
+        "Param":  "VOZ7_FIZVEL_1",
+        "VlozhenWord":  "ПОТОК]ЧАСТИЦА]ЧАСТИЦА]"
+    },
+    {
+        "Id":  426,
+        "Param":  "VOZ7_FIZVEL_2",
+        "VlozhenWord":  "ПЛОТНОСТЬ]ПОТОК]ЧАСТИЦА]"
+    },
+    {
+        "Id":  427,
+        "Param":  "VOZ7_FIZVEL_3",
+        "VlozhenWord":  "СКОРОСТЬ]ЧАСТИЦА]"
+    },
+    {
+        "Id":  428,
+        "Param":  "VOZ7_FIZVEL_4",
+        "VlozhenWord":  "ЭНЕРГИЯ]ЧАСТИЦА]"
+    },
+    {
+        "Id":  429,
+        "Param":  "VOZ7_FIZVEL_5",
+        "VlozhenWord":  "СТЕПЕНЬ]ИОНИЗАЦИЯ]"
+    },
+    {
+        "Id":  430,
+        "Param":  "VOZ7_FIZVEL_6",
+        "VlozhenWord":  "СКОРОСТЬ]ОБРАЗОВАНИЕ]ПАРА]ИОН]"
+    },
+    {
+        "Id":  431,
+        "Param":  "VOZ7_FIZVEL_8",
+        "VlozhenWord":  "УГОЛ]ПАДЕНИЕ]"
+    },
+    {
+        "Id":  432,
+        "Param":  "VOZ7_FIZVEL_9",
+        "VlozhenWord":  "ПОТОК]ИНТЕГРАЛЬНЫЙ]"
+    },
+    {
+        "Id":  433,
+        "Param":  "VOZ7_FIZVEL_10",
+        "VlozhenWord":  "ПЛОТНОСТЬ]ПОТОК]ИНТЕГРАЛЬНЫЙ]"
+    },
+    {
+        "Id":  434,
+        "Param":  "VOZ7_FIZVEL_13",
+        "VlozhenWord":  "ГЛУБИНА]ПРОНИКНОВЕНИЕ]ПУЧОК]"
+    },
+    {
+        "Id":  435,
+        "Param":  "VOZ8_FIZVEL_1",
+        "VlozhenWord":  "ЧАСТОТА]КОЛЕБАНИЙ]"
+    },
+    {
+        "Id":  436,
+        "Param":  "VOZ12_FIZVEL_1",
+        "VlozhenWord":  "ЧАСТОТА]КРУГОВОЙ]"
+    },
+    {
+        "Id":  437,
+        "Param":  "VOZ8_FIZVEL_2",
+        "VlozhenWord":  "ЧАСТОТА]ЦИКЛИЧЕСКИЙ]"
+    },
+    {
+        "Id":  438,
+        "Param":  "VOZ12_FIZVEL_4",
+        "VlozhenWord":  "ДЛИНА]ВОЛНА]"
+    },
+    {
+        "Id":  439,
+        "Param":  "VOZ8_FIZVEL_4",
+        "VlozhenWord":  "СКОРОСТЬ]ФАЗОВЫЙ]"
+    },
+    {
+        "Id":  440,
+        "Param":  "VOZ8_FIZVEL_5",
+        "VlozhenWord":  "АМПЛИТУДА]КОЛЕБАНИЕ]"
+    },
+    {
+        "Id":  441,
+        "Param":  "VOZ8_FIZVEL_6",
+        "VlozhenWord":  "ИНТЕНСИВНОСТЬ]ЗВУК]"
+    },
+    {
+        "Id":  442,
+        "Param":  "VOZ8_FIZVEL_7",
+        "VlozhenWord":  "ПОТОК]ЭНЕРГИЯ]ЗВУКОВОЙ]"
+    },
+    {
+        "Id":  443,
+        "Param":  "VOZ8_FIZVEL_8",
+        "VlozhenWord":  "УРОВЕНЬ]ДАВЛЕНИЕ]ЗВУКОВОЙ]"
+    },
+    {
+        "Id":  444,
+        "Param":  "VOZ8_FIZVEL_9",
+        "VlozhenWord":  "ДАВЛЕНИЕ]ИЗЛУЧЕНИЕ]ЗВУКОВОЙ]"
+    },
+    {
+        "Id":  445,
+        "Param":  "VOZ8_FIZVEL_11",
+        "VlozhenWord":  "УГОЛ]ОТРАЖЕНИЕ]"
+    },
+    {
+        "Id":  446,
+        "Param":  "VOZ9_FIZVEL_5",
+        "VlozhenWord":  "ИНТЕНСИВНОСТЬ]ИЗЛУЧЕНИЕ]"
+    },
+    {
+        "Id":  447,
+        "Param":  "VOZ9_FIZVEL_6",
+        "VlozhenWord":  "ПЛОТНОСТЬ]ОБЪЕМНЫЙ]ЭНЕРГИЯ]"
+    },
+    {
+        "Id":  448,
+        "Param":  "VOZ9_FIZVEL_7",
+        "VlozhenWord":  "ПОТОК]ИЗЛУЧЕНИЕ]"
+    },
+    {
+        "Id":  449,
+        "Param":  "VOZ9_FIZVEL_8",
+        "VlozhenWord":  "ЯРКОСТЬ]"
+    },
+    {
+        "Id":  450,
+        "Param":  "VOZ9_FIZVEL_11",
+        "VlozhenWord":  "УГОЛ]ПРЕЛОМЛЕНИЕ]"
+    },
+    {
+        "Id":  451,
+        "Param":  "VOZ9_FIZVEL_12",
+        "VlozhenWord":  "УГОЛ]РАССЕИВАНИЕ]"
+    },
+    {
+        "Id":  452,
+        "Param":  "VOZ9_FIZVEL_13",
+        "VlozhenWord":  "УГОЛ]СКОЛЬЖЕНИЕ]"
+    },
+    {
+        "Id":  453,
+        "Param":  "VOZ9_FIZVEL_14",
+        "VlozhenWord":  "УГОЛ]РАСХОЖДЕНИЕ]"
+    },
+    {
+        "Id":  454,
+        "Param":  "VOZ9_FIZVEL_15",
+        "VlozhenWord":  "УГОЛ]ПОВОРОТ]ПЛОСКОСТЬ]ПОЛЯРИЗАЦИЯ]"
+    },
+    {
+        "Id":  455,
+        "Param":  "VOZ9_FIZVEL_16",
+        "VlozhenWord":  "ПЛОТНОСТЬ]СПЕКТРАЛЬНЫЙ]"
+    },
+    {
+        "Id":  456,
+        "Param":  "VOZ9_FIZVEL_17",
+        "VlozhenWord":  "ЧИСЛО]ВОЛНОВОЙ]"
+    },
+    {
+        "Id":  457,
+        "Param":  "VOZ9_FIZVEL_18",
+        "VlozhenWord":  "ФАЗА]КОЛЕБАНИЕ]"
+    },
+    {
+        "Id":  458,
+        "Param":  "VOZ9_FIZVEL_19",
+        "VlozhenWord":  "СТЕПЕНЬ]ПОЛЯРИЗАЦИИ]"
+    },
+    {
+        "Id":  460,
+        "Param":  "VOZ9_FIZVEL_20",
+        "VlozhenWord":  "ОСВЕЩЕННОСТЬ]"
+    },
+    {
+        "Id":  461,
+        "Param":  "VOZ9_FIZVEL_21",
+        "VlozhenWord":  "ПЛОТНОСТЬ]СПЕКТРАЛЬНЫЙ]ЭНЕРГИЯ]ОСВЕЩЕНИЕ]"
+    },
+    {
+        "Id":  462,
+        "Param":  "VOZ9_FIZVEL_22",
+        "VlozhenWord":  "ПОТОК]СВЕТОВОЙ]"
+    },
+    {
+        "Id":  463,
+        "Param":  "VOZ9_FIZVEL_23",
+        "VlozhenWord":  "ЭНЕРГИЯ]ФОТОН]"
+    },
+    {
+        "Id":  464,
+        "Param":  "VOZ9_FIZVEL_24",
+        "VlozhenWord":  "ПЛОТНОСТЬ]ПОТОК]ФОТОН]"
+    },
+    {
+        "Id":  465,
+        "Param":  "VOZ9_FIZVEL_26",
+        "VlozhenWord":  "СКОРОСТЬ]СКАНИРОВАНИЕ]ЛУЧ]"
+    },
+    {
+        "Id":  466,
+        "Param":  "VOZ9_FIZVEL_27",
+        "VlozhenWord":  "ЭНЕРГИЯ]ИЗЛУЧЕНИЕ]"
+    },
+    {
+        "Id":  467,
+        "Param":  "VOZ9_FIZVEL_28",
+        "VlozhenWord":  "СИЛА]СВЕТ]"
+    },
+    {
+        "Id":  468,
+        "Param":  "VOZ9_FIZVEL_29",
+        "VlozhenWord":  "ПЛОТНОСТЬ]ОБЪЕМНЫЙ]ПОТОК]ИЗЛУЧЕНИЕ]"
+    },
+    {
+        "Id":  469,
+        "Param":  "VOZ9_FIZVEL_31",
+        "VlozhenWord":  "ПЛОТНОСТЬ]ПОТОК]"
+    },
+    {
+        "Id":  470,
+        "Param":  "VOZ9_FIZVEL_33",
+        "VlozhenWord":  "АМПЛИТУДА]"
+    },
+    {
+        "Id":  471,
+        "Param":  "VOZ10_FIZVEL_1",
+        "VlozhenWord":  "СИЛА]ТОК]ЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  472,
+        "Param":  "VOZ10_FIZVEL_3",
+        "VlozhenWord":  "ЗНАЧЕНИЕ]ДЕЙСТВУЮЩИЙ]СИЛА]ТОК]"
+    },
+    {
+        "Id":  473,
+        "Param":  "VOZ10_FIZVEL_4",
+        "VlozhenWord":  "ЗНАЧЕНИЕ]СРЕДНИЙ]СИЛА]ТОК]"
+    },
+    {
+        "Id":  474,
+        "Param":  "VOZ10_FIZVEL_5",
+        "VlozhenWord":  "ПЛОТНОСТЬ]ТОК]ЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  475,
+        "Param":  "VOZ10_FIZVEL_6",
+        "VlozhenWord":  "СКОРОСТЬ]ИЗМЕНЕНИЕ]СИЛА]ТОК]"
+    },
+    {
+        "Id":  476,
+        "Param":  "VOZ12_FIZVEL_2",
+        "VlozhenWord":  "СКОРОСТЬ]ГРУППОВОЙ]"
+    },
+    {
+        "Id":  620,
+        "Param":  "VOZ5_SPEC1",
+        "VlozhenWord":  "ПОТОК]ЖИДКОСТЬ]"
+    },
+    {
+        "Id":  621,
+        "Param":  "VOZ5_SPEC2",
+        "VlozhenWord":  "ПОТОК]ГАЗ]"
+    },
+    {
+        "Id":  622,
+        "Param":  "VOZ7_SPEC1",
+        "VlozhenWord":  "ПОТОК]МОЛЕКУЛА]"
+    },
+    {
+        "Id":  623,
+        "Param":  "VOZ7_SPEC2",
+        "VlozhenWord":  "ПОТОК]АТОМ]"
+    },
+    {
+        "Id":  624,
+        "Param":  "VOZ7_SPEC3",
+        "VlozhenWord":  "ПОТОК]ЧАСТИЦА]ЭЛЕМЕНТАРНЫЙ]"
+    },
+    {
+        "Id":  625,
+        "Param":  "VOZ7_SPEC4",
+        "VlozhenWord":  "ПОТОК]ЭЛЕКТРОН]"
+    },
+    {
+        "Id":  626,
+        "Param":  "VOZ7_SPEC5",
+        "VlozhenWord":  "ПОТОК]ИОН]"
+    },
+    {
+        "Id":  627,
+        "Param":  "VOZ7_SPEC6",
+        "VlozhenWord":  "ПОТОК]ПРОТОН]"
+    },
+    {
+        "Id":  628,
+        "Param":  "VOZ7_SPEC7",
+        "VlozhenWord":  "ПОТОК]НЕЙТРОН]"
+    },
+    {
+        "Id":  629,
+        "Param":  "VOZ7_SPEC8",
+        "VlozhenWord":  "ПОТОК]МЕЗОН]"
+    },
+    {
+        "Id":  630,
+        "Param":  "VOZ8_SPEC1",
+        "VlozhenWord":  "ВОЛНА]ЗВУКОВОЙ]"
+    },
+    {
+        "Id":  631,
+        "Param":  "VOZ8_SPEC2",
+        "VlozhenWord":  "ВОЛНА]УЛЬТРАЗВУКОВОЙ]"
+    },
+    {
+        "Id":  632,
+        "Param":  "VOZ8_SPEC3",
+        "VlozhenWord":  "ВОЛНА]ИНФРАЗВУКОВОЙ]"
+    },
+    {
+        "Id":  633,
+        "Param":  "VOZ8_SPEC4",
+        "VlozhenWord":  "ВОЛНА]ГИПЕРЗВУКОВОЙ]"
+    },
+    {
+        "Id":  634,
+        "Param":  "VOZ8_SPEC5",
+        "VlozhenWord":  "ВОЛНА]МОНОХРОМАТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  635,
+        "Param":  "VOZ8_SPEC6",
+        "VlozhenWord":  "СПЕКТР]"
+    },
+    {
+        "Id":  637,
+        "Param":  "VOZ9_SPEC2",
+        "VlozhenWord":  "ИЗЛУЧЕНИЕ]УЛЬТРАФИОЛЕТОВЫЙ]"
+    },
+    {
+        "Id":  638,
+        "Param":  "VOZ9_SPEC3",
+        "VlozhenWord":  "ИЗЛУЧЕНИЕ]ИНФРАКРАСНЫЙ]"
+    },
+    {
+        "Id":  639,
+        "Param":  "VOZ9_SPEC4",
+        "VlozhenWord":  "ИЗЛУЧЕНИЕ]РЕНТГЕНОВСКИЙ]"
+    },
+    {
+        "Id":  640,
+        "Param":  "VOZ9_SPEC6",
+        "VlozhenWord":  "РАДИОВОЛНА]"
+    },
+    {
+        "Id":  641,
+        "Param":  "VOZ9_SPEC7",
+        "VlozhenWord":  "ИЗЛУЧЕНИЕ]ЛАЗЕРНЫЙ]"
+    },
+    {
+        "Id":  642,
+        "Param":  "VOZ9_SPEC8",
+        "VlozhenWord":  "ИЗЛУЧЕНИЕ]МОНОХРОМАТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  644,
+        "Param":  "VOZ9_SPEC1",
+        "VlozhenWord":  "ИЗЛУЧЕНИЕ]ВИДИМЫЙ]"
+    },
+    {
+        "Id":  645,
+        "Param":  "VOZ9_SPEC1",
+        "VlozhenWord":  "СВЕТ]"
+    },
+    {
+        "Id":  646,
+        "Param":  "VOZ9_SPEC5",
+        "VlozhenWord":  "ГАММА-ИЗЛУЧЕНИЕ]"
+    },
+    {
+        "Id":  647,
+        "Param":  "VOZ9_VREM1",
+        "VlozhenWord":  "ИЗЛУЧЕНИЕ]ЭЛЕКТРОМАГНИТНЫЙ]ИМПУЛЬСНЫЙ]"
+    },
+    {
+        "Id":  648,
+        "Param":  "VOZ5_PROS1",
+        "VlozhenWord":  "ПОТОК]ВЕЩЕСТВО]ОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  649,
+        "Param":  "VOZ5_PROS2",
+        "VlozhenWord":  "ПОТОК]ВЕЩЕСТВО]НЕОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  650,
+        "Param":  "VOZ1_PROS1",
+        "VlozhenWord":  "ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]ОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  651,
+        "Param":  "VOZ1_PROS2",
+        "VlozhenWord":  "ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]НЕОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  652,
+        "Param":  "VOZ1_SPEC1",
+        "VlozhenWord":  "ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]СЛАБЫЙ]"
+    },
+    {
+        "Id":  653,
+        "Param":  "VOZ1_SPEC2",
+        "VlozhenWord":  "ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]СИЛЬНЫЙ]"
+    },
+    {
+        "Id":  654,
+        "Param":  "VOZ1_SPEC3",
+        "VlozhenWord":  "ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]СВЕРХСИЛЬНЫЙ]"
+    },
+    {
+        "Id":  655,
+        "Param":  "VOZ1_VREM1",
+        "VlozhenWord":  "ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]ПОСТОЯННЫЙ]"
+    },
+    {
+        "Id":  656,
+        "Param":  "VOZ1_VREM2",
+        "VlozhenWord":  "ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]ПЕРЕМЕННЫЙ]"
+    },
+    {
+        "Id":  657,
+        "Param":  "VOZ1_VREM3",
+        "VlozhenWord":  "ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]ИМПУЛЬСНЫЙ]"
+    },
+    {
+        "Id":  658,
+        "Param":  "VOZ1_VREM4",
+        "VlozhenWord":  "ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]ВЫСОКОЧАСТОТНЫЙ]"
+    },
+    {
+        "Id":  659,
+        "Param":  "VOZ1_VREM5",
+        "VlozhenWord":  "ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]НИЗКОЧАСТОТНЫЙ]"
+    },
+    {
+        "Id":  660,
+        "Param":  "VOZ1_VREM6",
+        "VlozhenWord":  "ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]ПЕРИОДИЧЕСКИЙ]"
+    },
+    {
+        "Id":  661,
+        "Param":  "VOZ2_PROS1",
+        "VlozhenWord":  "ПОЛЕ]МАГНИТНЫЙ]ОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  662,
+        "Param":  "VOZ2_PROS2",
+        "VlozhenWord":  "ПОЛЕ]МАГНИТНЫЙ]НЕОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  663,
+        "Param":  "VOZ2_PROS3",
+        "VlozhenWord":  "ПОЛЕ]МАГНИТНЫЙ]ПРОДОЛЬНЫЙ]"
+    },
+    {
+        "Id":  664,
+        "Param":  "VOZ2_SPEC1",
+        "VlozhenWord":  "ПОЛЕ]МАГНИТНЫЙ]СИЛЬНЫЙ]"
+    },
+    {
+        "Id":  665,
+        "Param":  "VOZ2_VREM1",
+        "VlozhenWord":  "ПОЛЕ]МАГНИТНЫЙ]ПОСТОЯННЫЙ]"
+    },
+    {
+        "Id":  666,
+        "Param":  "VOZ2_VREM2",
+        "VlozhenWord":  "ПОЛЕ]МАГНИТНЫЙ]ПЕРЕМЕННЫЙ]"
+    },
+    {
+        "Id":  667,
+        "Param":  "VOZ2_VREM3",
+        "VlozhenWord":  "ПОЛЕ]МАГНИТНЫЙ]ВЫСОКОЧАСТОТНЫЙ]"
+    },
+    {
+        "Id":  668,
+        "Param":  "VOZ3_PROS1",
+        "VlozhenWord":  "ПОЛЕ]ГРАВИТАЦИОННЫЙ]ОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  669,
+        "Param":  "VOZ3_PROS2",
+        "VlozhenWord":  "ПОЛЕ]ГРАВИТАЦИОННЫЙ]НЕОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  670,
+        "Param":  "VOZ3_VREM1",
+        "VlozhenWord":  "ПОЛЕ]ГРАВИТАЦИОННЫЙ]ПОСТОЯННЫЙ]"
+    },
+    {
+        "Id":  671,
+        "Param":  "VOZ3_VREM2",
+        "VlozhenWord":  "ПОЛЕ]ГРАВИТАЦИОННЫЙ]ПЕРЕМЕННЫЙ]"
+    },
+    {
+        "Id":  672,
+        "Param":  "VOZ4_PROS1",
+        "VlozhenWord":  "ВОЗДЕЙСТВИЕ]МЕХАНИЧЕСКИЙ]ОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  673,
+        "Param":  "VOZ4_PROS1",
+        "VlozhenWord":  "ВОЗДЕЙСТВИЕ]СИЛОВОЙ]ОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  674,
+        "Param":  "VOZ4_PROS2",
+        "VlozhenWord":  "ВОЗДЕЙСТВИЕ]МЕХАНИЧЕСКИЙ]НЕОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  675,
+        "Param":  "VOZ4_PROS2",
+        "VlozhenWord":  "ВОЗДЕЙСТВИЕ]СИЛОВОЙ]НЕОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  676,
+        "Param":  "VOZ4_VREM1",
+        "VlozhenWord":  "ВОЗДЕЙСТВИЕ]МЕХАНИЧЕСКИЙ]ПОСТОЯННЫЙ]"
+    },
+    {
+        "Id":  677,
+        "Param":  "VOZ4_VREM1",
+        "VlozhenWord":  "ВОЗДЕЙСТВИЕ]СИЛОВОЙ]ПОСТОЯННЫЙ]"
+    },
+    {
+        "Id":  678,
+        "Param":  "VOZ4_VREM2",
+        "VlozhenWord":  "ВОЗДЕЙСТВИЕ]МЕХАНИЧЕСКИЙ]ПЕРЕМЕННЫЙ]"
+    },
+    {
+        "Id":  679,
+        "Param":  "VOZ4_VREM2",
+        "VlozhenWord":  "ВОЗДЕЙСТВИЕ]СИЛОВОЙ]ПЕРЕМЕННЫЙ]"
+    },
+    {
+        "Id":  680,
+        "Param":  "VOZ4_VREM3",
+        "VlozhenWord":  "ВОЗДЕЙСТВИЕ]МЕХАНИЧЕСКИЙ]ИМПУЛЬСНЫЙ]"
+    },
+    {
+        "Id":  681,
+        "Param":  "VOZ4_VREM3",
+        "VlozhenWord":  "ВОЗДЕЙСТВИЕ]СИЛОВОЙ]ИМПУЛЬСНЫЙ]"
+    },
+    {
+        "Id":  682,
+        "Param":  "VOZ5_VREM1",
+        "VlozhenWord":  "ПОТОК]ВЕЩЕСТВО]ПОСТОЯННЫЙ]"
+    },
+    {
+        "Id":  683,
+        "Param":  "VOZ5_VREM1",
+        "VlozhenWord":  "ПОТОК]ВЕЩЕСТВО]ПЕРЕМЕННЫЙ]"
+    },
+    {
+        "Id":  684,
+        "Param":  "VOZ6_VREM1",
+        "VlozhenWord":  "ПОТОК]ТЕПЛО]ПОСТОЯННЫЙ]"
+    },
+    {
+        "Id":  685,
+        "Param":  "VOZ6_VREM2",
+        "VlozhenWord":  "ПОТОК]ТЕПЛО]ПЕРЕМЕННЫЙ]"
+    },
+    {
+        "Id":  686,
+        "Param":  "VOZ6_PROS1",
+        "VlozhenWord":  "ПОТОК]ТЕПЛО]ОДНОРОДНЫЙ"
+    },
+    {
+        "Id":  687,
+        "Param":  "VOZ6_PROS2",
+        "VlozhenWord":  "ПОТОК]ТЕПЛО]НЕОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  688,
+        "Param":  "VOZ7_PROS1",
+        "VlozhenWord":  "ПОТОК]МИКРОЧАСТИЦА]ОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  689,
+        "Param":  "VOZ7_PROS2",
+        "VlozhenWord":  "ПОТОК]МИКРОЧАСТИЦА]НЕОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  690,
+        "Param":  "VOZ7_VREM1",
+        "VlozhenWord":  "ПОТОК]МИКРОЧАСТИЦА]ПОСТОЯННЫЙ]"
+    },
+    {
+        "Id":  691,
+        "Param":  "VOZ7_VREM2",
+        "VlozhenWord":  "ПОТОК]МИКРОЧАСТИЦА]ПЕРЕМЕННЫЙ]"
+    },
+    {
+        "Id":  692,
+        "Param":  "VOZ8_VREM1",
+        "VlozhenWord":  "ВОЛНА]АКУСТИЧЕСКИЙ]ГАРМОНИЧЕСКИЙ]"
+    },
+    {
+        "Id":  693,
+        "Param":  "VOZ8_VREM1",
+        "VlozhenWord":  "ВОЛНА]УПРУГИЙ]ГАРМОНИЧЕСКИЙ]"
+    },
+    {
+        "Id":  694,
+        "Param":  "VOZ8_VREM1",
+        "VlozhenWord":  "ВОЛНА]АКУСТИЧЕСКИЙ]СИНУСОИДАЛЬНЫЙ]"
+    },
+    {
+        "Id":  695,
+        "Param":  "VOZ8_VREM1",
+        "VlozhenWord":  "ВОЛНА]УПРУГИЙ]СИНУСОИДАЛЬНЫЙ]"
+    },
+    {
+        "Id":  696,
+        "Param":  "VOZ8_VREM2",
+        "VlozhenWord":  "ВОЛНА]АКУСТИЧЕСКИЙ]НЕСИНУСОИДАЛЬНЫЙ]"
+    },
+    {
+        "Id":  697,
+        "Param":  "VOZ8_VREM2",
+        "VlozhenWord":  "ВОЛНА]УПРУГИЙ]НЕСИНУСОИДАЛЬНЫЙ]"
+    },
+    {
+        "Id":  698,
+        "Param":  "VOZ8_PROS1",
+        "VlozhenWord":  "ВОЛНА]АКУСТИЧЕСКИЙ]БЕГУЩИЙ]"
+    },
+    {
+        "Id":  699,
+        "Param":  "VOZ8_PROS2",
+        "VlozhenWord":  "ВОЛНА]АКУСТИЧЕСКИЙ]ПРОДОЛЬНЫЙ]"
+    },
+    {
+        "Id":  700,
+        "Param":  "VOZ8_PROS3",
+        "VlozhenWord":  "ВОЛНА]АКУСТИЧЕСКИЙ]ПОПЕРЕЧНЫЙ]"
+    },
+    {
+        "Id":  701,
+        "Param":  "VOZ8_PROS4",
+        "VlozhenWord":  "ВОЛНА]АКУСТИЧЕСКИЙ]ПЛОСКИЙ]"
+    },
+    {
+        "Id":  702,
+        "Param":  "VOZ8_PROS5",
+        "VlozhenWord":  "ВОЛНА]АКУСТИЧЕСКИЙ]СФЕРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  703,
+        "Param":  "VOZ8_PROS8",
+        "VlozhenWord":  "ВОЛНА]АКУСТИЧЕСКИЙ]СТОЯЧИЙ]"
+    },
+    {
+        "Id":  704,
+        "Param":  "VOZ8_PROS9",
+        "VlozhenWord":  "ВОЛНА]АКУСТИЧЕСКИЙ]ПОВЕРХНОСТНЫЙ]"
+    },
+    {
+        "Id":  705,
+        "Param":  "VOZ8_PROS6",
+        "VlozhenWord":  "ВОЛНА]АКУСТИЧЕСКИЙ]ПОЛЯРИЗОВАТЬ]ПЛОСКИЙ]"
+    },
+    {
+        "Id":  706,
+        "Param":  "VOZ8_PROS7",
+        "VlozhenWord":  "ВОЛНА]АКУСТИЧЕСКИЙ]ПОЛЯРИЗОВАТЬ]ЭЛЛИПТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  707,
+        "Param":  "VOZ8_PROS1",
+        "VlozhenWord":  "ВОЛНА]УПРУГИЙ]БЕГУЩИЙ]"
+    },
+    {
+        "Id":  708,
+        "Param":  "VOZ8_PROS2",
+        "VlozhenWord":  "ВОЛНА]УПРУГИЙ]ПРОДОЛЬНЫЙ]"
+    },
+    {
+        "Id":  709,
+        "Param":  "VOZ8_PROS3",
+        "VlozhenWord":  "ВОЛНА]УПРУГИЙ]ПОПЕРЕЧНЫЙ]"
+    },
+    {
+        "Id":  710,
+        "Param":  "VOZ8_PROS4",
+        "VlozhenWord":  "ВОЛНА]УПРУГИЙ]ПЛОСКИЙ]"
+    },
+    {
+        "Id":  711,
+        "Param":  "VOZ8_PROS5",
+        "VlozhenWord":  "ВОЛНА]УПРУГИЙ]СФЕРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  712,
+        "Param":  "VOZ8_PROS8",
+        "VlozhenWord":  "ВОЛНА]УПРУГИЙ]СТОЯЧИЙ]"
+    },
+    {
+        "Id":  713,
+        "Param":  "VOZ8_PROS9",
+        "VlozhenWord":  "ВОЛНА]УПРУГИЙ]ПОВЕРХНОСТНЫЙ]"
+    },
+    {
+        "Id":  714,
+        "Param":  "VOZ8_PROS6",
+        "VlozhenWord":  "ВОЛНА]УПРУГИЙ]ПОЛЯРИЗОВАТЬ]ПЛОСКИЙ]"
+    },
+    {
+        "Id":  715,
+        "Param":  "VOZ8_PROS7",
+        "VlozhenWord":  "ВОЛНА]УПРУГИЙ]ПОЛЯРИЗОВАТЬ]ЭЛЛИПТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  716,
+        "Param":  "VOZ9_PROS1",
+        "VlozhenWord":  "ВОЛНА]ПЛОСКИЙ]"
+    },
+    {
+        "Id":  717,
+        "Param":  "VOZ9_PROS2",
+        "VlozhenWord":  "ВОЛНА]СФЕРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  718,
+        "Param":  "VOZ9_PROS3",
+        "VlozhenWord":  "ИЗЛУЧЕНИЕ]ЭЛЕКТРОМАГНИТНЫЙ]ПОЛЯРИЗОВАТЬ]ЛИНЕЙНЫЙ]"
+    },
+    {
+        "Id":  719,
+        "Param":  "VOZ9_PROS4",
+        "VlozhenWord":  "ИЗЛУЧЕНИЕ]ЭЛЕКТРОМАГНИТНЫЙ]ПОЛЯРИЗОВАТЬ]ЭЛЛИПТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  720,
+        "Param":  "VOZ9_PROS5",
+        "VlozhenWord":  "ИЗЛУЧЕНИЕ]ЭЛЕКТРОМАГНИТНЫЙ]ПОЛЯРИЗОВАТЬ]ЦИРКУЛЯЦИОННЫЙ]"
+    },
+    {
+        "Id":  721,
+        "Param":  "VOZ9_PROS6",
+        "VlozhenWord":  "ИЗЛУЧЕНИЕ]ЭЛЕКТРОМАГНИТНЫЙ]ПОЛЯРИЗОВАТЬ]ЧАСТИЧНЫЙ]"
+    },
+    {
+        "Id":  722,
+        "Param":  "VOZ9_PROS7",
+        "VlozhenWord":  "СВЕТ]ЕСТЕСТВЕННЫЙ]"
+    },
+    {
+        "Id":  723,
+        "Param":  "VOZ9_PROS8",
+        "VlozhenWord":  "ИЗЛУЧЕНИЕ]ЭЛЕКТРОМАГНИТНЫЙ]СФОКУСИРОВАННЫЙ]"
+    },
+    {
+        "Id":  724,
+        "Param":  "VOZ10_SPEC1",
+        "VlozhenWord":  "ТОК]ЭЛЕКТРИЧЕСКИЙ]ЭЛЕКТРОННЫЙ]"
+    },
+    {
+        "Id":  725,
+        "Param":  "VOZ10_SPEC2",
+        "VlozhenWord":  "ТОК]ЭЛЕКТРИЧЕСКИЙ]ИОННЫЙ]"
+    },
+    {
+        "Id":  726,
+        "Param":  "VOZ10_SPEC3",
+        "VlozhenWord":  "ТОК]ЭЛЕКТРИЧЕСКИЙ]ЭЛЕКТРОННО-ИОННЫЙ]"
+    },
+    {
+        "Id":  727,
+        "Param":  "VOZ10_VREM1",
+        "VlozhenWord":  "ТОК]ЭЛЕКТРИЧЕСКИЙ]ПОСТОЯННЫЙ]"
+    },
+    {
+        "Id":  728,
+        "Param":  "VOZ10_VREM2",
+        "VlozhenWord":  "ТОК]ЭЛЕКТРИЧЕСКИЙ]ПЕРЕМЕННЫЙ]"
+    },
+    {
+        "Id":  729,
+        "Param":  "VOZ10_VREM3",
+        "VlozhenWord":  "ТОК]ЭЛЕКТРИЧЕСКИЙ]СИНУСОИДАЛЬНЫЙ]"
+    },
+    {
+        "Id":  730,
+        "Param":  "VOZ10_VREM4",
+        "VlozhenWord":  "ТОК]ЭЛЕКТРИЧЕСКИЙ]НЕСИНУСОИДАЛЬНЫЙ]"
+    },
+    {
+        "Id":  731,
+        "Param":  "VOZ10_VREM5",
+        "VlozhenWord":  "ТОК]ЭЛЕКТРИЧЕСКИЙ]ИМПУЛЬСНЫЙ]"
+    },
+    {
+        "Id":  732,
+        "Param":  "VOZ10_VREM6",
+        "VlozhenWord":  "ТОК]ЭЛЕКТРИЧЕСКИЙ]ВИХРЕВОЙ]"
+    },
+    {
+        "Id":  733,
+        "Param":  "VOZ10_VREM7",
+        "VlozhenWord":  "ТОК]ЭЛЕКТРИЧЕСКИЙ]ВЫСОКОЧАСТОТНЫЙ]"
+    },
+    {
+        "Id":  734,
+        "Param":  "VOZ10_PROS1",
+        "VlozhenWord":  "ТОК]ЭЛЕКТРИЧЕСКИЙ]ОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  735,
+        "Param":  "VOZ10_PROS2",
+        "VlozhenWord":  "ТОК]ЭЛЕКТРИЧЕСКИЙ]НЕОДНОРОДНЫЙ]"
+    },
+    {
+        "Id":  736,
+        "Param":  "VOZ12_PROS1",
+        "VlozhenWord":  "ВОЛНА]ПЛАЗМЕННЫЙ]ПЛОСКИЙ]"
+    },
+    {
+        "Id":  737,
+        "Param":  "VOZ12_PROS2",
+        "VlozhenWord":  "ВОЛНА]ПЛАЗМЕННЫЙ]ПРОДОЛЬНЫЙ]"
+    },
+    {
+        "Id":  738,
+        "Param":  "VOZ12_SPEC1",
+        "VlozhenWord":  "ВОЛНА]ПЛАЗМЕННЫЙ]МОНОХРОМАТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  739,
+        "Param":  "VOZ13_PROS1",
+        "VlozhenWord":  "ВОЛНА]ИОННО-ЗВУКОВОЙ]ПЛОСКИЙ"
+    },
+    {
+        "Id":  740,
+        "Param":  "VOZ13_PROS1",
+        "VlozhenWord":  "ВОЛНА]ИОННО-ЗВУКОВОЙ]ПРОДОЛЬНЫЙ]"
+    },
+    {
+        "Id":  741,
+        "Param":  "VOZ13_SPEC1",
+        "VlozhenWord":  "ВОЛНА]ИОННО-ЗВУКОВОЙ]МОНОХРОМАТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  752,
+        "Param":  "X1",
+        "VlozhenWord":  "ОДНОКОМПОНЕНТНЫЙ]"
+    },
+    {
+        "Id":  753,
+        "Param":  "X2",
+        "VlozhenWord":  "МНОГОКОМПОНЕНТНЫЙ]"
+    },
+    {
+        "Id":  754,
+        "Param":  "X3",
+        "VlozhenWord":  "С]ПРИМЕСЬ]"
+    },
+    {
+        "Id":  755,
+        "Param":  "X3",
+        "VlozhenWord":  "С]ДОБАВКА]ЛЕГИРОВАТЬ]"
+    },
+    {
+        "Id":  756,
+        "Param":  "O1",
+        "VlozhenWord":  "ПРОЗРАЧНЫЙ]"
+    },
+    {
+        "Id":  757,
+        "Param":  "O2",
+        "VlozhenWord":  "НЕОДНОРОДНЫЙ]ОПТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  758,
+        "Param":  "O3",
+        "VlozhenWord":  "РАССЕИВАТЬ]СИЛЬНО]"
+    },
+    {
+        "Id":  759,
+        "Param":  "O4",
+        "VlozhenWord":  "АКТИВНЫЙ]ОПТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  760,
+        "Param":  "O5",
+        "VlozhenWord":  "ЛЮМИНОФОР]"
+    },
+    {
+        "Id":  761,
+        "Param":  "D2",
+        "VlozhenWord":  "ДВИГАТЬСЯ]ПОСТУПАТЕЛЬНЫЙ]"
+    },
+    {
+        "Id":  762,
+        "Param":  "D3",
+        "VlozhenWord":  "ВРАЩАТЬСЯ]"
+    },
+    {
+        "Id":  763,
+        "Param":  "D4",
+        "VlozhenWord":  "КОЛЕБАТЬСЯ]"
+    },
+    {
+        "Id":  764,
+        "Param":  "D1",
+        "VlozhenWord":  "ДВИГАТЬСЯ]"
+    },
+    {
+        "Id":  765,
+        "Param":  "D5",
+        "VlozhenWord":  "ВЯЗКИЙ]"
+    },
+    {
+        "Id":  766,
+        "Param":  "D8",
+        "VlozhenWord":  "ДЕФОРМИРОВАТЬ]"
+    },
+    {
+        "Id":  767,
+        "Param":  "D6",
+        "VlozhenWord":  "ДЕФОРМИРОВАТЬ]УПРУГИЙ]"
+    },
+    {
+        "Id":  768,
+        "Param":  "D7",
+        "VlozhenWord":  "ДЕФОРМИРОВАТЬ]ПЛАСТИЧЕСКИЙ]"
+    },
+    {
+        "Id":  769,
+        "Param":  "C10",
+        "VlozhenWord":  "НЕОРГАНИЧЕСКИЙ]"
+    },
+    {
+        "Id":  770,
+        "Param":  "C11",
+        "VlozhenWord":  "ЛИНЕЙНЫЙ]"
+    },
+    {
+        "Id":  771,
+        "Param":  "C13",
+        "VlozhenWord":  "ИДЕАЛЬНЫЙ]"
+    },
+    {
+        "Id":  772,
+        "Param":  "C20",
+        "VlozhenWord":  "ТОЧКА]МАТЕРИАЛЬНЫЙ]"
+    },
+    {
+        "Id":  773,
+        "Param":  "C9",
+        "VlozhenWord":  "ОРГАНИЧЕСКИЙ]"
+    },
+    {
+        "Id":  774,
+        "Param":  "C5",
+        "VlozhenWord":  "МАГНИТО-АНИЗОТРОПНЫЙ]"
+    },
+    {
+        "Id":  775,
+        "Param":  "C7",
+        "VlozhenWord":  "МЕХАНИЧЕСКИ-АНИЗОТРОПНЫЙ]"
+    },
+    {
+        "Id":  776,
+        "Param":  "C6",
+        "VlozhenWord":  "ОПТИЧЕСКИ-АНИЗОТРОПНЫЙ]"
+    },
+    {
+        "Id":  777,
+        "Param":  "C8",
+        "VlozhenWord":  "ЭЛЕКТРИЧЕСКИ-АНИЗОТРОПНЫЙ]"
+    },
+    {
+        "Id":  778,
+        "Param":  "C1",
+        "VlozhenWord":  "МАГНИТО-ИЗОТРОПНЫЙ]"
+    },
+    {
+        "Id":  779,
+        "Param":  "C3",
+        "VlozhenWord":  "МЕХАНИЧЕСКИ-ИЗОТРОПНЫЙ]"
+    },
+    {
+        "Id":  780,
+        "Param":  "C2",
+        "VlozhenWord":  "ОПТИЧЕСКИ-ИЗОТРОПНЫЙ]"
+    },
+    {
+        "Id":  781,
+        "Param":  "C4",
+        "VlozhenWord":  "ЭЛЕКТРИЧЕСКИ-ИЗОТРОПНЫЙ]"
+    },
+    {
+        "Id":  782,
+        "Param":  "C12",
+        "VlozhenWord":  "НЕЛИНЕЙНЫЙ]"
+    },
+    {
+        "Id":  783,
+        "Param":  "C14",
+        "VlozhenWord":  "НЕИДЕАЛЬНЫЙ]"
+    },
+    {
+        "Id":  784,
+        "Param":  "C15",
+        "VlozhenWord":  "МЕТАСТАБИЛЬНЫЙ]"
+    },
+    {
+        "Id":  785,
+        "Param":  "F11",
+        "VlozhenWord":  "ЖК]"
+    },
+    {
+        "Id":  786,
+        "Param":  "VOZ11_FIZVEL_R1_10",
+        "VlozhenWord":  "ОРИЕНТАЦИЯ]"
+    },
+    {
+        "Id":  787,
+        "Param":  "VOZ11_FIZVEL_R1_10",
+        "VlozhenWord":  "УГОЛ]АЗИМУТАЛЬНЫЙ]"
+    },
+    {
+        "Id":  788,
+        "Param":  "VOZ1_FIZVEL_2",
+        "VlozhenWord":  "ЗНАК]ПОЛЕ]ЭЛЕКТРИЧЕСКИЙ]"
+    },
+    {
+        "Id":  789,
+        "Param":  "VOZ11_FIZVEL_R1_10",
+        "VlozhenWord":  "УГОЛ]НАКЛОН]"
+    },
+    {
+        "Id":  790,
+        "Param":  "VOZ11_FIZVEL_R3_4",
+        "VlozhenWord":  "ПОЛЯРИЗАЦИЯ]"
+    },
+    {
+        "Id":  791,
+        "Param":  "F5",
+        "VlozhenWord":  "ФЕРРИТ]ВИСМУТ]"
+    },
+    {
+        "Id":  792,
+        "Param":  "VOZ11_FIZVEL_R3_4",
+        "VlozhenWord":  "ВРАЩЕНИЕ]ПЛОСКОСТЬ]ПОЛЯРИЗАЦИЯ]"
+    },
+    {
+        "Id":  793,
+        "Param":  "F5",
+        "VlozhenWord":  "ПМП]"
+    },
+    {
+        "Id":  794,
+        "Param":  "VOZ8_FIZVEL_5",
+        "VlozhenWord":  "АМПЛИТУДА]ИМПУЛЬС]"
+    },
+    {
+        "Id":  795,
+        "Param":  "F5",
+        "VlozhenWord":  "ГРАНАТ]АЛЮМО-ИТТРИЕВЫЙ]"
+    },
+    {
+        "Id":  796,
+        "Param":  "VOZ11_FIZVEL_R5_6",
+        "VlozhenWord":  "ОТКЛИК]ЭЛЕКТРООПТИЧЕСКИЙ]"
+    }
+]

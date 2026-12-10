@@ -1,0 +1,172 @@
+{
+  "IDFE": "839",
+  "name": "Явление стационарного свечения твердых люминофоров ватмосфере паров воды",
+  "query": "Явление стационарного свечения твердых люминофоров ватмосфере паров воды",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0003.192304g.0449",
+      "title": "Потенциалы ионизации и потенциалы свечения газов и паров",
+      "authors": [
+        "N.N. Semenov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1923
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0003.192304g.0449",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "паров",
+        "свечени"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1977.4.07",
+      "title": "ГЛУБОКИЕ УРОВНИ И КИНЕТИКА СТАЦИОНАРНОГО СВЕЧЕНИЯ ZnS-Cu, Со",
+      "authors": [
+        "K.-S. Rebane"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1977,
+          1,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1977.4.07",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-4-1977-404-410_20230427184500.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1977,
+                1,
+                17
+              ]
+            ],
+            "date-time": "1977-01-17T00:00:00Z",
+            "timestamp": 222307200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "свечени",
+        "стацион"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453714090222",
+      "title": "Кинетика сорбции паров воды пористыми стеклами: метод порометрии",
+      "authors": [
+        "В. А. Крейсберг",
+        "В. П. Ракчеев"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453714090222",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "воды",
+        "паров"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044453721120098",
+      "title": "Фазовые переходы в ионообменных материалах при сорбции паров воды",
+      "authors": [
+        "И. В. Иванов"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044453721120098",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "воды",
+        "паров"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2218117219030052",
+      "title": "Особенности диффузионного переноса паров воды и метанола в поливинилтриметилсилане",
+      "authors": [
+        "М. Г. Шалыгин",
+        "А. А. Козлова",
+        "Д. А. Сырцова",
+        "С. Ю. Маркова",
+        "О. Р. Рябова",
+        "В. В. Тепляков"
+      ],
+      "journal": "Мембраны и Мембранные технологии",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2218117219030052",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "воды",
+        "паров"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

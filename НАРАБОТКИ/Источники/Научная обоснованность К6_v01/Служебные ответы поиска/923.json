@@ -1,0 +1,169 @@
+{
+  "IDFE": "923",
+  "name": "Измерение температуры газа методом определения резонанснойчастоты звуковой волны в газовом разряде",
+  "query": "Измерение температуры газа методом определения резонанснойчастоты звуковой волны в газовом разряде",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.54503/0002-3035-2022-57.4-556",
+      "title": "Влияние звуковой волны нарадиальный температурный градиент газа положительного столба",
+      "authors": [
+        "А. Г. Мкртчян",
+        "Г. Ф. Хачатрян",
+        "Л. Ш. Григорян",
+        "Г. А. Арутюнян",
+        "Л. Э. Хачикян",
+        "А. Р. Арамян"
+      ],
+      "journal": "Proceedings of NAS RA. Physics",
+      "published": [
+        [
+          2022,
+          12,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.54503/0002-3035-2022-57.4-556",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волны",
+        "газа",
+        "звуково",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0544126914010074",
+      "title": "Измерение температуры монокристаллов кремния методом спектральной пирометрии",
+      "authors": [
+        "А. Н. Магунов",
+        "А. О. Захаров",
+        "Б. А. Лапшинов"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0544126914010074",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "измерен",
+        "методом",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2021.24.51799.19019",
+      "title": "Измерение температуры электронов плазмы токамака Глобус-М2 методом мультилазерного томсоновского рассеяния",
+      "authors": [
+        "Г.С. Курскиев",
+        "Н.С. Жильцов",
+        "А.Н. Коваль",
+        "А.Ф. Корнев",
+        "А.М. Макаров",
+        "Е.Е. Мухин",
+        "Ю.В. Петров",
+        "Н.В. Сахаров",
+        "В.А. Соловей",
+        "Е.Е. Ткаченко",
+        "С.Ю. Толстяков",
+        "П.В. Чернаков"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2021.24.51799.19019",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "измерен",
+        "методом",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0059.195608c.0603",
+      "title": "О возможности создания термоядерных реакций в газовом разряде",
+      "authors": [
+        "I. Kurchatov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1956
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0059.195608c.0603",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газовом",
+        "разряде"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/pmtf202315355",
+      "title": "ИЗМЕРЕНИЕ РАСПРЕДЕЛЕНИЯ ТЕМПЕРАТУРЫ В ЛАМИНАРНОМ ПЛАМЕНИ МЕТОДОМ ЛАЗЕРНО-ИНДУЦИРОВАННОЙ ФЛЮОРЕСЦЕНЦИИ ГИДРОКСИЛЬНОГО РАДИКАЛА",
+      "authors": [
+        "Р.В. ТОЛСТОГУЗОВ",
+        "А.Г. САВИЦКИЙ",
+        "В.М. ДУЛИН"
+      ],
+      "journal": "Прикладная механика и техническая физика",
+      "published": [
+        [
+          2024,
+          1,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.15372/pmtf202315355",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "измерен",
+        "методом",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

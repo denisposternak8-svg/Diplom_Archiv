@@ -1,0 +1,284 @@
+{
+  "IDFE": "189",
+  "name": "Преломление звуковых волн",
+  "query": "sound refraction",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0016-0032(58)90202-3",
+      "title": "Refraction of sound",
+      "authors": [],
+      "journal": "Journal of the Franklin Institute",
+      "published": [
+        [
+          1858,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0016-0032(58)90202-3",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1858,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1858-01-01T00:00:00Z",
+            "timestamp": -3534364800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1858,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1858-01-01T00:00:00Z",
+            "timestamp": -3534364800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "refract",
+        "sound"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/nmat4253",
+      "title": "Negative refraction of sound",
+      "authors": [
+        "Bogdan-Ioan Popa",
+        "Steven A. Cummer"
+      ],
+      "journal": "Nature Materials",
+      "published": [
+        [
+          2015,
+          3,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.1038/nmat4253",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/nmat4253.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/nmat4253.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                3,
+                24
+              ]
+            ],
+            "date-time": "2015-03-24T00:00:00Z",
+            "timestamp": 1427155200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                3,
+                24
+              ]
+            ],
+            "date-time": "2015-03-24T00:00:00Z",
+            "timestamp": 1427155200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "refract",
+        "sound"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1017/s0305004100042304",
+      "title": "The refraction of sound pulses",
+      "authors": [
+        "Roger Grimshaw"
+      ],
+      "journal": "Mathematical Proceedings of the Cambridge Philosophical Society",
+      "published": [
+        [
+          1967,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1017/s0305004100042304",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                10,
+                24
+              ]
+            ],
+            "date-time": "2008-10-24T00:00:00Z",
+            "timestamp": 1224806400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 14999,
+          "URL": "https://www.cambridge.org/core/terms"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "refract",
+        "sound"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/009513a0",
+      "title": "On the Refraction of Sound\n              *",
+      "authors": [],
+      "journal": "Nature",
+      "published": [
+        [
+          1874,
+          4,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.1038/009513a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/009513a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/009513a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1874,
+                4,
+                30
+              ]
+            ],
+            "date-time": "1874-04-30T00:00:00Z",
+            "timestamp": -3019161600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1874,
+                4,
+                30
+              ]
+            ],
+            "date-time": "1874-04-30T00:00:00Z",
+            "timestamp": -3019161600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "refract",
+        "sound"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/2058-7058/17/8/2",
+      "title": "Sound future for negative refraction",
+      "authors": [],
+      "journal": "Physics World",
+      "published": [
+        [
+          2004,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1088/2058-7058/17/8/2",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "refract",
+        "sound"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

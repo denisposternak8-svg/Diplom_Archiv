@@ -1,0 +1,221 @@
+{
+  "IDFE": "19",
+  "name": "Тепловое расширение твердых тел",
+  "text": "Тепловое расширение - увеличение размеров тела в процессе его нагревания при постоянном давлении. Количественно тепловое расширение твердых тел характеризуется температурным коэффициентом линейного расширения a = dL/(L(0)*dT), где dL/L(0) - относительное удлинение тела; dT - увеличение температуры, вызвавшее это удлинение. Если коэффициент линейного расширения в интервале температур delta(T) постоянен, то а = delta(L)/(L(0)*delta(T)) и размер тела определяется по формуле L = L(0)*[1+a*delta(T)]. Анизотропные твердые тела при нагревании расширяются в различных направлениях неодинаково и поэтому меняют свою форму; их температурные коэффициенты линейного расширения могут различаться по величине и по знаку. В общем случае анизотропные кристаллы имеют три значения температурного коэффициента линейного расширения (а(1), а(2), а(3)) - главные температурные коэффициенты линейного расширения. Для большинства твердых тел \"а\" имеет положительный знак и порядок 10**-5 - 10**-6 К**-1; наибольшим \"а\" при 293 К обладают воск (а=2.4*10**-4 К**-1), полиэтилен (2.3*10**-4 К**-1), резина обыкновенная (2.2*10**-4 К**-1), асфальт (2* *10**-4 К**-1) и др. Температурный коэффициент линейного расширения, как правило, зависит от температуры: в области низких температур он уменьшается с понижением температуры и при приближении к 0 К стремится к нулю. В области высоких температур \"а\" практически не зависит от температуры. При тепловом расширении твердых тел увеличивается их объем: характеристикой объемного расширения является температурный коэффициент объемного расширения b = delta(V)/(V(0)*delta( T)), если в температурном интервале delta(T) b=const. Объем тела при нагревании определяется выражением V=V(0)*[1+ +b*delta(T)]. Коэффициент \"b\" можно выразить через \"а\": для изотропных тел b=3*a, у анизотропных тел bўа(1)+а(2)+а(3). У некоторых изотропных и анизотропных твердых тел при нагревании в определенных температурных интервалах, характерных для данного вещества, температурный коэффициент линейного расширения становится отрицательным. Аномальное явление наблюдается у льда, Ge, анизотропного Se, Si, GaAs, InSb, Pu, Hf (тело при нагревании сжимается).",
+  "textInp": "Температура тела (К). Увеличение. Меньше температуры плавления.",
+  "textObj": "Твердое тело, например, графит, Al, Mn, Ga, In, лед, легированная сталь, полиэтилен, авиационное оргстекло и др.",
+  "textOut": "Относительная деформация (безразм). Увеличение.",
+  "query": "thermal expansion solids",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.4236/jmp.2012.38104",
+      "title": "Thermal Expansion of Solids",
+      "authors": [
+        "Zdzisław Pluta",
+        "Tadeusz Hryniewicz"
+      ],
+      "journal": "Journal of Modern Physics",
+      "published": [
+        [
+          2012
+        ]
+      ],
+      "url": "https://doi.org/10.4236/jmp.2012.38104",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.scirp.org/journal/doi.aspx?DOI=10.4236/jmp.2012.38104",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2012-01-01T00:00:00Z",
+            "timestamp": 1325376000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "expansi",
+        "solids"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9120/11/7/304",
+      "title": "Thermal expansion of solids",
+      "authors": [
+        "J W Warren"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1976,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/11/7/304",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "expansi",
+        "solids"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0011-2275(70)80033-9",
+      "title": "Thermal expansion of solids",
+      "authors": [
+        "R.O. Simmons"
+      ],
+      "journal": "Cryogenics",
+      "published": [
+        [
+          1970,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0011-2275(70)80033-9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1970,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1970-02-01T00:00:00Z",
+            "timestamp": 2678400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "expansi",
+        "solids"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1071/ph590237",
+      "title": "The Thermal Expansion of Solids",
+      "authors": [
+        "GC Fletcher"
+      ],
+      "journal": "Australian Journal of Physics",
+      "published": [
+        [
+          1959,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1071/ph590237",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://connectsci.au/ph/article-pdf/12/3/237/1346961/ph590237.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                6
+              ]
+            ],
+            "date-time": "2025-09-06T00:00:00Z",
+            "timestamp": 1757116800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 24112,
+          "URL": "https://doi.org/10.1071/journalslicense"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "expansi",
+        "solids"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/14786435708242706",
+      "title": "The thermal expansion of solids",
+      "authors": [
+        "G. C. Fletcher"
+      ],
+      "journal": "Philosophical Magazine",
+      "published": [
+        [
+          1957,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1080/14786435708242706",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "expansi",
+        "solids"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

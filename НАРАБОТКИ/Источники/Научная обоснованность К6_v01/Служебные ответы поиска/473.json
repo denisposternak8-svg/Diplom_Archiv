@@ -1,0 +1,170 @@
+{
+  "IDFE": "473",
+  "name": "Влияние частоты электромагнитных волн с левой круговой поляризацией на показатель преломления плазмы в магнитном поле",
+  "query": "Влияние частоты электромагнитных волн с левой круговой поляризацией на показатель преломления плазмы в магнитном поле",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367292113110097",
+      "title": "Влияние резонансной перезарядки на вязкость частично ионизованной плазмы в магнитном поле",
+      "authors": [
+        "В. М. Жданов",
+        "А. А. Степаненко"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292113110097",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "плазмы",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.273,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physicsphysiquefizika.2.185",
+      "title": "К теории электромагнитных волн в металлах в магнитном поле",
+      "authors": [
+        "Э. А. Канер",
+        "В. Г. Скобов"
+      ],
+      "journal": "Physics Physique Fizika; Physics Physique физика",
+      "published": [
+        [
+          1966,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physicsphysiquefizika.2.185",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1966-03-01T00:00:00Z",
+            "timestamp": -121132800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "магнитн",
+        "поле",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.364,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676520010317",
+      "title": "Влияние скачка потенциала в магнитном переходе при спиновой инжекции током на эффективность излучения электромагнитных волн",
+      "authors": [
+        "Е. А. Вилков",
+        "С. Г. Чигарев"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676520010317",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "магнитн",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.273,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/gig2022124",
+      "title": "ПРИМЕНЕНИЕ ВОЛН С КРУГОВОЙ ПОЛЯРИЗАЦИЕЙ ПРИ МАГНИТОТЕЛЛУРИЧЕСКОМ ЗОНДИРОВАНИИ",
+      "authors": [
+        "В.В. Плоткин",
+        "Е.В. Поспеева",
+        "В.В. Потапов"
+      ],
+      "journal": "Геология и геофизика",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.15372/gig2022124",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "кругово",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.273,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292113050077",
+      "title": "Нагрев плазмы в переменном магнитном поле",
+      "authors": [
+        "Г. Н. Кичигин"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292113050077",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "плазмы",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.273,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

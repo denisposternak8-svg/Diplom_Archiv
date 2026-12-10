@@ -1,0 +1,149 @@
+{
+  "IDFE": "1005",
+  "name": "Оптическое поглощение алмаза",
+  "query": "Оптическое поглощение алмаза",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftp.2018.08.46234.8748",
+      "title": "Оптическое поглощение поликристаллических слоев сульфида цинка, активированного медью",
+      "authors": [
+        "В.Т. Аванесян",
+        "А.В. Ракина",
+        "Н.С. Каблукова"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2018.08.46234.8748",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "оптичес",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2020.04.49202.326-19",
+      "title": "Нелинейное оптическое поглощение в GaSe при лазерном возбуждении",
+      "authors": [
+        "В.М. Салманов",
+        "А.Г. Гусейнов",
+        "Р.М. Мамедов",
+        "А.А. Салманова",
+        "Н.Д. Дашдамирова"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2020.04.49202.326-19",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "оптичес",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0015323019090055",
+      "title": "Оптическое поглощение композита на основе биметаллических наночастиц. Классический подход",
+      "authors": [
+        "А. В. Коротун",
+        "А. А. Коваль",
+        "В. И. Рева",
+        "И. Н. Титов"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0015323019090055",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "оптичес",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413010157",
+      "title": "Оптическое поглощение и электронная структура соединения RuIn<sub>3</sub>",
+      "authors": [
+        "Ю. В. Князев",
+        "Ю. И. Кузьмин",
+        "И. А. Некрасов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413010157",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "оптичес",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17586/1023-5086-2024-91-05-43-53",
+      "title": "Поверхностно-усиленное оптическое поглощение и индуцированный нагрев конического кремневого нанозонда",
+      "authors": [],
+      "journal": "Оптический журнал",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.17586/1023-5086-2024-91-05-43-53",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "оптичес",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

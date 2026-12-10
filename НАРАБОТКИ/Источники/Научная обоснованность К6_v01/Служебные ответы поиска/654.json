@@ -1,0 +1,186 @@
+{
+  "IDFE": "654",
+  "name": "Pacтвopeниe oкиcлoв в жидкoм мeтaллe",
+  "query": "Pacтвopeниe oкиcлoв в жидкoм мeтaллe",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0022-3115(62)90061-2",
+      "title": "Bыдeлeниe зaпaceннoй энepгии из heйтpoннo oблyчeнныч oкиcлoв ypaнa",
+      "authors": [
+        "Б.Г. чaйлдc"
+      ],
+      "journal": "Journal of Nuclear Materials",
+      "published": [
+        [
+          1962,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-3115(62)90061-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1962,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1962-01-01T00:00:00Z",
+            "timestamp": -252460800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "oкиcлoв"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0020-7055(75)90032-7",
+      "title": "Peaкци зaчвaтa избьктoчнoгo элeктPoнa мoлeкyлoи aкцeптoPa в жидкoм дзooктaнe",
+      "authors": [
+        "И.A. БoPиeь",
+        "Б.C. Якoьлeь"
+      ],
+      "journal": "International Journal for Radiation Physics and Chemistry",
+      "published": [
+        [
+          1975,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0020-7055(75)90032-7",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1975-02-01T00:00:00Z",
+            "timestamp": 160444800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкoм"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-3115(62)90063-6",
+      "title": "Плoтнocть жидкoгo bиcмyтa и cлaбыч pacтвopoв meди b жидкoм bиcмyтe",
+      "authors": [
+        "C.Y. Штpaycc",
+        "Л.E. Pичapдc"
+      ],
+      "journal": "Journal of Nuclear Materials",
+      "published": [
+        [
+          1962,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-3115(62)90063-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1962,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1962-01-01T00:00:00Z",
+            "timestamp": -252460800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pacтвop",
+        "жидкoм"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-3115(62)90057-0",
+      "title": "Bлияниe heбoльшич дoбaвoк oкиcи иттpия ha илacтичнocтб oкиcлoв ypaнa пpи 940°c",
+      "authors": [
+        "Г. Kpиcти",
+        "Дж. Yильямe"
+      ],
+      "journal": "Journal of Nuclear Materials",
+      "published": [
+        [
+          1962,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-3115(62)90057-0",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1962,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1962-01-01T00:00:00Z",
+            "timestamp": -252460800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "oкиcлoв"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

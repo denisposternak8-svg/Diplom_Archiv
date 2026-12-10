@@ -1,0 +1,262 @@
+{
+  "IDFE": "109",
+  "name": "Зависимость силы трения качения от силы нормальногодавления",
+  "query": "rolling friction normal force",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1051/matecconf/201711207002",
+      "title": "Testing the assumption of linear dependence between the rolling friction torque and normal force",
+      "authors": [
+        "Stelian Alaci",
+        "Luminita Irimescu",
+        "Marian-Adrian Popescu",
+        "Daniel Fodorcan",
+        "Dumitru Amarandei",
+        "Florina-Carmen Ciornei"
+      ],
+      "journal": "MATEC Web of Conferences",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.1051/matecconf/201711207002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "frictio",
+        "normal",
+        "rolling"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0079-6816(94)90062-0",
+      "title": "Electrostatic component of the rolling friction force moment",
+      "authors": [
+        "B.V. Derjaguin",
+        "V.P. Smilga"
+      ],
+      "journal": "Progress in Surface Science",
+      "published": [
+        [
+          1994,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0079-6816(94)90062-0",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1994,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1994-01-01T00:00:00Z",
+            "timestamp": 757382400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "frictio",
+        "rolling"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0043-1648(64)90089-4",
+      "title": "Electrostatic component of the rolling friction force moment",
+      "authors": [
+        "B.V. Derjaguin",
+        "V.P. Smilga"
+      ],
+      "journal": "Wear",
+      "published": [
+        [
+          1964,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0043-1648(64)90089-4",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1964,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1964-05-01T00:00:00Z",
+            "timestamp": -178934400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "frictio",
+        "rolling"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3390/ma15072518",
+      "title": "Validation of Nonlinear Dependence of Rolling Friction Moment on the Normal Force for Elastic Materials",
+      "authors": [
+        "Stelian Alaci",
+        "Florina-Carmen Ciornei",
+        "Ionut-Cristian Romanu"
+      ],
+      "journal": "Materials",
+      "published": [
+        [
+          2022,
+          3,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.3390/ma15072518",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                3,
+                29
+              ]
+            ],
+            "date-time": "2022-03-29T00:00:00Z",
+            "timestamp": 1648512000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "force",
+        "frictio",
+        "normal",
+        "rolling"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s00170-020-05259-0",
+      "title": "Dynamic rolling force modeling of cold rolling strip based on mixed lubrication friction",
+      "authors": [
+        "Shuang Liu",
+        "Huifeng Lu",
+        "Dingxuan Zhao",
+        "Runan Huang",
+        "Jialei Jiang"
+      ],
+      "journal": "The International Journal of Advanced Manufacturing Technology",
+      "published": [
+        [
+          2020,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s00170-020-05259-0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s00170-020-05259-0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s00170-020-05259-0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2020-05-01T00:00:00Z",
+            "timestamp": 1588291200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2020-05-01T00:00:00Z",
+            "timestamp": 1588291200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "frictio",
+        "rolling"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

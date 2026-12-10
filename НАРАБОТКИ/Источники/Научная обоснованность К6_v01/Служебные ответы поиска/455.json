@@ -1,0 +1,415 @@
+{
+  "IDFE": "455",
+  "name": "Испарение металла под действием лазерного излучения",
+  "query": "laser metal evaporation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/s10891-024-02979-y",
+      "title": "Laser-Induced Evaporation of Metal Films",
+      "authors": [
+        "V. K. Goncharov",
+        "G. A. Gusakov",
+        "M. V. Puzyrev"
+      ],
+      "journal": "Journal of Engineering Physics and Thermophysics",
+      "published": [
+        [
+          2024,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s10891-024-02979-y",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s10891-024-02979-y.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s10891-024-02979-y.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2024-07-01T00:00:00Z",
+            "timestamp": 1719792000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2024-07-01T00:00:00Z",
+            "timestamp": 1719792000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "evapora",
+        "laser",
+        "metal"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1557/proc-87-339",
+      "title": "Containerless Study of Metal Evaporation by Laser Induced Fluorescence",
+      "authors": [
+        "Robert A. Sghiffman",
+        "Paul C. Nordine"
+      ],
+      "journal": "MRS Proceedings",
+      "published": [
+        [
+          1986
+        ]
+      ],
+      "url": "https://doi.org/10.1557/proc-87-339",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                2,
+                26
+              ]
+            ],
+            "date-time": "2011-02-26T00:00:00Z",
+            "timestamp": 1298678400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 9187,
+          "URL": "https://www.cambridge.org/core/terms"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "evapora",
+        "laser",
+        "metal"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/5.0114600",
+      "title": "Thermal laser evaporation of elemental metal sources in oxygen",
+      "authors": [
+        "Dong Yeong Kim",
+        "Thomas J. Smart",
+        "Lena Majer",
+        "Sander Smink",
+        "Jochen Mannhart",
+        "Wolfgang Braun"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          2022,
+          12,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.1063/5.0114600",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/doi/10.1063/5.0114600/16523296/245110_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/doi/10.1063/5.0114600/16523296/245110_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                29
+              ]
+            ],
+            "date-time": "2022-12-29T00:00:00Z",
+            "timestamp": 1672272000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 1,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                29
+              ]
+            ],
+            "date-time": "2022-12-29T00:00:00Z",
+            "timestamp": 1672272000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 1,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "evapora",
+        "laser",
+        "metal"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0042-207x(68)92122-2",
+      "title": "785. Evaporation of a metal by absorbing laser radiation",
+      "authors": [],
+      "journal": "Vacuum",
+      "published": [
+        [
+          1968,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0042-207x(68)92122-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1968-06-01T00:00:00Z",
+            "timestamp": -50025600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "evapora",
+        "laser",
+        "metal"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.matt.2021.11.005",
+      "title": "Liquid metal nanolayer-linked MOF nanocomposites by laser shock evaporation",
+      "authors": [
+        "Licong An",
+        "Xingtao Liu",
+        "Biwei Deng",
+        "Haoqing Jiang",
+        "Gary J. Cheng"
+      ],
+      "journal": "Matter",
+      "published": [
+        [
+          2021,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.matt.2021.11.005",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2021-12-01T00:00:00Z",
+            "timestamp": 1638316800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2021-12-01T00:00:00Z",
+            "timestamp": 1638316800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2022-12-01T00:00:00Z",
+            "timestamp": 1669852800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 365,
+          "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2021-12-01T00:00:00Z",
+            "timestamp": 1638316800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2021-12-01T00:00:00Z",
+            "timestamp": 1638316800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2021-12-01T00:00:00Z",
+            "timestamp": 1638316800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2021-12-01T00:00:00Z",
+            "timestamp": 1638316800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2021-12-01T00:00:00Z",
+            "timestamp": 1638316800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "evapora",
+        "laser",
+        "metal"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

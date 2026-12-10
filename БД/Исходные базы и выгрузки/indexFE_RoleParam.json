@@ -1,0 +1,1950 @@
+[
+    {
+        "Id_Role":  112,
+        "Id_Param":  "VOZ11_FIZVEL_R2_26"
+    },
+    {
+        "Id_Role":  113,
+        "Id_Param":  "VOZ11_FIZVEL_R2_27"
+    },
+    {
+        "Id_Role":  114,
+        "Id_Param":  "VOZ11_FIZVEL_R2_28"
+    },
+    {
+        "Id_Role":  115,
+        "Id_Param":  "VOZ11_FIZVEL_R2_29"
+    },
+    {
+        "Id_Role":  116,
+        "Id_Param":  "VOZ11_FIZVEL_R2_30"
+    },
+    {
+        "Id_Role":  117,
+        "Id_Param":  "VOZ11_FIZVEL_R2_31"
+    },
+    {
+        "Id_Role":  118,
+        "Id_Param":  "VOZ11_FIZVEL_R2_32"
+    },
+    {
+        "Id_Role":  119,
+        "Id_Param":  "VOZ11_FIZVEL_R2_33"
+    },
+    {
+        "Id_Role":  119,
+        "Id_Param":  "VOZ7_FIZVEL_11"
+    },
+    {
+        "Id_Role":  120,
+        "Id_Param":  "VOZ11_FIZVEL_R2_34"
+    },
+    {
+        "Id_Role":  121,
+        "Id_Param":  "VOZ11_FIZVEL_R2_35"
+    },
+    {
+        "Id_Role":  122,
+        "Id_Param":  "VOZ11_FIZVEL_R2_36"
+    },
+    {
+        "Id_Role":  123,
+        "Id_Param":  "VOZ11_FIZVEL_R2_37"
+    },
+    {
+        "Id_Role":  124,
+        "Id_Param":  "VOZ11_FIZVEL_R2_38"
+    },
+    {
+        "Id_Role":  125,
+        "Id_Param":  "VOZ11_FIZVEL_R2_39"
+    },
+    {
+        "Id_Role":  126,
+        "Id_Param":  "VOZ11_FIZVEL_R2_40"
+    },
+    {
+        "Id_Role":  127,
+        "Id_Param":  "VOZ11_FIZVEL_R2_41"
+    },
+    {
+        "Id_Role":  128,
+        "Id_Param":  "VOZ11_FIZVEL_R2_42"
+    },
+    {
+        "Id_Role":  129,
+        "Id_Param":  "VOZ11_FIZVEL_R2_43"
+    },
+    {
+        "Id_Role":  130,
+        "Id_Param":  "VOZ11_FIZVEL_R2_44"
+    },
+    {
+        "Id_Role":  131,
+        "Id_Param":  "VOZ11_FIZVEL_R2_45"
+    },
+    {
+        "Id_Role":  132,
+        "Id_Param":  "VOZ11_FIZVEL_R2_46"
+    },
+    {
+        "Id_Role":  133,
+        "Id_Param":  "VOZ11_FIZVEL_R2_47"
+    },
+    {
+        "Id_Role":  134,
+        "Id_Param":  "VOZ11_FIZVEL_R2_48"
+    },
+    {
+        "Id_Role":  135,
+        "Id_Param":  "VOZ11_FIZVEL_R3_1"
+    },
+    {
+        "Id_Role":  136,
+        "Id_Param":  "VOZ11_FIZVEL_R3_2"
+    },
+    {
+        "Id_Role":  137,
+        "Id_Param":  "VOZ11_FIZVEL_R3_3"
+    },
+    {
+        "Id_Role":  138,
+        "Id_Param":  "VOZ11_FIZVEL_R3_4"
+    },
+    {
+        "Id_Role":  139,
+        "Id_Param":  "VOZ11_FIZVEL_R3_5"
+    },
+    {
+        "Id_Role":  140,
+        "Id_Param":  "VOZ11_FIZVEL_R3_6"
+    },
+    {
+        "Id_Role":  141,
+        "Id_Param":  "VOZ11_FIZVEL_R3_7"
+    },
+    {
+        "Id_Role":  142,
+        "Id_Param":  "VOZ11_FIZVEL_R3_8"
+    },
+    {
+        "Id_Role":  143,
+        "Id_Param":  "VOZ11_FIZVEL_R3_9"
+    },
+    {
+        "Id_Role":  144,
+        "Id_Param":  "VOZ11_FIZVEL_R3_10"
+    },
+    {
+        "Id_Role":  145,
+        "Id_Param":  "VOZ11_FIZVEL_R3_11"
+    },
+    {
+        "Id_Role":  146,
+        "Id_Param":  "VOZ11_FIZVEL_R3_12"
+    },
+    {
+        "Id_Role":  147,
+        "Id_Param":  "VOZ11_FIZVEL_R3_13"
+    },
+    {
+        "Id_Role":  148,
+        "Id_Param":  "VOZ11_FIZVEL_R3_14"
+    },
+    {
+        "Id_Role":  149,
+        "Id_Param":  "VOZ11_FIZVEL_R3_15"
+    },
+    {
+        "Id_Role":  150,
+        "Id_Param":  "VOZ11_FIZVEL_R3_16"
+    },
+    {
+        "Id_Role":  151,
+        "Id_Param":  "VOZ11_FIZVEL_R3_17"
+    },
+    {
+        "Id_Role":  152,
+        "Id_Param":  "VOZ11_FIZVEL_R3_19"
+    },
+    {
+        "Id_Role":  153,
+        "Id_Param":  "VOZ11_FIZVEL_R3_20"
+    },
+    {
+        "Id_Role":  154,
+        "Id_Param":  "VOZ11_FIZVEL_R3_21"
+    },
+    {
+        "Id_Role":  155,
+        "Id_Param":  "VOZ11_FIZVEL_R3_21"
+    },
+    {
+        "Id_Role":  156,
+        "Id_Param":  "VOZ11_FIZVEL_R3_22"
+    },
+    {
+        "Id_Role":  157,
+        "Id_Param":  "VOZ11_FIZVEL_R3_23"
+    },
+    {
+        "Id_Role":  158,
+        "Id_Param":  "VOZ11_FIZVEL_R3_24"
+    },
+    {
+        "Id_Role":  159,
+        "Id_Param":  "VOZ11_FIZVEL_R3_25"
+    },
+    {
+        "Id_Role":  160,
+        "Id_Param":  "VOZ11_FIZVEL_R4_1"
+    },
+    {
+        "Id_Role":  161,
+        "Id_Param":  "VOZ11_FIZVEL_R4_2"
+    },
+    {
+        "Id_Role":  162,
+        "Id_Param":  "VOZ11_FIZVEL_R4_3"
+    },
+    {
+        "Id_Role":  163,
+        "Id_Param":  "VOZ11_FIZVEL_R4_4"
+    },
+    {
+        "Id_Role":  164,
+        "Id_Param":  "VOZ11_FIZVEL_R4_5"
+    },
+    {
+        "Id_Role":  165,
+        "Id_Param":  "VOZ11_FIZVEL_R4_5"
+    },
+    {
+        "Id_Role":  166,
+        "Id_Param":  "VOZ11_FIZVEL_R4_6"
+    },
+    {
+        "Id_Role":  167,
+        "Id_Param":  "VOZ11_FIZVEL_R4_7"
+    },
+    {
+        "Id_Role":  168,
+        "Id_Param":  "VOZ11_FIZVEL_R5_1"
+    },
+    {
+        "Id_Role":  169,
+        "Id_Param":  "VOZ11_FIZVEL_R5_2"
+    },
+    {
+        "Id_Role":  170,
+        "Id_Param":  "VOZ11_FIZVEL_R5_3"
+    },
+    {
+        "Id_Role":  171,
+        "Id_Param":  "VOZ11_FIZVEL_R5_4"
+    },
+    {
+        "Id_Role":  172,
+        "Id_Param":  "VOZ11_FIZVEL_R5_5"
+    },
+    {
+        "Id_Role":  173,
+        "Id_Param":  "VOZ11_FIZVEL_R5_6"
+    },
+    {
+        "Id_Role":  174,
+        "Id_Param":  "VOZ11_FIZVEL_R5_7"
+    },
+    {
+        "Id_Role":  175,
+        "Id_Param":  "VOZ11_FIZVEL_R5_8"
+    },
+    {
+        "Id_Role":  176,
+        "Id_Param":  "VOZ11_FIZVEL_R5_9"
+    },
+    {
+        "Id_Role":  177,
+        "Id_Param":  "VOZ11_FIZVEL_R5_10"
+    },
+    {
+        "Id_Role":  178,
+        "Id_Param":  "VOZ11_FIZVEL_R5_11"
+    },
+    {
+        "Id_Role":  179,
+        "Id_Param":  "VOZ11_FIZVEL_R5_12"
+    },
+    {
+        "Id_Role":  180,
+        "Id_Param":  "VOZ11_FIZVEL_R5_13"
+    },
+    {
+        "Id_Role":  181,
+        "Id_Param":  "VOZ11_FIZVEL_R1_39"
+    },
+    {
+        "Id_Role":  182,
+        "Id_Param":  "VOZ11_FIZVEL_R1_40"
+    },
+    {
+        "Id_Role":  183,
+        "Id_Param":  "VOZ11_FIZVEL_R1_41"
+    },
+    {
+        "Id_Role":  184,
+        "Id_Param":  "VOZ11_FIZVEL_R1_42"
+    },
+    {
+        "Id_Role":  185,
+        "Id_Param":  "VOZ11_FIZVEL_R1_43"
+    },
+    {
+        "Id_Role":  186,
+        "Id_Param":  "VOZ11_FIZVEL_R1_44"
+    },
+    {
+        "Id_Role":  187,
+        "Id_Param":  "VOZ11_FIZVEL_R3_27"
+    },
+    {
+        "Id_Role":  188,
+        "Id_Param":  "VOZ11_FIZVEL_R3_26"
+    },
+    {
+        "Id_Role":  189,
+        "Id_Param":  "VOZ11_FIZVEL_R3_28"
+    },
+    {
+        "Id_Role":  190,
+        "Id_Param":  "VOZ11_FIZVEL_R3_18"
+    },
+    {
+        "Id_Role":  336,
+        "Id_Param":  "VOZ1_FIZVEL_1"
+    },
+    {
+        "Id_Role":  336,
+        "Id_Param":  "VOZ9_FIZVEL_25"
+    },
+    {
+        "Id_Role":  337,
+        "Id_Param":  "VOZ1_FIZVEL_2"
+    },
+    {
+        "Id_Role":  338,
+        "Id_Param":  "VOZ1_FIZVEL_3"
+    },
+    {
+        "Id_Role":  339,
+        "Id_Param":  "VOZ1_FIZVEL_4"
+    },
+    {
+        "Id_Role":  339,
+        "Id_Param":  "VOZ9_FIZVEL_32"
+    },
+    {
+        "Id_Role":  400,
+        "Id_Param":  "VOZ1_FIZVEL_5"
+    },
+    {
+        "Id_Role":  401,
+        "Id_Param":  "VOZ1_FIZVEL_6"
+    },
+    {
+        "Id_Role":  402,
+        "Id_Param":  "VOZ1_FIZVEL_7"
+    },
+    {
+        "Id_Role":  403,
+        "Id_Param":  "VOZ2_FIZVEL_1"
+    },
+    {
+        "Id_Role":  404,
+        "Id_Param":  "VOZ2_FIZVEL_2"
+    },
+    {
+        "Id_Role":  405,
+        "Id_Param":  "VOZ2_FIZVEL_3"
+    },
+    {
+        "Id_Role":  406,
+        "Id_Param":  "VOZ2_FIZVEL_4"
+    },
+    {
+        "Id_Role":  407,
+        "Id_Param":  "VOZ3_FIZVEL_1"
+    },
+    {
+        "Id_Role":  408,
+        "Id_Param":  "VOZ3_FIZVEL_2"
+    },
+    {
+        "Id_Role":  409,
+        "Id_Param":  "VOZ3_FIZVEL_3"
+    },
+    {
+        "Id_Role":  410,
+        "Id_Param":  "VOZ4_FIZVEL_1"
+    },
+    {
+        "Id_Role":  411,
+        "Id_Param":  "VOZ4_FIZVEL_1"
+    },
+    {
+        "Id_Role":  412,
+        "Id_Param":  "VOZ4_FIZVEL_3"
+    },
+    {
+        "Id_Role":  413,
+        "Id_Param":  "VOZ4_FIZVEL_4"
+    },
+    {
+        "Id_Role":  414,
+        "Id_Param":  "VOZ4_FIZVEL_6"
+    },
+    {
+        "Id_Role":  415,
+        "Id_Param":  "VOZ4_FIZVEL_7"
+    },
+    {
+        "Id_Role":  415,
+        "Id_Param":  "VOZ7_FIZVEL_12"
+    },
+    {
+        "Id_Role":  416,
+        "Id_Param":  "VOZ5_FIZVEL_1"
+    },
+    {
+        "Id_Role":  417,
+        "Id_Param":  "VOZ5_FIZVEL_2"
+    },
+    {
+        "Id_Role":  418,
+        "Id_Param":  "VOZ5_FIZVEL_3"
+    },
+    {
+        "Id_Role":  419,
+        "Id_Param":  "VOZ5_FIZVEL_4"
+    },
+    {
+        "Id_Role":  420,
+        "Id_Param":  "VOZ5_FIZVEL_6"
+    },
+    {
+        "Id_Role":  421,
+        "Id_Param":  "VOZ6_FIZVEL_1"
+    },
+    {
+        "Id_Role":  422,
+        "Id_Param":  "VOZ6_FIZVEL_2"
+    },
+    {
+        "Id_Role":  423,
+        "Id_Param":  "VOZ6_FIZVEL_3"
+    },
+    {
+        "Id_Role":  424,
+        "Id_Param":  "VOZ6_FIZVEL_4"
+    },
+    {
+        "Id_Role":  425,
+        "Id_Param":  "VOZ7_FIZVEL_1"
+    },
+    {
+        "Id_Role":  426,
+        "Id_Param":  "VOZ7_FIZVEL_2"
+    },
+    {
+        "Id_Role":  427,
+        "Id_Param":  "VOZ7_FIZVEL_3"
+    },
+    {
+        "Id_Role":  428,
+        "Id_Param":  "VOZ7_FIZVEL_4"
+    },
+    {
+        "Id_Role":  429,
+        "Id_Param":  "VOZ7_FIZVEL_5"
+    },
+    {
+        "Id_Role":  430,
+        "Id_Param":  "VOZ7_FIZVEL_6"
+    },
+    {
+        "Id_Role":  431,
+        "Id_Param":  "VOZ7_FIZVEL_8"
+    },
+    {
+        "Id_Role":  431,
+        "Id_Param":  "VOZ8_FIZVEL_11"
+    },
+    {
+        "Id_Role":  431,
+        "Id_Param":  "VOZ9_FIZVEL_9"
+    },
+    {
+        "Id_Role":  432,
+        "Id_Param":  "VOZ7_FIZVEL_9"
+    },
+    {
+        "Id_Role":  433,
+        "Id_Param":  "VOZ7_FIZVEL_10"
+    },
+    {
+        "Id_Role":  434,
+        "Id_Param":  "VOZ7_FIZVEL_13"
+    },
+    {
+        "Id_Role":  435,
+        "Id_Param":  "VOZ8_FIZVEL_1"
+    },
+    {
+        "Id_Role":  435,
+        "Id_Param":  "VOZ9_FIZVEL_1"
+    },
+    {
+        "Id_Role":  435,
+        "Id_Param":  "VOZ10_FIZVEL_2"
+    },
+    {
+        "Id_Role":  436,
+        "Id_Param":  "VOZ12_FIZVEL_1"
+    },
+    {
+        "Id_Role":  436,
+        "Id_Param":  "VOZ13_FIZVEL_1"
+    },
+    {
+        "Id_Role":  436,
+        "Id_Param":  "VOZ9_FIZVEL_2"
+    },
+    {
+        "Id_Role":  436,
+        "Id_Param":  "VOZ8_FIZVEL_2"
+    },
+    {
+        "Id_Role":  437,
+        "Id_Param":  "VOZ8_FIZVEL_2"
+    },
+    {
+        "Id_Role":  437,
+        "Id_Param":  "VOZ9_FIZVEL_2"
+    },
+    {
+        "Id_Role":  437,
+        "Id_Param":  "VOZ13_FIZVEL_1"
+    },
+    {
+        "Id_Role":  437,
+        "Id_Param":  "VOZ12_FIZVEL_1"
+    },
+    {
+        "Id_Role":  438,
+        "Id_Param":  "VOZ12_FIZVEL_4"
+    },
+    {
+        "Id_Role":  438,
+        "Id_Param":  "VOZ9_FIZVEL_3"
+    },
+    {
+        "Id_Role":  438,
+        "Id_Param":  "VOZ8_FIZVEL_3"
+    },
+    {
+        "Id_Role":  438,
+        "Id_Param":  "VOZ13_FIZVEL_4"
+    },
+    {
+        "Id_Role":  439,
+        "Id_Param":  "VOZ8_FIZVEL_4"
+    },
+    {
+        "Id_Role":  439,
+        "Id_Param":  "VOZ9_FIZVEL_4"
+    },
+    {
+        "Id_Role":  440,
+        "Id_Param":  "VOZ8_FIZVEL_5"
+    },
+    {
+        "Id_Role":  441,
+        "Id_Param":  "VOZ8_FIZVEL_6"
+    },
+    {
+        "Id_Role":  442,
+        "Id_Param":  "VOZ8_FIZVEL_7"
+    },
+    {
+        "Id_Role":  443,
+        "Id_Param":  "VOZ8_FIZVEL_8"
+    },
+    {
+        "Id_Role":  444,
+        "Id_Param":  "VOZ8_FIZVEL_9"
+    },
+    {
+        "Id_Role":  445,
+        "Id_Param":  "VOZ8_FIZVEL_11"
+    },
+    {
+        "Id_Role":  445,
+        "Id_Param":  "VOZ9_FIZVEL_10"
+    },
+    {
+        "Id_Role":  446,
+        "Id_Param":  "VOZ9_FIZVEL_5"
+    },
+    {
+        "Id_Role":  447,
+        "Id_Param":  "VOZ9_FIZVEL_6"
+    },
+    {
+        "Id_Role":  448,
+        "Id_Param":  "VOZ9_FIZVEL_7"
+    },
+    {
+        "Id_Role":  449,
+        "Id_Param":  "VOZ9_FIZVEL_8"
+    },
+    {
+        "Id_Role":  450,
+        "Id_Param":  "VOZ9_FIZVEL_11"
+    },
+    {
+        "Id_Role":  451,
+        "Id_Param":  "VOZ9_FIZVEL_12"
+    },
+    {
+        "Id_Role":  452,
+        "Id_Param":  "VOZ9_FIZVEL_13"
+    },
+    {
+        "Id_Role":  453,
+        "Id_Param":  "VOZ9_FIZVEL_14"
+    },
+    {
+        "Id_Role":  454,
+        "Id_Param":  "VOZ9_FIZVEL_15"
+    },
+    {
+        "Id_Role":  455,
+        "Id_Param":  "VOZ9_FIZVEL_16"
+    },
+    {
+        "Id_Role":  456,
+        "Id_Param":  "VOZ9_FIZVEL_17"
+    },
+    {
+        "Id_Role":  456,
+        "Id_Param":  "VOZ13_FIZVEL_3"
+    },
+    {
+        "Id_Role":  456,
+        "Id_Param":  "VOZ12_FIZVEL_3"
+    },
+    {
+        "Id_Role":  457,
+        "Id_Param":  "VOZ9_FIZVEL_18"
+    },
+    {
+        "Id_Role":  458,
+        "Id_Param":  "VOZ9_FIZVEL_19"
+    },
+    {
+        "Id_Role":  460,
+        "Id_Param":  "VOZ9_FIZVEL_20"
+    },
+    {
+        "Id_Role":  461,
+        "Id_Param":  "VOZ9_FIZVEL_21"
+    },
+    {
+        "Id_Role":  462,
+        "Id_Param":  "VOZ9_FIZVEL_22"
+    },
+    {
+        "Id_Role":  463,
+        "Id_Param":  "VOZ9_FIZVEL_23"
+    },
+    {
+        "Id_Role":  464,
+        "Id_Param":  "VOZ9_FIZVEL_24"
+    },
+    {
+        "Id_Role":  465,
+        "Id_Param":  "VOZ9_FIZVEL_26"
+    },
+    {
+        "Id_Role":  1,
+        "Id_Param":  "VOZ1                                              "
+    },
+    {
+        "Id_Role":  2,
+        "Id_Param":  "VOZ2                                              "
+    },
+    {
+        "Id_Role":  3,
+        "Id_Param":  "VOZ3                                              "
+    },
+    {
+        "Id_Role":  4,
+        "Id_Param":  "VOZ4                                              "
+    },
+    {
+        "Id_Role":  5,
+        "Id_Param":  "VOZ5                                              "
+    },
+    {
+        "Id_Role":  6,
+        "Id_Param":  "VOZ6                                              "
+    },
+    {
+        "Id_Role":  7,
+        "Id_Param":  "VOZ7                                              "
+    },
+    {
+        "Id_Role":  8,
+        "Id_Param":  "VOZ8                                              "
+    },
+    {
+        "Id_Role":  9,
+        "Id_Param":  "VOZ9                                              "
+    },
+    {
+        "Id_Role":  10,
+        "Id_Param":  "VOZ10                                             "
+    },
+    {
+        "Id_Role":  11,
+        "Id_Param":  "VOZ12                                             "
+    },
+    {
+        "Id_Role":  12,
+        "Id_Param":  "VOZ13                                             "
+    },
+    {
+        "Id_Role":  25,
+        "Id_Param":  "F1                                                "
+    },
+    {
+        "Id_Role":  26,
+        "Id_Param":  "F3                                                "
+    },
+    {
+        "Id_Role":  27,
+        "Id_Param":  "F6                                                "
+    },
+    {
+        "Id_Role":  28,
+        "Id_Param":  "F7                                                "
+    },
+    {
+        "Id_Role":  29,
+        "Id_Param":  "F8                                                "
+    },
+    {
+        "Id_Role":  30,
+        "Id_Param":  "F9                                                "
+    },
+    {
+        "Id_Role":  31,
+        "Id_Param":  "F10                                               "
+    },
+    {
+        "Id_Role":  32,
+        "Id_Param":  "F11                                               "
+    },
+    {
+        "Id_Role":  33,
+        "Id_Param":  "M1                                                "
+    },
+    {
+        "Id_Role":  34,
+        "Id_Param":  "M2                                                "
+    },
+    {
+        "Id_Role":  35,
+        "Id_Param":  "M3                                                "
+    },
+    {
+        "Id_Role":  36,
+        "Id_Param":  "M4                                                "
+    },
+    {
+        "Id_Role":  37,
+        "Id_Param":  "M5                                                "
+    },
+    {
+        "Id_Role":  38,
+        "Id_Param":  "E2                                                "
+    },
+    {
+        "Id_Role":  39,
+        "Id_Param":  "E3                                                "
+    },
+    {
+        "Id_Role":  40,
+        "Id_Param":  "E5                                                "
+    },
+    {
+        "Id_Role":  41,
+        "Id_Param":  "E9                                                "
+    },
+    {
+        "Id_Role":  42,
+        "Id_Param":  "E10                                               "
+    },
+    {
+        "Id_Role":  43,
+        "Id_Param":  "E11                                               "
+    },
+    {
+        "Id_Role":  44,
+        "Id_Param":  "E12                                               "
+    },
+    {
+        "Id_Role":  45,
+        "Id_Param":  "E7                                                "
+    },
+    {
+        "Id_Role":  46,
+        "Id_Param":  "E8                                                "
+    },
+    {
+        "Id_Role":  47,
+        "Id_Param":  "E4                                                "
+    },
+    {
+        "Id_Role":  48,
+        "Id_Param":  "C16                                               "
+    },
+    {
+        "Id_Role":  49,
+        "Id_Param":  "C17                                               "
+    },
+    {
+        "Id_Role":  50,
+        "Id_Param":  "VOZ11_FIZVEL_R2_14"
+    },
+    {
+        "Id_Role":  50,
+        "Id_Param":  "VOZ11_FIZVEL_R1_1"
+    },
+    {
+        "Id_Role":  50,
+        "Id_Param":  "VOZ7_FIZVEL_7"
+    },
+    {
+        "Id_Role":  51,
+        "Id_Param":  "VOZ11_FIZVEL_R1_2"
+    },
+    {
+        "Id_Role":  52,
+        "Id_Param":  "VOZ11_FIZVEL_R1_3"
+    },
+    {
+        "Id_Role":  53,
+        "Id_Param":  "VOZ11_FIZVEL_R1_4"
+    },
+    {
+        "Id_Role":  54,
+        "Id_Param":  "VOZ11_FIZVEL_R1_5"
+    },
+    {
+        "Id_Role":  54,
+        "Id_Param":  "VOZ11_FIZVEL_R2_13"
+    },
+    {
+        "Id_Role":  55,
+        "Id_Param":  "VOZ11_FIZVEL_R2_15"
+    },
+    {
+        "Id_Role":  55,
+        "Id_Param":  "VOZ11_FIZVEL_R1_6"
+    },
+    {
+        "Id_Role":  56,
+        "Id_Param":  "VOZ11_FIZVEL_R1_7"
+    },
+    {
+        "Id_Role":  57,
+        "Id_Param":  "VOZ11_FIZVEL_R1_8"
+    },
+    {
+        "Id_Role":  58,
+        "Id_Param":  "VOZ11_FIZVEL_R1_9"
+    },
+    {
+        "Id_Role":  59,
+        "Id_Param":  "VOZ11_FIZVEL_R1_10"
+    },
+    {
+        "Id_Role":  60,
+        "Id_Param":  "VOZ11_FIZVEL_R1_11"
+    },
+    {
+        "Id_Role":  61,
+        "Id_Param":  "VOZ11_FIZVEL_R1_12"
+    },
+    {
+        "Id_Role":  62,
+        "Id_Param":  "VOZ11_FIZVEL_R1_13"
+    },
+    {
+        "Id_Role":  63,
+        "Id_Param":  "VOZ11_FIZVEL_R1_14"
+    },
+    {
+        "Id_Role":  64,
+        "Id_Param":  "VOZ11_FIZVEL_R1_15"
+    },
+    {
+        "Id_Role":  65,
+        "Id_Param":  "VOZ11_FIZVEL_R1_16"
+    },
+    {
+        "Id_Role":  66,
+        "Id_Param":  "VOZ11_FIZVEL_R1_17"
+    },
+    {
+        "Id_Role":  67,
+        "Id_Param":  "VOZ11_FIZVEL_R1_18"
+    },
+    {
+        "Id_Role":  68,
+        "Id_Param":  "VOZ11_FIZVEL_R1_19"
+    },
+    {
+        "Id_Role":  69,
+        "Id_Param":  "VOZ11_FIZVEL_R1_20"
+    },
+    {
+        "Id_Role":  70,
+        "Id_Param":  "VOZ11_FIZVEL_R1_21"
+    },
+    {
+        "Id_Role":  71,
+        "Id_Param":  "VOZ11_FIZVEL_R1_21"
+    },
+    {
+        "Id_Role":  72,
+        "Id_Param":  "VOZ11_FIZVEL_R1_22"
+    },
+    {
+        "Id_Role":  73,
+        "Id_Param":  "VOZ11_FIZVEL_R1_23"
+    },
+    {
+        "Id_Role":  74,
+        "Id_Param":  "VOZ11_FIZVEL_R1_24"
+    },
+    {
+        "Id_Role":  75,
+        "Id_Param":  "VOZ11_FIZVEL_R1_25"
+    },
+    {
+        "Id_Role":  76,
+        "Id_Param":  "VOZ11_FIZVEL_R1_26"
+    },
+    {
+        "Id_Role":  77,
+        "Id_Param":  "VOZ11_FIZVEL_R1_27"
+    },
+    {
+        "Id_Role":  78,
+        "Id_Param":  "VOZ11_FIZVEL_R1_28"
+    },
+    {
+        "Id_Role":  79,
+        "Id_Param":  "VOZ11_FIZVEL_R1_29"
+    },
+    {
+        "Id_Role":  80,
+        "Id_Param":  "VOZ11_FIZVEL_R1_30"
+    },
+    {
+        "Id_Role":  81,
+        "Id_Param":  "VOZ11_FIZVEL_R1_31"
+    },
+    {
+        "Id_Role":  82,
+        "Id_Param":  "VOZ11_FIZVEL_R1_32"
+    },
+    {
+        "Id_Role":  83,
+        "Id_Param":  "VOZ11_FIZVEL_R1_33"
+    },
+    {
+        "Id_Role":  84,
+        "Id_Param":  "VOZ11_FIZVEL_R1_34"
+    },
+    {
+        "Id_Role":  85,
+        "Id_Param":  "VOZ11_FIZVEL_R1_35"
+    },
+    {
+        "Id_Role":  86,
+        "Id_Param":  "VOZ11_FIZVEL_R1_36"
+    },
+    {
+        "Id_Role":  87,
+        "Id_Param":  "VOZ11_FIZVEL_R1_37"
+    },
+    {
+        "Id_Role":  88,
+        "Id_Param":  "VOZ11_FIZVEL_R1_38"
+    },
+    {
+        "Id_Role":  89,
+        "Id_Param":  "VOZ11_FIZVEL_R2_1"
+    },
+    {
+        "Id_Role":  90,
+        "Id_Param":  "VOZ11_FIZVEL_R2_2"
+    },
+    {
+        "Id_Role":  91,
+        "Id_Param":  "VOZ11_FIZVEL_R2_3"
+    },
+    {
+        "Id_Role":  92,
+        "Id_Param":  "VOZ11_FIZVEL_R2_4"
+    },
+    {
+        "Id_Role":  93,
+        "Id_Param":  "VOZ11_FIZVEL_R2_5"
+    },
+    {
+        "Id_Role":  94,
+        "Id_Param":  "VOZ11_FIZVEL_R2_6"
+    },
+    {
+        "Id_Role":  95,
+        "Id_Param":  "VOZ11_FIZVEL_R2_7"
+    },
+    {
+        "Id_Role":  96,
+        "Id_Param":  "VOZ11_FIZVEL_R2_8"
+    },
+    {
+        "Id_Role":  97,
+        "Id_Param":  "VOZ11_FIZVEL_R2_9"
+    },
+    {
+        "Id_Role":  98,
+        "Id_Param":  "VOZ11_FIZVEL_R2_10"
+    },
+    {
+        "Id_Role":  99,
+        "Id_Param":  "VOZ11_FIZVEL_R2_11"
+    },
+    {
+        "Id_Role":  100,
+        "Id_Param":  "VOZ11_FIZVEL_R2_12"
+    },
+    {
+        "Id_Role":  101,
+        "Id_Param":  "VOZ11_FIZVEL_R2_16"
+    },
+    {
+        "Id_Role":  101,
+        "Id_Param":  "VOZ4_FIZVEL_2"
+    },
+    {
+        "Id_Role":  101,
+        "Id_Param":  "VOZ5_FIZVEL_5"
+    },
+    {
+        "Id_Role":  102,
+        "Id_Param":  "VOZ4_FIZVEL_2"
+    },
+    {
+        "Id_Role":  102,
+        "Id_Param":  "VOZ11_FIZVEL_R2_17"
+    },
+    {
+        "Id_Role":  103,
+        "Id_Param":  "VOZ11_FIZVEL_R2_18"
+    },
+    {
+        "Id_Role":  103,
+        "Id_Param":  "VOZ4_FIZVEL_5"
+    },
+    {
+        "Id_Role":  104,
+        "Id_Param":  "VOZ11_FIZVEL_R2_19"
+    },
+    {
+        "Id_Role":  105,
+        "Id_Param":  "VOZ11_FIZVEL_R2_20"
+    },
+    {
+        "Id_Role":  106,
+        "Id_Param":  "VOZ11_FIZVEL_R2_21"
+    },
+    {
+        "Id_Role":  107,
+        "Id_Param":  "VOZ11_FIZVEL_R2_22"
+    },
+    {
+        "Id_Role":  108,
+        "Id_Param":  "VOZ11_FIZVEL_R2_23"
+    },
+    {
+        "Id_Role":  109,
+        "Id_Param":  "VOZ11_FIZVEL_R2_24"
+    },
+    {
+        "Id_Role":  110,
+        "Id_Param":  "VOZ11_FIZVEL_R2_25"
+    },
+    {
+        "Id_Role":  111,
+        "Id_Param":  "VOZ11_FIZVEL_R2_25"
+    },
+    {
+        "Id_Role":  466,
+        "Id_Param":  "VOZ9_FIZVEL_27"
+    },
+    {
+        "Id_Role":  467,
+        "Id_Param":  "VOZ9_FIZVEL_28"
+    },
+    {
+        "Id_Role":  467,
+        "Id_Param":  "VOZ9_FIZVEL_30"
+    },
+    {
+        "Id_Role":  468,
+        "Id_Param":  "VOZ9_FIZVEL_29"
+    },
+    {
+        "Id_Role":  469,
+        "Id_Param":  "VOZ9_FIZVEL_31"
+    },
+    {
+        "Id_Role":  470,
+        "Id_Param":  "VOZ9_FIZVEL_33"
+    },
+    {
+        "Id_Role":  471,
+        "Id_Param":  "VOZ10_FIZVEL_1"
+    },
+    {
+        "Id_Role":  472,
+        "Id_Param":  "VOZ10_FIZVEL_3"
+    },
+    {
+        "Id_Role":  473,
+        "Id_Param":  "VOZ10_FIZVEL_4"
+    },
+    {
+        "Id_Role":  474,
+        "Id_Param":  "VOZ10_FIZVEL_5"
+    },
+    {
+        "Id_Role":  475,
+        "Id_Param":  "VOZ10_FIZVEL_6"
+    },
+    {
+        "Id_Role":  476,
+        "Id_Param":  "VOZ12_FIZVEL_2"
+    },
+    {
+        "Id_Role":  476,
+        "Id_Param":  "VOZ13_FIZVEL_2"
+    },
+    {
+        "Id_Role":  24,
+        "Id_Param":  "F2"
+    },
+    {
+        "Id_Role":  23,
+        "Id_Param":  "F4"
+    },
+    {
+        "Id_Role":  22,
+        "Id_Param":  "F5"
+    },
+    {
+        "Id_Role":  21,
+        "Id_Param":  "E1"
+    },
+    {
+        "Id_Role":  20,
+        "Id_Param":  "E6"
+    },
+    {
+        "Id_Role":  650,
+        "Id_Param":  "VOZ1_PROS1"
+    },
+    {
+        "Id_Role":  651,
+        "Id_Param":  "VOZ1_PROS2"
+    },
+    {
+        "Id_Role":  652,
+        "Id_Param":  "VOZ1_SPEC1"
+    },
+    {
+        "Id_Role":  653,
+        "Id_Param":  "VOZ1_SPEC2"
+    },
+    {
+        "Id_Role":  654,
+        "Id_Param":  "VOZ1_SPEC3"
+    },
+    {
+        "Id_Role":  655,
+        "Id_Param":  "VOZ1_VREM1"
+    },
+    {
+        "Id_Role":  657,
+        "Id_Param":  "VOZ1_VREM3"
+    },
+    {
+        "Id_Role":  658,
+        "Id_Param":  "VOZ1_VREM4"
+    },
+    {
+        "Id_Role":  656,
+        "Id_Param":  "VOZ1_VREM2"
+    },
+    {
+        "Id_Role":  659,
+        "Id_Param":  "VOZ1_VREM5"
+    },
+    {
+        "Id_Role":  660,
+        "Id_Param":  "VOZ1_VREM6"
+    },
+    {
+        "Id_Role":  661,
+        "Id_Param":  "VOZ2_PROS1"
+    },
+    {
+        "Id_Role":  662,
+        "Id_Param":  "VOZ2_PROS2"
+    },
+    {
+        "Id_Role":  663,
+        "Id_Param":  "VOZ2_PROS3"
+    },
+    {
+        "Id_Role":  664,
+        "Id_Param":  "VOZ2_SPEC1"
+    },
+    {
+        "Id_Role":  665,
+        "Id_Param":  "VOZ2_VREM1"
+    },
+    {
+        "Id_Role":  666,
+        "Id_Param":  "VOZ2_VREM2"
+    },
+    {
+        "Id_Role":  667,
+        "Id_Param":  "VOZ2_VREM3"
+    },
+    {
+        "Id_Role":  668,
+        "Id_Param":  "VOZ3_PROS1"
+    },
+    {
+        "Id_Role":  669,
+        "Id_Param":  "VOZ3_PROS2"
+    },
+    {
+        "Id_Role":  670,
+        "Id_Param":  "VOZ3_VREM1"
+    },
+    {
+        "Id_Role":  671,
+        "Id_Param":  "VOZ3_VREM2"
+    },
+    {
+        "Id_Role":  672,
+        "Id_Param":  "VOZ4_PROS1"
+    },
+    {
+        "Id_Role":  673,
+        "Id_Param":  "VOZ4_PROS1"
+    },
+    {
+        "Id_Role":  674,
+        "Id_Param":  "VOZ4_PROS2"
+    },
+    {
+        "Id_Role":  675,
+        "Id_Param":  "VOZ4_PROS2"
+    },
+    {
+        "Id_Role":  676,
+        "Id_Param":  "VOZ4_VREM1"
+    },
+    {
+        "Id_Role":  677,
+        "Id_Param":  "VOZ4_VREM1"
+    },
+    {
+        "Id_Role":  678,
+        "Id_Param":  "VOZ4_VREM2"
+    },
+    {
+        "Id_Role":  679,
+        "Id_Param":  "VOZ4_VREM2"
+    },
+    {
+        "Id_Role":  680,
+        "Id_Param":  "VOZ4_VREM3"
+    },
+    {
+        "Id_Role":  681,
+        "Id_Param":  "VOZ4_VREM3"
+    },
+    {
+        "Id_Role":  682,
+        "Id_Param":  "VOZ5_VREM1"
+    },
+    {
+        "Id_Role":  683,
+        "Id_Param":  "VOZ5_VREM1"
+    },
+    {
+        "Id_Role":  684,
+        "Id_Param":  "VOZ6_VREM1"
+    },
+    {
+        "Id_Role":  685,
+        "Id_Param":  "VOZ6_VREM2"
+    },
+    {
+        "Id_Role":  686,
+        "Id_Param":  "VOZ6_PROS1"
+    },
+    {
+        "Id_Role":  687,
+        "Id_Param":  "VOZ6_PROS2"
+    },
+    {
+        "Id_Role":  688,
+        "Id_Param":  "VOZ7_PROS1"
+    },
+    {
+        "Id_Role":  689,
+        "Id_Param":  "VOZ7_PROS2"
+    },
+    {
+        "Id_Role":  690,
+        "Id_Param":  "VOZ7_VREM1"
+    },
+    {
+        "Id_Role":  691,
+        "Id_Param":  "VOZ7_VREM2"
+    },
+    {
+        "Id_Role":  692,
+        "Id_Param":  "VOZ8_VREM1"
+    },
+    {
+        "Id_Role":  693,
+        "Id_Param":  "VOZ8_VREM1"
+    },
+    {
+        "Id_Role":  694,
+        "Id_Param":  "VOZ8_VREM1"
+    },
+    {
+        "Id_Role":  695,
+        "Id_Param":  "VOZ8_VREM1"
+    },
+    {
+        "Id_Role":  696,
+        "Id_Param":  "VOZ8_VREM2"
+    },
+    {
+        "Id_Role":  697,
+        "Id_Param":  "VOZ8_VREM2"
+    },
+    {
+        "Id_Role":  698,
+        "Id_Param":  "VOZ8_PROS1"
+    },
+    {
+        "Id_Role":  699,
+        "Id_Param":  "VOZ8_PROS2"
+    },
+    {
+        "Id_Role":  700,
+        "Id_Param":  "VOZ8_PROS3"
+    },
+    {
+        "Id_Role":  701,
+        "Id_Param":  "VOZ8_PROS4"
+    },
+    {
+        "Id_Role":  702,
+        "Id_Param":  "VOZ8_PROS5"
+    },
+    {
+        "Id_Role":  703,
+        "Id_Param":  "VOZ8_PROS8"
+    },
+    {
+        "Id_Role":  704,
+        "Id_Param":  "VOZ8_PROS9"
+    },
+    {
+        "Id_Role":  705,
+        "Id_Param":  "VOZ8_PROS6"
+    },
+    {
+        "Id_Role":  706,
+        "Id_Param":  "VOZ8_PROS7"
+    },
+    {
+        "Id_Role":  707,
+        "Id_Param":  "VOZ8_PROS1"
+    },
+    {
+        "Id_Role":  708,
+        "Id_Param":  "VOZ8_PROS2"
+    },
+    {
+        "Id_Role":  709,
+        "Id_Param":  "VOZ8_PROS3"
+    },
+    {
+        "Id_Role":  710,
+        "Id_Param":  "VOZ8_PROS4"
+    },
+    {
+        "Id_Role":  711,
+        "Id_Param":  "VOZ8_PROS5"
+    },
+    {
+        "Id_Role":  712,
+        "Id_Param":  "VOZ8_PROS8"
+    },
+    {
+        "Id_Role":  713,
+        "Id_Param":  "VOZ8_PROS9"
+    },
+    {
+        "Id_Role":  714,
+        "Id_Param":  "VOZ8_PROS6"
+    },
+    {
+        "Id_Role":  715,
+        "Id_Param":  "VOZ8_PROS7"
+    },
+    {
+        "Id_Role":  716,
+        "Id_Param":  "VOZ9_PROS1"
+    },
+    {
+        "Id_Role":  717,
+        "Id_Param":  "VOZ9_PROS2"
+    },
+    {
+        "Id_Role":  718,
+        "Id_Param":  "VOZ9_PROS3"
+    },
+    {
+        "Id_Role":  719,
+        "Id_Param":  "VOZ9_PROS4"
+    },
+    {
+        "Id_Role":  720,
+        "Id_Param":  "VOZ9_PROS5"
+    },
+    {
+        "Id_Role":  721,
+        "Id_Param":  "VOZ9_PROS6"
+    },
+    {
+        "Id_Role":  722,
+        "Id_Param":  "VOZ9_PROS7"
+    },
+    {
+        "Id_Role":  723,
+        "Id_Param":  "VOZ9_PROS8"
+    },
+    {
+        "Id_Role":  724,
+        "Id_Param":  "VOZ10_SPEC1"
+    },
+    {
+        "Id_Role":  725,
+        "Id_Param":  "VOZ10_SPEC2"
+    },
+    {
+        "Id_Role":  726,
+        "Id_Param":  "VOZ10_SPEC3"
+    },
+    {
+        "Id_Role":  727,
+        "Id_Param":  "VOZ10_VREM1"
+    },
+    {
+        "Id_Role":  728,
+        "Id_Param":  "VOZ10_VREM2"
+    },
+    {
+        "Id_Role":  729,
+        "Id_Param":  "VOZ10_VREM3"
+    },
+    {
+        "Id_Role":  730,
+        "Id_Param":  "VOZ10_VREM4"
+    },
+    {
+        "Id_Role":  731,
+        "Id_Param":  "VOZ10_VREM5"
+    },
+    {
+        "Id_Role":  732,
+        "Id_Param":  "VOZ10_VREM6"
+    },
+    {
+        "Id_Role":  733,
+        "Id_Param":  "VOZ10_VREM7"
+    },
+    {
+        "Id_Role":  734,
+        "Id_Param":  "VOZ10_PROS1"
+    },
+    {
+        "Id_Role":  735,
+        "Id_Param":  "VOZ10_PROS2"
+    },
+    {
+        "Id_Role":  736,
+        "Id_Param":  "VOZ12_PROS1"
+    },
+    {
+        "Id_Role":  737,
+        "Id_Param":  "VOZ12_PROS2"
+    },
+    {
+        "Id_Role":  738,
+        "Id_Param":  "VOZ12_SPEC1"
+    },
+    {
+        "Id_Role":  739,
+        "Id_Param":  "VOZ13_PROS1"
+    },
+    {
+        "Id_Role":  740,
+        "Id_Param":  "VOZ13_PROS1"
+    },
+    {
+        "Id_Role":  741,
+        "Id_Param":  "VOZ13_SPEC1"
+    },
+    {
+        "Id_Role":  742,
+        "Id_Param":  "INC"
+    },
+    {
+        "Id_Role":  743,
+        "Id_Param":  "INCDEG"
+    },
+    {
+        "Id_Role":  744,
+        "Id_Param":  "INCLINE"
+    },
+    {
+        "Id_Role":  745,
+        "Id_Param":  "INCVIP"
+    },
+    {
+        "Id_Role":  746,
+        "Id_Param":  "INCVOG"
+    },
+    {
+        "Id_Role":  747,
+        "Id_Param":  "DEC"
+    },
+    {
+        "Id_Role":  748,
+        "Id_Param":  "DECDEG"
+    },
+    {
+        "Id_Role":  749,
+        "Id_Param":  "DECLINE"
+    },
+    {
+        "Id_Role":  750,
+        "Id_Param":  "DECVIP"
+    },
+    {
+        "Id_Role":  751,
+        "Id_Param":  "DECVOG"
+    },
+    {
+        "Id_Role":  752,
+        "Id_Param":  "X1"
+    },
+    {
+        "Id_Role":  753,
+        "Id_Param":  "X2"
+    },
+    {
+        "Id_Role":  754,
+        "Id_Param":  "X3"
+    },
+    {
+        "Id_Role":  755,
+        "Id_Param":  "X3"
+    },
+    {
+        "Id_Role":  647,
+        "Id_Param":  "VOZ9_VREM1"
+    },
+    {
+        "Id_Role":  756,
+        "Id_Param":  "O1"
+    },
+    {
+        "Id_Role":  757,
+        "Id_Param":  "O2"
+    },
+    {
+        "Id_Role":  758,
+        "Id_Param":  "O3"
+    },
+    {
+        "Id_Role":  759,
+        "Id_Param":  "O4"
+    },
+    {
+        "Id_Role":  760,
+        "Id_Param":  "O5"
+    },
+    {
+        "Id_Role":  761,
+        "Id_Param":  "D2"
+    },
+    {
+        "Id_Role":  762,
+        "Id_Param":  "D3"
+    },
+    {
+        "Id_Role":  763,
+        "Id_Param":  "D4"
+    },
+    {
+        "Id_Role":  764,
+        "Id_Param":  "D1"
+    },
+    {
+        "Id_Role":  765,
+        "Id_Param":  "D5"
+    },
+    {
+        "Id_Role":  766,
+        "Id_Param":  "D8"
+    },
+    {
+        "Id_Role":  767,
+        "Id_Param":  "D6"
+    },
+    {
+        "Id_Role":  769,
+        "Id_Param":  "C10"
+    },
+    {
+        "Id_Role":  770,
+        "Id_Param":  "C11"
+    },
+    {
+        "Id_Role":  771,
+        "Id_Param":  "C13"
+    },
+    {
+        "Id_Role":  772,
+        "Id_Param":  "C20"
+    },
+    {
+        "Id_Role":  773,
+        "Id_Param":  "C9"
+    },
+    {
+        "Id_Role":  774,
+        "Id_Param":  "C5"
+    },
+    {
+        "Id_Role":  775,
+        "Id_Param":  "C7"
+    },
+    {
+        "Id_Role":  776,
+        "Id_Param":  "C6"
+    },
+    {
+        "Id_Role":  777,
+        "Id_Param":  "C8"
+    },
+    {
+        "Id_Role":  778,
+        "Id_Param":  "C1"
+    },
+    {
+        "Id_Role":  779,
+        "Id_Param":  "C3"
+    },
+    {
+        "Id_Role":  780,
+        "Id_Param":  "C2"
+    },
+    {
+        "Id_Role":  781,
+        "Id_Param":  "C4"
+    },
+    {
+        "Id_Role":  782,
+        "Id_Param":  "C12"
+    },
+    {
+        "Id_Role":  783,
+        "Id_Param":  "C14"
+    },
+    {
+        "Id_Role":  784,
+        "Id_Param":  "C15"
+    },
+    {
+        "Id_Role":  648,
+        "Id_Param":  "VOZ5_PROS1"
+    },
+    {
+        "Id_Role":  785,
+        "Id_Param":  "F11"
+    },
+    {
+        "Id_Role":  789,
+        "Id_Param":  "VOZ11_FIZVEL_R1_10"
+    },
+    {
+        "Id_Role":  790,
+        "Id_Param":  "VOZ11_FIZVEL_R3_4"
+    },
+    {
+        "Id_Role":  791,
+        "Id_Param":  "F5"
+    },
+    {
+        "Id_Role":  792,
+        "Id_Param":  "VOZ11_FIZVEL_R3_4"
+    },
+    {
+        "Id_Role":  793,
+        "Id_Param":  "F5"
+    },
+    {
+        "Id_Role":  793,
+        "Id_Param":  "X2"
+    },
+    {
+        "Id_Role":  793,
+        "Id_Param":  "X3"
+    },
+    {
+        "Id_Role":  793,
+        "Id_Param":  "E6"
+    },
+    {
+        "Id_Role":  793,
+        "Id_Param":  "M1"
+    },
+    {
+        "Id_Role":  793,
+        "Id_Param":  "M2"
+    },
+    {
+        "Id_Role":  793,
+        "Id_Param":  "M3"
+    },
+    {
+        "Id_Role":  793,
+        "Id_Param":  "M4"
+    },
+    {
+        "Id_Role":  412,
+        "Id_Param":  "VOZ1_FIZVEL_2"
+    },
+    {
+        "Id_Role":  796,
+        "Id_Param":  "VOZ11_FIZVEL_R5_6"
+    },
+    {
+        "Id_Role":  620,
+        "Id_Param":  "VOZ5_SPEC1"
+    },
+    {
+        "Id_Role":  621,
+        "Id_Param":  "VOZ5_SPEC2"
+    },
+    {
+        "Id_Role":  622,
+        "Id_Param":  "VOZ7_SPEC1"
+    },
+    {
+        "Id_Role":  623,
+        "Id_Param":  "VOZ7_SPEC2"
+    },
+    {
+        "Id_Role":  624,
+        "Id_Param":  "VOZ7_SPEC3"
+    },
+    {
+        "Id_Role":  625,
+        "Id_Param":  "VOZ7_SPEC4"
+    },
+    {
+        "Id_Role":  626,
+        "Id_Param":  "VOZ7_SPEC5"
+    },
+    {
+        "Id_Role":  627,
+        "Id_Param":  "VOZ7_SPEC6"
+    },
+    {
+        "Id_Role":  628,
+        "Id_Param":  "VOZ7_SPEC7"
+    },
+    {
+        "Id_Role":  629,
+        "Id_Param":  "VOZ7_SPEC8"
+    },
+    {
+        "Id_Role":  630,
+        "Id_Param":  "VOZ8_SPEC1"
+    },
+    {
+        "Id_Role":  631,
+        "Id_Param":  "VOZ8_SPEC2"
+    },
+    {
+        "Id_Role":  632,
+        "Id_Param":  "VOZ8_SPEC3"
+    },
+    {
+        "Id_Role":  633,
+        "Id_Param":  "VOZ8_SPEC4"
+    },
+    {
+        "Id_Role":  634,
+        "Id_Param":  "VOZ8_SPEC5"
+    },
+    {
+        "Id_Role":  635,
+        "Id_Param":  "VOZ8_SPEC6"
+    },
+    {
+        "Id_Role":  768,
+        "Id_Param":  "D7"
+    },
+    {
+        "Id_Role":  637,
+        "Id_Param":  "VOZ9_SPEC2"
+    },
+    {
+        "Id_Role":  638,
+        "Id_Param":  "VOZ9_SPEC3"
+    },
+    {
+        "Id_Role":  639,
+        "Id_Param":  "VOZ9_SPEC4"
+    },
+    {
+        "Id_Role":  640,
+        "Id_Param":  "VOZ9_SPEC6"
+    },
+    {
+        "Id_Role":  641,
+        "Id_Param":  "VOZ9_SPEC7"
+    },
+    {
+        "Id_Role":  642,
+        "Id_Param":  "VOZ9_SPEC8"
+    },
+    {
+        "Id_Role":  635,
+        "Id_Param":  "VOZ9_SPEC9"
+    },
+    {
+        "Id_Role":  644,
+        "Id_Param":  "VOZ9_SPEC1"
+    },
+    {
+        "Id_Role":  645,
+        "Id_Param":  "VOZ9_SPEC1"
+    },
+    {
+        "Id_Role":  646,
+        "Id_Param":  "VOZ9_SPEC5"
+    },
+    {
+        "Id_Role":  649,
+        "Id_Param":  "VOZ5_PROS2"
+    },
+    {
+        "Id_Role":  791,
+        "Id_Param":  "X2"
+    },
+    {
+        "Id_Role":  13,
+        "Id_Param":  "VOZ4"
+    },
+    {
+        "Id_Role":  14,
+        "Id_Param":  "VOZ8"
+    },
+    {
+        "Id_Role":  786,
+        "Id_Param":  "VOZ11_FIZVEL_R1_10"
+    },
+    {
+        "Id_Role":  787,
+        "Id_Param":  "VOZ11_FIZVEL_R1_10"
+    },
+    {
+        "Id_Role":  788,
+        "Id_Param":  "VOZ1_FIZVEL_2"
+    },
+    {
+        "Id_Role":  791,
+        "Id_Param":  "E12"
+    },
+    {
+        "Id_Role":  791,
+        "Id_Param":  "M4"
+    },
+    {
+        "Id_Role":  794,
+        "Id_Param":  "VOZ8_FIZVEL_5"
+    },
+    {
+        "Id_Role":  795,
+        "Id_Param":  "F5"
+    },
+    {
+        "Id_Role":  795,
+        "Id_Param":  "E2"
+    },
+    {
+        "Id_Role":  795,
+        "Id_Param":  "E9"
+    },
+    {
+        "Id_Role":  795,
+        "Id_Param":  "X2"
+    },
+    {
+        "Id_Role":  795,
+        "Id_Param":  "M3"
+    }
+]

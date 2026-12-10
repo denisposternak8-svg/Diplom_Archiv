@@ -1,0 +1,168 @@
+{
+  "IDFE": "553",
+  "name": "Отклонение температурной зависимости коэффициента самодиффузии от уравнения Аррениуса",
+  "text": "Большое количество экспериментальных результатов показывает, что для коэффициента самодиффузии металлов и сплавов (D) в широких температурных интервалах справедлива зависимость Аррениуса: Ln(D)=1/Т. Однако, в ряде работ отмечается отклонение от уравнения Аррениуса, например, при исследовании самодиффузии в металлах с ОЦК решеткой, таких как U, Nb, Cr, Mo, W, Ti, Zr, Hf. Установлено, что при температурах, близких к 0.8 от температуры плавления, наблюдается излом на зависимости Ln(D) от 1/Т, что показывает изменение механиз-Н\nма самодиффузии.",
+  "textInp": "Температура (К). Увеличение.",
+  "textObj": "Металлы и сплавы.",
+  "textOut": "Коэффициент самодиффузии (м**2/с). Увеличение.",
+  "query": "Отклонение температурной зависимости коэффициента самодиффузии от уравнения Аррениуса",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0015323016010058",
+      "title": "О температурной зависимости коэффициента объемного расширения металлов",
+      "authors": [
+        "С. О. Гладков"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323016010058",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "коэффиц",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s1992722317040112",
+      "title": "ИЗМЕНЕНИЕ КОНЦЕНТРАЦИИ ВАКАНСИЙ И КОЭФФИЦИЕНТА САМОДИФФУЗИИ В ЗАВИСИМОСТИ ОТ РАЗМЕРА И ФОРМЫ НАНОКРИСТАЛЛА",
+      "authors": [
+        "М.Н. МАГОМЕДОВ"
+      ],
+      "journal": "Российские нанотехнологии",
+      "published": [
+        [
+          2017,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s1992722317040112",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "коэффиц",
+        "самодиф"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33764/2618-981x-2025-8-138-145",
+      "title": "Исследование температурной зависимости коэффициента\r\nусиления микропиксельных лавинных фотоприемников",
+      "authors": [
+        "В. В. Рахманов",
+        "С. К. Качурин",
+        "В. Г. Меледин",
+        "Г. В. Бакакин"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2025,
+          5,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2025-8-138-145",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "коэффиц",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18101/2306-2363-2022-1-32-46",
+      "title": "ОПРЕДЕЛЕНИЕ ПАРАМЕТРОВ МОДИФИЦИРОВАННОГО УРАВНЕНИЯ ЭЙРИНГА ДЛЯ ТЕМПЕРАТУРНОЙ ЗАВИСИМОСТИ ВЯЗКОСТИ ЖИДКОСТЕЙ",
+      "authors": [
+        "",
+        "Ч. М. Митыпов",
+        "Б. Б. Дамдинов",
+        "",
+        "А. А. Ершов",
+        ""
+      ],
+      "journal": "Chemistry Physics",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.18101/2306-2363-2022-1-32-46",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "темпера",
+        "уравнен"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040364415010093",
+      "title": "Экспериментальное определение зависимости коэффициента теплопроводности стали от температуры",
+      "authors": [
+        "М. В. Ильичев",
+        "В. Б. Мордынский",
+        "Д. В. Терешонок",
+        "А. С. Тюфтяев",
+        "С. Е. Чикунов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364415010093",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "коэффиц",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,143 @@
+{
+  "IDFE": "550",
+  "name": "Поперечный эффект Нернста-Эттингсхаузена",
+  "query": "Поперечный эффект Нернста-Эттингсхаузена",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftp.2018.07.46040.8669",
+      "title": "Поперечный эффект Нернста-Эттингсгаузена в сверхрешетках при электрон-фононном рассеянии",
+      "authors": [
+        "С.Р. Фигарова",
+        "Г.И. Гусейнов",
+        "В.Р. Фигаров"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2018.07.46040.8669",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "нернста",
+        "попереч",
+        "эттингс"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2021.10.51430.16",
+      "title": "Поперечный эффект Нернста--Эттинсгаузена в двумерном электронном газе двоякопериодической полупроводниковой сверхрешетки",
+      "authors": [
+        "А.А. Перов",
+        "П.В. Пикунов"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2021.10.51430.16",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "нернста",
+        "попереч"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s036729213503010x",
+      "title": "Эффект Нернста и генерация магнитного поля в плазме, нагреваемой излучением",
+      "authors": [
+        "В. Урпин"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s036729213503010x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "нернста"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2022.08.53138.24a",
+      "title": "Поперечный термомагнитный эффект в двоякопериодических полупроводниковых сверхрешетках без центра инверсии",
+      "authors": [
+        "А.А. Перов",
+        "П.В. Пикунов"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2022.08.53138.24a",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "попереч"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044451021080113",
+      "title": "ПОПЕРЕЧНЫЙ ТЕРМОМАГНИТНЫЙ ЭФФЕКТ В ДВУМЕРНОМ ЭЛЕКТРОННОМ ГАЗЕ ПОВЕРХНОСТНОЙ ПОЛУПРОВОДНИКОВОЙ СВЕРХРЕШЕТКИ",
+      "authors": [
+        "А. А. ПЕРОВ",
+        "П. В. ПИКУНОВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044451021080113",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "попереч"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

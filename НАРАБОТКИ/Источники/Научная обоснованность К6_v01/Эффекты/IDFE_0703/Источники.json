@@ -1,0 +1,154 @@
+{
+  "IDFE": "703",
+  "name": "Магнитооптичский эффект Керра",
+  "text": "Магнитооптический эффект Керра-влияние намагниченности среды на интенсивность и поляризацию света,отраженного от поверхности металлического ферромагнетика, обладающего большой намагниченностью и высоким коэффицинтом поглощения. Характер изменения поляризационного состояния света при отражении зависит от взаимного расположения поверхности, плоскости поляризации света и вектора намагниченности. Различают полярный, меридиональный и экваториальный магнитооптические эффекты. В отличие от эффекта Коттона-Мутона экваториальный эффект является линейным по фазовым и амплитудным изменениям.",
+  "textInp": "Вход1. Электромагнитное излучение. Линейно-поляризованное. Фаза колебаний (рад).Вход2. Намагниченность (А/м).",
+  "textObj": "Металлический ферромагнетик, например, EuO, EuS и др.",
+  "textOut": "Электромагнитное излучение. Эллиптически-поляризованное.Отраженный свет. Сдвиг фазы колебаний (рад).",
+  "query": "Магнитооптичский эффект Керра",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0869565215350145",
+      "title": "Эффект Керра в изотропном расплаве смектического полимера",
+      "authors": [
+        "С. Г. Полушин",
+        "В. Б. Рогожин",
+        "Е. И. Рюмцев"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565215350145",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "керра"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2020.09.49769.09h",
+      "title": "Фотоиндуцированный магнитооптический эффект Керра в сульфиде европия EuS",
+      "authors": [
+        "П.А. Усачёв",
+        "В.Н. Кац",
+        "В.В. Павлов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.09.49769.09h",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "керра",
+        "магнито"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32362/2500-316x-2018-6-5-15-24",
+      "title": "Экваториальный эффект Керра и учет размерного фактора в нанокомпозитах на примере CoFeB",
+      "authors": [
+        "",
+        "А.Н. Юрасов",
+        "Н.В. Грановский",
+        ""
+      ],
+      "journal": "Российский технологический журнал",
+      "published": [
+        [
+          2018,
+          10,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.32362/2500-316x-2018-6-5-15-24",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "керра"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1234567821230063",
+      "title": "УСИЛЕНИЕ КУБИЧЕСКОЙ НЕЛИНЕЙНОСТИ В СРЕДАХ С БЛИЗКОЙ К НУЛЮ ДИЭЛЕКТРИЧЕСКОЙ ПРОНИЦАЕМОСТЬЮ: НЕВЫРОЖДЕННЫЙ ОПТИЧЕСКИЙ ЭФФЕКТ КЕРРА",
+      "authors": [
+        "А. В. ХАРИТОНОВ",
+        "А. Р. ГАЗИЗОВ",
+        "С. С. ХАРИНЦЕВ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567821230063",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "керра"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044451020030098",
+      "title": "ИССЛЕДОВАНИЕ ТОПОЛОГИИ МЕТРИКИ КЕРРА",
+      "authors": [
+        "А.А. ШАЦКИЙ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044451020030098",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "керра"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

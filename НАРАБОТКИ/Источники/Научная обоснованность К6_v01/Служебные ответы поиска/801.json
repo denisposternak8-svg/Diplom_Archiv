@@ -1,0 +1,147 @@
+{
+  "IDFE": "801",
+  "name": "Явление стимулированной потенциальной электронной эмиссиищелочно-галоидных кристаллов",
+  "query": "Явление стимулированной потенциальной электронной эмиссиищелочно-галоидных кристаллов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0003.192302ab.0312",
+      "title": "Строение кристаллов галоидных солей аммония",
+      "authors": [
+        "A.N. Frumkin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1923
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0003.192302ab.0312",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "галоидн",
+        "кристал"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0023476119060262",
+      "title": "Об аномальной проводимости поверхности (001) щелочно-галоидных кристаллов",
+      "authors": [
+        "В. П. Власов",
+        "А. Э. Муслимов",
+        "В. М. Каневский"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0023476119060262",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "галоидн",
+        "кристал"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0033849418030075",
+      "title": "НОВЫЙ ВИД ЭЛЕКТРОННОЙ ЭМИССИИ,  СТИМУЛИРОВАННОЙ ЭЛЕКТРИЧЕСКИМ ПОЛЕМ, \"Радиотехника и электроника\"",
+      "authors": [
+        "М.А. Поляков",
+        "Г.Н. Фурсей"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0033849418030075",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "стимули",
+        "электро",
+        "эмиссии"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2020.10.50017.128-20",
+      "title": "О прозрачности щелочно-галоидных кристаллов в терагерцовой области спектра",
+      "authors": [
+        "И.А. Каплунов",
+        "Г.И. Кропотов",
+        "В.Е. Рогалин",
+        "А.А. Шахмин"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2020.10.50017.128-20",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "галоидн",
+        "кристал"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0048.195211j.0447",
+      "title": "С.И. Пекар, Исследования по электронной теории кристаллов",
+      "authors": [
+        "S. Tyablikov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1952
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0048.195211j.0447",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кристал",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

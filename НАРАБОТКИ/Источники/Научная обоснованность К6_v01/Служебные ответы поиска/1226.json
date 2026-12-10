@@ -1,0 +1,157 @@
+{
+  "IDFE": "1226",
+  "name": "Температурная зависимость постоянной Холла после термообработки аморфного сплава",
+  "query": "Температурная зависимость постоянной Холла после термообработки аморфного сплава",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7498/aps.18.188",
+      "title": "ИССЛЕДОВАНИЕ МАГНИТНЫХ СВОЙСТВ СПЛАВА MnBi ПОСЛЕ ТЕРМООБРАБОТКИ ПРИ РАЗЛИЧНЫХ УСЛОВИЯХ",
+      "authors": [
+        "钟文定,杨正"
+      ],
+      "journal": "Acta Physica Sinica",
+      "published": [
+        [
+          1962
+        ]
+      ],
+      "url": "https://doi.org/10.7498/aps.18.188",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "после",
+        "сплава",
+        "термооб"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0040364419010095",
+      "title": "Температурная зависимость теплоемкости и изменение термодинамических функций сплава AК1, легированного стронцием",
+      "authors": [
+        "И. Н. Ганиев",
+        "С. Э. Отаджонов",
+        "Н. Ф. Иброхимов",
+        "М. Махмудов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040364419010095",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сплава",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s001532302260071x",
+      "title": "ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ МЕХАНИЧЕСКИХ СВОЙСТВ, ДЕФОРМАЦИОННОГО УПРОЧНЕНИЯ И РАЗРУШЕНИЯ ГЕТЕРОФАЗНОГО СПЛАВА FEMNNICOCR",
+      "authors": [],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2022,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s001532302260071x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сплава",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044453719020298",
+      "title": "Температурная зависимость теплоемкости моноэтаноламина",
+      "authors": [
+        "А. В. Тюрин",
+        "И. А. Солонина",
+        "М. Н. Родникова"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044453719020298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0040364424020046",
+      "title": "Температурная зависимость теплоемкости и изменений термодинамических функций свинцово-сурьмянистого сплава ССу3 с барием",
+      "authors": [
+        "И. Н. Ганиев",
+        "О. Х. Ниезов",
+        "С. У. Худойбердизода",
+        "Б. Б. Эшов",
+        "Н. М. Муллоева"
+      ],
+      "journal": "Teplofizika vysokih temperatur",
+      "published": [
+        [
+          2024,
+          12,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364424020046",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0040-3644/article/viewFile/273114/252100",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сплава",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

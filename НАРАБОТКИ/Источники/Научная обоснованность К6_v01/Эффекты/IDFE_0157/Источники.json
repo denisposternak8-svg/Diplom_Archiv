@@ -1,0 +1,166 @@
+{
+  "IDFE": "157",
+  "name": "Дифракция рентгеновского излучения",
+  "text": "Дифракция рентгеновского излучения - возникновение отклоненных (дифрагированных) лучей в результате интерференции упруго рассеянных электронами вещества вторичных волн. Дифракционные максимумы возникают в направлениях, в которых вторичные волны распространяются с одинаковыми фазами. Haправление максимумов интенсивности определяется условием Брэгга-Вульфа.",
+  "textInp": "Электромагнитное излучение. Рентгеновское. Монохроматическое. Спектр. 1.Длина волны (м). 2.Угол скольжения (град).",
+  "textObj": "Моно- и поликристаллы, аморфные тела, жидкости.",
+  "textOut": "Электромагнитное излучение. Рентгеновское. Монохроматическое. Спектр. 1.Угол рассеяния (град). 2.Интенсивность излучения (Вт/м**2).",
+  "query": "X ray diffraction",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1021/ac50163a007",
+      "title": "X-Ray Diffraction",
+      "authors": [
+        "Isidor. Fankuchen"
+      ],
+      "journal": "Analytical Chemistry",
+      "published": [
+        [
+          1958,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ac50163a007",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "ray"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3061121",
+      "title": "X-Ray Diffraction",
+      "authors": [
+        "Jerry Donohue"
+      ],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1953,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3061121",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/6/1/29/8317359/29_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "ray"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ac50055a017",
+      "title": "X-ray diffraction",
+      "authors": [
+        "D. K. Smith",
+        "K. L. Smith"
+      ],
+      "journal": "Analytical Chemistry",
+      "published": [
+        [
+          1980,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ac50055a017",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "ray"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ac60369a023",
+      "title": "X-ray diffraction",
+      "authors": [
+        "C. E. Pfluger"
+      ],
+      "journal": "Analytical Chemistry",
+      "published": [
+        [
+          1976,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ac60369a023",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "ray"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ac60261a032",
+      "title": "X-ray diffraction",
+      "authors": [
+        "Lynne L. Merritt",
+        "William E. Streib"
+      ],
+      "journal": "Analytical Chemistry",
+      "published": [
+        [
+          1968,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ac60261a032",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "ray"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

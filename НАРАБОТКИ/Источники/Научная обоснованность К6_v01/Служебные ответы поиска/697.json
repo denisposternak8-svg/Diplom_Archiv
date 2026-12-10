@@ -1,0 +1,145 @@
+{
+  "IDFE": "697",
+  "name": "Оптический эффект Керра",
+  "query": "Оптический эффект Керра",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s1234567821230063",
+      "title": "УСИЛЕНИЕ КУБИЧЕСКОЙ НЕЛИНЕЙНОСТИ В СРЕДАХ С БЛИЗКОЙ К НУЛЮ ДИЭЛЕКТРИЧЕСКОЙ ПРОНИЦАЕМОСТЬЮ: НЕВЫРОЖДЕННЫЙ ОПТИЧЕСКИЙ ЭФФЕКТ КЕРРА",
+      "authors": [
+        "А. В. ХАРИТОНОВ",
+        "А. Р. ГАЗИЗОВ",
+        "С. С. ХАРИНЦЕВ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567821230063",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "керра",
+        "оптичес"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1234567820120010",
+      "title": "ОПТИЧЕСКИЙ ЭФФЕКТ ААРОНОВА-БОМА",
+      "authors": [
+        "М. В. АРХИПОВ",
+        "Р. М. АРХИПОВ",
+        "Н. Н. РОЗАНОВ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567820120010",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "оптичес"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565215350145",
+      "title": "Эффект Керра в изотропном расплаве смектического полимера",
+      "authors": [
+        "С. Г. Полушин",
+        "В. Б. Рогожин",
+        "Е. И. Рюмцев"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565215350145",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "керра"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2020.09.49769.09h",
+      "title": "Фотоиндуцированный магнитооптический эффект Керра в сульфиде европия EuS",
+      "authors": [
+        "П.А. Усачёв",
+        "В.Н. Кац",
+        "В.В. Павлов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.09.49769.09h",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "керра"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2021.09.51344.2300-21",
+      "title": "Оптический эффект в магнитных эмульсиях при воздействии магнитного поля",
+      "authors": [
+        "С.С. Белых",
+        "К.В. Ерин"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2021.09.51344.2300-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "оптичес"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "IDFE": "1043",
+  "name": "Разрушение крепкой горной породы механическим воздействиемперекатывающегося рабочего тела",
+  "text": "На забой выработки помещают шаровые индекторы и прокатывают по ним рабочее тело,например,в виде гладкого катка так,чтобы он перекатывался через них.При этом вследствие резких переме щений катка в вертикальном направлении происходят удары,кото рые через индекторы передаются на породу.Под действием ударов порода интенсивно разрушается.Данный способ наиболее эффективно реализуется при бурении скважин большого диаметра и шахтных стволов планетарными бурами,например,реактивно-турби нными агрегатами.Для осуществления такого бурения на забой выработки засыпают расчетное количество индекторов,например, шариков с размером,рассч-нным с учетом размера рабочего тела",
+  "textInp": "Силовое (механическое) воздействие. Давление, создаваемоеперекатывающимся рабочим телом (Па).",
+  "textObj": "Массив горных пород.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Увеличение выше предела прочности горной породы.",
+  "query": "Разрушение крепкой горной породы механическим воздействиемперекатывающегося рабочего тела",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.33764/2618-981x-2026-4-120-127",
+      "title": "Разрушение насыщенной жидкостью горной породы",
+      "authors": [
+        "Ю В Перепечко",
+        "В Н Доровский"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2026,
+          5,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2026-4-120-127",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горной",
+        "породы",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31241/fns.2021.18.017",
+      "title": "Аналитическая геометрия кристаллической горной породы",
+      "authors": [
+        "",
+        "Войтеховский Ю.Л.",
+        "",
+        "Захарова А.А.",
+        ""
+      ],
+      "journal": "Труды Ферсмановской научной сессии ГИ КНЦ РАН",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31241/fns.2021.18.017",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горной",
+        "породы"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31241/mien.2018.15.09",
+      "title": "Массивная текстура горной породы: гранит массива Акжайляу, Казахстан",
+      "authors": [
+        "",
+        "Ю.Л. Войтеховский",
+        "",
+        "А.А. Захарова",
+        ""
+      ],
+      "journal": "Математические исследования в естественных науках",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.31241/mien.2018.15.09",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горной",
+        "породы"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676518070451",
+      "title": "Исследование температурной зависимости теплопроводности горной породы комбинированного состава",
+      "authors": [
+        "Ю. П. Заричняк",
+        "А. Э. Рамазанова",
+        "С. Н. Эмиров"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676518070451",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горной",
+        "породы"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791917030029",
+      "title": "Нелинейная акустическая спектроскопия карбонатной горной породы, \"Акустический журнал\"",
+      "authors": [
+        "В.С. Авербах",
+        "В.В. Бредихин",
+        "А.В. Лебедев",
+        "С.А. Манаков"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791917030029",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2017-01-01T00:00:00Z",
+            "timestamp": 1483228800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://www.libnauka.ru/biblioteka/polzovatelskoe-soglashenie/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "горной",
+        "породы"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

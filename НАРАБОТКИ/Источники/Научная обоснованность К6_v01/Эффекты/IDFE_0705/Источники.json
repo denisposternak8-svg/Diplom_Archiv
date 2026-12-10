@@ -1,0 +1,181 @@
+{
+  "IDFE": "705",
+  "name": "Влияние температуры напора на коэффициент теплопередачи припленочном кипении жидкости",
+  "text": "При некоторой величине температурного напора (разность температур жидкости и поверхности нагрева) число действующих центров парообразования становится настолько большим, что образующиеся пузырьки пара сливаются в сплошной паровой слой, и пузырьковый режим кипения переходит в пленочный. Пленка пара, обладающая малой теплопроводностью, изолирует поверхность нагрева от жидкости, в связи с чем коэффициент теплопередачи резко уменьшается. При увеличении температурного напора от 30 до 200 К для воды при атмосферном давлении он уменьшается в 17,5 раз (от 7*10**4 до 4*10**3 Вт/(м**2*К)",
+  "textInp": "Температурный напор (К). Увеличение.",
+  "textObj": "Жидкость, например, вода.",
+  "textOut": "Коэффициент теплопередачи (Вт/(м**2*К). Уменьшение.",
+  "query": "Влияние температуры напора на коэффициент теплопередачи припленочном кипении жидкости",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.56304/s0040363625600417",
+      "title": "Влияние высоты слоя на теплообмен при кипении диэлектрической жидкости на сетчатых покрытиях",
+      "authors": [
+        "Д. А. Швецов",
+        "В. И. Жуков",
+        "А. Н. Павленко"
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s0040363625600417",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "кипении"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.63430/tia202506015",
+      "title": "Влияние температуры рабочей жидкости на теплообмен при распылительном охлаждении",
+      "authors": [
+        "А.Д. Назаров",
+        "Н.Б. Миськив"
+      ],
+      "journal": "Теплофизика и аэромеханика",
+      "published": [
+        [
+          2026,
+          3,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.63430/tia202506015",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040364416030054",
+      "title": "Влияние внешних возмущений на энергию пульсаций температуры в нагреваемой пленке жидкости",
+      "authors": [
+        "Е. А. Чиннов"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364416030054",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкост",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0453881116050117",
+      "title": "Влияние микропор на эффективный коэффициент диффузии",
+      "authors": [
+        "В. М. Ханаев",
+        "Е. С. Борисова",
+        "П. Н. Калинкин",
+        "О. Н. Коваленко"
+      ],
+      "journal": "Кинетика и катализ",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0453881116050117",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэффиц"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1985.3.09",
+      "title": "ПЕРЕХОДНЫЕ ПРОЦЕССЫ ПРИ КИПЕНИИ ЖИДКОСТИ НА ПОРИСТОЙ ПОВЕРХНОСТИ",
+      "authors": [
+        "Jaan Tehver",
+        "H. Sui"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1985,
+          1,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1985.3.09",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1985-303-307_20230425153428.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                1,
+                28
+              ]
+            ],
+            "date-time": "1985-01-28T00:00:00Z",
+            "timestamp": 475718400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидкост",
+        "кипении"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

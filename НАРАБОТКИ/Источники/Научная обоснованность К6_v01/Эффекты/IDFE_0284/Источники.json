@@ -1,0 +1,216 @@
+{
+  "IDFE": "284",
+  "name": "Зависимость вязкости жидкости от давления",
+  "text": "Вязкость в жидкости обусловлена в первую очередь межмо лекулярным взаимодействием, ограничивающим подвижность мо лекул.При высоких давлениях вязкость жидкости быстро воз растает с увеличением давления.Увеличение давления до нес кольких тысяч атмосфер приводит к увеличению вязкости в де сятки и сотни раз.Строгой теории вязкости жидкости нет, на практике широко применяют ряд эмпирических и полуэмпиричес ких формул, достаточно хорошо отражающих зависимость вязко сти от давления.",
+  "textInp": "Давление (Па).Увеличение.",
+  "textObj": "Жидкость.",
+  "textOut": "Динамическая вязкость (Па*с).Увеличение от 10**-4 до 1,5 Па*с.",
+  "query": "pressure dependence liquid viscosity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1002/cjce.5450610518",
+      "title": "Temperature and pressure dependence of liquid viscosity",
+      "authors": [
+        "L. A. Utracki"
+      ],
+      "journal": "The Canadian Journal of Chemical Engineering",
+      "published": [
+        [
+          1983,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1002/cjce.5450610518",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2009,
+                1,
+                10
+              ]
+            ],
+            "date-time": "2009-01-10T00:00:00Z",
+            "timestamp": 1231545600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 9233,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "liquid",
+        "pressur",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/bbpc.19720760324",
+      "title": "The Viscosity‐Pressure Dependence of Gas‐Liquid Solutions",
+      "authors": [
+        "H. Golly",
+        "E. Kuss"
+      ],
+      "journal": "Berichte der Bunsengesellschaft für physikalische Chemie",
+      "published": [
+        [
+          1972,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1002/bbpc.19720760324",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                5,
+                5
+              ]
+            ],
+            "date-time": "2010-05-05T00:00:00Z",
+            "timestamp": 1273017600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 13944,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "liquid",
+        "pressur",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1851510",
+      "title": "Pressure dependence of viscosity",
+      "authors": [
+        "Jürn W. P. Schmelzer",
+        "Edgar D. Zanotto",
+        "Vladimir M. Fokin"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          2005,
+          2,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1851510",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/doi/10.1063/1.1851510/14072011/074511_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "pressur",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1111/j.1151-2916.1987.tb05692.x",
+      "title": "Negative Pressure Dependence of Viscosity",
+      "authors": [
+        "Prabhat K. Gupta"
+      ],
+      "journal": "Journal of the American Ceramic Society",
+      "published": [
+        [
+          1987,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1111/j.1151-2916.1987.tb05692.x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2005,
+                3,
+                8
+              ]
+            ],
+            "date-time": "2005-03-08T00:00:00Z",
+            "timestamp": 1110240000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 6460,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "pressur",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00222347408215165",
+      "title": "Temperature dependence of liquid viscosity",
+      "authors": [
+        "L. A. Utracki†"
+      ],
+      "journal": "Journal of Macromolecular Science, Part B",
+      "published": [
+        [
+          1974,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00222347408215165",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "liquid",
+        "viscosi"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

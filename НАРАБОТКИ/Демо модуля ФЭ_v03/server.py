@@ -1,0 +1,164 @@
+from pathlib import Path
+from http.server import ThreadingHTTPServer,BaseHTTPRequestHandler
+import json,threading,uuid,time,urllib.parse,os,tempfile,traceback
+from assessments import automatic_assessment
+from core import ROOT,HERE,CRITERIA,WEIGHTS,PhysicalEffectExtractor,shortlist,evaluate,validate_extraction
+DATA=ROOT/'БД/Демо модуля ФЭ_v03';DATA.mkdir(exist_ok=True)
+MANIFEST=ROOT/'НАРАБОТКИ/Контрольный тест ФЭ/Кандидаты_50_v01/Реестр кандидатов.json'
+CANDIDATES=json.loads(MANIFEST.read_text(encoding='utf-8'))
+CARDS=json.loads((ROOT/'НАРАБОТКИ/Локальный ИИ/Тест Bonsai 2/cards.json').read_text(encoding='utf-8'))
+CARDMAP={c['IDFE']:c for c in CARDS}
+STATE=DATA/'state.json';LOCK=threading.Lock();MODEL_LOCK=threading.Lock();JOBS={}
+def write_json(path,value):
+ path.parent.mkdir(parents=True,exist_ok=True)
+ pending=path.with_name(path.name+'.'+uuid.uuid4().hex+'.pending')
+ with pending.open('w',encoding='utf-8') as stream:
+  json.dump(value,stream,ensure_ascii=False,indent=2);stream.flush();os.fsync(stream.fileno())
+ for delay in (0,.1,.3,.7):
+  time.sleep(delay)
+  try:os.replace(pending,path);return path
+  except PermissionError:pass
+ return pending
+
+def state():
+ candidates=[p for p in [STATE,*DATA.glob('state.json.*.pending')] if p.exists()]
+ if not candidates:return {'findings':[],'scores':{}}
+ latest=max(candidates,key=lambda p:p.stat().st_mtime_ns)
+ return json.loads(latest.read_text(encoding='utf-8'))
+
+def export_snapshot(s):
+ return {'schema':'fe-demo-8-weighted-v04','weights':WEIGHTS,'findings':s['findings'],
+  'evaluations':[evaluate(id,s['findings'],scores) for id,scores in s['scores'].items()],
+  'updated_at':time.strftime('%Y-%m-%d %H:%M:%S')}
+
+def save(s):
+ write_json(STATE,s)
+ write_json(DATA/'Экспорт.json',export_snapshot(s))
+
+def persist_result(job,result):
+ result['automatic_assessment']=automatic_assessment(result,state()['findings'])
+ result['job_id']=job
+ result['saved_at']=time.strftime('%Y-%m-%d %H:%M:%S')
+ path=write_json(DATA/(job+'.json'),result)
+ result['saved_file']=str(path)
+ write_json(DATA/'Последний результат.json',result)
+ with LOCK:save(state())
+ return result
+
+def record(pid):
+ c=next((c for c in CANDIDATES if c['patent_id']==pid),None)
+ if not c:raise ValueError('Неизвестный патент')
+ return json.loads(Path(c['source_text']).with_suffix('.json').read_text(encoding='utf-8'))
+import importlib.util
+_search_spec=importlib.util.spec_from_file_location('fe_search_v04',ROOT/'НАРАБОТКИ/Анализ ФЭ_v04/core.py')
+search_v04=importlib.util.module_from_spec(_search_spec)
+_search_spec.loader.exec_module(search_v04)
+_match_spec=importlib.util.spec_from_file_location('fe_match_v05',ROOT/'НАРАБОТКИ/Анализ ФЭ_v05/matching.py')
+match_v05=importlib.util.module_from_spec(_match_spec)
+_match_spec.loader.exec_module(match_v05)
+def analysis_job(job,pid,field,start,end):
+ try:
+  with MODEL_LOCK:
+   JOBS[job]['status']='running';r=record(pid);text=r[field][start:end]
+   result=PhysicalEffectExtractor().extract_physical(text)
+   candidates=search_v04.shortlist(result['extraction'],CARDS) if result.get('validation')=='needs_review' else []
+   result.update(candidates=candidates,search_version='v04',patent_id=pid,field=field,start=start,end=end,text=text)
+   if candidates:
+    window={'text':text,'extraction':result['extraction'],'presented_candidates':[
+     {k:c[k] for k in ('IDFE','name','textInp','textObj','textOut')} for c in candidates]}
+    started=time.perf_counter()
+    try:
+     result['match_request']=match_v05.payload(window)
+     result['match_response']=match_v05.request(result['match_request'])
+     choice=result['match_response']['choices'][0]
+     if choice['finish_reason']!='stop':raise ValueError('Сопоставление оборвано по лимиту')
+     result['matching_value']=match_v05.validate(json.loads(choice['message']['content']),window)
+    except Exception as exc:
+     result['matching_error']=str(exc)
+    result['matching_seconds']=time.perf_counter()-started
+   result=persist_result(job,result)
+   JOBS[job].update(status='done',result=result)
+ except Exception as e:
+  failure={'patent_id':pid,'field':field,'start':start,'end':end,'validation':'error','validation_error':str(e),'candidates':[]}
+  persist_result(job,failure)
+  JOBS[job].update(status='error',error=str(e),result=failure)
+class Handler(BaseHTTPRequestHandler):
+ def log_message(self,*args):pass
+ def send(self,obj,status=200):
+  data=json.dumps(obj,ensure_ascii=False).encode();self.send_response(status);self.send_header('Content-Type','application/json; charset=utf-8');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
+ def do_GET(self):
+  q=urllib.parse.urlparse(self.path);params=urllib.parse.parse_qs(q.query)
+  try:
+   if q.path=='/':
+    b=(HERE/'index.html').read_bytes();self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.end_headers();self.wfile.write(b)
+   elif q.path=='/api/init':self.send({'patents':[{k:r[k] for k in ['patent_id','title','group']} for r in CANDIDATES],'criteria':CRITERIA,'weights':WEIGHTS,'state':state(),'cards':[{k:c[k] for k in ['IDFE','name']} for c in CARDS]})
+   elif q.path=='/api/patent':self.send(record(params['id'][0]))
+   elif q.path=='/api/card':self.send(CARDMAP[params['id'][0]])
+   elif q.path=='/api/latest':
+    path=DATA/'Последний результат.json'
+    files=[p for p in [path,*DATA.glob('Последний результат.json.*.pending')] if p.exists()]
+    if not files:self.send(None)
+    else:
+     value=json.loads(max(files,key=lambda p:p.stat().st_mtime_ns).read_text(encoding='utf-8'))
+     value.setdefault('automatic_assessment',automatic_assessment(value,state()['findings']))
+     self.send(value)
+   elif q.path=='/api/job':self.send(JOBS[params['id'][0]])
+   elif q.path=='/api/health':
+    try:ready=PhysicalEffectExtractor().available()
+    except Exception:ready=False
+    self.send({'model_ready':ready})
+   elif q.path=='/api/export':
+    s=state();self.send({'schema':'fe-demo-v01','findings':s['findings'],'evaluations':[evaluate(id,s['findings'],scores) for id,scores in s['scores'].items()],'note':'Предварительный JSON для согласования с Климовым; не импорт OWL/Neo4j'})
+   else:self.send({'error':'Не найдено'},404)
+  except Exception as e:self.send({'error':str(e)},400)
+ def do_POST(self):
+  # JSON-only local mutations; reject cross-origin browser calls.
+  if self.headers.get('Origin') not in [None,'http://127.0.0.1:8093','http://localhost:8093']:return self.send({'error':'Origin rejected'},403)
+  try:
+   if 'application/json' not in self.headers.get('Content-Type',''):raise ValueError('Ожидается JSON')
+   length=int(self.headers.get('Content-Length',0))
+   if length>1000000:raise ValueError('Слишком большой запрос')
+   b=json.loads(self.rfile.read(length))
+   if self.path=='/api/analyze':
+    if any(j['status'] in ['running','queued'] for j in JOBS.values()):raise ValueError('Предыдущий запрос ещё обрабатывается')
+    r=record(b['patent_id']);field=b['field']
+    if field not in ['abstract','description','claims']:raise ValueError('Неверный раздел')
+    start=int(b['start']);end=int(b['end'])
+    if not 0<=start<end<=len(r[field]) or not 20<=end-start<=4500:raise ValueError('Нужен фрагмент 20–4500 символов внутри раздела')
+    job=uuid.uuid4().hex;JOBS[job]={'status':'queued'};threading.Thread(target=analysis_job,args=(job,b['patent_id'],field,start,end),daemon=True).start();self.send({'job':job})
+   elif self.path=='/api/search':self.send(shortlist(b['text'],CARDS))
+   elif self.path=='/api/confirm':
+    r=record(b['patent_id']);id=str(b['IDFE'])
+    if id not in CARDMAP:raise ValueError('Неизвестный IDFE')
+    if b['field'] not in ['abstract','description','claims']:raise ValueError('Неверный раздел')
+    value={k:b.get(k) for k in ['input','object','output','evidence','effect_name']};validate_extraction(value,r[b['field']])
+    if not value['evidence']:raise ValueError('Нельзя подтвердить пустое извлечение')
+    if not b.get('reviewer','').strip():raise ValueError('Укажи проверяющего')
+    finding=dict(value,IDFE=id,patent_id=b['patent_id'],field=b['field'],reviewer=b['reviewer'],confirmed_at=time.strftime('%Y-%m-%d %H:%M:%S'),status='user_confirmed',source_url=r['url'],origin='manual_review')
+    with LOCK:
+     s=state()
+     if not any(all(f.get(k)==finding[k] for k in ['IDFE','patent_id','field','evidence']) for f in s['findings']):s['findings'].append(finding)
+     save(s)
+    self.send({'ok':True,'state':s})
+   elif self.path=='/api/evaluate':
+    id=str(b['IDFE'])
+    if id not in CARDMAP:raise ValueError('Неизвестный IDFE')
+    with LOCK:
+     s=state()
+     if not any(str(f['IDFE'])==id for f in s['findings']):raise ValueError('Сначала подтверди хотя бы одну находку этого эффекта')
+     result=evaluate(id,s['findings'],b['scores']);s['scores'][id]=b['scores'];save(s)
+    self.send(result)
+   else:self.send({'error':'Не найдено'},404)
+  except Exception as e:self.send({'error':str(e)},400)
+if __name__=='__main__':
+ if not (DATA/'Последний результат.json').exists():
+  previous=[p for p in DATA.glob('*.json') if len(p.stem)==32 and all(c in '0123456789abcdef' for c in p.stem)]
+  if previous:
+   latest=max(previous,key=lambda p:p.stat().st_mtime_ns)
+   previous_result=json.loads(latest.read_text(encoding='utf-8'))
+   previous_result['saved_file']=str(latest)
+   previous_result['automatic_assessment']=automatic_assessment(previous_result,state()['findings'])
+   write_json(DATA/'Последний результат.json',previous_result)
+ with LOCK:save(state())
+ print('http://127.0.0.1:8093',flush=True)
+ ThreadingHTTPServer(('127.0.0.1',8093),Handler).serve_forever()

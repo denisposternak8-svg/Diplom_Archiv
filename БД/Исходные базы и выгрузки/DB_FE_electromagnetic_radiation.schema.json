@@ -1,0 +1,106 @@
+[
+    {
+        "name":  "Код",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "KOD_FE",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "VX_OR_VIX",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VNUTR",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VNESH",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS1",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS2",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS3",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS4",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS5",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS6",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS7",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "PROS8",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "VREM1",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC1",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC2",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC3",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC4",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC5",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC6",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC7",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC8",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC9",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "SPEC10",
+        "type":  "System.Boolean"
+    },
+    {
+        "name":  "FIZVEL",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "IZMEN",
+        "type":  "System.String"
+    }
+]

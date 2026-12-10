@@ -1,0 +1,162 @@
+{
+  "IDFE": "1160",
+  "name": "Упрочнение целиков горных выработок с помощью химическихвеществ",
+  "query": "Упрочнение целиков горных выработок с помощью химическихвеществ",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.37972/chgpu.2026.67.1.005",
+      "title": "О динамическом деформирование горных выработок в рыхлых горных пародах",
+      "authors": [
+        "А.Н. Спорыхин"
+      ],
+      "journal": "Вестник Чувашского государственного педагогического университета им. И.Я. Яковлева. Серия: Механика предельного состояния",
+      "published": [
+        [
+          2026,
+          7,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.37972/chgpu.2026.67.1.005",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "горных"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18334/epp.16.9.126621",
+      "title": "Анализ налогообложения горных выработок организаций в России",
+      "authors": [
+        "Т.А. Блошенко",
+        "Е.В. Михина"
+      ],
+      "journal": "Journal of Economics, Entrepreneurship and Law",
+      "published": [
+        [
+          2026
+        ]
+      ],
+      "url": "https://doi.org/10.18334/epp.16.9.126621",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выработ",
+        "горных"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25635/2313-1586.2021.04.055",
+      "title": "ИЗУЧЕНИЕ ИЗМЕНЕНИЙ МАССИВА ГОРНЫХ ПОРОД В ОБЛАСТИ ВЛИЯНИЯ ПОДЗЕМНЫХ ГОРНЫХ ВЫРАБОТОК",
+      "authors": [
+        "Максим Дмитриевич Шевченко"
+      ],
+      "journal": "Проблемы недропользования",
+      "published": [
+        [
+          2022,
+          1,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.25635/2313-1586.2021.04.055",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "горных"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25635/2313-1586.2025.02.029",
+      "title": "ГИДРОИЗОЛЯЦИЯ СОПРЯЖЕНИЙ ГОРНЫХ ВЫРАБОТОК В ОБВОДНЕННОМ МАССИВЕ",
+      "authors": [
+        "В.А. Канин",
+        "Ю.А. Пивень",
+        "Б.В. Хохлов",
+        "А.В. Антипенко"
+      ],
+      "journal": "Проблемы недропользования",
+      "published": [
+        [
+          2026,
+          7,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.25635/2313-1586.2025.02.029",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "горных"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.58805/kazutb.v.4.21-205",
+      "title": "ИССЛЕДОВАНИЕ ТЕХНОЛОГИЧЕСКИХ ПАРАМЕТРОВ ПРИ КРЕПЛЕНИИ  ГОРНЫХ ВЫРАБОТОК",
+      "authors": [
+        "В.Ф. Демин",
+        "Д.Р. Ахматнуров",
+        "Д.С. Сыздыкбаева",
+        "Н.М. Замалиев"
+      ],
+      "journal": "КазУТБ",
+      "published": [
+        [
+          2023,
+          12,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.58805/kazutb.v.4.21-205",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://vestnik.kaztbu.edu.kz/index.php/kazutb/article/download/205/108",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "горных"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "IDFE": "758",
+  "name": "Спекание металлических порошков",
+  "text": "Спеканием металлических порошков называют процесс развития межчастичного сцепления и формирования свойств материала при нагреве сформированного или свободно насыпанного порошка без расплавления основного компонента. Спекание сопровождается усадкой, а, следовательно, увеличением плотности.",
+  "textInp": "Температура (К). Увеличение до значения 0,7 - 0,9 температуры плавления.",
+  "textObj": "Металлические порошки размером 1-200 нм.",
+  "textOut": "Плотность (кг/м**3). Увеличение.",
+  "query": "Спекание металлических порошков",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s2079562913060043",
+      "title": "Низкотемпературное спекание высокодисперсных порошков сегнетожесткой пьезокерамики ЦТС",
+      "authors": [
+        "В. В. Еремкин",
+        "М. А. Мараховский",
+        "А. А. Панич",
+        "В. Г. Смотраков"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562913060043",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "порошко",
+        "спекани"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665121060342",
+      "title": "Спекание поликристаллических компактов из плакированных порошков детонационного наноалмаза",
+      "authors": [
+        "В. Н. Волов",
+        "С. П. Богданов"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665121060342",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "порошко",
+        "спекани"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002337x16070071",
+      "title": "Влияние условий химического модифицирования порошков TiC на их спекание",
+      "authors": [
+        "Е. И. Истомина",
+        "П. В. Истомин",
+        "А. В. Надуткин",
+        "В. Э. Грасс"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x16070071",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "порошко",
+        "спекани"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30906/mitom.2024.1.36-42",
+      "title": "Электролитно-плазменное получение металлических порошков для аддитивного производства",
+      "authors": [
+        "Рушан Каюмов",
+        "Алсу Купутдинова",
+        "Алмаз Фивзатович Гайсин"
+      ],
+      "journal": "Металловедение и термическая обработка металлов",
+      "published": [
+        [
+          2024,
+          2,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.30906/mitom.2024.1.36-42",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://mitom.folium.ru/index.php/mitom/article/viewFile/1343/771",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "металли",
+        "порошко"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30888/2410-6615.2020-08-01-018",
+      "title": "АНАЛИЗ СОВРЕМЕННЫХ РЕСУРСОСБЕРЕГАЮЩИХ ТЕХНОЛОГИЙ ИЗГОТОВЛЕНИЯ МЕТАЛЛИЧЕСКИХ ПОРОШКОВ РАЗЛИЧНОГО НАЗНАЧЕНИЯ",
+      "authors": [
+        "Андрей Морозов",
+        "Ирина Омельченко"
+      ],
+      "journal": "SWorldJournal",
+      "published": [
+        [
+          2018,
+          5,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.30888/2410-6615.2020-08-01-018",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.sworldjournal.com/index.php/swj/article/download/swj08-01-018/1213",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                5,
+                31
+              ]
+            ],
+            "date-time": "2018-05-31T00:00:00Z",
+            "timestamp": 1527724800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "металли",
+        "порошко"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

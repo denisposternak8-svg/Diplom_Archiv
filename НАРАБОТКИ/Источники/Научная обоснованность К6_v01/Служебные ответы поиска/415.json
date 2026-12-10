@@ -1,0 +1,151 @@
+{
+  "IDFE": "415",
+  "name": "Частотное преобразование лазерного излучения",
+  "query": "Частотное преобразование лазерного излучения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0030403413020037",
+      "title": "Преобразование лазерного излучения полупроводниковым микроцилиндром",
+      "authors": [
+        "Л. Г. Астафьева",
+        "Г. П. Леднева"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413020037",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "лазерно",
+        "преобра"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2019.02.47218.17491",
+      "title": "Высокоэффективное преобразование лазерного излучения высокой плотности",
+      "authors": [
+        "А.Н. Паньчак",
+        "П.В. Покровский",
+        "Д.А. Малевский",
+        "В.Р. Ларионов",
+        "М.З. Шварц"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.02.47218.17491",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "лазерно",
+        "преобра"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s90000625-5-1",
+      "title": "ФОТОЭЛЕКТРИЧЕСКОЕ ПРЕОБРАЗОВАНИЕ КОНЦЕНТРИРОВАННОГО СОЛНЕЧНОГО И МОЩНОГО ЛАЗЕРНОГО ИЗЛУЧЕНИЯ",
+      "authors": [
+        "V. Andreev"
+      ],
+      "journal": "Энергия: экономика, техника, экология",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s90000625-5-1",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "лазерно",
+        "преобра"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676516010099",
+      "title": "Преобразование широкополосного лазерного излучения по частоте, искаженного сферической аберрацией, в одноосных кристаллах",
+      "authors": [
+        "О. В. Горева",
+        "А. И. Илларионов",
+        "Д. В. Горев"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676516010099",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "лазерно",
+        "преобра"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0110.197305d.0101",
+      "title": "Давление лазерного излучения",
+      "authors": [
+        "Arthur Ashkin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1973
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0110.197305d.0101",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

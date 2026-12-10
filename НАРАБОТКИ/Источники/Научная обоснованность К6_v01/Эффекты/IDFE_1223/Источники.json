@@ -1,0 +1,177 @@
+{
+  "IDFE": "1223",
+  "name": "Увеличение модуля Юнга аморфных сплавов при кристаллизации",
+  "text": "Модуль Юнга аморфных сплавов существенно изменяется при кристаллизации.Отжиг в течение 1часа при температуре кристаллизации практически приводит к полной кристаллизации аморфного сплава.Модуль Юнга,при этом,увеличивается в зависимости от состава сплава:для аморфных металлов Pd(81)S(19),Co(80)P(20) Ni(76)P(24),Ni(76)P(24)(закаленный),Pd(77,5)Cu(6)Si(16,5) (отожженный) модуль Юнга при кристаллизации увеличивается соответственно в 1,26;1,23;1,32;1,33 и 1,24 раза.Увеличение модуля упругости наблюдается и при отжиге ниже температуры кристаллизации,но оно значительно меньше.Haпример,для сплава Pd(77,5)Cu(6)Si(16,5) увеличение составляет только 7%.",
+  "textInp": "Температура (К). Немонотонное изменение (увеличение до температуры кристаллизации - постоянство - уменьшение).",
+  "textObj": "Аморфный сплав, например Pd(81)S(19), Fe(80)B(20), Ni(76)P(24), Co(80)P(20) и др.",
+  "textOut": "Модуль Юнга (Па). Резкое увеличение.",
+  "query": "Увеличение модуля Юнга аморфных сплавов при кристаллизации",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0023476120030030",
+      "title": "Об образовании метастабильных фаз при кристаллизации аморфных сплавов на основе железа",
+      "authors": [
+        "Г. Е. Абросимова",
+        "А. С. Аронин"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023476120030030",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044453724030139",
+      "title": "Особенности кристаллизации аморфных сплавов Al–Ni–Co – редкоземельные металлы",
+      "authors": [
+        "Б. А. Русанов",
+        "В. Е. Сидоров"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2024,
+          10,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044453724030139",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0044-4537/article/viewFile/265507/244418",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2020.06.49332.31m",
+      "title": "Особенности кристаллизации аморфных сплавов TiNiCu с высоким содержанием меди",
+      "authors": [
+        "А.В. Шеляков",
+        "Н.Н. Ситников",
+        "И.А. Хабибуллина",
+        "Р.В. Сундеев",
+        "О.Н. Севрюков"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.06.49332.31m",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s086956520000755-3",
+      "title": "Увеличение скорости кристаллизации при выращивании монокристаллов кварца",
+      "authors": [
+        "В. Н. Белан",
+        "М. Н. Данчевская",
+        "А. Д. Изотов",
+        "И.В. Козерожец",
+        "Г.П. Панасюк",
+        "Е. А. Семенов"
+      ],
+      "journal": "Доклады Академии Наук",
+      "published": [
+        [
+          2018,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s086956520000755-3",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кристал",
+        "увеличе"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0002337x1912011x",
+      "title": "Особенности кристаллизации и электросопротивление аморфных сплавов Al–Ni–Co–Nd(Sm)",
+      "authors": [
+        "Б. А. Русанов",
+        "В. Е. Сидоров",
+        "П. Швец",
+        "П. Швец ст.",
+        "Д. Яничкович",
+        "С. А. Петрова"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002337x1912011x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

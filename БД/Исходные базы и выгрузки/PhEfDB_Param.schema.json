@@ -1,0 +1,14 @@
+[
+    {
+        "name":  "id",
+        "type":  "System.String"
+    },
+    {
+        "name":  "parid",
+        "type":  "System.String"
+    },
+    {
+        "name":  "value",
+        "type":  "System.String"
+    }
+]

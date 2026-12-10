@@ -1,0 +1,197 @@
+{
+  "IDFE": "137",
+  "name": "Аннигиляция пары электрон-позитрон",
+  "query": "electron positron annihilation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1119/1.1975566",
+      "title": "Positron-Electron Annihilation",
+      "authors": [
+        "",
+        "John D. McGervey"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1969,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1975566",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/37/3/344/11950969/344_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "annihil",
+        "electro",
+        "positro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0375-9601(90)90425-n",
+      "title": "Collective electron-positron annihilation",
+      "authors": [
+        "A Belyanin"
+      ],
+      "journal": "Physics Letters A",
+      "published": [
+        [
+          1990,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0375-9601(90)90425-n",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1990,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1990-10-01T00:00:00Z",
+            "timestamp": 654739200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "annihil",
+        "electro",
+        "positro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1017/s0002731600154903",
+      "title": "Collective Electron-Positron Annihilation",
+      "authors": [
+        "A. A. Belyanin",
+        "V. V. Kocharovskii",
+        "Vl. V. Kocharovskii"
+      ],
+      "journal": "International Astronomical Union Colloquium",
+      "published": [
+        [
+          1992
+        ]
+      ],
+      "url": "https://doi.org/10.1017/s0002731600154903",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                9,
+                27
+              ]
+            ],
+            "date-time": "2017-09-27T00:00:00Z",
+            "timestamp": 1506470400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 9401,
+          "URL": "https://www.cambridge.org/core/terms"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "annihil",
+        "electro",
+        "positro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1143/ptp.54.925",
+      "title": "Electron-Positron Annihilation into Hadrons",
+      "authors": [
+        "M. Wakano"
+      ],
+      "journal": "Progress of Theoretical Physics",
+      "published": [
+        [
+          1975,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1143/ptp.54.925",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "annihil",
+        "electro",
+        "positro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1143/ptp.53.1757",
+      "title": "Electron-Positron Annihilation into Hadrons",
+      "authors": [
+        "M. Wakano"
+      ],
+      "journal": "Progress of Theoretical Physics",
+      "published": [
+        [
+          1975,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1143/ptp.53.1757",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "annihil",
+        "electro",
+        "positro"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

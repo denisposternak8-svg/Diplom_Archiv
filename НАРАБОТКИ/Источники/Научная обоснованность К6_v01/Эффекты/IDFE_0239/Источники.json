@@ -1,0 +1,311 @@
+{
+  "IDFE": "239",
+  "name": "Эффект Эйнштейна-де Хааза",
+  "text": "Магнитомеханический эффект Эйнштейна-де Хааза- возникновение вращения ферромагнитного стержня, подвешенного на тонкойН\nкварцевой нити внутри соленоида, при его намагничивании. Угловая скорость стержня мала. Hапример, для железного цилиндра диаметром несколько мм в магнитном поле с напряженностью 10**4 А/м угловая скорость равна 10**-3 рад/с. Hаправление вращения цилиндра изменяется при изменении направления поля. Для усиления эффекта использовался иетод резонанса- соленоид питался переменным током с частотой крутильных колебанийН\nстержня.",
+  "textInp": "Намагниченность ферромагнетика в магнитном поле (А/м).Увеличение до насыщения.",
+  "textObj": "Ферромагнитный стержень-цилиндр.",
+  "textOut": "Момент импульса ферромагнитного стержня (кг*м**2/с).Увеличение от 0 до некоторого постоянного значения.",
+  "query": "Einstein de Haas effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/ncomms11443",
+      "title": "Quantum Einstein-de Haas effect",
+      "authors": [
+        "Marc Ganzhorn",
+        "Svetlana Klyatskaya",
+        "Mario Ruben",
+        "Wolfgang Wernsdorfer"
+      ],
+      "journal": "Nature Communications",
+      "published": [
+        [
+          2016,
+          4,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.1038/ncomms11443",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/ncomms11443.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/ncomms11443.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                4,
+                29
+              ]
+            ],
+            "date-time": "2016-04-29T00:00:00Z",
+            "timestamp": 1461888000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                4,
+                29
+              ]
+            ],
+            "date-time": "2016-04-29T00:00:00Z",
+            "timestamp": 1461888000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "einstei",
+        "haas"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/s41586-018-0822-7",
+      "title": "The ultrafast Einstein–de Haas effect",
+      "authors": [
+        "C. Dornes",
+        "Y. Acremann",
+        "M. Savoini",
+        "M. Kubli",
+        "M. J. Neugebauer",
+        "E. Abreu",
+        "L. Huber",
+        "G. Lantz",
+        "C. A. F. Vaz",
+        "H. Lemke",
+        "E. M. Bothschafter",
+        "M. Porer",
+        "V. Esposito",
+        "L. Rettig",
+        "M. Buzzi",
+        "A. Alberca",
+        "Y. W. Windsor",
+        "P. Beaud",
+        "U. Staub",
+        "Diling Zhu",
+        "Sanghoon Song",
+        "J. M. Glownia",
+        "S. L. Johnson"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          2019,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1038/s41586-018-0822-7",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/s41586-018-0822-7.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/s41586-018-0822-7.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2019-01-01T00:00:00Z",
+            "timestamp": 1546300800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "einstei",
+        "haas"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.5092223",
+      "title": "The microscopic Einstein-de Haas effect",
+      "authors": [
+        "T. Wells",
+        "A. P. Horsfield",
+        "W. M. C. Foulkes",
+        "S. L. Dudarev"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          2019,
+          6,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.5092223",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://aip.scitation.org/doi/am-pdf/10.1063/1.5092223",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/doi/10.1063/1.5092223/13237323/224109_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "einstei",
+        "haas"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.96.080405",
+      "title": "Einstein–de Haas Effect in Dipolar Bose-Einstein Condensates",
+      "authors": [
+        "Yuki Kawaguchi",
+        "Hiroki Saito",
+        "Masahito Ueda"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          2006,
+          3,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.96.080405",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                3,
+                3
+              ]
+            ],
+            "date-time": "2006-03-03T00:00:00Z",
+            "timestamp": 1141344000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "einstei",
+        "haas"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevresearch.3.023248",
+      "title": "Einstein-de Haas effect of topological magnons",
+      "authors": [
+        "Jun Li",
+        "Trinanjan Datta",
+        "Dao-Xin Yao"
+      ],
+      "journal": "Physical Review Research",
+      "published": [
+        [
+          2021,
+          6,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevresearch.3.023248",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                6,
+                28
+              ]
+            ],
+            "date-time": "2021-06-28T00:00:00Z",
+            "timestamp": 1624838400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "einstei",
+        "haas"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

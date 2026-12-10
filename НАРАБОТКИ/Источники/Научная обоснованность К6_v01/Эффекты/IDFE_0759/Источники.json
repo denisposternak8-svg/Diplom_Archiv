@@ -1,0 +1,138 @@
+{
+  "IDFE": "759",
+  "name": "Четный фотостимулированный акустоэлектрический эффект",
+  "text": "Под воздействием ультразвуковой волны и света в пьезоэлектрическом кристалле вследствие передачи импульсов от фотонов к электронам на гранях кристалла возникает разность потенциалов. В отличие от \"обычного\" акустоэлектрического эффекта (нечетного), когда акусто-ЭДС меняет свой знак при изменении направления распространения звука на противоположное, при помещении центросимметричного монополярного полупроводника в поле двух линейно-поляризованных электромагнитных волн полярность напряжения не зависит от направления волнового вектора звука - имеет место четный акустоэлектрический эффект.",
+  "textInp": "Вход 1. Упругие (акустические) волны. Ультразвук. 1.Частотаколебаний (Гц). Увеличение до 25 МГц. 2.Интенсивность колебаний (Вт/м**2).Вход 2. Электромагнитное излучение. Линейно-поляризованное.Видимое (свет). 1.Частота колебаний (Гц). Определенное соотношение между частотами двух волн. 2.Интенсивность(Вт/м**2).",
+  "textObj": "Центросимметричный пьезополупроводник (например, ZnS).",
+  "textOut": "Электрическое поле. ЭДС (B). Увеличение до 500 В на нагрузке5 МОм.",
+  "query": "Четный фотостимулированный акустоэлектрический эффект",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.34077/semicond2019-190",
+      "title": "Акустоэлектрический эффект в полупроводниковых сверхрешетках:\nквазиклассический подход /\nШорохов А.В., Лобанов В.В.",
+      "authors": [],
+      "journal": "Тезисы докладов XIV РОССИЙСКОЙ КОНФЕРЕНЦИИ ПО ФИЗИКЕ ПОЛУПРОВОДНИКОВ «ПОЛУПРОВОДНИКИ-2019»",
+      "published": [
+        [
+          2019,
+          8,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.34077/semicond2019-190",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "акустоэ"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565214220150",
+      "title": "Магнитный изотопный эффект и химический эффект Зенона",
+      "authors": [
+        "А. С. Летута",
+        "В. Л. Бердинский"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214220150",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0005.192501e.0080",
+      "title": "Эффект Зеемана",
+      "authors": [
+        "S.E. Frish"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1925
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0005.192501e.0080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26006/29490995_2024_16_3_7",
+      "title": "ЭФФЕКТ САДОВСКОГО",
+      "authors": [
+        "Адушкин В. В."
+      ],
+      "journal": "ДИНАМИЧЕСКИЕ ПРОЦЕССЫ В ГЕОСФЕРАХ",
+      "published": [
+        [
+          2024,
+          11,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.26006/29490995_2024_16_3_7",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0089.196605e.0147",
+      "title": "Эффект Ганна",
+      "authors": [
+        "Dzh Gann"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1966,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0089.196605e.0147",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

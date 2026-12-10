@@ -1,0 +1,245 @@
+{
+  "IDFE": "123",
+  "name": "Взаимная индукция",
+  "query": "mutual inductance",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/161166a0",
+      "title": "Thermal Mutual Inductance",
+      "authors": [
+        "R. C. L. BOSWORTH"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1948,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1038/161166a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/161166a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/161166a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1948,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1948-01-01T00:00:00Z",
+            "timestamp": -694310400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "inducta",
+        "mutual"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3758/bf03201851",
+      "title": "A mutual inductance shocker",
+      "authors": [
+        "H. D. Kimmel",
+        "J. King",
+        "J. J. Hudy",
+        "K. A. Gardner"
+      ],
+      "journal": "Behavior Research Methods &amp; Instrumentation",
+      "published": [
+        [
+          1980,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.3758/bf03201851",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.3758/BF03201851.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1980,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1980-11-01T00:00:00Z",
+            "timestamp": 341884800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "inducta",
+        "mutual"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1135422",
+      "title": "Op-amp mutual inductance bridge",
+      "authors": [
+        "Jeffrey M. Dundon",
+        "Mark E. Kretschmar"
+      ],
+      "journal": "Review of Scientific Instruments",
+      "published": [
+        [
+          1978,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1135422",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/rsi/article-pdf/49/3/406/19153427/406_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "inducta",
+        "mutual"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0016-0032(40)90656-1",
+      "title": "Absolute standard of mutual inductance",
+      "authors": [],
+      "journal": "Journal of the Franklin Institute",
+      "published": [
+        [
+          1940,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0016-0032(40)90656-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1940,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1940-07-01T00:00:00Z",
+            "timestamp": -931046400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1940,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1940-07-01T00:00:00Z",
+            "timestamp": -931046400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "inducta",
+        "mutual"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4283/jkms.2019.29.4.129",
+      "title": "Displacement Sensor Using Mutual Inductance",
+      "authors": [
+        "Hyung-Guen Kim",
+        "Kyung-Won Kim",
+        "Kwang-Ho Shin"
+      ],
+      "journal": "Journal of the Korean Magnetics Society",
+      "published": [
+        [
+          2019,
+          8,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.4283/jkms.2019.29.4.129",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "inducta",
+        "mutual"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

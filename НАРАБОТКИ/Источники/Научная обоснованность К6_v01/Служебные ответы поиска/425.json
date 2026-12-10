@@ -1,0 +1,160 @@
+{
+  "IDFE": "425",
+  "name": "Переход тонких металлических пленок в сверхпроводящее состояние",
+  "query": "Переход тонких металлических пленок в сверхпроводящее состояние",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0207352815080132",
+      "title": "Термодинамическая модель плавления тонких металлических пленок",
+      "authors": [
+        "В. М. Самсонов",
+        "Н. Ю. Сдобняков",
+        "М. В. Самсонов",
+        "Д. Н. Соколов",
+        "Н. В. Новожилов"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352815080132",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металли",
+        "пленок",
+        "тонких"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0016.193603e.0404",
+      "title": "Сверхпроводимость. Магнитные явления, сопровождающие переход в сверхпроводящее состояние",
+      "authors": [
+        "V. Meisner"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193603e.0404",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход",
+        "сверхпр",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676514010177",
+      "title": "Нелинейная проводимость пленок в области перехода в сверхпроводящее состояние",
+      "authors": [
+        "С. В. Постолова",
+        "А. Ю. Миронов",
+        "Т. И. Батурина"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514010177",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход",
+        "пленок",
+        "сверхпр",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s1992722321020059",
+      "title": "ИССЛЕДОВАНИЕ ПОВЕРХНОСТИ И ЭЛЕКТРОПРОВОДНОСТИ ТОНКИХ МЕТАЛЛИЧЕСКИХ ПЛЕНОК СИСТЕМЫ Ni–Al",
+      "authors": [
+        "С. Ф. Дмитриев",
+        "А. В. Ишков",
+        "А. М. Сагалаков",
+        "А. О. Катасонов",
+        "В. Н. Маликов"
+      ],
+      "journal": "Российские нанотехнологии",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s1992722321020059",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металли",
+        "пленок",
+        "тонких"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0032816214020116",
+      "title": "Устройство для осаждения тонких металлических пленок c бомбардировкой быстрыми атомами аргона",
+      "authors": [
+        "А. С. Метель",
+        "В. П. Болбуков",
+        "М. А. Волосова",
+        "С. Н. Григорьев",
+        "Ю. А. Мельник"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032816214020116",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металли",
+        "пленок",
+        "тонких"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

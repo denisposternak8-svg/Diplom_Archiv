@@ -1,0 +1,155 @@
+{
+  "IDFE": "965",
+  "name": "Влияние размера зерна на твердость компактных нанокристаллических материалов",
+  "query": "Влияние размера зерна на твердость компактных нанокристаллических материалов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044453714030212",
+      "title": "Сегрегации на границах зерна в нанокристаллических сплавах",
+      "authors": [
+        "И. К. Разумов"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453714030212",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зерна",
+        "нанокри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.2072-8921.2022.03.030",
+      "title": "ВЛИЯНИЕ НАПОЛНИТЕЛЕЙ, ПОЛУЧЕННЫХ НА ОСНОВЕ ОТХОДОВ ПЕРЕРАБОТКИ ЗЕРНА, НА ХИМИЧЕСКУЮ СТОЙКОСТЬ ЭПОКСИДНЫХ МАТЕРИАЛОВ",
+      "authors": [
+        "Алина Равилевна Валеева",
+        "Елена Михайловна Готлиб",
+        "Екатерина Сергеевна Ямалеева",
+        "Альмира Рамазановна Гимранова",
+        "Рют Шельтон Нцуму"
+      ],
+      "journal": "Ползуновский вестник",
+      "published": [
+        [
+          2022,
+          9,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.2072-8921.2022.03.030",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "зерна",
+        "материа"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-04-2023-498",
+      "title": "Влияние омагничивания на твердость быстрорежущих сталей",
+      "authors": [
+        "В.Н Пустовойт",
+        "Ю.В Долгачев",
+        "В.Е Жеволуков"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-04-2023-498",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "твердос"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.2072-8921.2021.04.022",
+      "title": "ВЛИЯНИЕ ПРИРОДЫ НАПОЛНИТЕЛЯ НА ТВЕРДОСТЬ И ИЗНОС ДИСПЕРСНО-НАПОЛНЕННЫХ КОМПОЗИЦИОННЫХ МАТЕРИАЛОВ НА ОСНОВЕ ЭПОКСИДНО-ДИАНОВОГО СВЯЗУЮЩЕГО",
+      "authors": [
+        "С.А. Хапёрских",
+        "Е.С. Ананьева"
+      ],
+      "journal": "Ползуновский вестник",
+      "published": [
+        [
+          2022,
+          1,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.2072-8921.2021.04.022",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "твердос"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.1811-1416.2023.02.002",
+      "title": "ВЛИЯНИЕ РАЗМЕРА ЗЕРНА НА СТРУКТУРУ И ФАЗОВЫЙ СОСТАВ СПЛАВА ВТ1-0, ИМПЛАНТИРОВАННОГО ИОНАМИ АЛЮМИНИЯ",
+      "authors": [
+        "А.В. Никоненко",
+        "Н.А. Попова",
+        "Е.Л. Никоненко",
+        "И.А. Курзина"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2023,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2023.02.002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "зерна",
+        "размера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "IDFE": "49",
+  "name": "Закон Кюри-Вейса",
+  "text": "Магнитная восприимчивость парамагнетика обратно пропор циональна уменьшенной температуре ( из температуры вычита ется некоторая характерная для каждого парамагнетика конс танта).Закон Кюри-Вейса обобщает закон Кюри для веществ, в которых носители магнитного момента взаимодействуют.Закон достаточно хорошо выполняется для большинства парамагнитных кристаллов.",
+  "textInp": "Температура (К).Увеличение.Температура значительно больше температуры перехода в магнитоупорядоченное состояние (фер ромагнитное, антиферромагнитное).",
+  "textObj": "Парамагнетик.",
+  "textOut": "Магнитная восприимчивость (величина безразмерная).Уменьше ние.",
+  "query": "Curie Weiss law",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/physrevb.31.2851",
+      "title": "Generalized Curie-Weiss law",
+      "authors": [
+        "Anthony S. Arrott"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          1985,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.31.2851",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1985-03-01T00:00:00Z",
+            "timestamp": 478483200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "curie",
+        "weiss"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.physleta.2006.08.021",
+      "title": "Extension of Curie–Weiss law",
+      "authors": [
+        "Guoying Zhang",
+        "Tian Xia",
+        "Liuping Xue",
+        "Xuelong Zhang"
+      ],
+      "journal": "Physics Letters A",
+      "published": [
+        [
+          2006,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.physleta.2006.08.021",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2006-12-01T00:00:00Z",
+            "timestamp": 1164931200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "curie",
+        "weiss"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/pssb.2221380119",
+      "title": "The Generalized Curie‐Weiss Law",
+      "authors": [
+        "M. Fähnle",
+        "J. Souletie"
+      ],
+      "journal": "physica status solidi (b)",
+      "published": [
+        [
+          1986,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1002/pssb.2221380119",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                2,
+                19
+              ]
+            ],
+            "date-time": "2006-02-19T00:00:00Z",
+            "timestamp": 1140307200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 7050,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "curie",
+        "weiss"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.32.3328",
+      "title": "Comment on ‘‘Generalized Curie-Weiss Law’’",
+      "authors": [
+        "M. Fahnle",
+        "J. Souletie"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          1985,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.32.3328",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1985-09-01T00:00:00Z",
+            "timestamp": 494380800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "curie",
+        "weiss"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0143-0807/21/5/312",
+      "title": "Ferroelectrics and the Curie-Weiss law",
+      "authors": [
+        "Matthew Trainer"
+      ],
+      "journal": "European Journal of Physics",
+      "published": [
+        [
+          2000,
+          8,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0143-0807/21/5/312",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "curie",
+        "weiss"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

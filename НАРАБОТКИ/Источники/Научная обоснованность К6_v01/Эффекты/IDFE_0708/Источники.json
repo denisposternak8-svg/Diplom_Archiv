@@ -1,0 +1,152 @@
+{
+  "IDFE": "708",
+  "name": "Бесстолкновительное затухание ленгмюровских волн в плазме(Ландау-затухание)",
+  "text": "Ландау затухание (бесстолкновительное затухание) выражается в том, что возмущение в плазме затухает по мере распространения от точки возникновения, несмотря на отсутствие парных столкновений. В случае равновесного распределения электронов по скоростям (Максвелла распределение) при любой фазовой скорости волны число электронов плазмы, слегка отстающих от волны, больше числа электронов, немного опережающих волну. Отстающие электроны отбирают у волны энергию, а опережающиеотдают ей энергию. Так как в плазме больше электронов, отбирающих энергию у волны, чем отдающих, то волна затухает.",
+  "textInp": "Электронные плазменные волны (ленгмюровские). Интенсивность(Вт/м**2).",
+  "textObj": "Высокотемпературная плазма малой плотности.",
+  "textOut": "Электронные плазменные волны (ленгмюровские). Интенсивность(Вт/м**2). Уменьшение.",
+  "query": "Бесстолкновительное затухание ленгмюровских волн в плазме(Ландау-затухание)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367292113120032",
+      "title": "Затухание Ландау на электронах в тороидальной плазме с равновесием по Соловьеву",
+      "authors": [
+        "Н. И. Гришанов",
+        "Н. А. Азаренков"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292113120032",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "затухан",
+        "ландау",
+        "плазме"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791916010032",
+      "title": "Затухание звуковых волн в пене",
+      "authors": [
+        "В. Т. Фаерман"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791916010032",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "затухан"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.56304/s2079562922030575",
+      "title": "Затухание фотона в сильно замагниченной плазме",
+      "authors": [
+        "А. А. Ярков",
+        "Д. А. Румянцев",
+        "М. В. Чистяков"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s2079562922030575",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "затухан",
+        "плазме"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0207401x20080026",
+      "title": "Затухание ударных волн в реакционных материалах",
+      "authors": [
+        "А. Ю. Долгобородов"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0207401x20080026",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "затухан"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0568528116010102",
+      "title": "Затухание волн в сосуде с пластинами-демпферами",
+      "authors": [
+        "А. Н. Со",
+        "Е. Я. Сысоева"
+      ],
+      "journal": "Известия Российской академии наук. Механика жидкости и газа",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0568528116010102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "затухан"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

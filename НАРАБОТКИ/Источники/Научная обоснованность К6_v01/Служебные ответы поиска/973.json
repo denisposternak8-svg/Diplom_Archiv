@@ -1,0 +1,144 @@
+{
+  "IDFE": "973",
+  "name": "Фотопластический эффект в широкозонных полупроводниках",
+  "query": "Фотопластический эффект в широкозонных полупроводниках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftp.2017.07.44643.29",
+      "title": "Локальные термоэлектрические эффекты в широкозонных полупроводниках",
+      "authors": [
+        "С.В. Ордин",
+        "Ю.В. Жиляев",
+        "В.В. Зеленин",
+        "В.Н. Пантелеев"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2017.07.44643.29",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "полупро",
+        "широкоз"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1234567820240040",
+      "title": "ЭНЕРГЕТИЧЕСКИЙ СПЕКТР ЭЛЕКТРОНОВ ГЛУБОКИХ ПРИМЕСНЫХ ЦЕНТРОВ В ШИРОКОЗОННЫХ ПОЛУПРОВОДНИКАХ МЕЗОСКОПИЧЕСКИХ РАЗМЕРОВ",
+      "authors": [
+        "Г. Г. ЗЕГРЯ",
+        "Д. М. САМОСВАТ",
+        "А. Я. ВУЛЬ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567820240040",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полупро",
+        "широкоз"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2022.11.54255.4350",
+      "title": "Эффект компенсации роста времени жизни носителей заряда в полупроводниках в магнитном поле",
+      "authors": [
+        "Т.Т. Муратов"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2022.11.54255.4350",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "полупро"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20535/s002134701958040026",
+      "title": "Анализ работы ваттметра с объемным резонатором, использующего эффект Холла в полупроводниках",
+      "authors": [
+        "Евгений Тимофеевич Скорик"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          1958,
+          7,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s002134701958040026",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полупро"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0080.196308d.0639",
+      "title": "Энергетические зоны в полупроводниках",
+      "authors": [
+        "D. Long"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1963
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0080.196308d.0639",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полупро"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "IDFE": "164",
+  "name": "Антиферромагнетизм",
+  "text": "Антиферромагнетизм - магнитоупорядоченное состояние вещества, характеризующееся тем, что магнитные моменты соседних частиц вещества (атомы носителей магнетизма) ориентированы навстречу друг другу (антипараллельно), поэтому намагниченность тела в целом а отсутствие магнитного поля равна нулю. Под действием внешнего магнитного поля антиферромагнетики, подобно парамагнетикам, приобретают слабую намагниченность. Для магнитной восприимчивости антиферромагнетиков типичны значения 10**-4 - 10**-6.",
+  "textInp": "Магнитное поле. Напряженность магнитного поля (A/м). Увеличение.",
+  "textObj": "Антиферромагнетики - оксиды, фториды, карбонаты Mn, Fe, Co, Ni, некоторые редкоземельные элементы.",
+  "textOut": "Намагниченность (A/м). Слабое возрастание.",
+  "query": "antiferromagnetism",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/physrev.97.926",
+      "title": "Antiferromagnetism",
+      "authors": [
+        "George W. Pratt"
+      ],
+      "journal": "Physical Review",
+      "published": [
+        [
+          1955,
+          2,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrev.97.926",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1955,
+                2,
+                15
+              ]
+            ],
+            "date-time": "1955-02-15T00:00:00Z",
+            "timestamp": -469497600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "antifer"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1098/rspa.1955.0200",
+      "title": "Antiferromagnetism",
+      "authors": [
+        "W. Marshall"
+      ],
+      "journal": "Proceedings of the Royal Society of London. Series A. Mathematical and Physical Sciences",
+      "published": [
+        [
+          1955,
+          10,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1098/rspa.1955.0200",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1955.0200",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://royalsocietypublishing.org/rspa/article-pdf/232/1188/48/49224/rspa.1955.0200.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1955,
+                10,
+                11
+              ]
+            ],
+            "date-time": "1955-10-11T00:00:00Z",
+            "timestamp": -448934400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://royalsociety.org/journals/ethics-policies/data-sharing-mining/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "antifer"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0034-4885/17/1/307",
+      "title": "Antiferromagnetism",
+      "authors": [
+        "A B Lidiard"
+      ],
+      "journal": "Reports on Progress in Physics",
+      "published": [
+        [
+          1954,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0034-4885/17/1/307",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "antifer"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf02834704",
+      "title": "Antiferromagnetism",
+      "authors": [
+        "C. J. Gorter"
+      ],
+      "journal": "Il Nuovo Cimento",
+      "published": [
+        [
+          1957,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02834704",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02834704.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1957,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1957-10-01T00:00:00Z",
+            "timestamp": -386640000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "antifer"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00018735500101154",
+      "title": "Antiferromagnetism",
+      "authors": [
+        "T. Nagamiya",
+        "K. Yosida",
+        "R. Kubo"
+      ],
+      "journal": "Advances in Physics",
+      "published": [
+        [
+          1955,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00018735500101154",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "antifer"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

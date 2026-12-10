@@ -1,0 +1,209 @@
+{
+  "IDFE": "555",
+  "name": "Зависимость постоянной Холла от магнитной индукции",
+  "text": "Как правило, постоянная Холла не зависит от индукции магнитного поля (В), но в некоторых полупроводниках (например, антимониде индия) с увеличением В постоянная Холла уменьшается Зависимость носит сложный характер, причем в сильных полях может изменяться даже знак постоянной Холла. В неоднородных полупроводниках, в которых доноры расположены в несколько слоев с различными концентрациями, зависимость постоянной Холла от В содержит линейную и квадратичную составляющие.",
+  "textInp": "Магнитное поле. Магнитная индукция (Тл). Увеличение.",
+  "textObj": "Полупроводник (например, антимонид индия).",
+  "textOut": "Постоянная Холла (м**3/Кл). Уменьшение.",
+  "query": "Зависимость постоянной Холла от магнитной индукции",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0544126922020090",
+      "title": "Зависимость магнитной индукции внутри тонкой цилиндрической проволоки из металла от механизма поверхностного рассеяния электронов",
+      "authors": [
+        "Э. В. Завитаев",
+        "О. В. Русаков",
+        "А. И. Уткин",
+        "К. Е. Харитонов"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0544126922020090",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "индукци",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/biol.1994.1.02",
+      "title": "ЗАВИСИМОСТЬ РЕГЕНЕРАЦИИ КАЛЛУСОВ КАРТОФЕЛЯ ОТ УСЛОВИЙ ИНДУКЦИИ",
+      "authors": [
+        "Ülle Kollist",
+        "Elve Tikk"
+      ],
+      "journal": "Proceedings of the Estonian Academy of Sciences. Biology",
+      "published": [
+        [
+          1994,
+          2,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.3176/biol.1994.1.02",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/biol-1-1994-12-17_20230203145239.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1994,
+                2,
+                3
+              ]
+            ],
+            "date-time": "1994-02-03T00:00:00Z",
+            "timestamp": 760233600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "индукци"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33764/2618-981x-2026-2-2-34-37",
+      "title": "Феррозондовый нуль-индикатор магнитной индукции",
+      "authors": [
+        "Н Н Семаков",
+        "А Ф Павлов",
+        "С А Казанцев"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2026,
+          5,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2026-2-2-34-37",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "индукци",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22353/physics.v15i309.314",
+      "title": "Физический метод определения магнитной постоянной",
+      "authors": [
+        "Л. Дэмбэрэл M",
+        "Г. Шилагарди"
+      ],
+      "journal": "Физик сэтгүүл",
+      "published": [
+        [
+          2022,
+          3,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.22353/physics.v15i309.314",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journal.num.edu.mn/physics/article/download/314/272",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                3,
+                15
+              ]
+            ],
+            "date-time": "2022-03-15T00:00:00Z",
+            "timestamp": 1647302400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн",
+        "постоян"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26117/2079-6641-2021-34-1-114-121",
+      "title": "Зависимость компоненты космического луча на фоне поверхности атмосферы от солнечной магнитной активности",
+      "authors": [
+        "A.S. Zelinskiy",
+        "G.A. Yakovlev"
+      ],
+      "journal": "Вестник КРАУНЦ. Физико-математические науки",
+      "published": [
+        [
+          2021,
+          4,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.26117/2079-6641-2021-34-1-114-121",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

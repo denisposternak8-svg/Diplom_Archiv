@@ -1,0 +1,142 @@
+{
+  "IDFE": "371",
+  "name": "Коагуляция акустическая",
+  "query": "Коагуляция акустическая",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0016.193602d.0267",
+      "title": "Вторая всесоюзная акустическая конференция",
+      "authors": [
+        "S.N. Rzhevkin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193602d.0267",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676520090331",
+      "title": "Акустическая спектроскопия керамоматричных пьезокомпозитов",
+      "authors": [
+        "Н. А. Швецова",
+        "Е. И. Петрова",
+        "Д. И. Макарьев",
+        "А. Н. Рыбянец"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676520090331",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1992-4178.2024.241.10.164.167",
+      "title": "АКУСТИЧЕСКАЯ МИКРОСКОПИЯ: ВЫЯВЛЕНИЕ СКРЫТЫХ ДЕФЕКТОВ",
+      "authors": [
+        "П. Варламов",
+        "В. Леляев"
+      ],
+      "journal": "ELECTRONICS: SCIENCE, TECHNOLOGY, BUSINESS",
+      "published": [
+        [
+          2024,
+          11,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1992-4178.2024.241.10.164.167",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453718060183",
+      "title": "КОАГУЛЯЦИЯ И ГЕЛЕОБРАЗОВАНИЕ, \"Журнал физической химии\"",
+      "authors": [
+        "A.A. Лушников"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453718060183",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коагуля"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367292118110100",
+      "title": "Геодезическая акустическая мода в эллиптическом цилиндре",
+      "authors": [
+        "А. А. Сковорода",
+        "Е. А. Сорокина"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367292118110100",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

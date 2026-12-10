@@ -1,0 +1,157 @@
+{
+  "IDFE": "902",
+  "name": "Переход жидкого металла в состояние полупроводника",
+  "query": "Переход жидкого металла в состояние полупроводника",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0056.195507b.0349",
+      "title": "Современное состояние проблемы жидкого гелия",
+      "authors": [
+        "J.G. Daunt",
+        "R.S. Smith"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1955
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0056.195507b.0349",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкого",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0057.195509b.0093",
+      "title": "Современное состояние проблемы жидкого гелия (Окончание)",
+      "authors": [
+        "J.G. Daunt",
+        "R.S. Smith"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1955
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0057.195509b.0093",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкого",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023291224010138",
+      "title": "Конечно-элементная модель взаимодействия жидкого металла с реакторной сталью",
+      "authors": [
+        "О. А. Чикова",
+        "В. Ванг",
+        "Ш. Ли"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2024,
+          6,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023291224010138",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0023-2912/article/viewFile/257609/236291",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкого",
+        "металла"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0002337x20090134",
+      "title": "Переход метастабильных пирротинов в стабильное фазовое состояние",
+      "authors": [
+        "В. В. Онуфриенок",
+        "А. В. Чжан",
+        "Г. В. Бондаренко",
+        "Г. Ю. Юркин"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002337x20090134",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2016.12.43871.164",
+      "title": "Плазмонная спектроскопия анизотропного отражения света от наночастиц металла, находящихся на поверхности полупроводника",
+      "authors": [
+        "В.А. Кособукин",
+        "А.В. Коротченков"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2016.12.43871.164",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "металла",
+        "полупро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

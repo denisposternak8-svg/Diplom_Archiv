@@ -1,0 +1,171 @@
+{
+  "IDFE": "198",
+  "name": "Правило рычага",
+  "text": "Рычагом является твердое тело, имеющее неподвижную ось вращения и находящееся под действием сил, лежащих в плоскости, перпендикулярной к этой оси. Рычаг преобразует силу в силу с изменением ее направления и (или) величины. При равновесии рычага численные значения сил F(1) и F(2) обратно пропорциональны плечам l(1) и l(2) этих сил относительно неподвижной точки рычага: F(1)*l(1)=F(2)*l(2).",
+  "textInp": "Силовое (механическое) воздействие. Сила (Н).",
+  "textObj": "Твердое тело определенных размеров, имеющее точку опоры.",
+  "textOut": "Силовое (механическое) воздействие. Сила (Н). Изменение понаправлению или по величине.",
+  "query": "lever principle",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/scientificamerican04231870-271b",
+      "title": "Principle of the Lever",
+      "authors": [],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1870,
+          4,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican04231870-271b",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "lever",
+        "princip"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/scientificamerican07011886-12abuild",
+      "title": "The Principle of a Lever",
+      "authors": [],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1886,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican07011886-12abuild",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "lever",
+        "princip"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/wv2k-676p",
+      "title": "Allosteric Lever: Toward a Principle of Specific Allosteric Response",
+      "authors": [
+        "Maximilian Vossel",
+        "Bert L. de Groot",
+        "Aljaž Godec"
+      ],
+      "journal": "Physical Review X",
+      "published": [
+        [
+          2025,
+          6,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.1103/wv2k-676p",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                6,
+                20
+              ]
+            ],
+            "date-time": "2025-06-20T00:00:00Z",
+            "timestamp": 1750377600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "lever",
+        "princip"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.12677/ijm.2020.94016",
+      "title": "Research on the Formation Mechanism of the Lever Principle",
+      "authors": [
+        "歧隽 宋"
+      ],
+      "journal": "International Journal of Mechanics Research",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.12677/ijm.2020.94016",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "lever",
+        "princip"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/03071846909417340",
+      "title": "Muzzle-Pivoting Gun-Carriage; Lever, Fulcrum, and Incline-Plane Principle",
+      "authors": [
+        "T. B. Heathorn"
+      ],
+      "journal": "Royal United Services Institution. Journal",
+      "published": [
+        [
+          1868,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1080/03071846909417340",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "lever",
+        "princip"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T02"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

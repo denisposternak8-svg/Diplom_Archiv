@@ -1,0 +1,164 @@
+{
+  "IDFE": "1012",
+  "name": "Внешняя фотоэмиссия на природном алмазе",
+  "text": "При облучении алмаза потоком фотонов электронная эмиссия для кристаллов IIа и IIb начинает наблюдаться при энергии фотонов 8.8*10**-19 Дж (порог эмиссии), совпадающий с шириной запрещенной зоны алмаза. Эффективность эмиттера - выход эле-Н\nктрон/фотон - приблизительно линейно возрастает до значения 0.7 при увеличении энергии фотонов до 2.7*10**-18 Дж. Реально достижимая эффективность эмиттера значительно ниже из-за неравноценного вклада в эмиссионный ток электронов из разных минимумов зоны проводимости. Состояние эмиттирующей поверхности алмаза устойчиво до очень высоких температур (более 1173 К). Эффективность фотоэмиссии зависит от коэффициента поглощения алмаза, электронного сродства, поверхностного изгиба зон, ширины области пространственного заряда. Характеристиками эмиттера являются диффузионная длина и вероятность эмисии.",
+  "textInp": "Электромагнитное излучение. Ультрафиолетовое. Энергия фотона (Дж).",
+  "textObj": "Природный кристалл алмаза, например типа IIа, IIb.",
+  "textOut": "Поток электронов. Плотность потока частиц (с**-1*м**-2).",
+  "query": "Внешняя фотоэмиссия на природном алмазе",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31241/fns.2024.21.015",
+      "title": "Вторичные включения в природном алмазе типа IIa",
+      "authors": [
+        "",
+        "Клепиков И. В.",
+        "",
+        "",
+        "Васильев Е. А.",
+        "",
+        "Лебеденко А. В.",
+        "",
+        "",
+        "Антонов А. В.",
+        "",
+        "Панькин Д. В.",
+        ""
+      ],
+      "journal": "Труды Ферсмановской научной сессии ГИ КНЦ РАН",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.31241/fns.2024.21.015",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "алмазе",
+        "природн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0869605521010068",
+      "title": "Пирамиды роста граней {110} в природном алмазе",
+      "authors": [
+        "И. В. Клепиков",
+        "Е. А. Васильев",
+        "А. В. Антонов",
+        "А. А. Кудрявцев"
+      ],
+      "journal": "Zapiski RMO (Proceedings of the Russian Mineralogical Society)",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0869605521010068",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "алмазе",
+        "природн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s2686739720090091",
+      "title": "Количественное определение водорода в природном алмазе с использованием масс-спектрометрии вторичных ионов (SIMS)",
+      "authors": [
+        "Ф. В. Каминский",
+        "С. Н. Шилобреева",
+        "Б. Я. Бер",
+        "Д. Ю. Казанцев"
+      ],
+      "journal": "Доклады РОССИЙСКОЙ АКАДЕМИИ НАУК. Науки о Земле",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2686739720090091",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "алмазе",
+        "природн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/lj-02-2021-195",
+      "title": "Внешняя политика Египта на современном этапе",
+      "authors": [
+        "А.М. Новичихин",
+        "А.В. Герасименко"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.18411/lj-02-2021-195",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "внешняя"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0544126913030083",
+      "title": "Квантовая память на ансамблевых состояниях NV-центров в алмазе",
+      "authors": [
+        "А. В. Цуканов"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0544126913030083",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "алмазе"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

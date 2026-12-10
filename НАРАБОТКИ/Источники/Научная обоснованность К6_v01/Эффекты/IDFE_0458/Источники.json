@@ -1,0 +1,143 @@
+{
+  "IDFE": "458",
+  "name": "Фотоэлектромагнитный эффект на p-n переходе",
+  "text": "При освещении p-n перехода в плоскости p-n перехода возни кает фотоЭДС. Магнитное поле, приложенное в соответствующем направлении к p-n переходу, увеличивает величину фотоЭДС.",
+  "textInp": "Вход1: Магнитное поле. Однородное. Напряженность магнитного поля (А/м). Увеличение. Вход2: Электромагнитное излучение. Видимое. Освещенность (лк).",
+  "textObj": "P-n переход.",
+  "textOut": "Электрическое поле.ЭДС (В).Увеличение от 0.001 до 0.012 В.",
+  "query": "Фотоэлектромагнитный эффект на p-n переходе",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2023.18.56171.19629",
+      "title": "Эффект Лейденфроста на струнах",
+      "authors": [
+        "А.В. Артамонов",
+        "А.С. Дмитриев",
+        "П.Г. Макаров"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2023.18.56171.19629",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0015323021110085",
+      "title": "Магнитокалорический эффект при фазовом переходе I рода в ферромагнетике с биквадратичным обменом",
+      "authors": [
+        "Е. Е. Кокорина",
+        "М. В. Медведев"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0015323021110085",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-12-2021-151",
+      "title": "К вопросу о переходе на безуглеродное топливо",
+      "authors": [
+        "Р.Ш. Суфиянов"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-12-2021-151",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0568528120010041",
+      "title": "Энтропийный эффект при ламинарно-турбулентном переходе сверхзвукового пограничного слоя в следе за изолированной неровностью",
+      "authors": [
+        "П. В. Чувахов"
+      ],
+      "journal": "Известия Российской академии наук. Механика жидкости и газа",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0568528120010041",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36627/2619-144x-2022-3-3-234-237",
+      "title": "О переходе на четырехдневную рабочую неделю: проблемы и перспективы",
+      "authors": [
+        "Вячеслав Плещенко"
+      ],
+      "journal": "Управление развитием персонала; Personnel Development",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.36627/2619-144x-2022-3-3-234-237",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

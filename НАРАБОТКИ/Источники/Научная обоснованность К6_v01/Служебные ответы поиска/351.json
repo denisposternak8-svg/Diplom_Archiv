@@ -1,0 +1,207 @@
+{
+  "IDFE": "351",
+  "name": "Вращение нематического жидкого кристалла во вращающемся магнитном поле",
+  "query": "Вращение нематического жидкого кристалла во вращающемся магнитном поле",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/phys.math.1986.2.07",
+      "title": "ОРИЕНТАЦИЯ МОЛЕКУЛ АЦЕТОНИТРИЛА В БЫСТРО ВРАЩАЮЩЕМСЯ ОБРАЗЦЕ НЕМАТИЧЕСКОГО ЖИДКОГО КРИСТАЛЛА В СИЛЬНОМ МАГНИТНОМ ПОЛЕ",
+      "authors": [
+        "R. Teeäär",
+        "Endel Lippmaa"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1986,
+          1,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1986.2.07",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-2-1986-168-171_20230425151429.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1986,
+                1,
+                28
+              ]
+            ],
+            "date-time": "1986-01-28T00:00:00Z",
+            "timestamp": 507254400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "вращающ",
+        "жидкого",
+        "кристал",
+        "магнитн",
+        "нематич",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.857,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0568528116010047",
+      "title": "Об ориентационной неустойчивости слоя нематического жидкого кристалла",
+      "authors": [
+        "А. Г. Калугин"
+      ],
+      "journal": "Известия Российской академии наук. Механика жидкости и газа",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0568528116010047",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкого",
+        "кристал",
+        "нематич"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403414030039",
+      "title": "Геометрическая оптика твист-ориентированного нематического жидкого кристалла",
+      "authors": [
+        "Л. С. Асланян",
+        "А. Л. Асланян",
+        "Ю. С. Чилингарян"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403414030039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкого",
+        "кристал",
+        "нематич"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403416100135",
+      "title": "ОСОБЕННОСТИ ТУШЕНИЯ ЛЮМИНЕСЦЕНЦИИ НЕМАТИЧЕСКОГО ЖИДКОГО КРИСТАЛЛА, ДОПИРОВАННОГО НАНОЧАСТИЦАМИ",
+      "authors": [
+        "М. А. Курочкина",
+        "Е. А. Коншина",
+        "Д. П. Щербинин"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403416100135",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкого",
+        "кристал",
+        "нематич"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1988.1.09",
+      "title": "ЯМР-ИССЛЕДОВАНИЕ ОРИЕНТАЦИИ ЖИДКОГО КРИСТАЛЛА ОКТИЛ-1-0-β-D)-ГЛЮКОЗИДА В МАГНИТНОМ ПОЛЕ",
+      "authors": [
+        "R. Teeäär",
+        "Endel Lippmaa"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1988,
+          1,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1988.1.09",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-1-1988-60-66_20230424164755.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1988,
+                1,
+                31
+              ]
+            ],
+            "date-time": "1988-01-31T00:00:00Z",
+            "timestamp": 570585600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "жидкого",
+        "кристал",
+        "магнитн",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

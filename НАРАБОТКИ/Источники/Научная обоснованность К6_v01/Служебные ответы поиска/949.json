@@ -1,0 +1,153 @@
+{
+  "IDFE": "949",
+  "name": "Зависимость коэффициента диффузии фуллеренов от концентрации",
+  "query": "Зависимость коэффициента диффузии фуллеренов от концентрации",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/jtf.2021.06.50876.326-20",
+      "title": "Зависимость топологии эпитаксиальных слоев PbSnTe:In от концентрации In",
+      "authors": [
+        "Д.В. Ищенко",
+        "А.Н. Акимов",
+        "И.О. Ахундов",
+        "В.А. Голяшов",
+        "А.Э. Климов",
+        "А.Б. Логинов",
+        "Б.А. Логинов",
+        "Н.С. Пащин",
+        "А.С. Тарасов",
+        "Е.В. Федосенко",
+        "В.Н. Шерcтякова"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2021.06.50876.326-20",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "концент"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002337x17070065",
+      "title": "ЗАВИСИМОСТЬ СВОЙСТВ МЕТАЛЛСОДЕРЖАЩИХ\nКРЕМНИЙ-УГЛЕРОДНЫХ НАНОКОМПОЗИТОВ\nОТ КОНЦЕНТРАЦИИ НАНОФАЗЫ",
+      "authors": [
+        "А. Баринов",
+        "А. Попов",
+        "М. Пресняков"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x17070065",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "концент"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2020.13.49581.18292",
+      "title": "Зависимость электронной структуры графеновой наноленты от концентрации адсорбированных частиц",
+      "authors": [
+        "С.Ю. Давыдов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2020.13.49581.18292",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "концент"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2022.05.52369.2-22",
+      "title": "Зависимость коэффициента распыления от угла падения ионов на поверхность мишени",
+      "authors": [
+        "А.И. Толмачев",
+        "Л. Форлано"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2022.05.52369.2-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "коэффиц"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18101/2306-2363-2016-2-3-35-39",
+      "title": "ЗАВИСИМОСТЬ ВЯЗКОСТИ ОТ КОНЦЕНТРАЦИИ НАНОЧАСТИЦ В ПОЛИМЕРНО-ДИСПЕРСНЫХ ЖИДКИХ КРИСТАЛЛАХ",
+      "authors": [
+        "",
+        "Номоев А. В.",
+        "Романов Н. А.",
+        "Демин А. С.",
+        "Цыренова М. А.",
+        "Дамдинов Б. Б."
+      ],
+      "journal": "Chemistry Physics",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.18101/2306-2363-2016-2-3-35-39",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "концент"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

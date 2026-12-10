@@ -1,0 +1,168 @@
+{
+  "IDFE": "1029",
+  "name": "Взаимодействие лазерного излучения с поверхностью алмазнойкерамики",
+  "query": "Взаимодействие лазерного излучения с поверхностью алмазнойкерамики",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/jtf.2017.08.44738.2135",
+      "title": "Взаимодействие наносекундного лазерного излучения с поверхностью монокристаллического титаната стронция",
+      "authors": [
+        "И.С. Позыгун",
+        "Г.М. Серопян",
+        "И.Р. Султанов",
+        "С.А. Сычев",
+        "А.А. Теплоухов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2017.08.44738.2135",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "взаимод",
+        "излучен",
+        "лазерно",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.8,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413070106",
+      "title": "Взаимодействие осесимметрично поляризованного лазерного излучения с конденсированными средами",
+      "authors": [
+        "В. С. Макин",
+        "Р. С. Макин"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413070106",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "взаимод",
+        "излучен",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2022.04.52271.53-21",
+      "title": "Взаимодействие фемтосекундного лазерного излучения с халькогенидными стеклами различного состава",
+      "authors": [
+        "А.Е. Рупасов",
+        "П.А. Данилов",
+        "А.А. Ионин",
+        "Н.А. Смирнов",
+        "С.И. Кудряшов",
+        "Р.А. Хмельницкий",
+        "С.Н. Шелыгина",
+        "А.О. Левченко",
+        "В.С. Ширяев"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2022.04.52271.53-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "взаимод",
+        "излучен",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.1811-1416.2019.02.019",
+      "title": "ВЗАИМОДЕЙСТВИЕ НИЗКОИНТЕНСИВНОГО ЛАЗЕРНОГО ИЗЛУЧЕНИЯ СО СЛЕЗНОЙ ЖИДКОСТЬЮ ЧЕЛОВЕКА, МЕТОД БИОКРИСТАЛЛОГРАФИИ",
+      "authors": [
+        "Т.В. Андрухова",
+        "О.О. Еремеенкова",
+        "В.А. Плотников"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2019,
+          8,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2019.02.019",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "взаимод",
+        "излучен",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292115110104",
+      "title": "Взаимодействие лазерного излучения ближнего ИК-диапазона с плазмой непрерывного оптического разряда",
+      "authors": [
+        "В. П. Зимаков",
+        "В. А. Кузнецов",
+        "Н. Г. Соловьев",
+        "А. Н. Шемякин",
+        "А. О. Шилов",
+        "М. Ю. Якимов"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292115110104",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "взаимод",
+        "излучен",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

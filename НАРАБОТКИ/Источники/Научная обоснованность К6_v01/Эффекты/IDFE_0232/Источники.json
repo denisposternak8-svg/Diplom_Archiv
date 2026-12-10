@@ -1,0 +1,255 @@
+{
+  "IDFE": "232",
+  "name": "Эффект Кондо",
+  "text": "Эффект Кондо- аномальная температурная зависимость удельного электрического сопротивления некоторых немагнитных металлов с небольшим количеством магнитных примесей- атомов переходных или редкоземельных элементов. Аномалия проявляется в том, что при понижении температуры электрическое сопротивление сначала убывает по закону типичному для немагнитныхН\nметаллов, а затем при некоторой характерной для каждого металла температуре- температуре Кондо проходит через минимум и далее увеличивается до некоторого конечного значения при Т, стремящейся к 0. Температура Кондо изменяется в широкомН\nдиапазоне, например от 1 К в случае Zn с примесью Mn до 500 К для Аl с примесью Mn. Эффект пропорционален относительной концентрации магнитной примеси (до 10 % для атомов переходных металлов и до 1 % для редкоземельных элементов).",
+  "textInp": "Температура металла (К). Уменьшение до температуры Кондо иниже.",
+  "textObj": "Hемагнитый металл (Cu, Al, Ag, Zn, La, Lu и др.) с магнитной примесью (Fe, Cr, Co, Mn, Tm, Yb и др.).",
+  "textOut": "Удельное электрическое сопротивление (Ом*м). Уменьшение доминимального значения, затем возрастание до конечной величины.",
+  "query": "Kondo effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/bf01362777",
+      "title": "Kondo-lattice: Kondo-effect?",
+      "authors": [
+        "B. Schuh"
+      ],
+      "journal": "Zeitschrift f�r Physik B Condensed Matter and Quanta",
+      "published": [
+        [
+          1979,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01362777",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01362777.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1979,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1979-03-01T00:00:00Z",
+            "timestamp": 289094400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "kondo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4249/scholarpedia.7529",
+      "title": "Kondo effect",
+      "authors": [
+        "Alex Hewson",
+        "Jun Kondo"
+      ],
+      "journal": "Scholarpedia",
+      "published": [
+        [
+          2009
+        ]
+      ],
+      "url": "https://doi.org/10.4249/scholarpedia.7529",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "kondo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0921-4526(94)90821-4",
+      "title": "Kondo “proximity” effect",
+      "authors": [
+        "M.A. Blachly",
+        "N. Giordano"
+      ],
+      "journal": "Physica B: Condensed Matter",
+      "published": [
+        [
+          1994,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0921-4526(94)90821-4",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1994,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1994-02-01T00:00:00Z",
+            "timestamp": 760060800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "kondo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physics.1.s53",
+      "title": "Interdot Kondo effect",
+      "authors": [
+        "Anonymous"
+      ],
+      "journal": "Physics",
+      "published": [
+        [
+          2008,
+          11,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physics.1.s53",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                11,
+                17
+              ]
+            ],
+            "date-time": "2008-11-17T00:00:00Z",
+            "timestamp": 1226880000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "kondo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s11433-021-1805-6",
+      "title": "Spin current Kondo effect in frustrated Kondo systems",
+      "authors": [
+        "Jiangfan Wang",
+        "Yi-Feng Yang"
+      ],
+      "journal": "Science China Physics, Mechanics &amp; Astronomy",
+      "published": [
+        [
+          2021,
+          12,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s11433-021-1805-6",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s11433-021-1805-6.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s11433-021-1805-6.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                12,
+                29
+              ]
+            ],
+            "date-time": "2021-12-29T00:00:00Z",
+            "timestamp": 1640736000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                12,
+                29
+              ]
+            ],
+            "date-time": "2021-12-29T00:00:00Z",
+            "timestamp": 1640736000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "kondo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

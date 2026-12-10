@@ -1,0 +1,226 @@
+{
+  "IDFE": "62",
+  "name": "Зависимость давления от объема в адиабатическом процессе",
+  "text": "При адиабатическом сжатии (расширении) данной массы газа происходит увеличение (уменьшение) его давления. Для идеального газа зависимость давления от объема выражается соотношением: pV**Г=const, где p и V - давление и объем, Г - показатель адиабаты дан ного газа. Для реальных газов связь давления и объема в адиабатическом процессе имеет сложный вид и определяется параметрами конкретных газов и дополнительными условиями.",
+  "textInp": "Объем (м**3).Увеличение.",
+  "textObj": "Газ, имеющий постоянную массу.",
+  "textOut": "Давление (Па).Уменьшение.",
+  "query": "adiabatic pressure volume",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1021/ed030p190",
+      "title": "Adiabatic changes: Reversible and irreversible changes involving only pressure-volume work",
+      "authors": [
+        "J. Kenneth O'Loane"
+      ],
+      "journal": "Journal of Chemical Education",
+      "published": [
+        [
+          1953,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ed030p190",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "adiabat",
+        "pressur",
+        "volume"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1661760",
+      "title": "Pressure dependence of adiabatic volume viscosity and structure of water using ultrasonics",
+      "authors": [
+        "S.K. Kor",
+        "Gulshan Rai",
+        "O.N. Awasthi",
+        "B.K. Singh"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          1972,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1661760",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/43/8/3580/18361895/3580_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "adiabat",
+        "pressur",
+        "volume"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.3578419",
+      "title": "Pressure Oscillations in Adiabatic Compression",
+      "authors": [
+        "Roland Stout"
+      ],
+      "journal": "The Physics Teacher",
+      "published": [
+        [
+          2011,
+          4,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.3578419",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/49/5/280/9858067/280_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "adiabat",
+        "pressur"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.psep.2021.11.036",
+      "title": "Adiabatic kinetics calculations considering pressure data",
+      "authors": [
+        "Huanhuan Chen",
+        "Liping Chen",
+        "Wenqian Wu",
+        "Zichao Guo",
+        "Xiaoqiao Zhao",
+        "Wanghua Chen"
+      ],
+      "journal": "Process Safety and Environmental Protection",
+      "published": [
+        [
+          2022,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.psep.2021.11.036",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2022-02-01T00:00:00Z",
+            "timestamp": 1643673600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2022-02-01T00:00:00Z",
+            "timestamp": 1643673600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "adiabat",
+        "pressur"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1148494",
+      "title": "Development of an adiabatic calorimeter for simultaneous measurement of enthalpy and volume under high pressure",
+      "authors": [
+        "Shuichi Takahara",
+        "Osamu Yamamuro",
+        "Mariko Ishikawa",
+        "Takasuke Matsuo",
+        "Hiroshi Suga"
+      ],
+      "journal": "Review of Scientific Instruments",
+      "published": [
+        [
+          1998,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1148494",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/rsi/article-pdf/69/1/185/19033949/185_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "adiabat",
+        "pressur",
+        "volume"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

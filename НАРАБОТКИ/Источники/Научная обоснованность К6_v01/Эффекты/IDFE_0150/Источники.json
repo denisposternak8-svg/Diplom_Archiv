@@ -1,0 +1,220 @@
+{
+  "IDFE": "150",
+  "name": "Дифракция атомов и молекул",
+  "text": "Дифракция атомов и молекул - рассеяние на частицах газа или поверхности твердого тела с немонотонной зависимостью интенсивности рассеяния от направления. Особенность дифракции атомов и молекул определяется малой кинетической энергией частиц, наличием собственного линейного размера (порядка 10**-10 м), электронных, а для молекул дополнительно колебательных и вращательных степеней свободы, возможностью пространственной ориентации относительно дифракционной решетки, специфической особенностью потенциала взаимодействия. Дифракция наблюдается при выполнении условия Брэгга-Вульфа.",
+  "textInp": "Поток микрочастиц. Атомы. Молекулы. Энергия частиц (Дж).",
+  "textObj": "Кристаллическая или газовая мишень в вакууме, например, щелочно-галоидный или ионный кристалл (MgO, NiO), полупроводник (Si, GaAs), металлический монокристалл (Au, Cu, Ag) и др.",
+  "textOut": "Поток микрочастиц. Атомы. Молекулы. Угол рассеяния (град).",
+  "query": "atom molecule diffraction",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1039/d2cp01246d",
+      "title": "Grazing incidence fast atom and molecule diffraction: theoretical challenges",
+      "authors": [
+        "Cristina Díaz",
+        "María Silvia Gravielle"
+      ],
+      "journal": "Physical Chemistry Chemical Physics",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.1039/d2cp01246d",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                7
+              ]
+            ],
+            "date-time": "2023-06-07T00:00:00Z",
+            "timestamp": 1686096000000
+          },
+          "content-version": "am",
+          "delay-in-days": 522,
+          "URL": "http://rsc.li/journals-terms-of-use"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "atom",
+        "diffrac",
+        "molecul"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.92.198102",
+      "title": "Single Molecule Diffraction",
+      "authors": [
+        "J. C. H. Spence",
+        "R. B. Doak"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          2004,
+          5,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.92.198102",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2004,
+                5,
+                12
+              ]
+            ],
+            "date-time": "2004-05-12T00:00:00Z",
+            "timestamp": 1084320000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "diffrac",
+        "molecul"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0953-4075/21/19/003",
+      "title": "A new phase rule for rotationally inelastic diffraction scattering in atom-molecule collisions",
+      "authors": [
+        "K -E Thylwe",
+        "J N L Connor"
+      ],
+      "journal": "Journal of Physics B: Atomic, Molecular and Optical Physics",
+      "published": [
+        [
+          1988,
+          10,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0953-4075/21/19/003",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "atom",
+        "diffrac",
+        "molecul"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.470925",
+      "title": "Nearside–farside analysis of differential cross sections: Diffraction and rainbow scattering in atom–atom and atom–molecule rotationally inelastic sudden collisions",
+      "authors": [
+        "P. McCabe",
+        "J. N. L. Connor"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          1996,
+          2,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.470925",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/104/6/2297/19319069/2297_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "atom",
+        "diffrac",
+        "molecul"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physics.11.60",
+      "title": "Meetings: Building a Molecule Atom by Atom",
+      "authors": [
+        "Anonymous"
+      ],
+      "journal": "Physics",
+      "published": [
+        [
+          2018,
+          6,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physics.11.60",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                6,
+                11
+              ]
+            ],
+            "date-time": "2018-06-11T00:00:00Z",
+            "timestamp": 1528675200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "atom",
+        "molecul"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

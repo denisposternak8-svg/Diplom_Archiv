@@ -1,0 +1,155 @@
+{
+  "IDFE": "314",
+  "name": "Зависимость между расходом вещества и перепадом давления на закругленном участке",
+  "query": "Зависимость между расходом вещества и перепадом давления на закругленном участке",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.15393/j2.art.1999.2474",
+      "title": "Определение сил, действующих на крупногабаритную сплоточную единицу при ее свободном движении в потоке на закругленном участке реки",
+      "authors": [
+        "M M Ovchinnikov",
+        "N P Bobrova",
+        "V Yu Solovjev"
+      ],
+      "journal": "Resources and Technology",
+      "published": [
+        [
+          1999
+        ]
+      ],
+      "url": "https://doi.org/10.15393/j2.art.1999.2474",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "закругл",
+        "участке"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s036767652109009x",
+      "title": "О влиянии давления на температурную зависимость теплопроводности халькогенида мышьяка разной упорядоченности",
+      "authors": [
+        "С. Н. Эмиров",
+        "А. А. Аливердиев",
+        "В. Д. Бейбалаев",
+        "Э. Н. Рамазанова",
+        "Р. М. Алиев",
+        "А. А. Амирова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s036767652109009x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0040364423050022",
+      "title": "О влиянии давления и пористости на параметры уравнения состояния пористого вещества",
+      "authors": [
+        "Р. К. Бельхеева"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2023,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364423050022",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0040-3644/article/viewFile/252361/230521",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "веществ",
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023291220040102",
+      "title": "Зависимость краевого угла от давления газа",
+      "authors": [
+        "А. И. Русанов"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023291220040102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0207401x19080089",
+      "title": "Зависимость детонационной способности эмульсионного взрывчатого вещества на основе нитрата аммония от пористости",
+      "authors": [
+        "В. В. Лавров",
+        "А. Н. Зубарева",
+        "П. В. Комиссаров"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0207401x19080089",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "веществ"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

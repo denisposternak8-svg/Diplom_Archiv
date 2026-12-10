@@ -1,0 +1,456 @@
+{
+  "IDFE": "159",
+  "name": "Дросселирование",
+  "text": "При прохождении жидкости или газа через дроссельное гидродинамическое сопротивление происходит понижение давления в потоке этого вещества. Величина падения давления пропорциональна плотности вещества и квадрату скорости его поступательного движения после прохода через дроссель. Hапример, при дросселировании потока воздуха до скорости 10 м/с с коэффициентом гидросопротивления 0.5 падение давления составит около 32 Па.",
+  "textInp": "Поток вещества. Жидкость. Газ. Скорость потока (м/с). Постоянная.",
+  "textObj": "Гидродинамический дроссель.",
+  "textOut": "Поток вещества. Жидкость. Газ. Давление в потоке (Па).Уменьшение.",
+  "query": "Joule Thomson throttling",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/j.applthermaleng.2025.126785",
+      "title": "Channel geometry and throttling regulation effects on printed circuit Joule-Thomson cryocooler performance",
+      "authors": [
+        "Hailong She",
+        "Guangzhong Hu",
+        "Xiaoyu Cui",
+        "Zhongbin Liu",
+        "Hang Li",
+        "Di Peng",
+        "Zhe Zhao",
+        "Peng Yin"
+      ],
+      "journal": "Applied Thermal Engineering",
+      "published": [
+        [
+          2025,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.applthermaleng.2025.126785",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2025-09-01T00:00:00Z",
+            "timestamp": 1756684800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2025-09-01T00:00:00Z",
+            "timestamp": 1756684800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2025-09-01T00:00:00Z",
+            "timestamp": 1756684800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2025-09-01T00:00:00Z",
+            "timestamp": 1756684800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2025-09-01T00:00:00Z",
+            "timestamp": 1756684800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2025-09-01T00:00:00Z",
+            "timestamp": 1756684800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2025-09-01T00:00:00Z",
+            "timestamp": 1756684800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "joule",
+        "thomson",
+        "throttl"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.energy.2024.130496",
+      "title": "Regulation of throttling distribution and characteristic analysis for a microchannel Joule-Thomson (J-T) cooler",
+      "authors": [
+        "Zhihao Chang",
+        "Xiaoyu Cui"
+      ],
+      "journal": "Energy",
+      "published": [
+        [
+          2024,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.energy.2024.130496",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2024-04-01T00:00:00Z",
+            "timestamp": 1711929600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2024-04-01T00:00:00Z",
+            "timestamp": 1711929600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2024-04-01T00:00:00Z",
+            "timestamp": 1711929600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2024-04-01T00:00:00Z",
+            "timestamp": 1711929600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2024-04-01T00:00:00Z",
+            "timestamp": 1711929600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2024-04-01T00:00:00Z",
+            "timestamp": 1711929600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2024-04-01T00:00:00Z",
+            "timestamp": 1711929600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "joule",
+        "thomson",
+        "throttl"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1001/archopht.1967.00980030203014",
+      "title": "The Joule Thomson Cryoprobe",
+      "authors": [
+        "S. P. Amoils"
+      ],
+      "journal": "Archives of Ophthalmology",
+      "published": [
+        [
+          1967,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1001/archopht.1967.00980030203014",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "joule",
+        "thomson"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf00816226",
+      "title": "Joule-Thomson effect in paramagnetics",
+      "authors": [
+        "V. N. Tropinin"
+      ],
+      "journal": "Soviet Physics Journal",
+      "published": [
+        [
+          1968,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00816226",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/BF00816226.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/BF00816226.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1968-07-01T00:00:00Z",
+            "timestamp": -47433600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1968-07-01T00:00:00Z",
+            "timestamp": -47433600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "joule",
+        "thomson"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0011-2275(92)90099-v",
+      "title": "The miniature Joule-Thomson refrigerator",
+      "authors": [
+        "Eugeny Mikulin",
+        "Jury Shevich",
+        "Tatiana Danilenko",
+        "Nikolay Solovov",
+        "Valentin Veselov"
+      ],
+      "journal": "Cryogenics",
+      "published": [
+        [
+          1992,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0011-2275(92)90099-v",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1992,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1992-01-01T00:00:00Z",
+            "timestamp": 694224000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "joule",
+        "thomson"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

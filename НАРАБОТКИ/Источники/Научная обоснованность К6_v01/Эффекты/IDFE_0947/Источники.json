@@ -1,0 +1,182 @@
+{
+  "IDFE": "947",
+  "name": "Магнетокалорический эффект в ферримагнетиках в области точкимагнитной компенсации при парапроцессе",
+  "text": "Магнетокалорический эффект - изменение температуры магнетика при его адиабатическом намагничивании (размагничивании). В ферримагнетиках при истинном намагничивании (парапроцессе) может наблюдаться как положительный ((дельта Т) > 0), так и отрицательный ((дельта Т) < 0) магнетокалорический эффект (дельтаТ - эффект). При парапроцессе магнетокалорический эффект характеризуется рядом особенностей: у феррита - граната Gd(3)Fe(5)O(12) и интерметаллидов ErEe(2) и HoFe(3), например, с точками компенсации Т(к) = 295 К, 210 К и 395 К соответственно, происходит изменение знака эффекта в области точки компенсации (Т(к) - температура, при которой спонтанная намагниченность ферримагнетика J(s) = 0; при 0<Т<T(к) J(s) не равна 0). При T<Т(к) наблюдается парапроцесс ферромагнитного типа и дельта Т - эффект имеет положительный знак; в области Т > Т(к) происходит парапроцесс антиферромагнитного типа с отрицательным знаком дельта Т - эффекта.",
+  "textInp": "Магнитное поле. Однородное. Постоянное. Hапряженность магнитного поля (А/м).",
+  "textObj": "Ферримагнетик, например, замещенный феррит - гранат Cd(3)Ga (7)Fe(5-x)O(12) (x = 0-1.5), Gd(3)Fe(5)O(12), ErEe(2), H HoFe(3).",
+  "textOut": "Температура (К). Hемонотонное изменение.",
+  "query": "Магнетокалорический эффект в ферримагнетиках в области точкимагнитной компенсации при парапроцессе",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.18799/24131830/2018/12/25",
+      "title": "МНОГОФУНКЦИОНАЛЬНАЯ ОПТИМИЗАЦИЯ ПРИ КОМПЕНСАЦИИ РЕАКТИВНОЙ МОЩНОСТИ",
+      "authors": [
+        "Палау Илиана Антониа Гонсалес (Iliana Antonia G. Palau)",
+        "Рамирез Секундино Марреро (Secundino M. Ramirez)",
+        "Балабанов Михаил Станиславович (Mikhail S. Balabanov)",
+        "Лобайна Аристидес Легра (Aristides L. Lobaina)",
+        "Мендиольа Даниель Мендиольа (Daniel M. Ellis)"
+      ],
+      "journal": "Izvestiya Tomskogo Politekhnicheskogo Universiteta Inziniring Georesursov",
+      "published": [
+        [
+          2018,
+          12,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.18799/24131830/2018/12/25",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya.tpu.ru/archive/article/download/25/9",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "компенс"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367059713060024",
+      "title": "Есть ли эффект компенсации плотностью в растительных сообществах антропогенных местообитаний?",
+      "authors": [
+        "В. В. Акатов",
+        "Т. В. Акатова",
+        "Т. Г. Ескина",
+        "Н. М. Сазонец",
+        "С. Г. Чефранов"
+      ],
+      "journal": "Экология",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367059713060024",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "компенс"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25806/fm-7-2025-92-97",
+      "title": "ЭКОНОМИЧЕСКИЙ ЭФФЕКТ ВНЕДРЕНИЯ КАРШЕРИНГА В КАЛИНИНГРАДСКОЙ ОБЛАСТИ",
+      "authors": [
+        "Ж.В. Кочелаба",
+        "А.А. Усольцева"
+      ],
+      "journal": "Financial management",
+      "published": [
+        [
+          2025,
+          7,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.25806/fm-7-2025-92-97",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                5
+              ]
+            ],
+            "date-time": "2025-07-05T00:00:00Z",
+            "timestamp": 1751673600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "области"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0370274x1919007x",
+      "title": "ПРЕДЕЛЬНАЯ СКОРОСТЬ И ЗАКОН ДИСПЕРСИИ ДОМЕННЫХ СТЕНОК В ФЕРРИМАГНЕТИКАХ, БЛИЗКИХ К ТОЧКЕ КОМПЕНСАЦИИ СПИНА",
+      "authors": [
+        "Е.Г. ГАЛКИНА",
+        "К.Э. ЗАСПЕЛ",
+        "Б.А. ИВАНОВ",
+        "Н.Е. КУЛАГИН",
+        "Л.М. ЛЕРМАН"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x1919007x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "компенс",
+        "феррима"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044453722040082",
+      "title": "Размерный эффект при расслаивании трехкомпонентных растворов",
+      "authors": [
+        "В. Б. Федосеев"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044453722040082",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

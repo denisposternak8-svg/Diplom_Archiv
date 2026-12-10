@@ -1,0 +1,156 @@
+{
+  "IDFE": "967",
+  "name": "Зависимость температурного коэффициента линейного расширениянанокристаллических материалов от размера зерна",
+  "query": "Зависимость температурного коэффициента линейного расширениянанокристаллических материалов от размера зерна",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0207352818090147",
+      "title": "Эмиссионная теория распыления аморфных материалов: зависимость коэффициента распыления от угла падения первичного ионного пучка",
+      "authors": [
+        "А. Н. Пустовит"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0207352818090147",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэффиц",
+        "материа"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2018.03.45582.16898",
+      "title": "Емкостный дилатометр для измерения магнитострикции, пьезоэлектрического эффекта и коэффициента линейного температурного расширения",
+      "authors": [
+        "А.Л. Фрейдман",
+        "С.И. Попков",
+        "С.В. Семенов",
+        "П.П. Турчин"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.03.45582.16898",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "коэффиц",
+        "линейно",
+        "расшире",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21179/2074-9414-2017-1-24-30",
+      "title": "ЗАВИСИМОСТЬ ПРОДУКТИВНОСТИ GRIFOLA FRONDOSA ОТ РАЗМЕРА ЧАСТИЦ ЛИГНОЦЕЛЛЮЛОЗНОГО СУБСТРАТА",
+      "authors": [
+        "",
+        "Д.В. Минаков",
+        "К.В. Севодина",
+        "",
+        "А.И. Шадринцева",
+        "",
+        "В.П. Севодин",
+        ""
+      ],
+      "journal": "ТЕХНИКА И ТЕХНОЛОГИЯ ПИЩЕВЫХ ПРОИЗВОДСТВ",
+      "published": [
+        [
+          2017,
+          3,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.21179/2074-9414-2017-1-24-30",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "размера"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2014.6.239",
+      "title": "О зависимости коэффициента теплового расширения от размера и формы нанокристалла",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2014,
+          11,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2014.6.239",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэффиц",
+        "размера",
+        "расшире"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2022.05.52369.2-22",
+      "title": "Зависимость коэффициента распыления от угла падения ионов на поверхность мишени",
+      "authors": [
+        "А.И. Толмачев",
+        "Л. Форлано"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2022.05.52369.2-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "коэффиц"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "IDFE": "111",
+  "name": "Уменьшение энтропии при изотермическом намагничивании парамагнетика (изотермическое намагничивание парамагнетика)",
+  "text": "Hамагничивание предварительно охлажденного жидким гелием до температуры около 1 К парамагнетика приводит к выделению теплоты и уменьшению энтропии. Температура парамагнетика порядка 1 К поддерживается постоянной.",
+  "textInp": "Магнитное поле. Постоянное. Напряженность магнитного поля(А/м). Увеличение от 0 до 10**6 А/м.",
+  "textObj": "Парамагнетик при постоянной температуре порядка 1 К.",
+  "textOut": "Энтропия (Дж/К). Уменьшение.",
+  "query": "isothermal demagnetization entropy",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/1361-648x/abbc31",
+      "title": "Magnetic entropy dynamics in ultrafast demagnetization",
+      "authors": [
+        "S Goharshenasanesfahani",
+        "S Smadici"
+      ],
+      "journal": "Journal of Physics: Condensed Matter",
+      "published": [
+        [
+          2020,
+          10,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1361-648x/abbc31",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-648X/abbc31/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-648X/abbc31/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-648X/abbc31/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-648X/abbc31/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-648X/abbc31/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-648X/abbc31/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-648X/abbc31/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-648X/abbc31/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                10,
+                16
+              ]
+            ],
+            "date-time": "2020-10-16T00:00:00Z",
+            "timestamp": 1602806400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://publishingsupport.iopscience.iop.org/iop-standard/v1"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                10,
+                16
+              ]
+            ],
+            "date-time": "2020-10-16T00:00:00Z",
+            "timestamp": 1602806400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "demagne",
+        "entropy"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3676423",
+      "title": "Isothermal entropy changes in nanocomposite Co:Ni67Cu33",
+      "authors": [
+        "S. Michalski",
+        "R. Skomski",
+        "X.-Zh. Li",
+        "D. Le Roy",
+        "T. Mukherjee",
+        "Ch. Binek",
+        "D. J. Sellmyer"
+      ],
+      "journal": "Journal of Applied Physics",
+      "published": [
+        [
+          2012,
+          3,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3676423",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/doi/10.1063/1.3676423/13205211/07a930_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "entropy",
+        "isother"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1139/v77-221",
+      "title": "Entropy production in bulk isothermal relaxation",
+      "authors": [
+        "Andrew W. Yau",
+        "Huw O. Pritchard"
+      ],
+      "journal": "Canadian Journal of Chemistry",
+      "published": [
+        [
+          1977,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1139/v77-221",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1977,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1977-05-01T00:00:00Z",
+            "timestamp": 231292800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.nrcresearchpress.com/page/about/CorporateTextAndDataMining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "entropy",
+        "isother"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.92.140406",
+      "title": "Lattice vibrations boost demagnetization entropy in a shape-memory alloy",
+      "authors": [
+        "P. J. Stonaha",
+        "M. E. Manley",
+        "N. M. Bruno",
+        "I. Karaman",
+        "R. Arroyave",
+        "N. Singh",
+        "D. L. Abernathy",
+        "S. Chi"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2015,
+          10,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.92.140406",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.aps.org/accepted/10.1103/PhysRevB.92.140406",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "unspecified"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                10,
+                7
+              ]
+            ],
+            "date-time": "2015-10-07T00:00:00Z",
+            "timestamp": 1444176000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                10,
+                6
+              ]
+            ],
+            "date-time": "2016-10-06T00:00:00Z",
+            "timestamp": 1475712000000
+          },
+          "content-version": "am",
+          "delay-in-days": 365,
+          "URL": "http://link.aps.org/licenses/aps-default-accepted-manuscript-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "demagne",
+        "entropy"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1143/jjap.32.3448",
+      "title": "Influence of Self-Reorientation Effect on Isothermal and DC Demagnetization Remanence Curves",
+      "authors": [
+        "Tsuyoshi Maro Tsuyoshi Maro",
+        "Osamu Kitakami Osamu Kitakami"
+      ],
+      "journal": "Japanese Journal of Applied Physics",
+      "published": [
+        [
+          1993,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1143/jjap.32.3448",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1143/JJAP.32.3448/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1143/JJAP.32.3448/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1143/JJAP.32.3448/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1993,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1993-08-01T00:00:00Z",
+            "timestamp": 744163200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/page/copyright"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1993,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1993-08-01T00:00:00Z",
+            "timestamp": 744163200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "demagne",
+        "isother"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

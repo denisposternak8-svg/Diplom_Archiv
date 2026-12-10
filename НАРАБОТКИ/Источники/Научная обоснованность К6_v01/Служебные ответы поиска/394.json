@@ -1,0 +1,152 @@
+{
+  "IDFE": "394",
+  "name": "Изменение объема твердых тел при облучении",
+  "query": "Изменение объема твердых тел при облучении",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676516110090",
+      "title": "Результаты экспериментальных исследований образования субмикронных частиц при разрушении твердых тел",
+      "authors": [
+        "П. А. Александров",
+        "С. Д. Викторов",
+        "В. И. Калечиц",
+        "А. Н. Кочанов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676516110090",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33942/sit1612",
+      "title": "ПРИМЕНЕНИЕ ОСНОВНЫХ ФИЗИЧЕСКИХ ВЕЛИЧИН ПРИ\nИЗУЧЕНИИ ВРАЩАТЕЛЬНОГО ДВИЖЕНИЯ ТВЕРДЫХ ТЕЛ",
+      "authors": [
+        ""
+      ],
+      "journal": "Science and Innovative Technologies",
+      "published": [
+        [
+          2020,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.33942/sit1612",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352816080138",
+      "title": "Изменение свойств полиимидных пленок при последовательном облучении протонами и кислородной плазмой",
+      "authors": [
+        "Л. С. Новиков",
+        "Е. Н. Воронина",
+        "В. Н. Черник",
+        "Л. А. Жиляков"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352816080138",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "облучен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0023119319010066",
+      "title": "Изменение физико-химических характеристик целлюлозы при ее γ-облучении и последующей мерсеризации",
+      "authors": [
+        "В. Б. Комаров",
+        "А. Ф. Селиверстов",
+        "Ю. О. Лагунова",
+        "В. Н. Бондарева",
+        "Б. Г. Ершов"
+      ],
+      "journal": "Химия высоких энергий",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0023119319010066",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "облучен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0063.195712m.0861",
+      "title": "Квантовая теория твердых тел",
+      "authors": [
+        "A.G. Samoilovich"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0063.195712m.0861",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "тел"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

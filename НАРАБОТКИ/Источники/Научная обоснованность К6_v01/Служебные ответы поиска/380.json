@@ -1,0 +1,328 @@
+{
+  "IDFE": "380",
+  "name": "Фотокаталитический эффект",
+  "query": "photocatalysis",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/j.solener.2004.09.001",
+      "title": "Photocatalysis",
+      "authors": [
+        "Sixto Malato Rodríguez",
+        "Julián Blanco Gálvez",
+        "Claudio A. Estrada Gasca"
+      ],
+      "journal": "Solar Energy",
+      "published": [
+        [
+          2004,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.solener.2004.09.001",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2004,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2004-11-01T00:00:00Z",
+            "timestamp": 1099267200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoca"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3762/bjnano.5.119",
+      "title": "Photocatalysis",
+      "authors": [
+        "Rong Xu"
+      ],
+      "journal": "Beilstein Journal of Nanotechnology",
+      "published": [
+        [
+          2014,
+          7,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.3762/bjnano.5.119",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.beilstein-journals.org/bjnano/content/pdf/2190-4286-5-119.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2014,
+                7,
+                16
+              ]
+            ],
+            "date-time": "2014-07-16T00:00:00Z",
+            "timestamp": 1405468800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2014,
+                7,
+                16
+              ]
+            ],
+            "date-time": "2014-07-16T00:00:00Z",
+            "timestamp": 1405468800000
+          },
+          "content-version": "am",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2014,
+                7,
+                16
+              ]
+            ],
+            "date-time": "2014-07-16T00:00:00Z",
+            "timestamp": 1405468800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/2.0"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoca"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.apcatb.2003.08.002",
+      "title": "Photocatalysis",
+      "authors": [
+        "Akihiko Kudo"
+      ],
+      "journal": "Applied Catalysis B: Environmental",
+      "published": [
+        [
+          2003,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.apcatb.2003.08.002",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2003-12-01T00:00:00Z",
+            "timestamp": 1070236800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2003-12-01T00:00:00Z",
+            "timestamp": 1070236800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoca"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1149/ma2024-02684810mtgabs",
+      "title": "(Invited) Plasmonic Photocatalysis and Near-Field Photocatalysis",
+      "authors": [
+        "Tetsu Tatsuma"
+      ],
+      "journal": "ECS Meeting Abstracts",
+      "published": [
+        [
+          2024,
+          11,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.1149/ma2024-02684810mtgabs",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1149/MA2024-02684810mtgabs/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1149/MA2024-02684810mtgabs/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1149/MA2024-02684810mtgabs/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                11,
+                22
+              ]
+            ],
+            "date-time": "2024-11-22T00:00:00Z",
+            "timestamp": 1732233600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/page/copyright"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                11,
+                22
+              ]
+            ],
+            "date-time": "2024-11-22T00:00:00Z",
+            "timestamp": 1732233600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "photoca"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1155/2012/594214",
+      "title": "Environmental Photocatalysis",
+      "authors": [
+        "Jiaguo Yu",
+        "Pengyi Zhang",
+        "Huogen Yu",
+        "Christos Trapalis"
+      ],
+      "journal": "International Journal of Photoenergy",
+      "published": [
+        [
+          2012
+        ]
+      ],
+      "url": "https://doi.org/10.1155/2012/594214",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://downloads.hindawi.com/journals/ijp/2012/594214.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2012-01-01T00:00:00Z",
+            "timestamp": 1325376000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoca"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

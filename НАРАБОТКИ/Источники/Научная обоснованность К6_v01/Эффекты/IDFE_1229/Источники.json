@@ -1,0 +1,215 @@
+{
+  "IDFE": "1229",
+  "name": "Закалка из расплава",
+  "text": "Криозакалка-охлаждение вещества со скоростью больше 10**5К/с с целью предотвращения развития процессов перехода из состояния равновесного при высокой температуре в состояние устойчивое при низкой температуре.Большинство известных аморфных металлов можно получить закалкой соответствующего расплава только при достаточно высокой скорости охлаждения.Следствием наличия аморфной структуры металлов (металлических стекол) являются необычные механические,электрические,магнитные свойства и высокая коррозионная стойкость.Особенностью аморфного состояния вещества является наличие ближнего и отсутствие дальнего атомного порядка.",
+  "textInp": "Скорость охлаждения расплава (К/с). Увеличение от 10**5 до10**10 К/с.",
+  "textObj": "Жидкий расплав металла, например Fe(70)Au(30), Fe(75)P(15)C(10), Pd(75)Cu(6)Si(16), Zr(36)Ni(64) и др., превращающийся в твердый аморфный сплав.",
+  "textOut": "Степень дальнего порядка (безразмерная величина). Равна 0.Постоянство.",
+  "query": "Закалка из расплава",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0079.196303d.0545",
+      "title": "Субструктура кристаллов, выращенных из расплава",
+      "authors": [
+        "K. El'baum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1963
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0079.196303d.0545",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "расплав"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0207401x23010120",
+      "title": "Особенности структуры пленок полилактида, полученных из расплава и из раствора",
+      "authors": [
+        "Ю. В. Тертышная",
+        "А. В. Кривандин",
+        "О. В. Шаталова"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2023,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0207401x23010120",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0207-401X/article/viewFile/139870/117813",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "расплав"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20535/2519-450x.6.2015.63023",
+      "title": "ЗАКАЛКА СТРОИТЕЛЬНЫХ СТАЛЕЙ ИЗ МЕЖКРИТИЧЕСКОГО ИНТЕРВАЛА ТЕМПЕРАТУР (МКИТ)",
+      "authors": [
+        "Д.В. Бурова",
+        "А.И. Троцан",
+        "В.Д. Гоманюк"
+      ],
+      "journal": "Нові матеріали і технології в машинобудуванні (Праці Міжнародної науково-технічної конференції)",
+      "published": [
+        [
+          2016,
+          3,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.20535/2519-450x.6.2015.63023",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://metalcasting-proc.kpi.ua/article/download/63023/pdf_16",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                3,
+                15
+              ]
+            ],
+            "date-time": "2016-03-15T00:00:00Z",
+            "timestamp": 1458000000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "закалка"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18321/cpc351",
+      "title": "Плазменная закалка лемеха плуга из конструкционной стали 65Г",
+      "authors": [
+        "А.Т. Канаев",
+        "А.А. Гуляренко",
+        "П.А. Тополянский",
+        "Т.Е. Сарсембаева"
+      ],
+      "journal": "Горение и Плазмохимия",
+      "published": [
+        [
+          2020,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.18321/cpc351",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://cpc-journal.kz/index.php/cpcj/article/download/135/174",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                6,
+                30
+              ]
+            ],
+            "date-time": "2020-06-30T00:00:00Z",
+            "timestamp": 1593475200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "закалка"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352815060128",
+      "title": "Микроморфология поверхности монокристаллических слитков германия, выращенных из расплава",
+      "authors": [
+        "И. А. Каплунов",
+        "А. И. Колесников",
+        "А. И. Иванова",
+        "О. И. Подкопаев",
+        "С. А. Третьяков",
+        "Р. М. Гречишкин"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352815060128",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "расплав"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

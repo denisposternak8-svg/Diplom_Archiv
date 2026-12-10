@@ -1,0 +1,200 @@
+{
+  "IDFE": "256",
+  "name": "Катодное распыление",
+  "query": "sputtering",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0026-0576(95)92473-6",
+      "title": "Sputtering",
+      "authors": [],
+      "journal": "Metal Finishing",
+      "published": [
+        [
+          1995,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0026-0576(95)92473-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1995,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1995-12-01T00:00:00Z",
+            "timestamp": 817776000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "sputter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3131/jvsj.8.143",
+      "title": "Sputtering",
+      "authors": [
+        "Kiyoichi TAKATSU"
+      ],
+      "journal": "SHINKU",
+      "published": [
+        [
+          1965
+        ]
+      ],
+      "url": "https://doi.org/10.3131/jvsj.8.143",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "sputter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0042-207x(73)92216-1",
+      "title": "Sputtering",
+      "authors": [],
+      "journal": "Vacuum",
+      "published": [
+        [
+          1973,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0042-207x(73)92216-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1973-09-01T00:00:00Z",
+            "timestamp": 115689600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "sputter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0042-207x(69)91745-x",
+      "title": "Sputtering",
+      "authors": [
+        "L Holland"
+      ],
+      "journal": "Vacuum",
+      "published": [
+        [
+          1969
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0042-207x(69)91745-x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1969-01-01T00:00:00Z",
+            "timestamp": -31536000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "sputter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0026-0576(97)82724-9",
+      "title": "Sputtering shield",
+      "authors": [],
+      "journal": "Metal Finishing",
+      "published": [
+        [
+          1997,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0026-0576(97)82724-9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1997,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1997-12-01T00:00:00Z",
+            "timestamp": 880934400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "sputter"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

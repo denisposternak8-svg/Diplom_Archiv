@@ -1,0 +1,155 @@
+{
+  "IDFE": "403",
+  "name": "Зависимость коэффициента поглощения тонких слабопоглощающихслоев от толщины слоя при скользящем падении света",
+  "query": "Зависимость коэффициента поглощения тонких слабопоглощающихслоев от толщины слоя при скользящем падении света",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0370274x19140042",
+      "title": "ЗАВИСИМОСТЬ КОЭФФИЦИЕНТА ДВУХФОТОННОГО ПОГЛОЩЕНИЯ СТАЛИ ОТ ДЛИТЕЛЬНОСТИ ИМПУЛЬСА ПРИ АБЛЯЦИИ ФЕМТО- И ПИКОСЕКУНДНЫМИ ЛАЗЕРНЫМИ ИМПУЛЬСАМИ",
+      "authors": [
+        "С. И. КУДРЯШОВ",
+        "Н. А. СМИРНОВ",
+        "Б. ГАКОВИЧ",
+        "Д. МИЛОВАНОВИЧ",
+        "С. Г. БЕЖАНОВ",
+        "С. А. УРЮПИН",
+        "А. А. ИОНИН"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x19140042",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коэффиц",
+        "поглоще"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36684/118-2024-2-2-81-84",
+      "title": "ИССЛЕДОВАНИЕ ТОЛЩИНЫ ПОВЕРХНОСТНОГО СЛОЯ ЖИДКИХ МЕТАЛЛОВ И ЕЁ ЗАВИСИМОСТЬ ОТ ТЕМПЕРАТУРЫ",
+      "authors": [
+        "З.И. Дадашева",
+        "М.А. Магомерзаева",
+        "Д.С.-Х. Керимова"
+      ],
+      "journal": "Научный бюллетень Чеченского государственного университета им. А.А. Кадырова",
+      "published": [
+        [
+          2024,
+          6,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.36684/118-2024-2-2-81-84",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "слоя",
+        "толщины"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676514020033",
+      "title": "Зависимость температуры Кюри от толщины ультратонкой пленки",
+      "authors": [
+        "Л. Л. Афремов",
+        "Ю. В. Кириенко",
+        "А. А. Петров"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514020033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "толщины"
+      ],
+      "title_overlap_ratio": 0.111,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2019.12.48691.225-19",
+      "title": "Отражение света от слоя гиперболического метаматериала",
+      "authors": [
+        "Н.С. Петров",
+        "С.Н. Курилкина",
+        "А.Б. Зимин",
+        "В.Н. Белый"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2019.12.48691.225-19",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "света",
+        "слоя"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0320791916050075",
+      "title": "Дифракция высокочастотной волны на импедансном отрезке при скользящем падении",
+      "authors": [
+        "А. И. Корольков",
+        "А. В. Шанин"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791916050075",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "падении",
+        "скользя"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

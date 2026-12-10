@@ -1,0 +1,200 @@
+{
+  "IDFE": "424",
+  "name": "Закон Вант-Гоффа",
+  "text": "Осмос - это диффузия вещества (обычно растворителя) через полупроницаемую мембрану, разделяющую раствор и чистый растворитель (или два раствора разной концентрации). Осмотическое давление в идеальных и предельно разбавленных растворах не зависит от природы растворителя и растворенных веществ; при постоянной температуре оно определяется только числом \"кинетических элементов\" (ионов, молекул, атомов, ассоциатов, коллоидных частиц).",
+  "textInp": "Молярная концентрация растворенного вещества (моль/м**3).Увеличение.",
+  "textObj": "Ратвор-чистый растворитель (или два раствора разной концентрации), разделенные полупроницаемой мембраной.",
+  "textOut": "Давление (Па). Осмотическое. Увеличение.",
+  "query": "van t Hoff equation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1615/atoz.v.vanhofequ",
+      "title": "VAN'T HOFF EQUATION",
+      "authors": [],
+      "journal": "A-to-Z Guide to Thermodynamics, Heat and Mass Transfer, and Fluids Engineering",
+      "published": [
+        [
+          2006
+        ]
+      ],
+      "url": "https://doi.org/10.1615/atoz.v.vanhofequ",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "equatio",
+        "hoff",
+        "van"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1515/jnet-2017-0007",
+      "title": "A Symmetric Van ’t Hoff Equation and Equilibrium Temperature Gradients",
+      "authors": [
+        "D. P. Sheehan"
+      ],
+      "journal": "Journal of Non-Equilibrium Thermodynamics",
+      "published": [
+        [
+          2018,
+          6,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.1515/jnet-2017-0007",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "equatio",
+        "hoff",
+        "van"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s12045-007-0046-x",
+      "title": "Jacobus Henricus van’ t Hoff",
+      "authors": [
+        "G Nagendrappa"
+      ],
+      "journal": "Resonance",
+      "published": [
+        [
+          2007,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s12045-007-0046-x",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s12045-007-0046-x.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2007,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2007-05-01T00:00:00Z",
+            "timestamp": 1177977600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hoff",
+        "van"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/nadc.201178554",
+      "title": "Van 't Hoff in Berlin",
+      "authors": [],
+      "journal": "Nachrichten aus der Chemie",
+      "published": [
+        [
+          2011,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1002/nadc.201178554",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fnadc.201178554",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                4,
+                6
+              ]
+            ],
+            "date-time": "2011-04-06T00:00:00Z",
+            "timestamp": 1302048000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 5,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "hoff",
+        "van"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4102/hts.v46i3.2331",
+      "title": "Dirk van der Hoff: Skeurmaker?",
+      "authors": [
+        "E. Oliver",
+        "A. D. Pont"
+      ],
+      "journal": "HTS Teologiese Studies / Theological Studies",
+      "published": [
+        [
+          1990,
+          1,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.4102/hts.v46i3.2331",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "hoff",
+        "van"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

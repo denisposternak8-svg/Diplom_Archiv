@@ -1,0 +1,11 @@
+{
+  "total_effects": 1199,
+  "searched": 1199,
+  "search_errors": 0,
+  "candidate_links": 5868,
+  "unique_dois": 3660,
+  "effects_with_lexical_hint": 415,
+  "seconds": 1608,
+  "first_pass_search_errors": 2,
+  "retry_note": "Два технически неуспешных запроса повторены, оба выполнены."
+}

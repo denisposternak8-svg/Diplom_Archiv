@@ -1,0 +1,153 @@
+{
+  "IDFE": "1192",
+  "name": "Магнитооптический эффект Керра в аморфных сплавах",
+  "query": "Магнитооптический эффект Керра в аморфных сплавах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2020.09.49769.09h",
+      "title": "Фотоиндуцированный магнитооптический эффект Керра в сульфиде европия EuS",
+      "authors": [
+        "П.А. Усачёв",
+        "В.Н. Кац",
+        "В.В. Павлов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.09.49769.09h",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "керра",
+        "магнито"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676515090203",
+      "title": "Электропластический эффект и фазовые превращения в аморфных и нанокристаллических сплавах под влиянием растяжения с током",
+      "authors": [
+        "В. В. Столяров"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676515090203",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "сплавах"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676518070335",
+      "title": "Магнитопластический эффект в алюминиевых сплавах",
+      "authors": [
+        "А. В. Покоев",
+        "Ю. В. Осинская",
+        "С. Г. Шахбанова",
+        "К. С. Ямщикова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676518070335",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнито",
+        "сплавах"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565215350145",
+      "title": "Эффект Керра в изотропном расплаве смектического полимера",
+      "authors": [
+        "С. Г. Полушин",
+        "В. Б. Рогожин",
+        "Е. И. Рюмцев"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565215350145",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "керра"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.59251/2181-1296.v3.1271.1211",
+      "title": "ИЗУЧЕНИЕ ПРИРОДЫ СПИНОВЫХ ВОЛН В АМОРФНЫХ ФЕРРОМАГНИТНЫХ СПЛАВАХ",
+      "authors": [
+        "",
+        "О К Кувандиков",
+        "И С у б х а н к у л о в",
+        "Д Х Имамназаров",
+        "Ш А Хомитов",
+        "Г С Бакаев"
+      ],
+      "journal": "2022-yil, 3-son (133/1) ANIQ FANLAR SERIYASI",
+      "published": [
+        [
+          2021,
+          4,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.59251/2181-1296.v3.1271.1211",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аморфны",
+        "сплавах"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

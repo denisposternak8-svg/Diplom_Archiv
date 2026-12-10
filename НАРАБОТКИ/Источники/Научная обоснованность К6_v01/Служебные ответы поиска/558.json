@@ -1,0 +1,155 @@
+{
+  "IDFE": "558",
+  "name": "Эффект ламинаризации турбулентного течения металла в однородном магнитном поле",
+  "query": "Эффект ламинаризации турбулентного течения металла в однородном магнитном поле",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.56304/s0040363625600594",
+      "title": "Исследование затопленного струйного течения жидкого металла в трубе в продольном магнитном поле",
+      "authors": [
+        "М. А. Соколов",
+        "Н. Г. Разуванов"
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2026
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s0040363625600594",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "металла",
+        "поле",
+        "течения"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.04.44271.283",
+      "title": "Энергия вытянутой сфероидальной оболочки в однородном магнитном поле",
+      "authors": [
+        "Ю.А. Кокшаров"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.04.44271.283",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн",
+        "однород",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2079562918050056",
+      "title": "Двухточечные фермионные корреляторы во внешнем постоянном однородном магнитном поле",
+      "authors": [
+        "А. А. Добрынина",
+        "И. В. Карабанов",
+        "А. Я. Пархоменко",
+        "Л. А. Василевская"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562918050056",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "однород",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2020.05.49170.297-19",
+      "title": "Капиллярная неустойчивость цилиндрической струи феррожидкости, находящейся в однородном продольном магнитном поле",
+      "authors": [
+        "В.М. Коровин"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2020.05.49170.297-19",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн",
+        "однород",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s036729211705002x",
+      "title": "РЕЛАКСАЦИЯ ЭНЕРГИИ ПРОТОНОВ В ЭЛЕКТРОННОМ ГАЗЕ В ОДНОРОДНОМ МАГНИТНОМ ПОЛЕ, \"Физика плазмы\"",
+      "authors": [
+        "А.А. Бобров",
+        "С.Я. Бронин",
+        "Б. Б. Зеленер",
+        "Б. В. Зеленер",
+        "Э. А. Маныкин",
+        "Д.Р. Хихлуха"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s036729211705002x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "однород",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

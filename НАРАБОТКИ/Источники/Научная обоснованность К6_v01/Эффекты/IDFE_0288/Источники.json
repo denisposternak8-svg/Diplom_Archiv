@@ -1,0 +1,288 @@
+{
+  "IDFE": "288",
+  "name": "Эффект Томсона",
+  "text": "Термоэлектрический эффект Томсона - выделение или поглоще ние теплоты при прохождении тока по однородному проводнику, вдоль которого имеется градиент температуры. Количество теплоты, которое выделяется (поглощается) в единицу времени в элементе проводника длины dL зависит от направления тока и определяется выражением: dQ = S*dL*I*dT/dL, где S - коэф фициент Томсона, зависящий от материала проводника и темпе ратуры; I - сила тока; dL/dT - градиент температуры. Тепло та Томсона выделяется, если ток в проводнике идет от холод ного конца к горячему, а электроны перемещаются из мест с более высокой температурой в места с более низкой и отдают избыток энергии решетке. При изменении направления тока на этом же участке проводника электроны переходят из менее на гретых областей в более нагретые, заимствуя энергию у ре шетки. Если носителями тока являются дырки, эффект имеет обратный знак. В неравномерно нагретом проводнике одновре менно имеют место эффекты Томсона и Джоуля-Ленца, но в от личие от теплоты Джоуля, теплота Томсона пропорциональна первой степени силы тока. При очень слабои токе, например, I = 0.5 mA, градиенте температуры 100 K/м, удельном сопро тивлении проводника (натрий) 5*10**-8 Ом/м, площади сече ния 5*10**-6 м**2 и коэффициенте Томсона S = -8.5*10**-6 В/К теплота Томсона в 170 раз больше теплоты Джоуля, а при токе 0.5 А теплота Джоуля в 6 раз больше теплоты Томсона. Эффект Томсона связан с другими термоэлектрическими явлени ями - эффектами Пельтье и Зеебека. Между коэффициентами То мсона, Пельтье и дифференциальной термоэдс существуют опре деленные термодинамические соотношения.",
+  "textInp": "Вход 1: Электрический ток. Постоянный. Электронный. Сила электрического тока (А). Вход 2: Градиент температуры вдоль проводника (К/м). Уве личение.",
+  "textObj": "Однородный металлический проводник, полупроводник, напри мер, Ag, Au, Na, Pd, Cu, Co, монокристаллический Zn или Cd, сплав Армко.",
+  "textOut": "Поток тепла.Постоянный. Количество теплоты, выделенное или поглощенное (Дж). Увеличение.",
+  "query": "Thomson thermoelectric effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.54227/mlab.20240017",
+      "title": "Thomson effect facilitates thermoelectric cooling",
+      "authors": [
+        "Bingchao Qin",
+        "Li-Dong Zhao"
+      ],
+      "journal": "Materials Lab",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.54227/mlab.20240017",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "thermoe",
+        "thomson"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.86.045202",
+      "title": "Improved thermoelectric cooling based on the Thomson effect",
+      "authors": [
+        "G. Jeffrey Snyder",
+        "Eric S. Toberer",
+        "Raghav Khanna",
+        "Wolfgang Seifert"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2012,
+          7,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.86.045202",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.aps.org/accepted/10.1103/PhysRevB.86.045202",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "unspecified"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                7,
+                6
+              ]
+            ],
+            "date-time": "2012-07-06T00:00:00Z",
+            "timestamp": 1341532800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                7,
+                6
+              ]
+            ],
+            "date-time": "2013-07-06T00:00:00Z",
+            "timestamp": 1373068800000
+          },
+          "content-version": "am",
+          "delay-in-days": 365,
+          "URL": "http://link.aps.org/licenses/aps-default-accepted-manuscript-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "thermoe",
+        "thomson"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/zamm.200800108",
+      "title": "The Joule‐Thomson effect on the thermoelectric conductors",
+      "authors": [
+        "L. Consiglieri"
+      ],
+      "journal": "ZAMM - Journal of Applied Mathematics and Mechanics / Zeitschrift für Angewandte Mathematik und Mechanik",
+      "published": [
+        [
+          2009,
+          3,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.1002/zamm.200800108",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2009,
+                3,
+                19
+              ]
+            ],
+            "date-time": "2009-03-19T00:00:00Z",
+            "timestamp": 1237420800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "thermoe",
+        "thomson"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.ijheatmasstransfer.2019.03.155",
+      "title": "Influence of Thomson effect on the thermoelectric generator",
+      "authors": [
+        "Mengjun Zhang",
+        "Yuanyuan Tian",
+        "Huaqing Xie",
+        "Zihua Wu",
+        "Yuanyuan Wang"
+      ],
+      "journal": "International Journal of Heat and Mass Transfer",
+      "published": [
+        [
+          2019,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2019.03.155",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2019-07-01T00:00:00Z",
+            "timestamp": 1561939200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "thermoe",
+        "thomson"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s00231-021-03153-3",
+      "title": "Thomson effect and nonlinear performance of thermoelectric generator",
+      "authors": [
+        "Chika Maduabuchi",
+        "Ravita Lamba",
+        "Chigbogu Ozoegwu",
+        "Howard O. Njoku",
+        "Mkpamdi Eke",
+        "Yuri G. Gurevich",
+        "Emenike C. Ejiogu"
+      ],
+      "journal": "Heat and Mass Transfer",
+      "published": [
+        [
+          2021,
+          11,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s00231-021-03153-3",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s00231-021-03153-3.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s00231-021-03153-3.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                11,
+                12
+              ]
+            ],
+            "date-time": "2021-11-12T00:00:00Z",
+            "timestamp": 1636675200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                11,
+                12
+              ]
+            ],
+            "date-time": "2021-11-12T00:00:00Z",
+            "timestamp": 1636675200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "thermoe",
+        "thomson"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

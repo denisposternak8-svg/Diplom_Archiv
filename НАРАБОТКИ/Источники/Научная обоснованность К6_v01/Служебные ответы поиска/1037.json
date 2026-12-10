@@ -1,0 +1,144 @@
+{
+  "IDFE": "1037",
+  "name": "Зависимость тока коллектора от напряжения коллектор-базаточечно-контактного транзистора на алмазе",
+  "query": "Зависимость тока коллектора от напряжения коллектор-базаточечно-контактного транзистора на алмазе",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s036767652105015x",
+      "title": "Зависимость временных параметров кремниевых детекторов от напряжения смещения",
+      "authors": [
+        "М. В. Мордовской",
+        "В. В. Мицук",
+        "И. В. Суркова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s036767652105015x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s207956291604014x",
+      "title": "Зависимость энергетического разрешения полусферического полупроводникового детектора от напряжения смещения",
+      "authors": [
+        "В. В. Самедов"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s207956291604014x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0033849419020074",
+      "title": "Влияние тока нагрузки и конденсаторов на входе и выходе микросхемы линейного стабилизатора напряжения на частотную зависимость коэффициента подавления пульсаций",
+      "authors": [
+        "А. А. Иванов",
+        "В. А. Петров"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0033849419020074",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "напряже",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2019.01.46999.8897",
+      "title": "Фотоанодирование n-Si в присутствии перекиси водорода: зависимость от напряжения",
+      "authors": [
+        "Г.В. Ли",
+        "Е.В. Астрова",
+        "А.И. Лихачев"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2019.01.46999.8897",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20535/s002134700807008x",
+      "title": "Моделирование влияния прямого напряжения на усиление транзистора с узкой базой",
+      "authors": [
+        "Сергей Леонидович Хрипко"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          2008,
+          7,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s002134700807008x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "напряже",
+        "транзис"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

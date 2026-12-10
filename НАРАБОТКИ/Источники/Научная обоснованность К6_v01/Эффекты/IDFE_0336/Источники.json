@@ -1,0 +1,176 @@
+{
+  "IDFE": "336",
+  "name": "Дисперсия вращения плоскости поляризации (вращательная дис персия) в естественно-активных веществах",
+  "text": "При прохождении линейно-поляризованного света через оп тически-активное вещество имеет место поворот плоскости по ляризации, определяемый взаимодействием электромагнитного излучения с асимметричными молекулями вещества.Величина уг ла поворота для большинства веществ убывает с ростом длины волны излучения и линейно зависит от длины пути луча в ве ществе.",
+  "textInp": "Электромагнитное излучение.Монохроматическое.Линейно-поля ризованное.Длина волны (м).Изменение.",
+  "textObj": "Оптически активное вещество.",
+  "textOut": "Электромагнитное излучение.Монохроматическое.Линейно-поля ризованное.Угол поворота плоскости поляризации (градус). Изменение.",
+  "query": "Дисперсия вращения плоскости поляризации (вращательная дис персия) в естественно-активных веществах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.52304/.v28i1.639",
+      "title": "Дисперсия вращения плоскости поляризации в кристаллах Bi12GeO20 и Bi12SiO20",
+      "authors": [
+        "Ф.Р. Ахмеджанов",
+        "В.Н. Авдиевич",
+        "M.И. Элбоева",
+        "А.А. Улашов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2026,
+          5,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v28i1.639",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ufj.uz/index.php/ufj/article/download/639/469",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "вращени",
+        "дисперс",
+        "плоскос",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0107.197208g.0705",
+      "title": "Микроволновая модель вращения плоскости поляризации в холестерических жидких кристаллах",
+      "authors": [
+        "Hendrik J. Gerritsen",
+        "Richard T. Yamaguchi"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1972
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0107.197208g.0705",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вращени",
+        "плоскос",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.1811-1416.2024.02.007",
+      "title": "ВРАЩЕНИЯ ПЛОСКОСТИ ПОЛЯРИЗАЦИИ СВЕТОВОГО ИЗЛУЧЕНИЯ В НЕМАТИЧЕСКИХ ЖИДКИХ КРИСТАЛЛАХ",
+      "authors": [
+        "М.Х. Эгамов"
+      ],
+      "journal": "Фундаментальные проблемы современного материаловедения",
+      "published": [
+        [
+          2024,
+          5,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.1811-1416.2024.02.007",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "вращени",
+        "плоскос",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2019.03.47263.17333",
+      "title": "Оптический эффект вращения плоскости поляризации света в ДНК-содержащих материалах",
+      "authors": [
+        "Н.В. Каманина",
+        "А.А. Каманин",
+        "С.В. Лихоманова"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.03.47263.17333",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "вращени",
+        "плоскос",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0033849413090039",
+      "title": "Квазипериодические флуктуации фарадеевского вращения плоскости поляризации при радиозондировании околосолнечной плазмы",
+      "authors": [
+        "А. И. Ефимов",
+        "Л. А. Луканина",
+        "А. И. Рогашкова",
+        "Л. Н. Самознаев",
+        "И. В. Чашей",
+        "М. К. Бёрд",
+        "М. Петцольд"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0033849413090039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вращени",
+        "плоскос",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

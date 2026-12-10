@@ -1,0 +1,228 @@
+{
+  "IDFE": "265",
+  "name": "Термодиффузия",
+  "query": "thermodiffusion",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1002/bbpc.19400460318",
+      "title": "Über Thermodiffusion",
+      "authors": [
+        "N. G. Schmahl",
+        "J. Schewe"
+      ],
+      "journal": "Zeitschrift für Elektrochemie und angewandte physikalische Chemie",
+      "published": [
+        [
+          1940,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1002/bbpc.19400460318",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                5,
+                3
+              ]
+            ],
+            "date-time": "2010-05-03T00:00:00Z",
+            "timestamp": 1272844800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 25630,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "thermod"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.crme.2011.03.001",
+      "title": "Thermodiffusion phenomena",
+      "authors": [
+        "Pierre Costesèque",
+        "Abdelkader Mojtabi",
+        "Jean Karl Platten"
+      ],
+      "journal": "Comptes Rendus. Mécanique",
+      "published": [
+        [
+          2011,
+          4,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.crme.2011.03.001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "thermod"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01331047",
+      "title": "Thermodiffusion im Trennrohr",
+      "authors": [
+        "H. Ratte"
+      ],
+      "journal": "Zeitschrift f�r Physik",
+      "published": [
+        [
+          1949,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01331047",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01331047.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1949,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1949-01-01T00:00:00Z",
+            "timestamp": -662688000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "thermod"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf00656239",
+      "title": "Multicomponent thermodiffusion coatings",
+      "authors": [
+        "A. G. Vinitskii",
+        "L. S. Malinov",
+        "N. E. Yanenskii"
+      ],
+      "journal": "Metal Science and Heat Treatment",
+      "published": [
+        [
+          1969,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00656239",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00656239.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1969-06-01T00:00:00Z",
+            "timestamp": -18489600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "thermod"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0304-8853(99)00087-6",
+      "title": "Thermodiffusion in magnetic colloids",
+      "authors": [
+        "K.I. Morozov"
+      ],
+      "journal": "Journal of Magnetism and Magnetic Materials",
+      "published": [
+        [
+          1999,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0304-8853(99)00087-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1999,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1999-07-01T00:00:00Z",
+            "timestamp": 930787200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "thermod"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

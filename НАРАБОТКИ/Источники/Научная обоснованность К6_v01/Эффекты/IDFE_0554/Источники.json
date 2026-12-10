@@ -1,0 +1,209 @@
+{
+  "IDFE": "554",
+  "name": "Возникновение напряжения на контакте полупроводников поддействием электрического поля СВЧ-волны",
+  "text": "Под действием неоднородного электрического поля СВЧ-волны на контакте двух полупроводников одинакового типа возникает постоянное электрическое поле, величина которого зависит от типа контактирующих полупроводников и средней СВЧ-мощности, приходящейся на один носитель заряда.",
+  "textInp": "Электромагнитное излучение. СВЧ-волна. Мощность излучения(Вт). Увеличение.",
+  "textObj": "Контакт двух полупроводников одинакового типа.",
+  "textOut": "Электрическое поле. Постоянное. Разность потенциалов (В).Увеличение от 10**-1 до 1 В.",
+  "query": "Возникновение напряжения на контакте полупроводников поддействием электрического поля СВЧ-волны",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/bf00648687",
+      "title": "Микрофлуктуации электрического поля на фронте ударной волны в модельном эксперименте",
+      "authors": [
+        "И. М. Подгорный",
+        "ю. В. Андриянов",
+        "Э. М. Дубинин"
+      ],
+      "journal": "Astrophysics and Space Science",
+      "published": [
+        [
+          1973,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00648687",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00648687.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1973-09-01T00:00:00Z",
+            "timestamp": 115689600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31618/esu.2413-9335.2019.4.65.273",
+      "title": "ВЛИЯНИЕ СИЛЬНОГО СВЧ – ЭЛЕКТРИЧЕСКОГО ПОЛЯ НА ПОТЕНЦИАЛЬНЫЕ КОЛЕБАНИЯ МНОГОКОМПОНЕНТНОЙ ХОЛОДНОЙ ИОНО — МАГНИТОСФЕРЫ",
+      "authors": [
+        "O.V. Shestakova"
+      ],
+      "journal": "EurasianUnionScientists",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.31618/esu.2413-9335.2019.4.65.273",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "свч",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207401x1606011x",
+      "title": "Возникновение электрического поля в мелкодисперсных диэлектриках при их взаимодействии с водородом",
+      "authors": [
+        "В. Ф. Харламов",
+        "В. О. Сергеев",
+        "А. А. Соколов"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x1606011x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возникн",
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207401x16020102",
+      "title": "О воздействии электрического поля на поверхностное горение",
+      "authors": [
+        "В. М. Шмелев"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x16020102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33408/2519-237x.2019.3-2.127",
+      "title": "О влиянии электрического поля на процесс горения",
+      "authors": [
+        "Александр Ильюшонок",
+        "Игорь Гончаренко",
+        "Николай Лешенюк",
+        "Владимир Кулешов",
+        "Владимир Терешенков"
+      ],
+      "journal": "Journal of Civil Protection",
+      "published": [
+        [
+          2019,
+          5,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.33408/2519-237x.2019.3-2.127",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://journals.ucp.by/index.php/jcp/article/download/176/133",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                5,
+                10
+              ]
+            ],
+            "date-time": "2019-05-10T00:00:00Z",
+            "timestamp": 1557446400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "поля",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,237 @@
+{
+  "IDFE": "201",
+  "name": "Реактивная сила",
+  "query": "thrust reaction force",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1299/jsmemmt.2014.10.81",
+      "title": "B09 Estimating the cutting force for thrust-force-free turning",
+      "authors": [
+        "Hirofumi HIDAI",
+        "Yukihiro YAMASAKI",
+        "Souta MATSUASKA",
+        "Akira CHIBA",
+        "Noboru MORITA"
+      ],
+      "journal": "The Proceedings of The Manufacturing &amp; Machine Tool Conference",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.1299/jsmemmt.2014.10.81",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "thrust"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0029-5493(84)90050-5",
+      "title": "Blowdown thrust force under pipe rupture accident",
+      "authors": [
+        "Toshikazu Yano"
+      ],
+      "journal": "Nuclear Engineering and Design",
+      "published": [
+        [
+          1984,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0029-5493(84)90050-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1984,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1984-06-01T00:00:00Z",
+            "timestamp": 454896000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1984,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1984-06-01T00:00:00Z",
+            "timestamp": 454896000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "thrust"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.47893/ijarme.2013.1099",
+      "title": "THRUST FORCE ANALYSIS OF SPIKE BELL NOZZLE",
+      "authors": [
+        "V.GOPALA DEVA KOWSIK",
+        "CHRIS JOSEPH",
+        "M.P.ARUN JUSTIN",
+        "R. SAINATH",
+        "D.THANIKAIVEL MURUGAN",
+        "S. ILAKKIYA"
+      ],
+      "journal": "International Journal of Applied Research in Mechanical Engineering",
+      "published": [
+        [
+          2013,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.47893/ijarme.2013.1099",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "force",
+        "thrust"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/prs.10138",
+      "title": "Thrust force calculations for pressure safety valves",
+      "authors": [
+        "Robert D'Alessandro P.E."
+      ],
+      "journal": "Process Safety Progress",
+      "published": [
+        [
+          2006,
+          5,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1002/prs.10138",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                5,
+                12
+              ]
+            ],
+            "date-time": "2006-05-12T00:00:00Z",
+            "timestamp": 1147392000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "force",
+        "thrust"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0029-5493(84)90051-7",
+      "title": "Blowdown thrust force under pipe rupture accident",
+      "authors": [
+        "Toshikazu Yano"
+      ],
+      "journal": "Nuclear Engineering and Design",
+      "published": [
+        [
+          1984,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0029-5493(84)90051-7",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1984,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1984-06-01T00:00:00Z",
+            "timestamp": 454896000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1984,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1984-06-01T00:00:00Z",
+            "timestamp": 454896000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "thrust"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

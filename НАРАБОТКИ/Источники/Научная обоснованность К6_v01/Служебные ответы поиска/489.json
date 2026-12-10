@@ -1,0 +1,201 @@
+{
+  "IDFE": "489",
+  "name": "Эффект Дюфора",
+  "query": "Dufour effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1615/atoz.d.dufeff",
+      "title": "DUFOUR EFFECT",
+      "authors": [],
+      "journal": "A-to-Z Guide to Thermodynamics, Heat and Mass Transfer, and Fluids Engineering",
+      "published": [
+        [
+          2006
+        ]
+      ],
+      "url": "https://doi.org/10.1615/atoz.d.dufeff",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dufour"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1679957",
+      "title": "The Dufour effect",
+      "authors": [
+        "Sara E. Ingle",
+        "Frederick H. Horne"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          1973,
+          12,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1679957",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/59/11/5882/18888930/5882_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "dufour"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1696665",
+      "title": "Dufour Effect in Liquids",
+      "authors": [
+        "R. P. Rastogi",
+        "G. L. Madan"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          1965,
+          12,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1696665",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/43/11/4179/18841873/4179_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dufour"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1246/bcsj.48.2372",
+      "title": "Dufour Effect in Gases",
+      "authors": [
+        "A Boushehri",
+        "S Afrashtehfar"
+      ],
+      "journal": "Bulletin of the Chemical Society of Japan",
+      "published": [
+        [
+          1975,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1246/bcsj.48.2372",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://academic.oup.com/bcsj/article-pdf/48/8/2372/56090829/bcsj.48.2372.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1975-08-01T00:00:00Z",
+            "timestamp": 176083200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://academic.oup.com/pages/standard-publication-reuse-rights"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "dufour"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0378-4371(79)90166-3",
+      "title": "The transverse dufour effect",
+      "authors": [
+        "E. Mazur",
+        "G.W. 'T Hooft",
+        "L.J.F. Hermans",
+        "H.F.P. Knaap"
+      ],
+      "journal": "Physica A: Statistical Mechanics and its Applications",
+      "published": [
+        [
+          1979,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0378-4371(79)90166-3",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1979,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1979-09-01T00:00:00Z",
+            "timestamp": 304992000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dufour"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "IDFE": "641",
+  "name": "Эффeкт Бypштeйнa-Mocca",
+  "query": "Эффeкт Бypштeйнa-Mocca",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1145/130643.130675",
+      "title": "Mocca",
+      "authors": [
+        "CORPORATE The Mocca Group"
+      ],
+      "journal": "ACM SIGOIS Bulletin",
+      "published": [
+        [
+          1992,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1145/130643.130675",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1992,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1992-04-01T00:00:00Z",
+            "timestamp": 702086400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "mocca"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1145/584039.584047",
+      "title": "MoCCA",
+      "authors": [
+        "Asim Smailagic",
+        "Dan Siewiorek",
+        "Bob Iannucci",
+        "Anton Dahbura",
+        "Len Bass"
+      ],
+      "journal": "ACM SIGMOBILE Mobile Computing and Communications Review",
+      "published": [
+        [
+          1999,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1145/584039.584047",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1999,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1999-10-01T00:00:00Z",
+            "timestamp": 938736000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "mocca"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1145/3450626.3459680",
+      "title": "MOCCA",
+      "authors": [
+        "Ziqi Wang",
+        "Peng Song",
+        "Mark Pauly"
+      ],
+      "journal": "ACM Transactions on Graphics",
+      "published": [
+        [
+          2021,
+          7,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.1145/3450626.3459680",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                7,
+                19
+              ]
+            ],
+            "date-time": "2021-07-19T00:00:00Z",
+            "timestamp": 1626652800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "mocca"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.13058/raep.2022.v23n3.2269",
+      "title": "A Mocca Pode Inovar?",
+      "authors": [
+        "Nelson Beuter Junior",
+        "Kadígia Faccin",
+        "Mateus Augusto Fassina Santini",
+        "Michele Kremer Sott"
+      ],
+      "journal": "Administração: Ensino e Pesquisa",
+      "published": [
+        [
+          2022,
+          12,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.13058/raep.2022.v23n3.2269",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                29
+              ]
+            ],
+            "date-time": "2022-12-29T00:00:00Z",
+            "timestamp": 1672272000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "mocca"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0920-5632(96)00847-x",
+      "title": "Shower simulation: lessons from MOCCA",
+      "authors": [
+        "A.M. Hillas"
+      ],
+      "journal": "Nuclear Physics B - Proceedings Supplements",
+      "published": [
+        [
+          1997,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0920-5632(96)00847-x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1997,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1997-02-01T00:00:00Z",
+            "timestamp": 854755200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1997,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1997-02-01T00:00:00Z",
+            "timestamp": 854755200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "mocca"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

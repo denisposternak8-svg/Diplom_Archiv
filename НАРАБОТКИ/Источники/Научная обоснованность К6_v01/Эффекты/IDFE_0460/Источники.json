@@ -1,0 +1,161 @@
+{
+  "IDFE": "460",
+  "name": "Зависимость объема абсорбированного жидкостью газа от дав ления",
+  "text": "Абсорбция - это процесс поглощения веществ из газовой смеси всем объемом абсорбента.Объем абсорбированного газа прямо пропорционален давлению газа.",
+  "textInp": "Давление (Па).Увеличение.",
+  "textObj": "Абсорбент в газовой смеси.",
+  "textOut": "Объем (м**3).Увеличение.",
+  "query": "Зависимость объема абсорбированного жидкостью газа от дав ления",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0023291220040102",
+      "title": "Зависимость краевого угла от давления газа",
+      "authors": [
+        "А. И. Русанов"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023291220040102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газа"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023291224020079",
+      "title": "Зависимость структуры сегрегаций от избыточного объема межкристаллитных границ",
+      "authors": [
+        "С. Л. Ломаев",
+        "Л. С. Васильев"
+      ],
+      "journal": "Kolloidnyj žurnal",
+      "published": [
+        [
+          2024,
+          7,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023291224020079",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0023-2912/article/viewFile/259160/237867",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "объема"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002333715060071",
+      "title": "Реальная продольная волна и ее зависимость от присутствия газа",
+      "authors": [
+        "В. Н. Николаевский"
+      ],
+      "journal": "Физика земли",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002333715060071",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газа"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1234567820230020",
+      "title": "ЗАВИСИМОСТЬ ОБЪЕМА СОБСТВЕННЫХ МОД ОДНОМЕРНОГО СЛУЧАЙНОГО ЛАЗЕРА ОТ ИНВЕРСНОЙ НАСЕЛЕННОСТИ АКТИВНОЙ СРЕДЫ",
+      "authors": [
+        "Ю. В. ЮАНОВ",
+        "А. А. ЗЯБЛОВСКИЙ",
+        "Е. С. АНДРИАНОВ",
+        "И. В. ДОРОНИН",
+        "А. А. ПУХОВ",
+        "А. П. ВИНОГРАДОВ",
+        "А. А. ЛИСЯНСКИЙ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1234567820230020",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "объема"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044450222010066",
+      "title": "Независимость исправленного объема удерживания от давления газа-носителя и его значение для газовой хроматографии",
+      "authors": [
+        "А. Ю. Канатьева",
+        "А. А. Королев",
+        "А. А. Курганов"
+      ],
+      "journal": "Журнал аналитической химии",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044450222010066",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газа",
+        "объема"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

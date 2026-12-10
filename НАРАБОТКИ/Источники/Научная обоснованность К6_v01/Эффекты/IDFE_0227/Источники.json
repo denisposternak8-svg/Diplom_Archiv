@@ -1,0 +1,246 @@
+{
+  "IDFE": "227",
+  "name": "Пластическая деформация при воздействии ультразвука",
+  "text": "Твердое тело, находящееся под механическим напряжением при воздействии ультразвуковых колебаний становится более пластичным; снижается предел текучести, уменьшаются значения напряжений, необходимые для достижения определенной величины деформации.",
+  "textInp": "Вход1: Силовое (механическое) воздействие. Напряжение (механическое) (Па).Вход2: Упругие (акустические) волны. Ультразвук. Частотаколебаний (Гц). Свыше 2*10**4 Гц.",
+  "textObj": "Твердое тело.",
+  "textOut": "Предел текучести (Па). Уменьшение.",
+  "query": "ultrasonic plastic deformation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/1757-899x/91/1/012056",
+      "title": "Ultrasonic plastic deformation of steels",
+      "authors": [
+        "K Zaitsev",
+        "V Klimenov",
+        "M Loshchilova",
+        "C Polovnikov"
+      ],
+      "journal": "IOP Conference Series: Materials Science and Engineering",
+      "published": [
+        [
+          2015,
+          9,
+          14
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1757-899x/91/1/012056",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://stacks.iop.org/1757-899X/91/i=1/a=012056/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://stacks.iop.org/1757-899X/91/i=1/a=012056/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                9,
+                14
+              ]
+            ],
+            "date-time": "2015-09-14T00:00:00Z",
+            "timestamp": 1442188800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://iopscience.iop.org/info/page/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                9,
+                14
+              ]
+            ],
+            "date-time": "2015-09-14T00:00:00Z",
+            "timestamp": 1442188800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "deforma",
+        "plastic",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37890/jwt.vi79.492",
+      "title": "Ultrasonic monitoring of plastic deformation",
+      "authors": [
+        "Vladimir M. Rodyushkin",
+        "Aleksandr V. Ilyakhinskii",
+        "Andrey B. Kornev",
+        "Kirill O. Karazanov"
+      ],
+      "journal": "Russian Journal of Water Transport",
+      "published": [
+        [
+          2024,
+          6,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.37890/jwt.vi79.492",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://journal.vsuwt.ru/index.php/jwt/article/download/492/392",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                6,
+                20
+              ]
+            ],
+            "date-time": "2024-06-20T00:00:00Z",
+            "timestamp": 1718841600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/deed.ru"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "deforma",
+        "plastic",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30987/2223-4608-2022-1-7-33-39",
+      "title": "Methods of ultrasonic surface plastic deformation",
+      "authors": [
+        "Ravil Nigmetzyanov",
+        "Vyachyeslav Prikhodko",
+        "Sergey Sundukov",
+        "Alexandr Sukhov",
+        "Dmitriy Fatyukhin"
+      ],
+      "journal": "Science intensive technologies in mechanical engineering",
+      "published": [
+        [
+          2022,
+          7,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.30987/2223-4608-2022-1-7-33-39",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "deforma",
+        "plastic",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20310/1810-0198-2016-21-3-1074-1076",
+      "title": "ULTRASONIC SURFACE PLASTIC DEFORMATION COPPER GRADE М0b",
+      "authors": [
+        "",
+        "M.O. Kuvshinov",
+        "A.A. Khlybov",
+        ""
+      ],
+      "journal": "Tambov University Reports. Series: Natural and Technical Sciences",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.20310/1810-0198-2016-21-3-1074-1076",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "deforma",
+        "plastic",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1299/jsmemm.2012._ps07-1_",
+      "title": "PS07 PLASTIC DEFORMATION BEHAVIOR WITH ULTRASONIC VIBRATION",
+      "authors": [
+        "Daisuke KATO",
+        "Manabu TAKAHASI",
+        "Keiji OGI",
+        "Xia ZHU",
+        "Hiroki SAKATA",
+        "Takahiro FURUKAWA"
+      ],
+      "journal": "The Proceedings of the Materials and Mechanics Conference",
+      "published": [
+        [
+          2012
+        ]
+      ],
+      "url": "https://doi.org/10.1299/jsmemm.2012._ps07-1_",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "deforma",
+        "plastic",
+        "ultraso"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

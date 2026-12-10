@@ -1,0 +1,152 @@
+{
+  "IDFE": "358",
+  "name": "Ударная ионизация в твердом теле",
+  "text": "Образование положительных и отрицательных ионов и свободных электронов в твердом теле при наложении сильного электрического поля.",
+  "textInp": "Электрическое поле. Сильное. Напряженность электрическогополя (В/м). Увеличение.",
+  "textObj": "Твердое тело (диэлектрик или полупроводник).",
+  "textOut": "Поток ионов и электронов. Скорость образования пар ионов(м**-3*с**-1). Увеличение.",
+  "query": "Ударная ионизация в твердом теле",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0101.197006p.0356",
+      "title": "Спектры света, рассеянного в твердом теле",
+      "authors": [
+        "Immanuil L. Fabelinskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1970
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0101.197006p.0356",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердом",
+        "теле"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0124.197802n.0367",
+      "title": "ЯМР высокого разрешения в твердом теле",
+      "authors": [
+        "S.V. Kasatochkin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1978
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0124.197802n.0367",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердом",
+        "теле"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2019.04.47427.295",
+      "title": "Термомеханика деформаций в ангармоническом твердом теле",
+      "authors": [
+        "Н.Н. Горобей",
+        "А.С. Лукьяненко"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2019.04.47427.295",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "твердом",
+        "теле"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.09.44853.017",
+      "title": "О статистическом распределении в деформируемом твердом теле",
+      "authors": [
+        "Н.Н. Горобей",
+        "А.С. Лукьяненко"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.09.44853.017",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "твердом",
+        "теле"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s2686740021010065",
+      "title": "ПЕРЕОТРАЖЕНИЯ УПРУГОГО ПРЕДВЕСТНИКА УДАРНОЙ ВОЛНЫ В ТВЕРДОМ ТЕЛЕ",
+      "authors": [
+        "Г. И. Канель",
+        "А. С. Савиных",
+        "Г. В. Гаркушин",
+        "С. В. Разоренов"
+      ],
+      "journal": "Доклады Российской академии наук. Физика, технические науки",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2686740021010065",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердом",
+        "теле"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

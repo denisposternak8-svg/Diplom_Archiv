@@ -1,0 +1,153 @@
+{
+  "IDFE": "147",
+  "name": "Влияние изменения емкости на заряд конденсаора",
+  "query": "Влияние изменения емкости на заряд конденсаора",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.17805/trudy.2015.5.1",
+      "title": "Коммуникационное влияние на современные социальные изменения",
+      "authors": [
+        "Эдуард Федорович Макаревич"
+      ],
+      "journal": "Научные труды Московского гуманитарного университета",
+      "published": [
+        [
+          2015,
+          10,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.17805/trudy.2015.5.1",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://journals.mosgu.ru/trudy/article/viewFile/138/179",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36684/113-1-2023-68-75",
+      "title": "ВЛИЯНИЕ ГЛОБАЛЬНОГО ИЗМЕНЕНИЯ КЛИМАТА НА ЗДОРОВЬЕ ЧЕЛОВЕКА",
+      "authors": [
+        "Э.Э. Кобилов",
+        "Х.Ф. Батиров",
+        "М.К. Тухтаев"
+      ],
+      "journal": "Международная научно-практическая конференция «Климатическая повестка проблемы реализации и пути дальнейшего развития»",
+      "published": [
+        [
+          2023,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.36684/113-1-2023-68-75",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.47364/2308-541x_2022_70_3_40",
+      "title": "ВЛИЯНИЕ ИЗМЕНЕНИЯ КЛИМАТА НА УРОЖАЙНОСТЬ ЛЕСНЫХ ЯГОД",
+      "authors": [
+        "А. А. КОЛЫЧЕВА",
+        "С. И. ЧУМАЧЕНКО"
+      ],
+      "journal": "Устойчивое лесопользование",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.47364/2308-541x_2022_70_3_40",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-04-2022-39",
+      "title": "Влияние изменения климата на мировое сельское хозяйство",
+      "authors": [
+        "А.В. Поварницына",
+        "М.И. Савин"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-04-2022-39",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0233475516040034",
+      "title": "Влияние гуанидиновых соединений на структурное состояние и поверхностный заряд мембран лимфоцитов",
+      "authors": [
+        "А. А. Ананян",
+        "Н. П. Милютина",
+        "И. Бернхардт",
+        "В. В. Внуков"
+      ],
+      "journal": "Биологические мембраны: Журнал мембранной и клеточной биологии",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0233475516040034",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "заряд"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

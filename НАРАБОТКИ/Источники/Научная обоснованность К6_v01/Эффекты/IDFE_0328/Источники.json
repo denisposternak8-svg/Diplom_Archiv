@@ -1,0 +1,168 @@
+{
+  "IDFE": "328",
+  "name": "Вращение плоскости поляризации электромагнитного излучения в естественно-активных аморфных телах и жидкостях",
+  "text": "При прохождении линейно-поляризованного света через естественно активные растворы имеет место поворот плоскости поляризации света.Величина угла поворота линейно зависит от концентрации активного вещества.",
+  "textInp": "Вход 1.Электромагнитное излучение.Линейно-поляризованное. Монохроматическое.Длина волны (м). Вход 2.Массовая концентрация (кг/м**3).Увеличение.",
+  "textObj": "Оптически-активное аморфное твердое тело, жидкость.",
+  "textOut": "Электромагнитное излучение.Линейно-поляризованное.Монохро матическое.Угол поворота плоскости поляризации (градус). Изменение.",
+  "query": "Вращение плоскости поляризации электромагнитного излучения в естественно-активных аморфных телах и жидкостях",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.33764/2618-981x-2024-8-1-130-136",
+      "title": "Влияние магнитного поля на вращение плоскости поляризации излучения в SPUN волокне",
+      "authors": [
+        "А. А. Чувызгалов",
+        "Д. Г. Гилев",
+        "К. А. Овчинников",
+        "В. А. Максименко",
+        "В. В. Криштоп"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2024,
+          5,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2024-8-1-130-136",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вращени",
+        "излучен",
+        "плоскос",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18101/2304-5728-2019-2-61-71",
+      "title": "БЛИЖНИЙ ПОРЯДОК В ЖИДКОСТЯХ И АМОРФНЫХ ТЕЛАХ",
+      "authors": [
+        "",
+        "Аграфонов Ю. В.",
+        "Нестеров А. С.",
+        "",
+        "Петрушин И. С.",
+        "",
+        "Цыдыпов Ш. Б.",
+        "",
+        "Герман Е. И.",
+        ""
+      ],
+      "journal": "Bulletin of the Buryat State University Mathematics Informatics",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.18101/2304-5728-2019-2-61-71",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "жидкост",
+        "телах"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0051.195310b.0205",
+      "title": "Магнитное вращение плоскости поляризации на сантиметровых волнах",
+      "authors": [
+        "Andrei L. Mikaelyan"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1953
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0051.195310b.0205",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вращени",
+        "плоскос",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034564225050093",
+      "title": "ДВУХДИАПАЗОННЫЙ АКУСТООПТИЧЕСКИЙ ВРАЩАТЕЛЬ ПЛОСКОСТИ ПОЛЯРИЗАЦИИ ОПТИЧЕСКОГО ИЗЛУЧЕНИЯ",
+      "authors": [
+        "В.М. Котов"
+      ],
+      "journal": "Приборы и техника эксперимента / Instruments and Experimental Techniques",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034564225050093",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "плоскос",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0320791922010051",
+      "title": "Акустооптический расщепитель-вращатель плоскости поляризации двухцветного излучения",
+      "authors": [
+        "В. М. Котов"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0320791922010051",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "плоскос",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

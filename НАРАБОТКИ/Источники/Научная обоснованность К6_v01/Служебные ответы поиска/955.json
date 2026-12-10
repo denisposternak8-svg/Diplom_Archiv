@@ -1,0 +1,176 @@
+{
+  "IDFE": "955",
+  "name": "Сверхпластичность керамических наноматериалов",
+  "query": "Сверхпластичность керамических наноматериалов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0869565213160159",
+      "title": "Получение нанопористых керамических мембран с помощью углеродных наноматериалов",
+      "authors": [
+        "А. С. Чичкань",
+        "В. В. Чесноков",
+        "Е. Ю. Герасимов",
+        "В. Н. Пармон"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565213160159",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "керамич",
+        "наномат"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18321/cpc21(1)17-27",
+      "title": "Синтез наноматериалов в пламени",
+      "authors": [
+        "Б.Т. Лесбаев",
+        "Н.Г. Приходько",
+        "З.М. Азизов",
+        "Б.А. Мансуров",
+        "М.К. Атаманов"
+      ],
+      "journal": "Горение и плазмохимия",
+      "published": [
+        [
+          2023,
+          3,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.18321/cpc21(1)17-27",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://cpc-journal.kz/index.php/cpcj/article/download/32/29",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                3,
+                15
+              ]
+            ],
+            "date-time": "2023-03-15T00:00:00Z",
+            "timestamp": 1678838400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "наномат"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323016120081",
+      "title": "ФОРМИРОВАНИЕ МИКРОСТРУКТУРЫ И СВЕРХПЛАСТИЧНОСТЬ МАГНАЛИЕВ",
+      "authors": [
+        "А.А. Кищик",
+        "А.В. Михайловская",
+        "В.С. Левченко",
+        "В.К. Портной"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323016120081",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сверхпл"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869587315090091",
+      "title": "От наноматериалов – к наноиндустрии",
+      "authors": [
+        "О. В. Михайлов"
+      ],
+      "journal": "Вестник Российской академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869587315090091",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "наномат"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34077/rcsp2021-56",
+      "title": "Фотоэлектроника на основе коллоидных наноматериалов",
+      "authors": [
+        "В. С. Попов",
+        "В. П. Пономаренко",
+        "И. П. Абрамов"
+      ],
+      "journal": "ФОТОНИКА-2021 : ТЕЗИСЫ ДОКЛАДОВ РОССИЙСКОЙ КОНФЕРЕНЦИИ И ШКОЛЫ МОЛОДЫХ УЧЕНЫХ ПО АКТУАЛЬНЫМ ПРОБЛЕМАМ ПОЛУПРОВОДНИКОВОЙ ФОТОЭЛЕКТРОНИКИ",
+      "published": [
+        [
+          2021,
+          9,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.34077/rcsp2021-56",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "наномат"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

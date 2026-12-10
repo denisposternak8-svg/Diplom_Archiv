@@ -1,0 +1,155 @@
+{
+  "IDFE": "271",
+  "name": "Электромагнитное возбуждение звука в металлах",
+  "query": "Электромагнитное возбуждение звука в металлах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0367676520060241",
+      "title": "Электромагнитное возбуждение звука и оптоакустический эффект в магнитострикционных материалах",
+      "authors": [
+        "В. М. Сарнацкий",
+        "Ю. В. Судьенков"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676520060241",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возбужд",
+        "звука",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.20535/s0021347009070097",
+      "title": "Симметричное электромагнитное возбуждение конечного проводящего конуса азимутальной щелью",
+      "authors": [
+        "Оксана Богдановна Трищук",
+        "Дозислав Богданович Куриляк"
+      ],
+      "journal": "Известия высших учебных заведений. Радиоэлектроника",
+      "published": [
+        [
+          2009,
+          7,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.20535/s0021347009070097",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возбужд",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0320791919020011",
+      "title": "Ударное возбуждение звука при схлопывании створок полулунных клапанов сердца",
+      "authors": [
+        "В. Г. Андреев",
+        "В. В. Грамович",
+        "О. Н. Выборов",
+        "Т. В. Мартынюк",
+        "О. В. Родненков",
+        "О. В. Руденко"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0320791919020011",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возбужд",
+        "звука"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0017.193701e.0106",
+      "title": "В.К. Аркадьев Электромагнитные процессы в металлах, часть II, Электромагнитное поле",
+      "authors": [
+        "N. Nikitin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1937
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0017.193701e.0106",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металла",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0032816217010232",
+      "title": "Совмещение фотоэлектрической и лазерно-гетеродинной методик для измерения скоростей звука в ударно-сжатых металлах, \"Приборы и техника эксперимента\"",
+      "authors": [
+        "Е. А. Козлов",
+        "Д. Г. Панкратов",
+        "Д. П. Кучко",
+        "А. К. Якунин",
+        "А. Г. Попцов",
+        "М. А. Ральников"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032816217010232",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "металла"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

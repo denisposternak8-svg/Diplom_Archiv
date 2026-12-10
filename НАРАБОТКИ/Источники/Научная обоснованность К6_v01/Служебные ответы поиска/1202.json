@@ -1,0 +1,164 @@
+{
+  "IDFE": "1202",
+  "name": "Уменьшение затухания ультразвука в аморфных ферромагнетиках",
+  "query": "Уменьшение затухания ультразвука в аморфных ферромагнетиках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0869565216120094",
+      "title": "Анизотропные спектры затухания ультразвука в водных дисперсиях с ориентированными углеродными нанотрубками",
+      "authors": [
+        "В. В. Иванов",
+        "А. А. Лошкарев",
+        "В. С. Сухарев",
+        "А. Л. Карпович",
+        "А. А. Лизунова",
+        "М. Ф. Власова"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565216120094",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "затухан",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676513080322",
+      "title": "Поглощение ультразвука в древесине",
+      "authors": [
+        "В. В. Постников",
+        "Н. С. Камалова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513080322",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32523/2616-6836-2018-122-1-91-100",
+      "title": "Дислокационный механизм затухания люминесценции",
+      "authors": [
+        "А. Даулетбекова",
+        "В. Скуратов",
+        "И. Маника",
+        "Я. Маникс",
+        "Р. Забельс",
+        "Н. Кирилкин",
+        "А. Акилбеков",
+        "Ш. Гиниятова",
+        "М. Байжуманов",
+        "А. Сейтбаев",
+        "С. Кудайбергенова"
+      ],
+      "journal": "BULLETIN OF THE L.N. GUMILYOV EURASIAN NATIONAL UNIVERSITY. PHYSICS. ASTRONOMY SERIES",
+      "published": [
+        [
+          2022,
+          7,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.32523/2616-6836-2018-122-1-91-100",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://bulphysast.enu.kz/index.php/physast/article/download/101/68",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "затухан"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034641x25080127",
+      "title": "ОБ АПЕРИОДИЧЕСКОМ ЗАТУХАНИИ В ФЕРРОМАГНЕТИКАХ",
+      "authors": [
+        "S.K. Gotovko",
+        "V.I. Marcenko"
+      ],
+      "journal": "Журнал экспериментальной и теоретической физики / Journal of Experimental and Theoretical Physics",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034641x25080127",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "затухан",
+        "феррома"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0235711919030143",
+      "title": "УМЕНЬШЕНИЕ РАСХОДА МОТОРНОГО ТОПЛИВА ПРИЕМАМИ МЕХАНОХИМИИ",
+      "authors": [
+        "Ю. В. Воробьев",
+        "А. В. Дунаев"
+      ],
+      "journal": "Проблемы машиностроения и надежности машин",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0235711919030143",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "уменьше"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

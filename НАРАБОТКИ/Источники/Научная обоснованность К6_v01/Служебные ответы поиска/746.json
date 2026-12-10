@@ -1,0 +1,172 @@
+{
+  "IDFE": "746",
+  "name": "Ионно-фотонная эмиссия",
+  "query": "Ионно-фотонная эмиссия",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22184/1992-4178.2025.247.6.150.152",
+      "title": "ФОТОННАЯ ЭМИССИЯ – ИННОВАЦИОННЫЙ МЕТОД АНАЛИЗА ДЕФЕКТОВ В МИКРОЭЛЕКТРОНИКЕ",
+      "authors": [
+        "В. Плебанович",
+        "В. Светенкова",
+        "В. Гришкевич"
+      ],
+      "journal": "ELECTRONICS Science Technology Business",
+      "published": [
+        [
+          2025,
+          7,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1992-4178.2025.247.6.150.152",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "фотонна",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s1028096022030062",
+      "title": "Ионно-электронная эмиссия и эрозия поверхности наноструктурного никеля при высокодозном облучении ионами аргона с энергией 30 кэВ",
+      "authors": [
+        "А. М. Борисов",
+        "Е. С. Машкова",
+        "М. А. Овчинников",
+        "Р. Х. Хисамов",
+        "Р. Р. Мулюков"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s1028096022030062",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионно",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0025.194103i.0379",
+      "title": "Термоионная эмиссия",
+      "authors": [
+        "G.A. Tyagunov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1941
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0025.194103i.0379",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21122/1683-6065-2024-1-93-95",
+      "title": "Фотонная и нейтринная материя",
+      "authors": [
+        "V. Yu. Stetsenko"
+      ],
+      "journal": "Litiyo i Metallurgiya (FOUNDRY PRODUCTION AND METALLURGY)",
+      "published": [
+        [
+          2024,
+          4,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.21122/1683-6065-2024-1-93-95",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://lim.bntu.by/jour/article/viewFile/3655/3549",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                10
+              ]
+            ],
+            "date-time": "2024-04-10T00:00:00Z",
+            "timestamp": 1712707200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://lim.bntu.by/jour/about/editorialPolicies#openAccessPolicy"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "фотонна"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0016.193604d.0467",
+      "title": "Вторичная электронная эмиссия",
+      "authors": [
+        "N.S. Khlebnikov",
+        "V.V. Nalimov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193604d.0467",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

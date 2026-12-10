@@ -1,0 +1,209 @@
+{
+  "IDFE": "900",
+  "name": "Имплантация ионов килоэлектрон-вольтных энергий в твердоетело",
+  "query": "Имплантация ионов килоэлектрон-вольтных энергий в твердоетело",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.26583/vestnik.2025.5.8",
+      "title": "Полиэнергетическая имплантация ионов гелия в кремний",
+      "authors": [
+        "С. Г. Шемардов",
+        "А. В. Беклемишева",
+        "П. А. Александров",
+        "А. Л. Васильев",
+        "В. Н. Беклемишев"
+      ],
+      "journal": "Вестник НИЯУ МИФИ",
+      "published": [
+        [
+          2025,
+          10,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.26583/vestnik.2025.5.8",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://vestnikmephi.elpub.ru/jour/article/viewFile/451/375",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                10,
+                26
+              ]
+            ],
+            "date-time": "2025-10-26T00:00:00Z",
+            "timestamp": 1761436800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://vestnikmephi.elpub.ru/jour/about/editorialPolicies#openAccessPolicy"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "имплант",
+        "ионов"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26583/vestnik.2025.6.10",
+      "title": "Высокодозная имплантация ионов гелия малой энергией",
+      "authors": [
+        "С. Г. Шемардов",
+        "А. В. Беклемишева",
+        "П. А. Александров",
+        "А. Л. Васильев",
+        "В. Н. Беклемишев"
+      ],
+      "journal": "Вестник НИЯУ МИФИ",
+      "published": [
+        [
+          2025,
+          11,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.26583/vestnik.2025.6.10",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://vestnikmephi.elpub.ru/jour/article/viewFile/463/386",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                23
+              ]
+            ],
+            "date-time": "2025-11-23T00:00:00Z",
+            "timestamp": 1763856000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://vestnikmephi.elpub.ru/jour/about/editorialPolicies#openAccessPolicy"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "имплант",
+        "ионов"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2020.08.49648.9405",
+      "title": "Имплантация ионов кремния в сапфир: малые дозы",
+      "authors": [
+        "Н.Е. Белова",
+        "С.Г. Шемардов",
+        "С.С. Фанченко",
+        "Е.А. Головкова",
+        "О.А. Кондратьев"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2020.08.49648.9405",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "имплант",
+        "ионов"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352814060080",
+      "title": "Имплантация ионов дейтерия в композиционные структуры с вольфрамовым покрытием",
+      "authors": [
+        "В. В. Бобков",
+        "Р. И. Старовойтов",
+        "Л. П. Тищенко",
+        "Ю. И. Ковтуненко",
+        "Л. А. Гамаюнова"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования.",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352814060080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "имплант",
+        "ионов"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s036767651608010x",
+      "title": "Неравновесное уравнение состояния в столкновениях тяжелых ионов промежуточных энергий",
+      "authors": [
+        "А. Т. Дьяченко",
+        "И. А. Митропольский"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s036767651608010x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ионов",
+        "энергий"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

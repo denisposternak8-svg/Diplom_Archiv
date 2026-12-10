@@ -1,0 +1,168 @@
+{
+  "IDFE": "1035",
+  "name": "Коммутационные платы на композиционных алмазосодержащихматериалах",
+  "query": "Коммутационные платы на композиционных алмазосодержащихматериалах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.18334/et.7.8.110732",
+      "title": "Разработка политики заработной платы на предприятии",
+      "authors": [
+        "Т.А. Костенькова"
+      ],
+      "journal": "Russian Journal of Labor Economics",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.18334/et.7.8.110732",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "платы"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18334/rp.16.23.2131",
+      "title": "Формирование заработной  платы на рынке труда",
+      "authors": [
+        "Л.В. Лехтянская",
+        "Т.Г. Римская"
+      ],
+      "journal": "Russian Journal of Entrepreneurship",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.18334/rp.16.23.2131",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2015-01-01T00:00:00Z",
+            "timestamp": 1420070400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "платы"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17308/meps.2017.9/1772",
+      "title": "СОВРЕМЕННЫЕ ПРОБЛЕМЫ ФОРМИРОВАНИЯ ЗАРАБОТНОЙ ПЛАТЫ НА ПРОМЫШЛЕННЫХ ПРЕДПРИЯТИЯХ",
+      "authors": [
+        "Максим Александрович Еремеев",
+        "Игорь Михайлович Кублин",
+        "Алвард Альбертовна Зироян"
+      ],
+      "journal": "Современная экономика: проблемы и решения",
+      "published": [
+        [
+          2017,
+          10,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.17308/meps.2017.9/1772",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://meps.econ.vsu.ru/meps/article/download/1772/1719",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "платы"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1992-4178.2022.219.8.100.102",
+      "title": "БЕСКОНТАКТНЫЕ КОММУТАЦИОННЫЕ ИЗДЕЛИЯ НА ОСНОВЕ ПЬЕЗОТЕХНОЛОГИИ КОМПАНИИ RUICHI",
+      "authors": [
+        "В. Москалев"
+      ],
+      "journal": "ELECTRONICS: SCIENCE, TECHNOLOGY, BUSINESS",
+      "published": [
+        [
+          2022,
+          10,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1992-4178.2022.219.8.100.102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "коммута"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044185620030043",
+      "title": "Термическое поведение композиционных материалов на основе полистирола",
+      "authors": [
+        "О. В. Алексеева",
+        "А. В. Носков",
+        "С. С. Гусейнов"
+      ],
+      "journal": "Физикохимия поверхности и защита материалов",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044185620030043",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "компози"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "IDFE": "668",
+  "name": "Увeл-иe пpeдeлa тeкyчecти щeлoчнo-гaлoидныx мoнoкpиcтaллов впpoцecce низкoтeмп-oй cтyпeнчaтoй пoлзyчecти и обл-я ульт-ом",
+  "query": "Увeл-иe пpeдeлa тeкyчecти щeлoчнo-гaлoидныx мoнoкpиcтaллов впpoцecce низкoтeмп-oй cтyпeнчaтoй пoлзyчecти и обл-я ульт-ом",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.15421/011033",
+      "title": "Зоопланктон оз. Яхробольское (Ярославская обл.)",
+      "authors": [
+        "V. N. Stolbunova"
+      ],
+      "journal": "Biosystems Diversity",
+      "published": [
+        [
+          2010,
+          9,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.15421/011033",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ecology.dp.ua/index.php/ECO/article/download/138/136",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "обл"
+      ],
+      "title_overlap_ratio": 0.083,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0172-2190(94)90177-5",
+      "title": "БPA3илия пPOBOлиT мOлEPни3Aцию B Oй пATEнTнOйicy; инфOPмAции",
+      "authors": [
+        "P AннA"
+      ],
+      "journal": "World Patent Information",
+      "published": [
+        [
+          1994,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0172-2190(94)90177-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1994,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1994-09-01T00:00:00Z",
+            "timestamp": 778377600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21455/gpb2024.3-10",
+      "title": "РЕЗУЛЬТАТЫ ПАЛЕОСЕЙСМОЛОГИЧЕСКИХ ИССЛЕДОВАНИЙ В НАРЫНСКОЙ обл. КЫРГЫЗСТАНА",
+      "authors": [],
+      "journal": "ГEOФИЗИЧЕСКИЕ ПРОЦЕССЫ И БИОСФЕРА",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.21455/gpb2024.3-10",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "обл"
+      ],
+      "title_overlap_ratio": 0.083,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32782/1998-6475.2026.60.15",
+      "title": "СОЗОФІТИ ТА ОСЕЛИЩА УРОЧИЩА КАРАЧУНИ (ДНІПРОПЕТРОВСЬКА ОБЛ.)",
+      "authors": [
+        "Вікторія ТРОТНЕР"
+      ],
+      "journal": "Науковий вісник Ужгородського університету. Серія Біологія",
+      "published": [
+        [
+          2026,
+          5,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.32782/1998-6475.2026.60.15",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.uzhnu.uz.ua/index.php/biology/article/download/1732/1798",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                5,
+                29
+              ]
+            ],
+            "date-time": "2026-05-29T00:00:00Z",
+            "timestamp": 1780012800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "обл"
+      ],
+      "title_overlap_ratio": 0.083,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30965/22102396-05604012",
+      "title": "«Совет всея земли» при 1-ом Ополчении",
+      "authors": [
+        "D.V. Liseitsev"
+      ],
+      "journal": "Canadian-American Slavic Studies",
+      "published": [
+        [
+          2022,
+          11,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.30965/22102396-05604012",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

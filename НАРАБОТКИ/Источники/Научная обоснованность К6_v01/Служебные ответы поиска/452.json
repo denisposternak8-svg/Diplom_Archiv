@@ -1,0 +1,148 @@
+{
+  "IDFE": "452",
+  "name": "Эффект Померанчука.Уменьшение температуры смеси твердого и жидкого гелия при адиабатическом сжатии",
+  "query": "Эффект Померанчука.Уменьшение температуры смеси твердого и жидкого гелия при адиабатическом сжатии",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0044451019050109",
+      "title": "ЭФФЕКТ МЕТАЛЛИЗАЦИИ ПРИ СЖАТИИ ИНЕРТНЫХ ГАЗОВ",
+      "authors": [
+        "А. Л. ХОМКИН",
+        "А. С. ШУМИХИН"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044451019050109",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сжатии"
+      ],
+      "title_overlap_ratio": 0.111,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s2686740020060152",
+      "title": "ЭФФЕКТ КАЙЗЕРА ПРИ МНОГООСНОМ НЕПРОПОРЦИОНАЛЬНОМ СЖАТИИ ПЕСЧАНИКА",
+      "authors": [
+        "И. А. Пантелеев",
+        "В. А. Мубассарова",
+        "А. В. Зайцев",
+        "В. И. Карев",
+        "Ю. Ф. Коваленко",
+        "К. Б. Устинов",
+        "Н. И. Шевцов"
+      ],
+      "journal": "Доклады Российской академии наук. Физика, технические науки",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2686740020060152",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сжатии"
+      ],
+      "title_overlap_ratio": 0.111,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0009.192901f.0132",
+      "title": "Аггрегатные состояния жидкого гелия",
+      "authors": [
+        "V.H. Keezom"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1929
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0009.192901f.0132",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "гелия",
+        "жидкого"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0032180x15020033",
+      "title": "Устройство для учета твердого и жидкого стока при ливневой эрозии",
+      "authors": [
+        "Ю. В. Егоров",
+        "А. В. Бобков",
+        "Е. Н. Есафова",
+        "А. Д. Флёсс"
+      ],
+      "journal": "Почвоведение",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032180x15020033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "жидкого",
+        "твердог"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0026.194402b.0133",
+      "title": "О сверхтекучести жидкого гелия-II",
+      "authors": [
+        "P.L. Kapitza"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1944
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0026.194402b.0133",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "гелия",
+        "жидкого"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

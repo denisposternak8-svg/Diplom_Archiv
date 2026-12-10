@@ -1,0 +1,162 @@
+{
+  "IDFE": "40",
+  "name": "Зависимость электр.емкости плоского конденсатора от диэлектрической проницаемости диэлектрика,распол-го между пластинам",
+  "text": "Плоский конденсатор - это система из двух параллельных металлических пластин, расположенных на близком расстоянии одна от другой и заряженных соответственно положительно и отрицательно. Электрическая емкость такого конденсатора прямо пропорциональна диэлектрической проницаемости диэлектрика, расположенного между пластинами.",
+  "textInp": "Диэлектрическая проницаемость (величина безразмерная). Увеличение.",
+  "textObj": "Система двух параллельных металлических пластин с прослойкой из диэлектрика.",
+  "textOut": "Электрическая емкость (Ф). Увеличение.",
+  "query": "Зависимость электр.емкости плоского конденсатора от диэлектрической проницаемости диэлектрика,распол-го между пластинам",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.26456/pcascnn/2026.18.332",
+      "title": "Зависимость межфазной энергии граней молибдена на границе с органическими жидкостями от диэлектрической проницаемости",
+      "authors": [
+        "А.М. Апеков",
+        "И.Г. Шебзухова",
+        "Л.А. Хамукова"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2026,
+          11,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2026.18.332",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект",
+        "проница"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0002.192001z.0118",
+      "title": "Зависимость между диэлектрической постоянной и минимальным ионизирующим потенциалом газа",
+      "authors": [
+        "S.I. Vavilov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1920
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0002.192001z.0118",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект",
+        "между"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2218117220040094",
+      "title": "Зависимость транспортных свойств перфторированных сульфокатионитных мембран от ионообменной емкости",
+      "authors": [
+        "И. А. Прихно",
+        "Е. Ю. Сафронова",
+        "И. А. Стенина",
+        "П. А. Юрова",
+        "А. Б. Ярославцев"
+      ],
+      "journal": "Мембраны и Мембранные технологии",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2218117220040094",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "емкости"
+      ],
+      "title_overlap_ratio": 0.111,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565215320237",
+      "title": "Взаимосвязь зависимостей диэлектрической проницаемости и проводимости влажных горных пород от частоты",
+      "authors": [
+        "В. К. Сидоров",
+        "М. В. Тарантин",
+        "Н. Л. Бельтюков"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565215320237",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диэлект",
+        "проница"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1993-8578.2021.14.7s.884.885",
+      "title": "МЕТАМАТЕРИАЛ С ВЫСОКИМ ЗНАЧЕНИЕМ ДИЭЛЕКТРИЧЕСКОЙ ПРОНИЦАЕМОСТИ НА ОСНОВЕ ЦИЛИНДРОВ МЕЖДУ ПРОВОДЯЩИМИ СЛОЯМИ",
+      "authors": [
+        "М.Ю. Ларионов",
+        "А.С. Соболев"
+      ],
+      "journal": "Nanoindustry Russia",
+      "published": [
+        [
+          2021,
+          10,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-8578.2021.14.7s.884.885",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "диэлект",
+        "между",
+        "проница"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,149 @@
+{
+  "IDFE": "127",
+  "name": "Центробежная сила",
+  "query": "centrifugal force",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/0031-9120/9/2/114",
+      "title": "`Centrifugal' force",
+      "authors": [
+        "Mira Ofran"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1974,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/9/2/114",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "centrif",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9120/8/7/115",
+      "title": "Centrifugal force",
+      "authors": [
+        "M F Culpin"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1973,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/8/7/115",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "centrif",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9120/9/5/118",
+      "title": "Centrifugal force",
+      "authors": [
+        "G McClelland"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1974,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/9/5/118",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "centrif",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1991406",
+      "title": "Centrifugal Force",
+      "authors": [
+        "V. F. Lenzen"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1939,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1991406",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "centrif",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0031-9120/8/6/118",
+      "title": "Centrifugal force",
+      "authors": [
+        "Tom Petersen"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1973,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/8/6/118",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "centrif",
+        "force"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

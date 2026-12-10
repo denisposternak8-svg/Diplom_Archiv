@@ -1,0 +1,190 @@
+{
+  "IDFE": "50",
+  "name": "Эффект Фарадея",
+  "query": "Faraday effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.37547/supsci-ojpm-02-01-01",
+      "title": "FARADAY EFFECT",
+      "authors": [
+        "",
+        "M.Z. Sharipov",
+        "Z.Kh. Fayziyeva",
+        ""
+      ],
+      "journal": "Oriental Journal of Physics and Mathematics",
+      "published": [
+        [
+          2022,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.37547/supsci-ojpm-02-01-01",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "faraday"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3066824",
+      "title": "Faraday Effect",
+      "authors": [
+        "C. E. Waring"
+      ],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1950,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3066824",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/3/3/32/8282310/32_4_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "faraday"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1720961",
+      "title": "Faraday Effect Hysteresigraph",
+      "authors": [
+        "J. W. Beck"
+      ],
+      "journal": "Review of Scientific Instruments",
+      "published": [
+        [
+          1967,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1720961",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/rsi/article-pdf/38/8/1031/19204583/1031_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "faraday"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/200768a0",
+      "title": "Faraday Effect Ellipsometer",
+      "authors": [
+        "M. J. RICHARD"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1963,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1038/200768a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/200768a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/200768a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1963,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1963-11-01T00:00:00Z",
+            "timestamp": -194659200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "faraday"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1039/qr9692300552",
+      "title": "The Faraday effect",
+      "authors": [
+        "P. N. Schatz",
+        "A. J. McCaffery"
+      ],
+      "journal": "Quarterly Reviews, Chemical Society",
+      "published": [
+        [
+          1969
+        ]
+      ],
+      "url": "https://doi.org/10.1039/qr9692300552",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "faraday"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "IDFE": "395",
+  "name": "Влияние радиационного воздействия на электропроводностьполупроводников",
+  "query": "Влияние радиационного воздействия на электропроводностьполупроводников",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/jtf.2023.07.55744.72-23",
+      "title": "Влияние радиационного воздействия на магнитные свойства пленок ферромагнетик/IrMn с обменным сдвигом",
+      "authors": [
+        "Д.О. Кривулин",
+        "И.Ю. Пашенькин",
+        "Р.В. Горев",
+        "П.А. Юнин",
+        "M.В. Сапожников",
+        "А.В. Грунин",
+        "С.А. Захарова",
+        "В.Н. Леонтьев"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2023.07.55744.72-23",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс",
+        "радиаци"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37882/2500-3682.2020.04.13",
+      "title": "Влияние психологических характеристик объекта воздействия на эффективность воздействия",
+      "authors": [
+        "Владислав Викторович Латынов"
+      ],
+      "journal": "Познание",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.37882/2500-3682.2020.04.13",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "воздейс"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37882/2223-2982.2020.04.13",
+      "title": "Влияние психологических характеристик объекта воздействия на эффективность воздействия",
+      "authors": [
+        "Владислав Викторович Латынов"
+      ],
+      "journal": "Познание",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.37882/2223-2982.2020.04.13",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "воздейс"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51215/1999-3765-2024-124-42-48",
+      "title": "ВЛИЯНИЕ МИКРОВОЛНОВОГО ВОЗДЕЙСТВИЯ НА ВСХОЖЕСТЬ МИКРОЗЕЛЕНИ",
+      "authors": [
+        "М.Ю. Бузунова",
+        "А.И. Мартыненко"
+      ],
+      "journal": "Вестник ИрГСХА",
+      "published": [
+        [
+          2024,
+          12,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.51215/1999-3765-2024-124-42-48",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.2072-8921.2021.02.007",
+      "title": "ВЛИЯНИЕ УЛЬТРАЗВУКОВОГО ВОЗДЕЙСТВИЯ НА РАСТИТЕЛЬНОЕ СЫРЬЁ",
+      "authors": [
+        "К.Н. Нициевская",
+        "В.С. Нечаева"
+      ],
+      "journal": "Ползуновский вестник",
+      "published": [
+        [
+          2021,
+          6,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.2072-8921.2021.02.007",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "воздейс"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

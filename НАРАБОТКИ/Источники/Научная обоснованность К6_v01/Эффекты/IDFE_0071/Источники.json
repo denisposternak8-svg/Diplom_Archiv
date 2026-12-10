@@ -1,0 +1,232 @@
+{
+  "IDFE": "71",
+  "name": "Поглощение звука",
+  "text": "Явление необратимого перехода энергии звуковой волны в другие виды энергии и, в частности, в теплоту. В жидкостях поглощение звука в основном определяется вязкостью и зави сит от температуры и примесей; в газах поглощение зависит от давления. В твердом теле поглощение определяется крис таллическим состоянием вещества ( в монокристаллах поглоще ние, как правило, меньше, чем в поликристаллах), зависит от наличия дефектов (примеси, дислокации и др.), предваритель ной обработки материалов. В металлах, подвергнутых ковке, прокатке и т.п. поглощение звука зависит от амплитуды. Диэ лектрики поглощают звук хуже, чем металлы и полупроводники.",
+  "textInp": "Упругая (акустическая) волна. 1.Частота колебаний (Гц).От 0 до 10**9 Гц. 2.Интенсивность звука (Вт/м**2).",
+  "textObj": "Твердое тело,жидкость, газ, например, воздух, вода, стекло, сталь, ртуть, свинец и др.",
+  "textOut": "Упругая (акустическая) волна.Интенсивность звука (Вт/м**2). Уменьшение.",
+  "query": "sound absorption",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/s38311-017-0012-5",
+      "title": "Sound Absorption",
+      "authors": [
+        "Alexander Heintzel"
+      ],
+      "journal": "ATZ worldwide",
+      "published": [
+        [
+          2017,
+          2,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s38311-017-0012-5",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s38311-017-0012-5.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s38311-017-0012-5.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                2,
+                21
+              ]
+            ],
+            "date-time": "2017-02-21T00:00:00Z",
+            "timestamp": 1487635200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                2,
+                21
+              ]
+            ],
+            "date-time": "2017-02-21T00:00:00Z",
+            "timestamp": 1487635200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "absorpt",
+        "sound"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1121/1.1982724",
+      "title": "Absorption of Sound by Sound",
+      "authors": [
+        "Peter J. Westervelt"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          1973,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/1.1982724",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/asa/jasa/article-pdf/53/1_Supplement/384/18779611/384_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "absorpt",
+        "sound"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1121/1.380941",
+      "title": "Absorption of sound by sound",
+      "authors": [
+        "Peter J. Westervelt"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          1976,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/1.380941",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/asa/jasa/article-pdf/59/4/760/11563811/760_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "absorpt",
+        "sound"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1121/1.1915711",
+      "title": "Sound Absorption Coefficients",
+      "authors": [
+        "V. L. Chrisler"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          1934,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/1.1915711",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/asa/jasa/article-pdf/6/2/115/18723194/115_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "absorpt",
+        "sound"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1121/1.393753",
+      "title": "Sound absorption panel",
+      "authors": [
+        "Jerry M. Wolf",
+        "Wilbur D. Holben"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          1986,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/1.393753",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/asa/jasa/article-pdf/79/4/1196/11859443/1196_3_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "absorpt",
+        "sound"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

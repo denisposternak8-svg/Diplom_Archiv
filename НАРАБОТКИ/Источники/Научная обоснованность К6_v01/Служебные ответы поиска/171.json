@@ -1,0 +1,196 @@
+{
+  "IDFE": "171",
+  "name": "Физический маятник",
+  "query": "physical pendulum",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/bf00843558",
+      "title": "The physical pendulum",
+      "authors": [
+        "N. A. Lisenkov"
+      ],
+      "journal": "Soviet Physics Journal",
+      "published": [
+        [
+          1967,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00843558",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00843558.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1967,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1967-05-01T00:00:00Z",
+            "timestamp": -84326400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pendulu"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1696591",
+      "title": "Versatile Physical Pendulum",
+      "authors": [
+        "Paul Gluck"
+      ],
+      "journal": "The Physics Teacher",
+      "published": [
+        [
+          2004,
+          3,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1696591",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/42/4/226/9850944/226_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "pendulu"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.2340196",
+      "title": "The physical pendulum",
+      "authors": [
+        "Mario Iona"
+      ],
+      "journal": "The Physics Teacher",
+      "published": [
+        [
+          1979,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.2340196",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/17/4/224/11510063/224_2_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "pendulu"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1970251",
+      "title": "Inexpensive Physical Pendulum Experiment",
+      "authors": [
+        "Hans Weltin"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1964,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1970251",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/32/4/267/11468329/267_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "pendulu"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.2339735",
+      "title": "Simple or physical pendulum",
+      "authors": [
+        "Mario Iona"
+      ],
+      "journal": "The Physics Teacher",
+      "published": [
+        [
+          1977,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.2339735",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/15/8/453/11711980/453_3_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "pendulu"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

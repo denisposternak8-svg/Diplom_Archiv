@@ -1,0 +1,145 @@
+{
+  "IDFE": "830",
+  "name": "Явление магнитогирации в кристаллах",
+  "text": "Магнитогирация (M) - возникновение (или изменение) опти-Н\nческой активности кристалла под действием внешнего или спон-Н\nтанно возникающего магнитного поля наряду с эффектом ФарадеяН\n(ЭФ) за счет пространственной дисперсии. M обусловлена изме-Н\nнением кристаллической структуры и определяемого ею тензораН\nгирации. По величине M составляет порядка 1% от величиныН\nЭФ. M отличается от ЭФ по симметрии,в частности, M не меняетН\nзнака при инверсии волнового вектора. Это позволяет отделитьН\nM от ЭФ, проводя измерения угла поворота плоскости поляри-Н\nзации света в магнитном поле заданного направления и величи-Н\nны при двух противоположных направлениях волнового вектора.Н\nМагнитогирация возможна только в ацентричных кристаллах.",
+  "textInp": "Вход1. Электромагнитное излучение. Видимое (свет). ЛазерноеДлина волны (м).Вход2. Магнитное поле. Hапряженность магнитного поля (А/м).Увеличение.",
+  "textObj": "Hецентросимметричные (пьезоэлектрические, кроме классаН\n432) кристаллы, например, LiJO3, CdS, сегнетоэлектрическиеН\nтвердые растворы на основе Pb5GeO11 и др.",
+  "textOut": "Электромагнитное излучение. Видимое (свет). Лазерное.Угол поворота плоскости поляризации (град). Увеличение.",
+  "query": "Явление магнитогирации в кристаллах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-05-2023-205",
+      "title": "Афоризм как лингвистическое явление",
+      "authors": [
+        "Э.С Комикова .,",
+        "Ж.Н. Сарангаева"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-05-2023-205",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0062.195707h.0377",
+      "title": "Дислокации в кристаллах",
+      "authors": [
+        "V.L. Indenbom"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0062.195707h.0377",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кристал"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7498/aps.18.670",
+      "title": "НЕИЗОХРОННОЕ ЯВЛЕНИЕ В ИЗОХРОННОМ ЦИКЛОТРОНЕ",
+      "authors": [
+        "方守贤,魏开煜"
+      ],
+      "journal": "Acta Physica Sinica",
+      "published": [
+        [
+          1962
+        ]
+      ],
+      "url": "https://doi.org/10.7498/aps.18.670",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33876/2687-119x/2023-32/3-13",
+      "title": "Русский патриотизм как историческое явление",
+      "authors": [
+        "Олег Викторович Кириченко"
+      ],
+      "journal": "Традиции и современность",
+      "published": [
+        [
+          2023,
+          5,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.33876/2687-119x/2023-32/3-13",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

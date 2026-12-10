@@ -1,0 +1,157 @@
+{
+  "IDFE": "1069",
+  "name": "Упрочнение горных пород путем нагнетания в них упрочняющихрастворов при остатическом нарастании давления",
+  "query": "Упрочнение горных пород путем нагнетания в них упрочняющихрастворов при остатическом нарастании давления",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0044451020040045",
+      "title": "ОСОБЕННОСТИ РАБОТЫ ПЬЕЗОЭЛЕКТРИЧЕСКИХ ДАТЧИКОВ ПРИ ЛИНЕЙНОМ НАРАСТАНИИ ДАВЛЕНИЯ",
+      "authors": [
+        "М. В. АНТИПОВ",
+        "И. В. ЮРТОВ",
+        "А. А. УТЕНКОВ",
+        "А. В. ФЕДОСЕЕВ",
+        "В. А. ОГОРОДНИКОВ",
+        "А. Л. МИХАЙЛОВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044451020040045",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени",
+        "нараста"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s036767651303040x",
+      "title": "Дезинтеграция образцов горных пород в условиях высокого импульсного давления",
+      "authors": [
+        "С. Д. Викторов",
+        "А. Н. Кочанов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s036767651303040x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "давлени",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s036767651506040x",
+      "title": "Развитие микротрещин при динамическом разрушении горных пород",
+      "authors": [
+        "С. Д. Викторов",
+        "А. Н. Кочанов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s036767651506040x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26642/ten-2020-2(86)-150-161",
+      "title": "О синергетике поведения горных пород в условиях горного и пластового давления",
+      "authors": [
+        "Юрій Іванович Войтенко",
+        "Віктор Георгійович Кравець",
+        "Валентин Вацлавович Коробійчук"
+      ],
+      "journal": "Технічна інженерія",
+      "published": [
+        [
+          2020,
+          12,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.26642/ten-2020-2(86)-150-161",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "давлени",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2022.32.83.002",
+      "title": "ОБ ОЦЕНКЕ ГРАНУЛОМЕТРИЧЕСКОГО СОСТАВА ПРИ ДИНАМИЧЕСКОМ РАЗРУШЕНИИ ГОРНЫХ ПОРОД",
+      "authors": [
+        "Р.З. Камалян",
+        "С.Р. Камалян",
+        "Н.С. Нестерова"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2022,
+          9,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2022.32.83.002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

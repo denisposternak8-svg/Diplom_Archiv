@@ -1,0 +1,147 @@
+{
+  "IDFE": "216",
+  "name": "Влияние нагрева на остаточное электрическое сопротивлениеоблученных металлов",
+  "query": "Влияние нагрева на остаточное электрическое сопротивлениеоблученных металлов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0040364420040080",
+      "title": "Влияние температуры нагрева на электрическое сопротивление пиролитического графита",
+      "authors": [
+        "А. В. Костановский",
+        "М. Г. Зеодинов",
+        "М. Е. Костановская",
+        "А. А. Пронкин"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364420040080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "нагрева",
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-07-2023-309",
+      "title": "Влияние фторопластов на удельное электрическое сопротивление газодиффузионных слоев",
+      "authors": [
+        "В.В. Марценюк"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-07-2023-309",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25680/s19948603.2022.128.22",
+      "title": "ВЛИЯНИЕ СЕРЫ НА ФИТОТОКСИЧНОСТЬ ТЯЖЕЛЫХ МЕТАЛЛОВ",
+      "authors": [
+        "Баранов А.П.",
+        "Ладан С.С."
+      ],
+      "journal": "Плодородие",
+      "published": [
+        [
+          2022,
+          11,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.25680/s19948603.2022.128.22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "металло"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26117/2079-6641-2021-37-4-84-91",
+      "title": "Влияние фрактальной структуры на электрическое поле в грозовых облаках",
+      "authors": [
+        "T.S. Kumykov"
+      ],
+      "journal": "Вестник КРАУНЦ. Физико-математические науки",
+      "published": [
+        [
+          2021,
+          12,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.26117/2079-6641-2021-37-4-84-91",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "электри"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676514080328",
+      "title": "Влияние щелочных металлов на поверхностную энергию плутония",
+      "authors": [
+        "И. Г. Шебзухова",
+        "Л. П. Арефьева"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514080328",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металло"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "IDFE": "487",
+  "name": "Квантовый эффект Холла",
+  "query": "quantum Hall effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1023/a:1026650221429",
+      "title": "Quantum Hall Effect",
+      "authors": [
+        "A. Jellal"
+      ],
+      "journal": "International Journal of Theoretical Physics",
+      "published": [
+        [
+          1998,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1023/a:1026650221429",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1023/A:1026650221429.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1023/A:1026650221429.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1998,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1998-08-01T00:00:00Z",
+            "timestamp": 901929600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1998,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1998-08-01T00:00:00Z",
+            "timestamp": 901929600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hall",
+        "quantum"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/5yxp-djy9",
+      "title": "Electric Hall Effect and Quantum Electric Hall Effect",
+      "authors": [
+        "Chaoxi Cui",
+        "Run-Wu Zhang",
+        "Yuhui Qiu",
+        "Yilin Han",
+        "Zhi-Ming Yu",
+        "Yugui Yao"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          2025,
+          9,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1103/5yxp-djy9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                8
+              ]
+            ],
+            "date-time": "2025-09-08T00:00:00Z",
+            "timestamp": 1757289600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hall",
+        "quantum"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevd.43.1428",
+      "title": "Relativistic quantum Hall effect",
+      "authors": [
+        "Adriaan M. J. Schakel"
+      ],
+      "journal": "Physical Review D",
+      "published": [
+        [
+          1991,
+          2,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevd.43.1428",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1991,
+                2,
+                15
+              ]
+            ],
+            "date-time": "1991-02-15T00:00:00Z",
+            "timestamp": 666576000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hall",
+        "quantum"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0378-4363(83)90623-x",
+      "title": "The quantum hall effect",
+      "authors": [
+        "Klaus v. Klitzing",
+        "Günther Ebert"
+      ],
+      "journal": "Physica B+C",
+      "published": [
+        [
+          1983,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0378-4363(83)90623-x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1983,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1983-03-01T00:00:00Z",
+            "timestamp": 415324800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hall",
+        "quantum"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1051/epn/19821304002",
+      "title": "The Quantum Hall Effect",
+      "authors": [
+        "K. von Klitzing"
+      ],
+      "journal": "Europhysics News",
+      "published": [
+        [
+          1982
+        ]
+      ],
+      "url": "https://doi.org/10.1051/epn/19821304002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "hall",
+        "quantum"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

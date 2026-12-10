@@ -1,0 +1,173 @@
+{
+  "IDFE": "31",
+  "name": "Ионизация газа под действием сильного электрического поля",
+  "query": "gas ionization electric field",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1063/1.1706136",
+      "title": "Ionization Growth in a Gas with a Constant Electric Field",
+      "authors": [
+        "E. Gerjuoy",
+        "G. W. Stuart"
+      ],
+      "journal": "The Physics of Fluids",
+      "published": [
+        [
+          1960,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1706136",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/pfl/article-pdf/3/6/1008/12280710/1008_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "gas",
+        "ionizat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0039-6028(75)90192-2",
+      "title": "Field ionization of gas mixtures",
+      "authors": [
+        "Klaus D. Rendulic"
+      ],
+      "journal": "Surface Science",
+      "published": [
+        [
+          1975,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0039-6028(75)90192-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1975-02-01T00:00:00Z",
+            "timestamp": 160444800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "gas",
+        "ionizat"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1142/s0217984917503195",
+      "title": "Optimal selection of photo-ionization and electric field ionization",
+      "authors": [
+        "Xiao-Qiu Qi",
+        "Chang-Jian Dai",
+        "Zhen-Xiang Zhong"
+      ],
+      "journal": "Modern Physics Letters B",
+      "published": [
+        [
+          2017,
+          12,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1142/s0217984917503195",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "ionizat"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3788/aos201535.0602004",
+      "title": "Electric Field Ionization of Lithium Atom",
+      "authors": [
+        "马学伟 Ma Xuewei",
+        "马小东 Ma Xiaodong",
+        "戴长建 Dai Changjian"
+      ],
+      "journal": "Acta Optica Sinica",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.3788/aos201535.0602004",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ionizat"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0953-8984/4/4/014",
+      "title": "Field ionization distribution curves and the local electric field",
+      "authors": [
+        "C M Castro de Castilho"
+      ],
+      "journal": "Journal of Physics: Condensed Matter",
+      "published": [
+        [
+          1992,
+          1,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0953-8984/4/4/014",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ionizat"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

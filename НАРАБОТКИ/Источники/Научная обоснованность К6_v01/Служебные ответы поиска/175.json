@@ -1,0 +1,146 @@
+{
+  "IDFE": "175",
+  "name": "Зависимость напряжения на конденсаторе от его электроемкости",
+  "query": "Зависимость напряжения на конденсаторе от его электроемкости",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22184/2070-8963.2019.81.4.52.58",
+      "title": "Двухканальный ШИМ на ЛЭ с сохранением заряда на времязадающем конденсаторе от действия пилообразного напряжения",
+      "authors": [
+        "В. Горячев",
+        "А. Чуприн"
+      ],
+      "journal": "LAST MILE Russia",
+      "published": [
+        [
+          2019,
+          6,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.22184/2070-8963.2019.81.4.52.58",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "конденс",
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s036767652105015x",
+      "title": "Зависимость временных параметров кремниевых детекторов от напряжения смещения",
+      "authors": [
+        "М. В. Мордовской",
+        "В. В. Мицук",
+        "И. В. Суркова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s036767652105015x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s207956291604014x",
+      "title": "Зависимость энергетического разрешения полусферического полупроводникового детектора от напряжения смещения",
+      "authors": [
+        "В. В. Самедов"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s207956291604014x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352813050132",
+      "title": "Зависимость величины порогового напряжения порообразования фосфида индия от состава электролита",
+      "authors": [
+        "Я. А. Сычикова",
+        "В. В. Кидалов",
+        "Г. А. Сукач"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования.",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352813050132",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "напряже",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2019.01.46999.8897",
+      "title": "Фотоанодирование n-Si в присутствии перекиси водорода: зависимость от напряжения",
+      "authors": [
+        "Г.В. Ли",
+        "Е.В. Астрова",
+        "А.И. Лихачев"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2019.01.46999.8897",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "напряже"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

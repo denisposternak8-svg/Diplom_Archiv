@@ -1,0 +1,149 @@
+{
+  "IDFE": "733",
+  "name": "Химический лазер",
+  "query": "Химический лазер",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s003281622106001x",
+      "title": "ЭФФЕКТИВНЫЙ ИМПУЛЬСНО-ПЕРИОДИЧЕСКИЙ ХИМИЧЕСКИЙ HF(DF)-ЛАЗЕР",
+      "authors": [
+        "В. Я. Агроскин",
+        "Б. Г. Бравый",
+        "Г. К. Васильев",
+        "В. И. Гурьев",
+        "С. А. Каштанов",
+        "Е. Ф. Макаров",
+        "С. А. Сотниченко",
+        "Ю. А. Чернышев"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s003281622106001x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазер",
+        "химичес"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2018.02.45418.2275",
+      "title": "Электроразрядный химический HF-лазер --- высококогерентный источник для ИК-голографии. Перспективы практического применения",
+      "authors": [
+        "О.Г. Федотов",
+        "В.М. Фомин"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2018.02.45418.2275",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазер",
+        "химичес"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0098.196908n.0745",
+      "title": "Лазер",
+      "authors": [],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1969
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0098.196908n.0745",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазер"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0106.197204i.0723",
+      "title": "Лазер на окиси углерода",
+      "authors": [
+        "G.B. Bubyakin",
+        "Aleksandr V. Eletskii",
+        "V.F. Papulovskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1972
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0106.197204i.0723",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "лазер"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36684/143-1-2024-32-34",
+      "title": "ХИМИЧЕСКИЙ СОСТАВ СЛЮНЫ",
+      "authors": [
+        "Л.М. Гельмурзаева",
+        "Р.А. Хадаева",
+        "Ф.Р. Мусаева"
+      ],
+      "journal": "Региональная антиконференция «Студент. Наука. Регион»",
+      "published": [
+        [
+          2024,
+          10,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.36684/143-1-2024-32-34",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "химичес"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

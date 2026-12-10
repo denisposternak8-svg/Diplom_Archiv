@@ -1,0 +1,235 @@
+{
+  "IDFE": "1068",
+  "name": "Упрочнение горных пород упрочняющим раствором (с корректированием состава и режима инъектирования раствора)",
+  "query": "Упрочнение горных пород упрочняющим раствором (с корректированием состава и режима инъектирования раствора)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25558/vostnii.2022.32.83.002",
+      "title": "ОБ ОЦЕНКЕ ГРАНУЛОМЕТРИЧЕСКОГО СОСТАВА ПРИ ДИНАМИЧЕСКОМ РАЗРУШЕНИИ ГОРНЫХ ПОРОД",
+      "authors": [
+        "Р.З. Камалян",
+        "С.Р. Камалян",
+        "Н.С. Нестерова"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2022,
+          9,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2022.32.83.002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "состава"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.59251/2181-1296.v1.1252.982",
+      "title": "ОПРЕДЕЛЕНИЕ СОСТАВА РАСТВОРА СШИТОГО ПОЛИЭЛЕКТРОЛИТА, НАХОДЯЩЕГОСЯ В РАВНОВЕСИИ БИНАРНЫМ РАСТВОРОМ НИЗКОМОЛЕКУЛЯРНОГО ЭЛЕКТРОЛИТА",
+      "authors": [
+        "",
+        "Т р о б о в   Х Т",
+        "Т о к м а ч е в   М Г",
+        "Ф е р а п о н т о в   Н Б",
+        "Т у р с у н о в а   Г Х"
+      ],
+      "journal": "2022-yil, 3-son (133/1) ANIQ FANLAR SERIYASI",
+      "published": [
+        [
+          2021,
+          2,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.59251/2181-1296.v1.1252.982",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "раствор",
+        "состава"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01644381",
+      "title": "НЕКОТОРЫЕ СВЯЗЫ ЭЛЕКТРИЧЕСКИХ ПАРАМЕТРоВ ГОРНЫХ ПОРоД И ИХ ХИМИЧЕСКОГО СОСТАВА",
+      "authors": [
+        "Marcela Laštovičková",
+        "Karel Svoboda"
+      ],
+      "journal": "Studia Geophysica et Geodaetica",
+      "published": [
+        [
+          1986,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01644381",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/BF01644381.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/BF01644381.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1986,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1986-06-01T00:00:00Z",
+            "timestamp": 517968000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1986,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1986-06-01T00:00:00Z",
+            "timestamp": 517968000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "состава"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48076/2413-9890.2018-98-06",
+      "title": "ВОЛОКНИСТАЯ ИЗОЛЯЦИЯ ИЗ ГОРНЫХ ПОРОД БАЗАЛЬТОПОДОБНОГО СОСТАВА КАК ЭФФЕКТИВНЫЙ СПОСОБ СОХРАНЕНИЯ ЭНЕРГИИ",
+      "authors": [
+        "Юрий Чувашов",
+        "Ирина Дидук",
+        "Ольга Ященко",
+        "Сергей Тимчишин",
+        "Тарас Медведев"
+      ],
+      "journal": "Будівельні матеріали та вироби",
+      "published": [
+        [
+          2018,
+          7,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.48076/2413-9890.2018-98-06",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.building-journal.com.ua/index.php/bmap/article/download/bmap-98-06/89",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                7,
+                31
+              ]
+            ],
+            "date-time": "2018-07-31T00:00:00Z",
+            "timestamp": 1532995200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "состава"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2079562918050111",
+      "title": "Оптимизация конфигураций биологической защиты установки по анализу элементного состава горных пород средствами Geant4",
+      "authors": [
+        "В. А. Идалов",
+        "Е. Э. Лупарь",
+        "Е. Б. Клопиков",
+        "П. В. Пономарева"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2079562918050111",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горных",
+        "пород",
+        "состава"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

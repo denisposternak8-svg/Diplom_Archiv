@@ -1,0 +1,300 @@
+{
+  "IDFE": "25",
+  "name": "Нагревание тел",
+  "text": "Изменение температуры тела под действием тепловой энергии, подведенной к телу или отведенной от него. Изменение температуры пропорционально количеству теплоты и определяется удельной теплоемкостью тела.",
+  "textInp": "Поток тепла. Количество теплоты (Дж).",
+  "textObj": "Твердое тело, жидкость, газ.",
+  "textOut": "Температура (К). Изменение.",
+  "query": "heat transfer heating",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1109/ee.1961.6433339",
+      "title": "Heat transfer aspects of electric heating",
+      "authors": [
+        "B. Rolsma"
+      ],
+      "journal": "Electrical Engineering",
+      "published": [
+        [
+          1961,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1109/ee.1961.6433339",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1961,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1961-07-01T00:00:00Z",
+            "timestamp": -268358400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1961,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1961-07-01T00:00:00Z",
+            "timestamp": -268358400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1961,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1961-07-01T00:00:00Z",
+            "timestamp": -268358400000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "heat",
+        "heating",
+        "transfe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0262-1762(20)30311-4",
+      "title": "Heating jacket ensures uniform heat transfer",
+      "authors": [],
+      "journal": "World Pumps",
+      "published": [
+        [
+          2020,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0262-1762(20)30311-4",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2020-12-01T00:00:00Z",
+            "timestamp": 1606780800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "heat",
+        "heating",
+        "transfe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/tai.1961.6371713",
+      "title": "Heat transfer aspects of electric heating",
+      "authors": [
+        "B. Rolsma"
+      ],
+      "journal": "Transactions of the American Institute of Electrical Engineers, Part II: Applications and Industry",
+      "published": [
+        [
+          1961,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1109/tai.1961.6371713",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1961,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1961-03-01T00:00:00Z",
+            "timestamp": -278899200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1961,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1961-03-01T00:00:00Z",
+            "timestamp": -278899200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1961,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1961-03-01T00:00:00Z",
+            "timestamp": -278899200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "heat",
+        "heating",
+        "transfe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf00616579",
+      "title": "Surface heat transfer from self-heating hotspots",
+      "authors": [
+        "H. -J. Schulze",
+        "K. Keck"
+      ],
+      "journal": "Applied Physics A Solids and Surfaces",
+      "published": [
+        [
+          1984,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00616579",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00616579.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1984,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1984-08-01T00:00:00Z",
+            "timestamp": 460166400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "heat",
+        "heating",
+        "transfe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/07373937.2012.696570",
+      "title": "Modeling the Heat Transfer during Log Heating",
+      "authors": [
+        "Jianxiong Lu",
+        "Jiali Jiang",
+        "Yiqiang Wu",
+        "Xianjun Li"
+      ],
+      "journal": "Drying Technology",
+      "published": [
+        [
+          2012,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1080/07373937.2012.696570",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "heat",
+        "heating",
+        "transfe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

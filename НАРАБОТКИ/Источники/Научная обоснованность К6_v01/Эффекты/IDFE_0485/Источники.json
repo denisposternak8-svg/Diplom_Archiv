@@ -1,0 +1,155 @@
+{
+  "IDFE": "485",
+  "name": "Возбуждение электронных плазменных волн электрическим полем",
+  "text": "Если плазму поместить в переменное электрическое поле, изменяющееся с частотой 10-10**3 МГц, то в плазме возникают продольные электронные волны.Электрическое поле приводит к смещению электронов относительно неподвижного ионного фона, возникающее при этом электростатическое поле возвращает электроны в первоначальное положение, которое они проходят по инерции.Возникают колебания, которые из-за теплового движения электронов распространяются в плазме.Частота волн совпадает с частотой колебаний электрического поля.",
+  "textInp": "Электрическое поле.Однородное.Переменное.Частота (с**-1). Увеличение от 10**6 до 10**9 с**-1.",
+  "textObj": "Классическая идеальная газовая плазма.Однородная.В ограни ченной области пространства.",
+  "textOut": "Электронные плазменные волны.Плоские.Продольные.Частота (с**-1).Увеличение от 10**6 до 10**9 с**-1.",
+  "query": "Возбуждение электронных плазменных волн электрическим полем",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0053.195405h.0141",
+      "title": "Возбуждение тяжёлых ядер электрическим полем протонов малой энергии",
+      "authors": [
+        "A.V. A.V."
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1954
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0053.195405h.0141",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возбужд",
+        "полем",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0027.194502c.0199",
+      "title": "Вырывание электронов электрическим полем",
+      "authors": [
+        "P.I. Lukirskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1945
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0027.194502c.0199",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полем",
+        "электри",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292117030064",
+      "title": "Возбуждение плазменных волн нелинейными токами, возникающими под воздействием импульса высокочастотного излучения, \"Физика плазмы\"",
+      "authors": [
+        "В. Е. Гришков",
+        "С. А. Урюпин"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292117030064",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "возбужд",
+        "волн",
+        "плазмен"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0065.195808d.0665",
+      "title": "Интерференция электронных волн",
+      "authors": [
+        "V.I. Milyutin"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1958
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0065.195808d.0665",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.59251/2181-1296.v5.1292.864",
+      "title": "ИОНИЗАЦИЯ ВЫСОКОВОЗБУЖДЁННЫХ АТОМОВ ЭЛЕКТРИЧЕСКИМ ПОЛЕМ",
+      "authors": [
+        "",
+        "Н Б Эшкабилов",
+        "Ш Р Хайдаров"
+      ],
+      "journal": "2022-yil, 3-son (133/1) ANIQ FANLAR SERIYASI",
+      "published": [
+        [
+          2021,
+          6,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.59251/2181-1296.v5.1292.864",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "полем",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

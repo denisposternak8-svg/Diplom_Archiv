@@ -1,0 +1,248 @@
+{
+  "IDFE": "36",
+  "name": "Зависимость силы сопротивления от скорости тела, движущегосяв вязкой среде (формула Стокса)",
+  "query": "Stokes law drag",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1115/1.2125974",
+      "title": "Stokes Mechanism of Drag Reduction",
+      "authors": [
+        "Promode R. Bandyopadhyay"
+      ],
+      "journal": "Journal of Applied Mechanics",
+      "published": [
+        [
+          2005,
+          9,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.1115/1.2125974",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://asmedigitalcollection.asme.org/appliedmechanics/article-pdf/73/3/483/5474409/483_1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "drag",
+        "stokes"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2514/1.30962",
+      "title": "Correction Method for Particle Velocimetry Data Based on the Stokes Drag Law",
+      "authors": [
+        "Shunsuke Koike",
+        "Hidemi Takahashi",
+        "Koichi Tanaka",
+        "Mitsutomo Hirota",
+        "Kenichi Takita",
+        "Goro Masuya"
+      ],
+      "journal": "AIAA Journal",
+      "published": [
+        [
+          2007,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.2514/1.30962",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "drag",
+        "stokes"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.aml.2007.12.015",
+      "title": "Drag minimization for Stokes flow",
+      "authors": [
+        "Zhiming Gao",
+        "Yichen Ma"
+      ],
+      "journal": "Applied Mathematics Letters",
+      "published": [
+        [
+          2008,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.aml.2007.12.015",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2008-11-01T00:00:00Z",
+            "timestamp": 1225497600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2008-11-01T00:00:00Z",
+            "timestamp": 1225497600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                8,
+                22
+              ]
+            ],
+            "date-time": "2013-08-22T00:00:00Z",
+            "timestamp": 1377129600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 1755,
+          "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "drag",
+        "stokes"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0020-7225(89)90016-5",
+      "title": "Drag minimization in stokes flow",
+      "authors": [
+        "H. Taşeli",
+        "M. Demiralp",
+        "K. Kafali"
+      ],
+      "journal": "International Journal of Engineering Science",
+      "published": [
+        [
+          1989,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0020-7225(89)90016-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1989,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1989-01-01T00:00:00Z",
+            "timestamp": 599616000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "drag",
+        "stokes"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.75.232",
+      "title": "Stokes Drag at the Molecular Level",
+      "authors": [
+        "Maxim Vergeles",
+        "Pawel Keblinski",
+        "Joel Koplik",
+        "Jayanth R. Banavar"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          1995,
+          7,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.75.232",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1995,
+                7,
+                10
+              ]
+            ],
+            "date-time": "1995-07-10T00:00:00Z",
+            "timestamp": 805334400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "drag",
+        "stokes"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

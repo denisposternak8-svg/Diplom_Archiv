@@ -1,0 +1,171 @@
+{
+  "IDFE": "1073",
+  "name": "Предотвращение выбросов угля и газа увлажнением и виброобработкой",
+  "query": "Предотвращение выбросов угля и газа увлажнением и виброобработкой",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25558/vostnii.2023.49.88.006",
+      "title": "ПРОГРАММНОЕ ОБЕСПЕЧЕНИЕ РАСЧЕТА ВЫБРОСОВ МЕТАНА И УГЛЕКИСЛОГО ГАЗА ПРИ ДОБЫЧЕ УГЛЯ",
+      "authors": [
+        "О.В. Тайлаков",
+        "А.В. Чернецкая",
+        "А.А. Тайлаков",
+        "Д.С. Михалев",
+        "А.В. Черкасов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2023,
+          12,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2023.49.88.006",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выбросо",
+        "газа",
+        "угля"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2020.2.17",
+      "title": "ПРЕДОТВРАЩЕНИЕ ВЫБРОСОВ ПОРОДЫ И ГАЗА ПРИ ПРОХОДКЕ ПОДГОТОВИТЕЛЬНЫХ ВЫРАБОТОК В ДОЛОМИТОВЫХ ПОРОДАХ НА БОЛЬШИХ ГЛУБИНАХ",
+      "authors": [
+        "С.С. Андрейко"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2020.2.17",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выбросо",
+        "газа",
+        "предотв"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34755/irok.2021.72.46.037",
+      "title": "Налоговое стимулирование сокращения выбросов углекислого газа автотранспортом",
+      "authors": [
+        "В.В. Коростелева",
+        "Дж.Дж. Магарамов"
+      ],
+      "journal": "Актуальные вопросы современной экономики",
+      "published": [
+        [
+          2021,
+          6,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.34755/irok.2021.72.46.037",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выбросо",
+        "газа"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26726/1812-7096-2023-6-92-99",
+      "title": "МОДЕЛИ СНИЖЕНИЯ ВЫБРОСОВ УГЛЕКИСЛОГО ГАЗА В РОССИИ",
+      "authors": [
+        "Ольга Юрьевна Худякова",
+        "Марина Федоровна Ткаченко"
+      ],
+      "journal": "Региональные проблемы преобразования экономики",
+      "published": [
+        [
+          2023,
+          11,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.26726/1812-7096-2023-6-92-99",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.rppe.ru/new/index.php/rppe/article/download/2228/2057",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выбросо",
+        "газа"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52684/2312-3702-2024-52-2-44-49",
+      "title": "ТЕХНОЛОГИИ СОКРАЩЕНИЯ ВЫБРОСОВ УГЛЕКИСЛОГО ГАЗА\r\nВ АРХИТЕКТУРЕ ЭКОНЕБОСКРЕБОВ",
+      "authors": [
+        "Andrey Aleksandrovich Pershonkov",
+        "Mariya Vitalyevna Barabash"
+      ],
+      "journal": "Engineering and Construction Bulletin of the Caspian Region",
+      "published": [
+        [
+          2025,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.52684/2312-3702-2024-52-2-44-49",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://xn--80aai1dk.xn--p1ai/journal/wp-content/uploads/2025/07/isvp_2_52_2025_44-49.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выбросо",
+        "газа"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

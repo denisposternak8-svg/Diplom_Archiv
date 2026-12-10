@@ -1,0 +1,44 @@
+{
+  "kind": "Synthetic code diagnostics, not model quality measurements",
+  "collision": {
+    "first": "D=повышение | G=эффективность [двигатель] | H=-",
+    "second": "D=повышение | G=эффективность [турбина] | H=-",
+    "same_key": true,
+    "key": "повышение|эффективность|"
+  },
+  "weak_match_and_missing": [
+    {
+      "patent_idx": 0,
+      "title": "Synthetic weak match",
+      "date": "",
+      "abstract": "",
+      "technical_function": "",
+      "dgh_raw": "D: разделение | G: жидкость | H: -",
+      "avg_trend": 1.0,
+      "n_dghs": 1,
+      "details": [
+        {
+          "dgh_full": "D=разделение | G=жидкость | H=-",
+          "dgh_key": "разделение|жидкость|",
+          "status": "weak_match",
+          "best_match": "повышение|эффективность|",
+          "best_match_dgh": "D=повышение | G=эффективность [двигатель] | H=-",
+          "best_sim": 0.2,
+          "trend_score": 2,
+          "trend_norm": 1.0
+        }
+      ]
+    },
+    {
+      "patent_idx": 1,
+      "title": "Synthetic missing extraction",
+      "date": "",
+      "abstract": "",
+      "technical_function": "",
+      "dgh_raw": "",
+      "avg_trend": 0.0,
+      "n_dghs": 0,
+      "details": []
+    }
+  ]
+}

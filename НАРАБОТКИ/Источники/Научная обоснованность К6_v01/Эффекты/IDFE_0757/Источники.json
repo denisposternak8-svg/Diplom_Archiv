@@ -1,0 +1,142 @@
+{
+  "IDFE": "757",
+  "name": "Закон фильтрации Дарси",
+  "text": "Под воздействием гравитационного поля и при соответствующем угле гидравлического уклона грунта в гидротехническом сооружении наблюдается явление ламинарной фильтрации (просачивания) жидкости в естественных условиях грунта. Скорость фильтрации определяется законом Дарси, т.е. пропорциональна коэффициенту фильтрации (характеристика структуры грунта) и углу гидравлического уклона грунта. Hапример, для распространенного глинисто-песчанного грунта при уклоне 0.01 скорость фильтрации составит около 3.5*10**-7 м/с.",
+  "textInp": "Вход 1. Гравитационное поле. Постоянное. Однородное. Напря женность гравитационного поля (Н/кг).Вход 2. Плоский угол (рад). Угол гидравлического уклона грунта. Увеличение.",
+  "textObj": "Жидкость (вода, нефть) и пористое тело (грунт) определенной формы.",
+  "textOut": "Скорость фильтрации (м/с). Увеличение.",
+  "query": "Закон фильтрации Дарси",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.4213/kvant20210505",
+      "title": "Закон Архимеда и закон сохранения энергии",
+      "authors": [
+        "Sergei Vladimirovich Dvoryaninov"
+      ],
+      "journal": "Квант; Kvant",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.4213/kvant20210505",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51889/2959-5894.2024.86.2.003",
+      "title": "ОБЗОР МОДЕЛИ СТОКСА-ДАРСИ",
+      "authors": [],
+      "journal": "BULLETIN Series of Physics &amp; Mathematical Sciences",
+      "published": [
+        [
+          2024,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.51889/2959-5894.2024.86.2.003",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "дарси"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0058.195601a.0003",
+      "title": "Закон Вавилова",
+      "authors": [
+        "B.I. Stepanov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1956
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0058.195601a.0003",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32837/npnuola.v12i0.218",
+      "title": "ФІНАНСОВИЙ ЗАКОН",
+      "authors": [
+        "О. О. Дмитрик"
+      ],
+      "journal": "Наукові праці Національного університету “Одеська юридична академія”",
+      "published": [
+        [
+          2019,
+          5,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.32837/npnuola.v12i0.218",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://npnuola.onua.edu.ua/index.php/1234/article/download/218/217",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14357/20790279180408",
+      "title": "ЗАКОН ЖИЗНЕСТОЙКОСТИ ЛОКАЛЬНЫХ ЦИВИЛИЗАЦИЙ",
+      "authors": [],
+      "journal": "Труды Института системного анализа Российской академии наук",
+      "published": [
+        [
+          2018,
+          12,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.14357/20790279180408",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [],
+      "title_overlap_ratio": 0.0,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

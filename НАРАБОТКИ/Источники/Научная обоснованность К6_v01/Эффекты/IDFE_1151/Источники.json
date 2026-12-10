@@ -1,0 +1,211 @@
+{
+  "IDFE": "1151",
+  "name": "Интенсификация процесса подземного выщелачивания путем циклического воздействия импульсов сжатого воздуха высокого дав-я",
+  "text": "При орошении отбитой горной массы полезного ископаемого выщелачивающими растворами и откачки продуктивных растворов, с целью повышения безопасности работ по интенсификации процесса выщелачивания перемещение трещинных заполнителей и разрушение глинистых пленок в массиве отбитого полезного ископроизводят путем циклического воздействия на указанный массив импульсами сжатого воздуха высокого давления.Эти импульсы формируются пневмоимпульсными устройствами,при этом цикл подачи сжатого воздуха в массив осуществляется последовательно,начиная с нижней части камеры,вверх и обратно,с продолжением орошения в течение всего цикла.",
+  "textInp": "Вход1. Поток вещества. Жидкость - выщелачивающий раствор. Объемный расход (м**3/с).Вход2. Поток вещества. Газ (сжатый воздух). Циклические им пульсы. 1. Давление (Па). Высокое. 2. Энергия (Дж).",
+  "textObj": "Скальные руды.",
+  "textOut": "Скорость выщелачивания. Увеличение.",
+  "query": "Интенсификация процесса подземного выщелачивания путем циклического воздействия импульсов сжатого воздуха высокого дав-я",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22227/1997-0935.2012.10.191-198",
+      "title": "ИНТЕНСИФИКАЦИЯ ПРОЦЕССА ПОМОЛА МИНЕРАЛЬНЫХ \nПОРОШКОВ ПУТЕМ ВВЕДЕНИЯ ДОБАВОК",
+      "authors": [
+        "E. V. Korolev",
+        "R. V. Tarasov",
+        "L. V. Makarova",
+        "A. B. Satyukov"
+      ],
+      "journal": "Vestnik MGSU",
+      "published": [
+        [
+          2012,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.22227/1997-0935.2012.10.191-198",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "интенси",
+        "процесс",
+        "путем"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.62132/ijdt.v8i2.260",
+      "title": "Математическая модель и численный алгоритм исследования гидродинамического процесса подземного выщелачивания",
+      "authors": [
+        "Н. Равшанов",
+        "Л. Усмонов",
+        "Н.М. Курбонов"
+      ],
+      "journal": "Международный Журнал Теоретических и Прикладных Вопросов Цифровых Технологий",
+      "published": [
+        [
+          2025,
+          7,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.62132/ijdt.v8i2.260",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ijdt.uz/index.php/ijdt/article/download/260/179",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                25
+              ]
+            ],
+            "date-time": "2025-07-25T00:00:00Z",
+            "timestamp": 1753401600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "выщелач",
+        "подземн",
+        "процесс"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18799/24131830/2018/11/208",
+      "title": "ИНТЕНСИФИКАЦИЯ ПРОЦЕССА ЭМУЛЬГИРОВАНИЯ В УСЛОВИЯХ ОДНОВРЕМЕННОГО ВОЗДЕЙСТВИЯ ПРЯМЫХ И ОТРАЖЕННЫХ УЛЬТРАЗВУКОВЫХ КОЛЕБАНИЙ",
+      "authors": [
+        "Афанасенко Виталий Геннадьевич (Vitaly G. Afanasenko)",
+        "Кузеев Искандер Рустемович (Iskander R. Kuzeev)",
+        "Ковшова Юлия Сергеевна (Yuliya S. Kovshova)",
+        "Кулаков Петр Алексеевич (Petr A. Kulakov)"
+      ],
+      "journal": "Izvestiya Tomskogo Politekhnicheskogo Universiteta Inziniring Georesursov",
+      "published": [
+        [
+          2019,
+          4,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.18799/24131830/2018/11/208",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya.tpu.ru/archive/article/download/208/87",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс",
+        "интенси",
+        "процесс"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32743/26870142.2021.45.221.319049",
+      "title": "ОСОБЕННОСТИ НИТРАТНОЙ ДЕСОРБЦИИ УРАНА ИЗ РАСТВОРОВ ПОДЗЕМНОГО ВЫЩЕЛАЧИВАНИЯ",
+      "authors": [
+        "Ильхом Убайдуллаевич Халимов",
+        "Нурхан Маратович Каримов",
+        "Фирдавс Шерзод угли Абдуганиев",
+        "Бибисора Аззамовна Икромова"
+      ],
+      "journal": "Internauka",
+      "published": [
+        [
+          2021,
+          12,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.32743/26870142.2021.45.221.319049",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "выщелач",
+        "подземн"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18799/24131830/2021/6/3246",
+      "title": "ЭКСПЕРИМЕНТАЛЬНОЕ ИССЛЕДОВАНИЕ КАЧЕСТВА ДРОБЛЕНИЯ РУД ДЛЯ ПОДЗЕМНОГО ВЫЩЕЛАЧИВАНИЯ",
+      "authors": [
+        "Владимир Иванович Голик",
+        "Юрий Иванович Разоренов",
+        "Виталий Иванович Комащенко",
+        "Ольга Германовна Бурдзиева"
+      ],
+      "journal": "Izvestiya Tomskogo Politekhnicheskogo Universiteta Inziniring Georesursov",
+      "published": [
+        [
+          2021,
+          6,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.18799/24131830/2021/6/3246",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya.tpu.ru/archive/article/download/3246/2495",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выщелач",
+        "подземн"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

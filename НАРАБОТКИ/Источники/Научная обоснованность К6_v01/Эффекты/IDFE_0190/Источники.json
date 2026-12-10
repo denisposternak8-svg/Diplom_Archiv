@@ -1,0 +1,314 @@
+{
+  "IDFE": "190",
+  "name": "Крутильный маятник",
+  "text": "Крутильный маятник представляет собой упругий стержень, закрепленный одним концом и имеющий массивный диск на другом. Период колебаний маятника зависит от его момента инерции и жесткости материала, испытывающего деформацию кручения. При увеличении момента инерции период колебаний маятника увеличивается, а при увеличении жесткости - уменьшается. В машинах крутильные колебания отдельных элементов упругие систем являются нежелательными.",
+  "textInp": "Момент инерции маятника (кг*м**2). Увеличение.",
+  "textObj": "Твердое тело.",
+  "textOut": "Период колебаний крутильного маятника (c). Увеличение.",
+  "query": "torsion pendulum",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0142-9418(90)90025-9",
+      "title": "Digital torsion pendulum",
+      "authors": [
+        "I.R. Fahmy",
+        "M.S. Abdul-Wahab",
+        "R.J. Shalash"
+      ],
+      "journal": "Polymer Testing",
+      "published": [
+        [
+          1990
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0142-9418(90)90025-9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1990,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1990-01-01T00:00:00Z",
+            "timestamp": 631152000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1990,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1990-01-01T00:00:00Z",
+            "timestamp": 631152000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                10,
+                13
+              ]
+            ],
+            "date-time": "2020-10-13T00:00:00Z",
+            "timestamp": 1602547200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 11243,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pendulu",
+        "torsion"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.5254/1.3547303",
+      "title": "Torsion Resilience Pendulum",
+      "authors": [
+        "V. Zerbini"
+      ],
+      "journal": "Rubber Chemistry and Technology",
+      "published": [
+        [
+          1970,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.5254/1.3547303",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://meridian.allenpress.com/rct/article-pdf/43/5/1005/1940570/1_3547303.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "pendulu",
+        "torsion"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/1361-6404/ab4c42",
+      "title": "Stroboscopic torsion pendulum",
+      "authors": [
+        "Massimo Bassan",
+        "Luciano Di Fiore",
+        "Aniello Grado",
+        "Yury Minenkov",
+        "Enzo Reali",
+        "Giuseppe Pucacco"
+      ],
+      "journal": "European Journal of Physics",
+      "published": [
+        [
+          2019,
+          12,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1361-6404/ab4c42",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6404/ab4c42/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6404/ab4c42/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6404/ab4c42/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6404/ab4c42/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6404/ab4c42/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6404/ab4c42/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6404/ab4c42/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6404/ab4c42/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                2
+              ]
+            ],
+            "date-time": "2019-12-02T00:00:00Z",
+            "timestamp": 1575244800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://publishingsupport.iopscience.iop.org/iop-standard/v1"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                2
+              ]
+            ],
+            "date-time": "2019-12-02T00:00:00Z",
+            "timestamp": 1575244800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "pendulu",
+        "torsion"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.physleta.2013.04.017",
+      "title": "Torsion pendulum revisited",
+      "authors": [
+        "Massimo Bassan",
+        "Fabrizio De Marchi",
+        "Lorenzo Marconi",
+        "Giuseppe Pucacco",
+        "Ruggero Stanga",
+        "Massimo Visco"
+      ],
+      "journal": "Physics Letters A",
+      "published": [
+        [
+          2013,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.physleta.2013.04.017",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "pendulu",
+        "torsion"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1718813",
+      "title": "Torsion Pendulum Photometer",
+      "authors": [
+        "M. Stimler",
+        "Z. I. Slawsky",
+        "R. E. Grantham"
+      ],
+      "journal": "Review of Scientific Instruments",
+      "published": [
+        [
+          1964,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1718813",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/rsi/article-pdf/35/3/311/19242978/311_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "pendulu",
+        "torsion"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T02"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

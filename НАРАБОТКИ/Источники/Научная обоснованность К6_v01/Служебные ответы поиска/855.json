@@ -1,0 +1,39 @@
+{
+  "IDFE": "855",
+  "name": "Hизкочастотный магнитоакустический резоанс",
+  "query": "Hизкочастотный магнитоакустический резоанс",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2018.06.45771.16880",
+      "title": "Магнитоакустический генератор хаотических колебаний c задержкой и бистабильностью",
+      "authors": [
+        "А.Н. Литвиненко",
+        "С.В. Гришин",
+        "Ю.П. Шараевский",
+        "В.В. Тихонов",
+        "С.А. Никитов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.06.45771.16880",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнито"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

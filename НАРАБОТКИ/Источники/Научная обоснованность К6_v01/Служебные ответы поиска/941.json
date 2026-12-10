@@ -1,0 +1,163 @@
+{
+  "IDFE": "941",
+  "name": "Зависимость коэффициента вторичной электронной эмиссии оттолщины пористого слоя диэлектрика",
+  "query": "Зависимость коэффициента вторичной электронной эмиссии оттолщины пористого слоя диэлектрика",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0207352815090127",
+      "title": "Взаимосвязь вторичной электронной эмиссии с параметрами электронной структуры атомов мишени",
+      "authors": [
+        "И. А. Подчерняева",
+        "В. М. Панашенко",
+        "А. Д. Верхотуров",
+        "Я. А. Востриков"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352815090127",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вторичн",
+        "электро",
+        "эмиссии"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s003281621502010x",
+      "title": "Устройство и методика определения эффективного коэффициента вторичной эмиссии",
+      "authors": [
+        "И. В. Лопатин",
+        "С. С. Ковальский",
+        "Н. Н. Коваль",
+        "Ю. Х. Ахмадеев"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s003281621502010x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вторичн",
+        "коэффиц",
+        "эмиссии"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0022.193905g.0105",
+      "title": "Совещание по вопросам вторичной электронной эмиссии и фотоэффекта",
+      "authors": [
+        "N.S. Khlebnikov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1939
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0022.193905g.0105",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вторичн",
+        "электро",
+        "эмиссии"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0032816213030208",
+      "title": "Камера вторичной электронной эмиссии для измерения интенсивности медленно выведенных пучков",
+      "authors": [
+        "В. Н. Асанов",
+        "В. Н. Гришин",
+        "Н. С. Иванова",
+        "А. А. Копырин",
+        "А. В. Кошелев",
+        "А. В. Ларионов",
+        "А. Ф. Лукьянцев",
+        "С. В. Маконин",
+        "А. А. Матюшин",
+        "В. П. Милюткин",
+        "В. С. Селезнев",
+        "М. А. Слепцов",
+        "А. Ю. Сотников",
+        "А. Н. Сытин"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032816213030208",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вторичн",
+        "электро",
+        "эмиссии"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0032816222060039",
+      "title": "ЭФФЕКТ НАСЫЩЕНИЯ КОЭФФИЦИЕНТА ВТОРИЧНОЙ ЭМИССИИ В УМНОЖИТЕЛЯХ НА ОСНОВЕ МИКРОКАНАЛЬНЫХ ПЛАСТИН",
+      "authors": [],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2022,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0032816222060039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вторичн",
+        "коэффиц",
+        "эмиссии"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

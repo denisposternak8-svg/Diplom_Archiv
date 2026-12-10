@@ -1,0 +1,191 @@
+{
+  "IDFE": "930",
+  "name": "Детектирование газов с помощью поверхностных акустическихволн (2)",
+  "query": "Детектирование газов с помощью поверхностных акустическихволн (2)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0045.195111m.0477",
+      "title": "Исследование поверхностных слоев с помощью счётчика",
+      "authors": [
+        "V. Bredel'"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1951,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0045.195111m.0477",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поверхн",
+        "помощью"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2021.16.51323.18840",
+      "title": "Детектирование терагерцевых электромагнитных волн с помощью проводящих антиферромагнетиков",
+      "authors": [
+        "А.Р. Сафин",
+        "Е.Е. Козлова",
+        "Д.В. Калябин",
+        "С.А. Никитов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2021.16.51323.18840",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "детекти",
+        "помощью"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22141/2309-8147.5.1.2017.172578",
+      "title": "ЭФФЕКТИВНОСТЬ ЛЕЧЕНИЯ ПОВЕРХНОСТНЫХ ГЕРПЕТИЧЕСКИХ КЕРАТИТОВ С ПОМОЩЬЮ АЛЛОФЕРОНА",
+      "authors": [
+        "P. A. Bezditko",
+        "D. A. Zubkova"
+      ],
+      "journal": "Archive of Ukrainian Ophthalmology",
+      "published": [
+        [
+          2017,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.22141/2309-8147.5.1.2017.172578",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2017-02-01T00:00:00Z",
+            "timestamp": 1485907200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "поверхн",
+        "помощью"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf03156675",
+      "title": "Исследование адсорпции газов вольфрамового острия с помощью автоэлектронного микроскопа",
+      "authors": [
+        "П. Робоз"
+      ],
+      "journal": "Acta Physica Academiae Scientiarum Hungaricae",
+      "published": [
+        [
+          1962,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf03156675",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF03156675.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1962,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1962-06-01T00:00:00Z",
+            "timestamp": -239414400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "газов",
+        "помощью"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0040363617090028",
+      "title": "Исследование и оптимизация глубины утилизации тепла дымовых газов в поверхностных теплообменниках",
+      "authors": [
+        "В. В. Беспалов",
+        "В. И. Беспалов",
+        "Д. В. Мельников"
+      ],
+      "journal": "Теплоэнергетика",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040363617090028",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "газов",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "IDFE": "535",
+  "name": "Акустический ядерный магнитный резонанс (АЯМР)",
+  "query": "Акустический ядерный магнитный резонанс (АЯМР)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0083.196406d.0299",
+      "title": "Ядерный магнитный резонанс",
+      "authors": [
+        "R. Richards"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1964
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0083.196406d.0299",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323014110059",
+      "title": "Ядерный магнитный резонанс в манганитах",
+      "authors": [
+        "К. Н. Михалев",
+        "З. Н. Волкова",
+        "А. П. Геращенко"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014110059",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0177.200710c.1107",
+      "title": "Ядерный магнитный резонанс в конденсированных средах",
+      "authors": [
+        "А.Г. Лундин",
+        "В.Е. Зорин"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          2007
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0177.200710c.1107",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323014030115",
+      "title": "Ядерный магнитный резонанс в магнетиках со спиральной структурой",
+      "authors": [
+        "А. П. Танкеев",
+        "М. А. Борич",
+        "В. В. Смагин"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014030115",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0869587322090110",
+      "title": "ЯДЕРНЫЙ МАГНИТНЫЙ РЕЗОНАНС В ИРКУТСКОМ ИНСТИТУТЕ ХИМИИ СО РАН",
+      "authors": [],
+      "journal": "Вестник Российской академии наук",
+      "published": [
+        [
+          2022,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0869587322090110",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

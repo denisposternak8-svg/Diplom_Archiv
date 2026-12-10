@@ -1,0 +1,173 @@
+{
+  "IDFE": "655",
+  "name": "Сжимаемость вещества",
+  "text": "Сжимаемость вещества - уменьшение объема тела V при воздействии на него всестороннего давления P. Сжимаемость характеризуется изотермическим коэффициентом сжимаемости X: X=-V**-1*(dV/dP). Для упругих тел коэффициент сжимаемости обратен модулю всестороннего сжатия К: X=К**-1. Обычно для газов X порядка 10**-5 м**2/H; для жидкостей порядка 10**-9 м**2/ (для воды 5*10**-10); для твердых тел около 10**-11 м**2/ (медь 7*10**-12).",
+  "textInp": "Силовое (механическое) воздействие. Однородное. Давление(Па). Увеличение.",
+  "textObj": "Газ, жидкость, твердое тело.",
+  "textOut": "Относительное изменение объема (безразмерная величина). Увеличение.",
+  "query": "Сжимаемость вещества",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0013.193301h.0153",
+      "title": "Строение вещества",
+      "authors": [
+        "E.V. Shpol'skii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1933
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0013.193301h.0153",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "веществ"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2021.07.51036.044",
+      "title": "Сжимаемость и электронные свойства цианидов металлов",
+      "authors": [
+        "Д.В. Корабельников",
+        "И.А. Федоров",
+        "Ю.Н. Журавлев"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.07.51036.044",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сжимаем"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.59316/j.edpl.2019.9.16",
+      "title": "Пектиновые вещества",
+      "authors": [
+        "Ткачева Наталья"
+      ],
+      "journal": "Журнал здорового питания и диетологии",
+      "published": [
+        [
+          2019,
+          7,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.59316/j.edpl.2019.9.16",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journal.edaplus.info/index.php/journal/article/download/612/1341",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                7,
+                9
+              ]
+            ],
+            "date-time": "2019-07-09T00:00:00Z",
+            "timestamp": 1562630400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "веществ"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.58351/2949-2041.2024.11.6.006",
+      "title": "СУЩНОСТЬ «ЖИВОГО ВЕЩЕСТВА»",
+      "authors": [
+        "В.А. Карпин"
+      ],
+      "journal": "Вектор научной мысли",
+      "published": [
+        [
+          2024,
+          7,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.58351/2949-2041.2024.11.6.006",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "веществ"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0004629919040054",
+      "title": "Звезда из вакуумноподобного вещества",
+      "authors": [
+        "И. Д. Новиков",
+        "Д. И. Новиков"
+      ],
+      "journal": "Астрономический журнал",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0004629919040054",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "веществ"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

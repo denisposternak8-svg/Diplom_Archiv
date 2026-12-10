@@ -1,0 +1,101 @@
+{
+  "IDFE": "289",
+  "name": "Криолюминесценция",
+  "query": "cryoluminescence",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/physrev.165.901",
+      "title": "Cryoluminescence of ZnS Phosphors",
+      "authors": [
+        "Paulina Jaszczyn-Kopec",
+        "Hartmut Kallmann",
+        "Bernard Kramer"
+      ],
+      "journal": "Physical Review",
+      "published": [
+        [
+          1968,
+          1,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrev.165.901",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                1,
+                15
+              ]
+            ],
+            "date-time": "1968-01-15T00:00:00Z",
+            "timestamp": -61948800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "cryolum"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-2313(73)90026-4",
+      "title": "The thermoluminescence (TL), phosphorescence and cryoluminescence of n-type hexagonal (6H) SiC crystals",
+      "authors": [
+        "A. Halperin",
+        "Eliam Zacks",
+        "E. Silberg"
+      ],
+      "journal": "Journal of Luminescence",
+      "published": [
+        [
+          1973,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-2313(73)90026-4",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1973-06-01T00:00:00Z",
+            "timestamp": 107740800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "cryolum"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "IDFE": "519",
+  "name": "Звукокапиллярный эффект (открытие 109)",
+  "text": "Если в сосуд с жидкостью опустить капилляр и подейство вать на нее ультразвуком так, чтобы кавитационная область находилась непосредственно под капилляром, то жидкость в капилляре поднимается в несколько раз выше по сравнению с обычным капиллярным поднятием. Высота подъема жидкости за висит от интенсивности и частоты ультразвука, от вязкости жидкости и сил трения на границе капилляр-жидкость.",
+  "textInp": "Упругие (акустические) волны.Ультразвук.Частота колебаний (Гц).Интенсивность звука (Вт/м**2).",
+  "textObj": "Жидкость в капилляре.",
+  "textOut": "Изменение высоты столба жидкости в капилляре (м).",
+  "query": "Звукокапиллярный эффект (открытие 109)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0096.196812d.0697",
+      "title": "Открытие деления ядер",
+      "authors": [
+        "O. Frish",
+        "Dzh Uiler"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1968
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0096.196812d.0697",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "открыти"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0093.196709f.0151",
+      "title": "Открытие спина электрона",
+      "authors": [
+        "S. Gaudsmit"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1967,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0093.196709f.0151",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "открыти"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0063.195712i.0825",
+      "title": "Открытие элемента № 102",
+      "authors": [],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0063.195712i.0825",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "открыти"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0026365613030087",
+      "title": "Открытие памятника С.Н. Виноградскому",
+      "authors": [
+        "Н. Н. Колотилова"
+      ],
+      "journal": "Микробиология",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0026365613030087",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "открыти"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0125.197806b.0227",
+      "title": "Открытие J-частицы (Личные впечатления)",
+      "authors": [
+        "S. Ting"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1978
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0125.197806b.0227",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "открыти"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

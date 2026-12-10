@@ -1,0 +1,167 @@
+{
+  "IDFE": "917",
+  "name": "Явление генерации токовых состояний в металлах (2)",
+  "text": "В чистых образцах металла, облучаемых радиоволной, про-Н\nисходит генерация токовых состояний. Возникают выпрямленныйН\nток и индуцированный магнитный момент, которые обладают гис-Н\nтерезисной зависимостью от величины внешнего постоянногоН\nмагнитного поля. Явление обусловлено периодическим появле-Н\nнием групп заряженных частиц с большой подвижностью, сфор-Н\nмированных сильным знакопеременным магнитным полем. Обнару-Н\nжение токовых состояний означает, что, вопреки существовав-Н\nшей ранее точке зрения, проводники с большой длиной свобод-Н\nного пробега под действием радиоизлучения могут приобретатьН\nмагнитный момент даже в отсутствии внешнего магнитного поля.Н\nПри приложении небольшого постоянного магнитного поля,колли-Н\nнеарного вектору магнитного поля радиоволны, изменяется иН\nвыпрямленный ток.",
+  "textInp": "Вход1. Электромагнитное излучение. Радиоволна. Круговая(циклическая) частота (с^-1).Вход2. Магнитное поле. Постоянное. Параллельно границеметалла и коллинеарное вектору магнитного поля радиоволны.Hапряженность магнитного поля (А/м).",
+  "textObj": "Чистые металлы, например, висмут, олово, медь, вольфрам,кад-Н\nмий и др. при низких (гелиевых: 1,2-4,2 К) температурах.",
+  "textOut": "Электрический ток. Постоянный. Замкнутый. Сила тока (А).",
+  "query": "Явление генерации токовых состояний в металлах (2)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0178.200802a.0113",
+      "title": "Интенсивные ионные пучки для генерации экстремальных состояний вещества",
+      "authors": [
+        "Владимир Е. Фортов",
+        "Д. Хоффманн",
+        "Б.Ю. Шарков"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          2008
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0178.200802a.0113",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "генерац",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044451019030076",
+      "title": "К ПРОБЛЕМЕ ГЕНЕРАЦИИ И РАСПОЗНАВАНИЯ СОЛИТОННЫХ СОСТОЯНИЙ ВОЛОКОННО-ОПТИЧЕСКИМИ МЕТОДАМИ",
+      "authors": [
+        "А.И. КОНЮХОВ",
+        "Е.В. ЩУРКИН",
+        "Л.А. МЕЛЬНИКОВ",
+        "А.А. СЫСОЛЯТИН",
+        "К.С. ГОЧЕЛАШВИЛИ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044451019030076",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "генерац",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034576625090057",
+      "title": "Метод прямой генерации многомерных бифотонных состояний с поляризационно-частотной квантовой запутанностью",
+      "authors": [
+        "M. A. Smirnov",
+        "A. M. Smirnova",
+        "O. A. Ermisev",
+        "K. S. Mel&apos;nik",
+        "S. A. Moiseev"
+      ],
+      "journal": "Письма в Журнал экспериментальной и теоретической физики / JETP Letters (Journal of Experimental and Theoretical Physics Letters)",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034576625090057",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "генерац",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023420624060066",
+      "title": "Роль ускоренных электронных потоков в генерации интенсивных токовых структур и неидеальных электрических полей во внешней области плазменного слоя",
+      "authors": [
+        "М. В. Леоненко",
+        "Е. Е. Григоренко",
+        "Л. М. Зелёный"
+      ],
+      "journal": "Kosmičeskie issledovaniâ",
+      "published": [
+        [
+          2024,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023420624060066",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0023-4206/article/viewFile/275967/254944",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "генерац",
+        "токовых"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

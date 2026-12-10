@@ -1,0 +1,194 @@
+{
+  "IDFE": "396",
+  "name": "Влияние температуры на электрическое сопротивление облученного диэлектрика",
+  "query": "Влияние температуры на электрическое сопротивление облученного диэлектрика",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0040364420040080",
+      "title": "Влияние температуры нагрева на электрическое сопротивление пиролитического графита",
+      "authors": [
+        "А. В. Костановский",
+        "М. Г. Зеодинов",
+        "М. Е. Костановская",
+        "А. А. Пронкин"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0040364420040080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти",
+        "темпера",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-07-2023-309",
+      "title": "Влияние фторопластов на удельное электрическое сопротивление газодиффузионных слоев",
+      "authors": [
+        "В.В. Марценюк"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-07-2023-309",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30906/mitom.2023.2.3-12",
+      "title": "Влияние скорости и температуры горячей деформации на сопротивление деформированию дуплексной нержавеющей стали",
+      "authors": [
+        "Чжичао Ли",
+        "У Цзин",
+        "Ли Цяньнань",
+        "ЛИ Синьцзин",
+        "Хэ Ляньфан",
+        "Ли Хуэйпин",
+        "Цай Чжихуэй"
+      ],
+      "journal": "Металловедение и термическая обработка металлов",
+      "published": [
+        [
+          2023,
+          2,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.30906/mitom.2023.2.3-12",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://mitom.folium.ru/index.php/mitom/article/viewFile/1155/643",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30906/mitom.2023.6.8-15",
+      "title": "Влияние температуры чистовой прокатки при ТМО низкоуглеродистых высокопрочных трубных сталей на текстуру и сопротивление разрушению",
+      "authors": [
+        "Д. А. Пумпянский",
+        "И. Ю. Пышминцев",
+        "М. Л. Лобанов",
+        "С. Г. Чикалов",
+        "Н. В. Урцев",
+        "С. В. Денисов",
+        "В. Н. Урцев"
+      ],
+      "journal": "Металловедение и термическая обработка металлов",
+      "published": [
+        [
+          2023,
+          7,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.30906/mitom.2023.6.8-15",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://mitom.folium.ru/index.php/mitom/article/viewFile/1314/698",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.70413/ejar-v02-i11-s1190",
+      "title": "Влияние температуры на характеристики кремния",
+      "authors": [
+        "Жахонгир Зиёитдинов",
+        "Назирахон Таджибаева",
+        "Улугбек Каримбердиев"
+      ],
+      "journal": "Eurasian Journal of Academic Research",
+      "published": [
+        [
+          2022,
+          10,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.70413/ejar-v02-i11-s1190",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                10,
+                31
+              ]
+            ],
+            "date-time": "2022-10-31T00:00:00Z",
+            "timestamp": 1667174400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

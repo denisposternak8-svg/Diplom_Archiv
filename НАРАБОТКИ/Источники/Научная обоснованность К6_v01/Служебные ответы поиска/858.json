@@ -1,0 +1,154 @@
+{
+  "IDFE": "858",
+  "name": "Явление электромагнитного излучения при соударении твердыхтел",
+  "query": "Явление электромагнитного излучения при соударении твердыхтел",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0869565214350114",
+      "title": "Генерация монохроматического электромагнитного излучения СВЧ-диапазона при разряде фотодиода",
+      "authors": [
+        "Ю. Н. Лазарев"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565214350114",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0006302920030205",
+      "title": "ИЗМЕНЕНИЕ БОЛЕВОЙ ЧУВСТВИТЕЛЬНОСТИ КРЫС ПРИ ДЕЙСТВИИ НИЗКОИНТЕНСИВНОГО МИЛЛИМЕТРОВОГО ИЗЛУЧЕНИЯ И ЭЛЕКТРОМАГНИТНОГО ЭКРАНИРОВАНИЯ",
+      "authors": [
+        "",
+        "Е.Н. Чуян",
+        "Э.Р. Джелдубаева",
+        "",
+        "Н.С. Трибрат",
+        ""
+      ],
+      "journal": "Биофизика",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0006302920030205",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565218060051",
+      "title": "РАССЕЯНИЕ ЭЛЕКТРОМАГНИТНОГО ИЗЛУЧЕНИЯ  НА НАНОЧАСТИЦАХ ITO ПРИ РАЗЛИЧНЫХ УРОВНЯХ ЛЕГИРОВАНИЯ, \"Доклады Академии наук\"",
+      "authors": [
+        "А.С. Бугаёв",
+        "В. А. Астапенко",
+        "Е.С. Мануйлович",
+        "С.В. Сахно",
+        "Е. С. Храмов",
+        "А. В. Яковец"
+      ],
+      "journal": "Доклады Академии Наук",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565218060051",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.46698/vnc.2026.87.99.001",
+      "title": "Изучение сигналов электромагнитного излучения при разрушении образцов известняка в процессе их одноосного нагружения",
+      "authors": [
+        "А.Ф. Шестаков",
+        "Д.С. Тягунов"
+      ],
+      "journal": "Геология и геофизика Юга России",
+      "published": [
+        [
+          2026,
+          3,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.46698/vnc.2026.87.99.001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2019.01.46956.84-18",
+      "title": "Оценка интенсивности электромагнитного излучения шаровой молнии",
+      "authors": [
+        "А.И. Григорьев",
+        "С.О. Ширяева"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2019.01.46956.84-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

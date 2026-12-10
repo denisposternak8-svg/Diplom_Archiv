@@ -1,0 +1,163 @@
+{
+  "IDFE": "1134",
+  "name": "Подземное выплавление серы высокочастотным электрическимполем",
+  "text": "Под действием высокочастотного электрического поля в серных рудах возникают электротермические напряжения и выделяется тепло. В результате происходит раскрытие зерен серы и она может быть извлечена до 95-97%. Причем извлечение серы из сероносных руд практически мало зависит от структуры и текстуры минерального агрегата.",
+  "textInp": "Электрическое поле. Высокочастотное. Частота (Гц).10**4-10**7 Гц.",
+  "textObj": "Серная руда (известковая и глинистая).",
+  "textOut": "Силовое (механическое) воздействие. Электротермическое напряжение (Па).",
+  "query": "Подземное выплавление серы высокочастотным электрическимполем",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0023291213010114",
+      "title": "Исследование гомогенной нуклеации серы из пересыщенного пара: определение поверхностного натяжения наночастиц серы",
+      "authors": [
+        "С. В. Валиулин",
+        "В. В. Карасев",
+        "С. В. Восель",
+        "А. А. Онищук"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023291213010114",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "серы"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044453721100149",
+      "title": "Механизм катодного восстановления серы",
+      "authors": [
+        "Т. Л. Кулова",
+        "С. А. Ли",
+        "Е. В. Рыжикова",
+        "А. М. Скундин"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044453721100149",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "серы"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25995/niitiag.2026.26.1.004",
+      "title": "Подземное жилье. Из прошлого в будущее",
+      "authors": [
+        "И.С. Чередина"
+      ],
+      "journal": "СОВРЕМЕННАЯ АРХИТЕКТУРА МИРА",
+      "published": [
+        [
+          2026,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.25995/niitiag.2026.26.1.004",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "подземн"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32014/2026.2518-1726.416",
+      "title": "СИНТЕЗ ЛИНГВИСТИЧЕСКИХ МОДЕЛЕЙ ОЦЕНКИ КАЧЕСТВА СЕРЫ И НЕЧЕТКОЕ МОДЕЛИРОВАНИЕ ПРОЦЕССА ПРОИЗВОДСТВА СЕРЫ",
+      "authors": [
+        "Б.Б. Оразбаев",
+        "А.К. Жумадиллаева",
+        "Н.Б. Курбангалиева",
+        "К.Н. Оразбаева"
+      ],
+      "journal": "NEWS OF THE NATIONAL ACADEMY OF SCIENCES OF THE REPUBLIC OF KAZAKHSTAN",
+      "published": [
+        [
+          2026,
+          3,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.32014/2026.2518-1726.416",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.nauka-nanrk.kz/physics-mathematics/article/download/8073/5458",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "серы"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0026365619050148",
+      "title": "Разнообразие микроорганизмов, диспропорционирующих соединения серы",
+      "authors": [
+        "А. И. Слободкин",
+        "Г. Б. Слободкина"
+      ],
+      "journal": "Микробиология",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0026365619050148",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "серы"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,190 @@
+{
+  "IDFE": "136",
+  "name": "Конвективный теплообмен",
+  "text": "Конвективный теплообмен-необратимый процесс переноса теплоты в движущихся средах с неоднородным полем температуры,осуществляемый посредством конвекции и теплопроводности. Hаиболее важный для практики случай конвективного теплообмена между движущейся средой и поверхностью ее раздела с другой средой называется конвективной теплопередачей. В зависимости от вида конвективного движения различают конвективный теплообмен при вынужденной, свободной и капиллярной конвекциях, а также смешанные виды теплообмена. Конвективный тепловой поток пропорционален разности температур соприкасающихся сред, площади поверхности и зависит от коэффициента теплопередачи.",
+  "textInp": "Разность температур соприкасающихся сред (К). Увеличение.",
+  "textObj": "Поверхность раздела сред.",
+  "textOut": "Конвективный тепловой поток через поверхность разделасред (Вт). Увеличение.",
+  "query": "convective heat transfer",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1080/07373939608917185",
+      "title": "Convective Heat Transfer",
+      "authors": [
+        "A.S. Mujumdar"
+      ],
+      "journal": "Drying Technology",
+      "published": [
+        [
+          1996,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1080/07373939608917185",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "convect",
+        "heat",
+        "transfe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0017-9310(85)90062-6",
+      "title": "Convective heat transfer",
+      "authors": [
+        "N.C. Markatos"
+      ],
+      "journal": "International Journal of Heat and Mass Transfer",
+      "published": [
+        [
+          1985,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0017-9310(85)90062-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1985-12-01T00:00:00Z",
+            "timestamp": 502243200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "convect",
+        "heat",
+        "transfe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1615/atoz.c.convheatra",
+      "title": "CONVECTIVE HEAT TRANSFER",
+      "authors": [
+        "J.H Whitelaw"
+      ],
+      "journal": "A-to-Z Guide to Thermodynamics, Heat and Mass Transfer, and Fluids Engineering",
+      "published": [
+        [
+          2006
+        ]
+      ],
+      "url": "https://doi.org/10.1615/atoz.c.convheatra",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "convect",
+        "heat",
+        "transfe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0141-1187(83)90041-x",
+      "title": "Convective heat transfer",
+      "authors": [],
+      "journal": "Applied Ocean Research",
+      "published": [
+        [
+          1983,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0141-1187(83)90041-x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1983,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1983-10-01T00:00:00Z",
+            "timestamp": 433814400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "convect",
+        "heat",
+        "transfe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1590/s1678-58782005000100005",
+      "title": "Transient convective heat transfer",
+      "authors": [
+        "J. Padet"
+      ],
+      "journal": "Journal of the Brazilian Society of Mechanical Sciences and Engineering",
+      "published": [
+        [
+          2005,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1590/s1678-58782005000100005",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "convect",
+        "heat",
+        "transfe"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

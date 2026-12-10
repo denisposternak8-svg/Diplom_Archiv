@@ -1,0 +1,188 @@
+{
+  "IDFE": "433",
+  "name": "Повышение точки (температуры) кипения раствора",
+  "text": "При увеличении концентрации растворенного вещества температура кипения электролитов (при одном и том же давлении) увеличивается.",
+  "textInp": "Концентрация растворенного вещества (м**-3). Увеличение.",
+  "textObj": "Электролит.",
+  "textOut": "Температура кипения (К). Увеличение.",
+  "query": "boiling point elevation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1021/ed022p270",
+      "title": "Boiling-point elevation",
+      "authors": [
+        "Joseph Joffe"
+      ],
+      "journal": "Journal of Chemical Education",
+      "published": [
+        [
+          1945,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ed022p270",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "boiling",
+        "elevati",
+        "point"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/j150413a010",
+      "title": "Boiling-point Elevation of Sucrose Solutions.",
+      "authors": [
+        "C. J. Tressler",
+        "W. I. Zimmerman",
+        "C. O. Willits"
+      ],
+      "journal": "The Journal of Physical Chemistry",
+      "published": [
+        [
+          1941,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1021/j150413a010",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "boiling",
+        "elevati",
+        "point"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ed060p88.1",
+      "title": "Depression of freezing point and elevation of boiling point",
+      "authors": [
+        "M. F. C. Ladd"
+      ],
+      "journal": "Journal of Chemical Education",
+      "published": [
+        [
+          1983,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ed060p88.1",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "boiling",
+        "elevati",
+        "point"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ed004p245",
+      "title": "A lecture-table demonstration of boiling-point elevation",
+      "authors": [
+        "Jacob Cornog",
+        "Homer Hall"
+      ],
+      "journal": "Journal of Chemical Education",
+      "published": [
+        [
+          1927,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ed004p245",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "boiling",
+        "elevati",
+        "point"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.29303/jppipa.v11i4.9070",
+      "title": "A Reconstruction of Boiling Point Elevation Apparatus; English",
+      "authors": [
+        "Ijang Rohman",
+        "Liliasari",
+        "Nurhamida Anar",
+        "Triannisa Rahmawati"
+      ],
+      "journal": "Jurnal Penelitian Pendidikan IPA",
+      "published": [
+        [
+          2025,
+          4,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.29303/jppipa.v11i4.9070",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://jppipa.unram.ac.id/index.php/jppipa/article/download/9070/7263",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                4,
+                25
+              ]
+            ],
+            "date-time": "2025-04-25T00:00:00Z",
+            "timestamp": 1745539200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "boiling",
+        "elevati",
+        "point"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

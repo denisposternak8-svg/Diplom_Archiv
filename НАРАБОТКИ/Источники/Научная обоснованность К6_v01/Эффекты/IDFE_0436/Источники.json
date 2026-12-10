@@ -1,0 +1,164 @@
+{
+  "IDFE": "436",
+  "name": "Зависимость давления насыщенного пара от кривизны поверхности жидкости",
+  "text": "Давление насыщенного пара зависит от кривизны поверхности жидкости. При увеличении кривизны давление возрастает для выпуклых поверхностей и уменьшается для вогнутых.",
+  "textInp": "Кривизна поверхности (м**-1). Увеличение.",
+  "textObj": "Haсыщенный пар над вогнутой (выпуклой) поверхностью жидкости",
+  "textOut": "Давление насыщенного пара (Па). Увеличение.",
+  "query": "Зависимость давления насыщенного пара от кривизны поверхности жидкости",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25514/chs.2026.1.26106",
+      "title": "Исследование зависимости интенсивности испарения углеводородов от давления насыщенного пара и скорости движения воздуха",
+      "authors": [
+        "А.А. Идрисова",
+        "В.В. Богач",
+        "В.Ю. Виноградов"
+      ],
+      "journal": "Химическая безопасность / Chemical Safety Science",
+      "published": [
+        [
+          2026,
+          6,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.25514/chs.2026.1.26106",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "давлени",
+        "насыщен",
+        "пара"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18799/24131830/2018/12/21",
+      "title": "ЗАВИСИМОСТЬ ХАРАКТЕРИСТИК ДЕТОНАЦИОННЫХ ВОЛН В МНОГОКОМПОНЕНТНОЙ ПУЗЫРЬКОВОЙ ЖИДКОСТИ ОТ НАЧАЛЬНОГО ДАВЛЕНИЯ",
+      "authors": [
+        "Ильяс Кадирович Гималтдинов (Ilias K. Gimaltdinov)",
+        "Левина Татьяна Михайловна (Tatyana M. Levina)",
+        "Кучер Анастасия Михайловна (Anastasia M. Kucher)"
+      ],
+      "journal": "Izvestiya Tomskogo Politekhnicheskogo Universiteta Inziniring Georesursov",
+      "published": [
+        [
+          2018,
+          12,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.18799/24131830/2018/12/21",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya.tpu.ru/archive/article/download/21/7",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "давлени",
+        "жидкост"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044453721010283",
+      "title": "Сравнительный анализ давления насыщенного пара галогенидов подгруппы скандия",
+      "authors": [
+        "Ю. Л. Супоницкий",
+        "С. Е. Ляшенко"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044453721010283",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени",
+        "насыщен",
+        "пара"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7242/echo.2021.1.14",
+      "title": "ЗАВИСИМОСТЬ ФОРМЫ ГОДОГРАФОВ ПЕРВЫХ ВСТУПЛЕНИЙ ОТ КРИВИЗНЫ ЛИНИИ ПРОФИЛЯ И РЕЛЬЕФА ЗЕМНОЙ ПОВЕРХНОСТИ",
+      "authors": [
+        "И.Ю. Герасимова"
+      ],
+      "journal": "Горное эхо",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.7242/echo.2021.1.14",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кривизн",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023291220040102",
+      "title": "Зависимость краевого угла от давления газа",
+      "authors": [
+        "А. И. Русанов"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023291220040102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

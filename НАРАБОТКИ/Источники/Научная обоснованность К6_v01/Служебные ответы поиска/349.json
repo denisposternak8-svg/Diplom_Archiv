@@ -1,0 +1,170 @@
+{
+  "IDFE": "349",
+  "name": "Влияние гамма-излучения на электропроводность аморфных ди электриков",
+  "query": "Влияние гамма-излучения на электропроводность аморфных ди электриков",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0002337x14090012",
+      "title": "Влияние нанокристаллической фазы на электропроводность аморфных танталсодержащих кремний-углеродных пленок",
+      "authors": [
+        "А. Д. Баринов",
+        "Л. В. Кутузов",
+        "А. И. Попов",
+        "М. Ю. Пресняков"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x14090012",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v23i4.291",
+      "title": "Влияние нейтронного излучения на электропроводность алюминиевого сплава САВ-1",
+      "authors": [
+        "Ш.А. Аликулов",
+        "С.А. Байтелесов",
+        "Ф.Р. Кунгуров",
+        "Д.П. Таджибаев",
+        "Д.Д. Тожибоев"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2021,
+          12,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v23i4.291",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ufj.uz/index.php/ufj/article/download/291/234",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2018.03.45620.8570",
+      "title": "Влияние малых доз гамма-излучения на оптические свойства пористого кремния",
+      "authors": [
+        "Д.И. Биленко",
+        "О.Я. Белобровая",
+        "Д.В. Терин",
+        "В.В. Галушка",
+        "И.В. Галушка",
+        "Э.А. Жаркова",
+        "В.П. Полянская",
+        "В.И. Сидоров",
+        "И.Т. Ягудин"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2018.03.45620.8570",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "гамма",
+        "излучен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2017.03.44228.16408",
+      "title": "Влияние гамма-излучения малых доз на электрофизические свойства мезопористого кремния",
+      "authors": [
+        "Д.И. Биленко",
+        "В.В. Галушка",
+        "Э.А. Жаркова",
+        "В.И. Сидоров",
+        "Д.В. Терин",
+        "Е.И. Хасина"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2017.03.44228.16408",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "гамма",
+        "излучен",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676518090168",
+      "title": "Влияние лазерного излучения на структуру и свойства аморфных сплавов (обзор)",
+      "authors": [
+        "И. Е. Пермякова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676518090168",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "излучен"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

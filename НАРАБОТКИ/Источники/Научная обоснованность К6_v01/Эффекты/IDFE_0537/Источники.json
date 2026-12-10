@@ -1,0 +1,156 @@
+{
+  "IDFE": "537",
+  "name": "Ядерный магнитный резонанс (ЯМР)",
+  "text": "ЯМР - избирательное поглощение электромагнитной энергии веществом, обусловленное магнетизмом ядер. ЯМР наблюдается, когда на исследуемый образец действуют взаимноперпендикулярные поля: сильное постоянное и слабое радиочастотное. Под действием постоянного магнитного поля уровни энергии расщепляются на Зеемановские подуровни. ЯМР возникает вследствие квантовых переходов ядер, индуцированных радиочастотным полем с нижних энергетических уровней на соседние вышележащие.",
+  "textInp": "Вход1: Магнитное поле. Однородное. Постоянное. Сильное. Магнитная индукция (Тл).Вход2: Электромагнитное излучение. Радиоволны. Частота колебаний (Гц). Увеличение от 1 до 5*10**2 мГц.",
+  "textObj": "Твердое тело, жидкость, газ.",
+  "textOut": "Коэффициент поглощения (м**-1). Резкое увеличение в областирезонансного поглощения.",
+  "query": "Ядерный магнитный резонанс (ЯМР)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0083.196406d.0299",
+      "title": "Ядерный магнитный резонанс",
+      "authors": [
+        "R. Richards"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1964
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0083.196406d.0299",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323014110059",
+      "title": "Ядерный магнитный резонанс в манганитах",
+      "authors": [
+        "К. Н. Михалев",
+        "З. Н. Волкова",
+        "А. П. Геращенко"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014110059",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0177.200710c.1107",
+      "title": "Ядерный магнитный резонанс в конденсированных средах",
+      "authors": [
+        "А.Г. Лундин",
+        "В.Е. Зорин"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          2007
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0177.200710c.1107",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323014030115",
+      "title": "Ядерный магнитный резонанс в магнетиках со спиральной структурой",
+      "authors": [
+        "А. П. Танкеев",
+        "М. А. Борич",
+        "В. В. Смагин"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323014030115",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0869587322090110",
+      "title": "ЯДЕРНЫЙ МАГНИТНЫЙ РЕЗОНАНС В ИРКУТСКОМ ИНСТИТУТЕ ХИМИИ СО РАН",
+      "authors": [],
+      "journal": "Вестник Российской академии наук",
+      "published": [
+        [
+          2022,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0869587322090110",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "резонан",
+        "ядерный"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

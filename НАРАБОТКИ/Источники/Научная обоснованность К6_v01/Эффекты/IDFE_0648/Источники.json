@@ -1,0 +1,154 @@
+{
+  "IDFE": "648",
+  "name": "Влияние диаметра капилляра на глубину проникновения жидкостипри звукокапиллярном эффекте",
+  "text": "Звукокапиллярный эффект - аномально глубокое проникновение жидкости в капилляры и узкие щели под действием ультразвука. Скорость и высота подъема жидкости в капилляре зависит от диаметра капилляра, вязкости жидкости, трения на стенках. Звукокапиллярный эффект различен для разных жидкостей и разных по размеру капилляров; он меняется с изменением интенсивности ультразвука, с течением времени и изменением статического давления. При уменьшении диаметра глубина подъема жидкости по капиллярам возрастает.",
+  "textInp": "Вход1. Упругие (акустические) волны. Ультразвук. Интенсив ность (Вт/м**2).Вход2. Диаметр капилляра (м). Увеличение.",
+  "textObj": "Жидкость (вода, клей, лак, расплав, раствор красителя) в капилляре.",
+  "textOut": "Глубина проникновения жидкости в капилляр (м). Уменьшение.",
+  "query": "Влияние диаметра капилляра на глубину проникновения жидкостипри звукокапиллярном эффекте",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.28999/2541-9595-2021-11-5-500-505",
+      "title": "Влияние гранулометрического состава песка на глубину проникновения дизельного топлива",
+      "authors": [
+        "Dzhamil U. Dumbolov",
+        "Alexander V. Dedov",
+        "Luiza U. Dumbolova"
+      ],
+      "journal": "SCIENCE &amp; TECHNOLOGIES OIL AND OIL PRODUCTS PIPELINE TRANSPORTATION",
+      "published": [
+        [
+          2021,
+          12,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.28999/2541-9595-2021-11-5-500-505",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "глубину",
+        "проникн"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2025.17.231",
+      "title": "Влияние диаметра на характер распределения компонентов металлического расплава по высоте капилляра",
+      "authors": [
+        "С.Н.  Углев",
+        "Н.П.  Углев"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2025,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2025.17.231",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "диаметр",
+        "капилля"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15393/j2.art.2001.2280",
+      "title": "Особенности влияния основных факторов на глубину проникновения пропиточной жидкости",
+      "authors": [
+        "V A Novikov"
+      ],
+      "journal": "Resources and Technology",
+      "published": [
+        [
+          2001
+        ]
+      ],
+      "url": "https://doi.org/10.15393/j2.art.2001.2280",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "глубину",
+        "жидкост",
+        "проникн"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002337x15100085",
+      "title": "Влияние диффузии на глубину очистки веществ дистилляцией",
+      "authors": [
+        "Ю. П. Кириллов",
+        "Л. А. Кузнецов",
+        "В. А. Шапошников",
+        "М. Ф. Чурбанов"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x15100085",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "глубину"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/aoo20190104",
+      "title": "Влияние состава взвеси на глубину видимости белого диска",
+      "authors": [],
+      "journal": "Оптика атмосферы и океана",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.15372/aoo20190104",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "глубину"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

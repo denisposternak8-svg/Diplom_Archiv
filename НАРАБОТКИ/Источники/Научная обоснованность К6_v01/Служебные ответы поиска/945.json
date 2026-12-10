@@ -1,0 +1,162 @@
+{
+  "IDFE": "945",
+  "name": "Аномалия температурной зависимости спонтанной намагниченности ферримагнетиков со слабой магнитной подрешеткой",
+  "query": "Аномалия температурной зависимости спонтанной намагниченности ферримагнетиков со слабой магнитной подрешеткой",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.26456/pcascnn/2025.17.284",
+      "title": "Расчет температурной зависимости магнитной восприимчивости субнаноразмерных кластеров диоксида титана",
+      "authors": [
+        "Г.П.  Михайлов"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2025,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2025.17.284",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "магнитн",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565216030117",
+      "title": "Аномалия температурной зависимости ударной вязкости низкоуглеродистой стали с ультрамелкозернистой структурой",
+      "authors": [
+        "И. М. Сафаров",
+        "А. В. Корзников",
+        "Р. М. Галеев",
+        "С. Н. Сергеев",
+        "С. В. Гладковский",
+        "И. Ю. Пышминцев"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565216030117",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аномали",
+        "зависим",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676521090143",
+      "title": "Исследование температурной зависимости намагниченности быстрозакаленных сплавов Fe–Cu–Nb–Si–B",
+      "authors": [
+        "Н. В. Ильин",
+        "В. С. Комогорцев",
+        "Г. С. Крайнова",
+        "В. А. Иванов",
+        "И. А. Ткаченко",
+        "В. В. Ткачев",
+        "В. С. Плотников",
+        "Р. С. Исхаков"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676521090143",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "намагни",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0040364416060168",
+      "title": "Особенности температурной зависимости вязкости жидких 1-хлоралканов",
+      "authors": [
+        "О. С. Рышкова",
+        "М. Ф. Болотников",
+        "В. И. Коротковский",
+        "Ю. А. Неручев"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364416060168",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s2308112020050144",
+      "title": "О ТЕМПЕРАТУРНОЙ ЗАВИСИМОСТИ ЭНЕРГИИ АКТИВАЦИИ СТЕКЛОВАНИЯ",
+      "authors": [
+        "Д. С. Сандитов",
+        "И. В. Разумовская",
+        "А. А. Машанов"
+      ],
+      "journal": "Высокомолекулярные соединения А",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2308112020050144",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "зависим",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.222,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

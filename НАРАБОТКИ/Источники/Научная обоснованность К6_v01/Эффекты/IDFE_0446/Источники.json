@@ -1,0 +1,172 @@
+{
+  "IDFE": "446",
+  "name": "Эффект возникновения \"пузырьковых доменов\" в электрическом поле",
+  "text": "При прохождении через кристалл с гомеотропной структу рой интенсивность света уменьшается вследствие рассеяния и поглощения.В электрическом поле структура кристалла приоб ретает характер \"пузырьковых доменов\" и интенсивность све та, прошедшего через кристалл, увеличивается.",
+  "textInp": "Электрическое поле.Электрическое напряжение (В).Увеличение от 0 до 200 В.",
+  "textObj": "Смесь холестерического и нематического жидких кристаллов.",
+  "textOut": "Коэффициент пропускания (величина безразмерная).Изменение.",
+  "query": "Эффект возникновения \"пузырьковых доменов\" в электрическом поле",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0033849420110029",
+      "title": "Эффект Френкеля–Пула при ионизации акцепторной примеси бора в алмазе в сильном электрическом поле",
+      "authors": [
+        "И. В. Алтухов",
+        "М. С. Каган",
+        "С. К. Папроцкий",
+        "Н. А. Хвальковский",
+        "Н. Б. Родионов",
+        "А. П. Большаков",
+        "В. Г. Ральченко",
+        "Р. А. Хмельницкий"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0033849420110029",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поле",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0370274x18210130",
+      "title": "ПОЛУПРОВОДНИКОВАЯ НАНОЧАСТИЦА В ЭЛЕКТРИЧЕСКОМ ПОЛЕ",
+      "authors": [
+        "М.А. КОЖУШНЕР",
+        "Б.В. ЛИДСКИЙ",
+        "В.С. ПОСВЯНСКИЙ",
+        "Л.И. ТРАХТЕНБЕРГ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x18210130",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поле",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30826/ce25180303",
+      "title": "САМОВОСПЛАМЕНЕНИЕ МЕТАНА В ЭЛЕКТРИЧЕСКОМ ПОЛЕ",
+      "authors": [
+        "",
+        "В. С. АРУТЮНОВ",
+        "К. Я. ТРОШИН",
+        "",
+        "А. А. ЗАХАРОВ",
+        "",
+        "А. А. БЕЛЯЕВ",
+        "",
+        "А. В. АРУТЮНОВ",
+        "",
+        "И. О. ШАМШИН",
+        ""
+      ],
+      "journal": "Gorenie i vzryv (Moskva) - Combustion and Explosion",
+      "published": [
+        [
+          2025,
+          8,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.30826/ce25180303",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поле",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2020.02.48818.224-19",
+      "title": "Долговечность полимеров в переменном электрическом поле",
+      "authors": [
+        "В.А. Закревский",
+        "В.А. Пахотин",
+        "Н.Т. Сударь"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2020.02.48818.224-19",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поле",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0013.193302c.0209",
+      "title": "Двойное лучепреломление в электрическом и магнитном поле",
+      "authors": [
+        "J.W. Beams"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1933
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0013.193302c.0209",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поле",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

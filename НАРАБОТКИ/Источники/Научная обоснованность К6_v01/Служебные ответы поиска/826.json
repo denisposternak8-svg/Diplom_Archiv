@@ -1,0 +1,149 @@
+{
+  "IDFE": "826",
+  "name": "Аккумуляция объемного заряда при протекании инжекционноготока в высокоомных полупроводниках",
+  "query": "Аккумуляция объемного заряда при протекании инжекционноготока в высокоомных полупроводниках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25703/ms.2026.23.02",
+      "title": "Эффекты объемного заряда в радиочастотном гексапольном канале при низких давлениях буферного газа",
+      "authors": [
+        "М.И. Явор",
+        "Т.В. Помозов",
+        "Ю.И. Хасин"
+      ],
+      "journal": "Масс-спектрометрия",
+      "published": [
+        [
+          2026,
+          5,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.25703/ms.2026.23.02",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "заряда",
+        "объемно"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0112.197404e.0711",
+      "title": "Плотность электронного заряда в полупроводниках",
+      "authors": [
+        "M.L. Cohen"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1974
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0112.197404e.0711",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "заряда",
+        "полупро"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2019.04.47333.17482",
+      "title": "Влияние объемного заряда на перенос заряженных частиц, генерируемых при электрораспылении в скрещенных газодинамическом и электрическом полях",
+      "authors": [
+        "И.А. Громов",
+        "Н.С. Самсонова",
+        "Н.Р. Галль"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.04.47333.17482",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "заряда",
+        "объемно"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676520020325",
+      "title": "Взаимосвязь плотности распределения заряда с кривизной поверхности объемного проводника",
+      "authors": [
+        "П. А. Поляков",
+        "Н. Е. Русакова",
+        "Ю. В. Самухина"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676520020325",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "заряда",
+        "объемно"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.54503/0515-9628-2024.77.3-4-282",
+      "title": "Свободные колебания при протекании гомофазных реакций",
+      "authors": [
+        "Я. О. Шабловский"
+      ],
+      "journal": "Chemical Journal of Armenia",
+      "published": [
+        [
+          2025,
+          1,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.54503/0515-9628-2024.77.3-4-282",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "протека"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

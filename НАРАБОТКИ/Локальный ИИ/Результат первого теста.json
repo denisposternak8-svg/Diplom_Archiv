@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"input\": \"Электрический ток проходит через проводник, и проводник нагревается\",\n  \"object\": \"Электрический ток и проводник\",\n  \"output\": \"Электрический ток проходит через проводник, и проводник нагревается\"\n}"
+      }
+    }
+  ],
+  "created": 1792834307,
+  "model": "Модели/Bonsai-1.7B-Q1_0.gguf",
+  "system_fingerprint": "b10787-73bfe6cc4",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 84,
+    "total_tokens": 161,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-7SDlWA9MoCcNTnMopNMOE5W2XwQ34Ipy",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 84,
+    "prompt_ms": 920.16,
+    "prompt_per_token_ms": 10.954285714285714,
+    "prompt_per_second": 91.2884715701617,
+    "predicted_n": 77,
+    "predicted_ms": 1087.55,
+    "predicted_per_token_ms": 14.30986842105263,
+    "predicted_per_second": 69.88184451289597
+  }
+}

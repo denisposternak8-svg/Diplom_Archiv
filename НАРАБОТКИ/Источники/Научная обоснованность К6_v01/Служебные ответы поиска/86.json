@@ -1,0 +1,140 @@
+{
+  "IDFE": "86",
+  "name": "Безэлектродный кольцевой разряд",
+  "query": "Безэлектродный кольцевой разряд",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0065.195805b.0039",
+      "title": "Газовый разряд на сверхвысоких частотах",
+      "authors": [
+        "V.E. Golant"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1958
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0065.195805b.0039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "разряд"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.56304/s2079562920060342",
+      "title": "Кольцевой слой – обобщенный одномерный канал",
+      "authors": [
+        "А. С. Корсун",
+        "В. Н. Федосеев",
+        "М. И. Писаревский",
+        "Ю. Н. Писаревская",
+        "С. Медгедем"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s2079562920060342",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кольцев"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367292122010061",
+      "title": "Высокочастотный разряд со струйным электролитическим электродом",
+      "authors": [
+        "Ал. Ф. Гайсин",
+        "Ф. М. Гайсин",
+        "В. С. Желтухин",
+        "Э. Е. Сон"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367292122010061",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "разряд"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18500/0869-6632-2010-18-5-132-147",
+      "title": "КОЛЬЦЕВОЙ НЕАВТОНОМНЫЙ ГЕНЕРАТОР ГИПЕРБОЛИЧЕСКОГО ХАОСА",
+      "authors": [],
+      "journal": "Applied nonlinear dynamics. Izvestiya VUZ",
+      "published": [
+        [
+          2010
+        ]
+      ],
+      "url": "https://doi.org/10.18500/0869-6632-2010-18-5-132-147",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кольцев"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0002.192001ad.0124",
+      "title": "Разряд при очень низком давлении",
+      "authors": [
+        "A. Trapeznikov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1920
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0002.192001ad.0124",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "разряд"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "IDFE": "753",
+  "name": "Биметаллическая пластина",
+  "query": "Биметаллическая пластина",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2020.08.49620.032",
+      "title": "Квантовое трение и трение ван-дер-Ваальса в конфигурациях частица-пластина и пластина-пластина: нелокальные эффекты",
+      "authors": [
+        "Г.В. Дедков",
+        "А.А. Кясов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.08.49620.032",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "пластин"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.11603/2311-9624.2018.2.8999",
+      "title": "π-пластина як найкраща пластина для остеосинтезу ангулярного перелому нижньої щелепи",
+      "authors": [
+        "O. O. Hudymenko",
+        "Ye. V. Kuzenko",
+        "L. I. Karpenko",
+        "M. S. Skydanenko",
+        "V. V. Sikora"
+      ],
+      "journal": "Clinical Dentistry",
+      "published": [
+        [
+          2018,
+          7,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.11603/2311-9624.2018.2.8999",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ojs.tdmu.edu.ua/index.php/kl-stomat/article/viewFile/8999/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "пластин"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33250/14.03.177",
+      "title": "Особливості застосування методу «Гаряча пластина» у фармакологічних дослідженнях",
+      "authors": [
+        "О. Є. Ядловський",
+        "З. С. Суворова",
+        "М. В. Науменко"
+      ],
+      "journal": "Фармакологія та лікарська токсикологія",
+      "published": [
+        [
+          2020,
+          8,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.33250/14.03.177",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pharmtox-j.org.ua/index.php/pharmtox-j/article/download/70/69",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "пластин"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1992-4178.2019.187.6.162.167",
+      "title": "Гетерогенная интеграция с помощью групповой сварки кристалл-пластина – эффективный подход к 3D-интеграции микросхем",
+      "authors": [
+        "Д. Суханов",
+        "В. Команов"
+      ],
+      "journal": "ELECTRONICS: SCIENCE, TECHNOLOGY, BUSINESS",
+      "published": [
+        [
+          2019,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1992-4178.2019.187.6.162.167",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "пластин"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.69536/fkr.2024.30.61.003",
+      "title": "Полевые испытания различных доз синтетического аттрактанта в комбинации с цветными клеевыми ловушками «Пластина» для раннего выявления и мониторинга азиатской ягодной дрозофилы Drosophila suzukii",
+      "authors": [
+        "В.М. Растегаева",
+        "Н.П. Кузина",
+        "О.А. Широкова"
+      ],
+      "journal": "Plant Health and Quarantine",
+      "published": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.69536/fkr.2024.30.61.003",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "пластин"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

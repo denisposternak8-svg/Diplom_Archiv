@@ -1,0 +1,208 @@
+{
+  "IDFE": "34",
+  "name": "Размагничивание переменным магнитным полем",
+  "query": "alternating field demagnetization",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/s0012-821x(00)00036-4",
+      "title": "Paleointensity experiments using alternating field demagnetization",
+      "authors": [
+        "Jean-Pierre Valet",
+        "Emilio Herrero-Bervera"
+      ],
+      "journal": "Earth and Planetary Science Letters",
+      "published": [
+        [
+          2000,
+          4,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0012-821x(00)00036-4",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                4,
+                15
+              ]
+            ],
+            "date-time": "2000-04-15T00:00:00Z",
+            "timestamp": 955756800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "alterna",
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1111/j.1365-246x.1966.tb03167.x",
+      "title": "A Note on Alternating Field Demagnetization Apparatus",
+      "authors": [
+        "A. M. J. HUTCHINGS"
+      ],
+      "journal": "Geophysical Journal International",
+      "published": [
+        [
+          1966,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1111/j.1365-246x.1966.tb03167.x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "alterna",
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1029/jb087ib02p01142",
+      "title": "Design of coils for alternating field demagnetization",
+      "authors": [
+        "Masaru Kono"
+      ],
+      "journal": "Journal of Geophysical Research: Solid Earth",
+      "published": [
+        [
+          1982,
+          2,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1029/jb087ib02p01142",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1029%2FJB087iB02p01142",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                9,
+                20
+              ]
+            ],
+            "date-time": "2012-09-20T00:00:00Z",
+            "timestamp": 1348099200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 11180,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "alterna",
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0012-821x(81)90029-7",
+      "title": "Alternating field demagnetization of rocks, and the problem of gyromagnetic remanence",
+      "authors": [
+        "P.H.M. Dankers",
+        "J.D.A. Zijderveld"
+      ],
+      "journal": "Earth and Planetary Science Letters",
+      "published": [
+        [
+          1981,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0012-821x(81)90029-7",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1981,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1981-03-01T00:00:00Z",
+            "timestamp": 352252800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "alterna",
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1111/j.1365-246x.1978.tb04258.x",
+      "title": "Reliability of palaeointensity methods using alternating field demagnetization and anhysteretic remanence",
+      "authors": [
+        "M. Kono"
+      ],
+      "journal": "Geophysical Journal International",
+      "published": [
+        [
+          1978,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1111/j.1365-246x.1978.tb04258.x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "alterna",
+        "demagne"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

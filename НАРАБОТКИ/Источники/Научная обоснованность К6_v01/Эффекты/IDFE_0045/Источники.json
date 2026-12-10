@@ -1,0 +1,348 @@
+{
+  "IDFE": "45",
+  "name": "Зависимость температуры плавления твердого тела от высокого давления",
+  "text": "При увеличении внешнего давления изменяется температура плавления кристаллических веществ. Если удельный объем жид кой фазы больше,чем твердой, то происходит увеличение тем пературы плавления.Для веществ с аномальным изменением объ ема температура плавления уменьшается с увеличением давле ния.",
+  "textInp": "Силовое (механическое) воздействие.Давление (Па).Увеличение",
+  "textObj": "Твердое тело.",
+  "textOut": "Температура плавления (К).Увеличение или уменьшение.",
+  "query": "pressure melting temperature",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.4028/www.scientific.net/amr.717.184",
+      "title": "Melting Temperature of FeO under Pressure",
+      "authors": [
+        "Shuai Zhang",
+        "Lei Chen"
+      ],
+      "journal": "Advanced Materials Research",
+      "published": [
+        [
+          2013,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.4028/www.scientific.net/amr.717.184",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                7,
+                15
+              ]
+            ],
+            "date-time": "2013-07-15T00:00:00Z",
+            "timestamp": 1373846400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 14,
+          "URL": "https://www.scientific.net/PolicyAndEthics/PublishingPolicies"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                7,
+                15
+              ]
+            ],
+            "date-time": "2013-07-15T00:00:00Z",
+            "timestamp": 1373846400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 14,
+          "URL": "https://www.scientific.net/license/TDM_Licenser.pdf"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "melting",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4028/www.scientific.net/amm.319.19",
+      "title": "Melting Temperature of MgO under Pressure",
+      "authors": [
+        "Shuai Zhang",
+        "Lei Chen"
+      ],
+      "journal": "Applied Mechanics and Materials",
+      "published": [
+        [
+          2013,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.4028/www.scientific.net/amm.319.19",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                5,
+                27
+              ]
+            ],
+            "date-time": "2013-05-27T00:00:00Z",
+            "timestamp": 1369612800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 26,
+          "URL": "https://www.scientific.net/PolicyAndEthics/PublishingPolicies"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                5,
+                27
+              ]
+            ],
+            "date-time": "2013-05-27T00:00:00Z",
+            "timestamp": 1369612800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 26,
+          "URL": "https://www.scientific.net/license/TDM_Licenser.pdf"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "melting",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.cjph.2020.05.002",
+      "title": "Melting temperature of metals under pressure",
+      "authors": [
+        "Monika Goyal"
+      ],
+      "journal": "Chinese Journal of Physics",
+      "published": [
+        [
+          2020,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.cjph.2020.05.002",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2020-08-01T00:00:00Z",
+            "timestamp": 1596240000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                8,
+                1
+              ]
+            ],
+            "date-time": "2020-08-01T00:00:00Z",
+            "timestamp": 1596240000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "melting",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/nphys1438",
+      "title": "Melting temperature of diamond at ultrahigh pressure",
+      "authors": [
+        "J. H. Eggert",
+        "D. G. Hicks",
+        "P. M. Celliers",
+        "D. K. Bradley",
+        "R. S. McWilliams",
+        "R. Jeanloz",
+        "J. E. Miller",
+        "T. R. Boehly",
+        "G. W. Collins"
+      ],
+      "journal": "Nature Physics",
+      "published": [
+        [
+          2009,
+          11,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1038/nphys1438",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/nphys1438.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/nphys1438.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2009,
+                11,
+                8
+              ]
+            ],
+            "date-time": "2009-11-08T00:00:00Z",
+            "timestamp": 1257638400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2009,
+                11,
+                8
+              ]
+            ],
+            "date-time": "2009-11-08T00:00:00Z",
+            "timestamp": 1257638400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "melting",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.pepi.2020.106602",
+      "title": "Modeling the pressure-dependent melting temperature of metals",
+      "authors": [
+        "Jianzuo Ma",
+        "Weiguo Li",
+        "Guoxin Yang",
+        "Shifeng Zheng",
+        "Yi He",
+        "Xin Zhang",
+        "Xuyao Zhang",
+        "Xi Zhang"
+      ],
+      "journal": "Physics of the Earth and Planetary Interiors",
+      "published": [
+        [
+          2020,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.pepi.2020.106602",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2020-12-01T00:00:00Z",
+            "timestamp": 1606780800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2020-12-01T00:00:00Z",
+            "timestamp": 1606780800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "melting",
+        "pressur"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

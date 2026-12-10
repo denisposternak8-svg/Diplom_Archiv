@@ -1,0 +1,182 @@
+{
+  "IDFE": "1135",
+  "name": "Термическое разрушение твердых материалов сверхзвуковойструей нагретого газа",
+  "query": "Термическое разрушение твердых материалов сверхзвуковойструей нагретого газа",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22227/1997-0935.2012.6.88-91",
+      "title": "РАЗРУШЕНИЕ ВЛАЖНЫХ МАТЕРИАЛОВ УДАРОМ",
+      "authors": [
+        "N. M. Ladaev",
+        "P. P. Guyumdzhyan",
+        "E. V. Zhbanova"
+      ],
+      "journal": "Vestnik MGSU",
+      "published": [
+        [
+          2012,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.22227/1997-0935.2012.6.88-91",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044185620030043",
+      "title": "Термическое поведение композиционных материалов на основе полистирола",
+      "authors": [
+        "О. В. Алексеева",
+        "А. В. Носков",
+        "С. С. Гусейнов"
+      ],
+      "journal": "Физикохимия поверхности и защита материалов",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044185620030043",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "термиче"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48081/bgqf1909",
+      "title": "ТЕРМИЧЕСКОЕ ОБОРУДОВАНИЕ ДЛЯ НАПЫЛЕНИЯ ПОРОШКООБРАЗНЫХ ПРИРОДНЫХ МАТЕРИАЛОВ",
+      "authors": [
+        "А. А. Генбач",
+        "Д. Ю. Бондарцев"
+      ],
+      "journal": "Science and Technology of Kazakhstan",
+      "published": [
+        [
+          2026,
+          3,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.48081/bgqf1909",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "термиче"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044460x20060145",
+      "title": "ФОРМИРОВАНИЕ И ТЕРМИЧЕСКОЕ ПОВЕДЕНИЕ ТВЕРДЫХ РАСТВОРОВ BI5-XCAXFETI3O15-δ",
+      "authors": [
+        "",
+        "Н. А. ЛОМАНОВА",
+        "М. В. ТОМКОВИЧ",
+        "",
+        "А. В. ОСИПОВ",
+        ""
+      ],
+      "journal": "Журнал Общей Химии",
+      "published": [
+        [
+          2020,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044460x20060145",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "твердых",
+        "термиче"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/oil.1990.3/4.09",
+      "title": "НЕИЗО ТЕРМИЧЕСКОЕ ИССЛЕДОВАНИЕ КИНЕТИКИ ТЕРМИЧЕСКОГО РАСТВОРЕНИЯ ТВЕРДЫХ ГОРЮЧИХ ИСКОПАЕМЫХ",
+      "authors": [
+        "Yu. Patrakov",
+        "S. Denisov"
+      ],
+      "journal": "Oil Shale",
+      "published": [
+        [
+          1990,
+          9,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.3176/oil.1990.3/4.09",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/OS-3:4-1990-272-274_20230317173835.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1990,
+                9,
+                15
+              ]
+            ],
+            "date-time": "1990-09-15T00:00:00Z",
+            "timestamp": 653356800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "твердых",
+        "термиче"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

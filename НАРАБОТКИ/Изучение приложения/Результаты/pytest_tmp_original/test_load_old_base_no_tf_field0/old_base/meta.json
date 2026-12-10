@@ -1,0 +1,7 @@
+{
+  "name": "test_base",
+  "n_patents": 3,
+  "n_dgh": 5,
+  "n_years": 3,
+  "csv_source": "test.csv"
+}

@@ -1,0 +1,174 @@
+{
+  "IDFE": "418",
+  "name": "Влияние длины образца на энергию первой стоксовой компонентывынужденного комбинационного рассеяния в дисперсных средах",
+  "query": "Влияние длины образца на энергию первой стоксовой компонентывынужденного комбинационного рассеяния в дисперсных средах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.56304/s2079562926010422",
+      "title": "Влияние термической активации на усиление спектров комбинационного рассеяния диэлектрических микросфер в металлической оболочке",
+      "authors": [
+        "М. С. Шестопалова",
+        "А. К. Сарычев",
+        "А. В. Иванов",
+        "И. В. Быков",
+        "В. А. Олейников",
+        "К. Е. Мочалов"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2026
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s2079562926010422",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "комбина",
+        "рассеян"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044451021050084",
+      "title": "АГЛОМЕРАЦИЯ НАНОПРОВОЛОК НА ПОДЛОЖКЕ ДЛЯ ГИГАНТСКОГО КОМБИНАЦИОННОГО РАССЕЯНИЯ",
+      "authors": [
+        "И. В. РАЗУМОВСКАЯ",
+        "Н. П. КОВАЛЕЦ",
+        "С. А. БЕДИН",
+        "Ю. В. ГРИГОРЬЕВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044451021050084",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "комбина",
+        "рассеян"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01688392",
+      "title": "ВЛИЯНИЕ ПАРНЫХ СИЛ НА ЭНЕРГИЮ ГИГАНТСКОГО РЕЗОНАНСА",
+      "authors": [
+        "L'. Majling"
+      ],
+      "journal": "Czechoslovak Journal of Physics",
+      "published": [
+        [
+          1962,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01688392",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01688392.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1962,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1962-01-01T00:00:00Z",
+            "timestamp": -252460800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "энергию"
+      ],
+      "title_overlap_ratio": 0.1,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676514080328",
+      "title": "Влияние щелочных металлов на поверхностную энергию плутония",
+      "authors": [
+        "И. Г. Шебзухова",
+        "Л. П. Арефьева"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514080328",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "энергию"
+      ],
+      "title_overlap_ratio": 0.1,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s004445101905002x",
+      "title": "ВЛИЯНИЕ ОПТИЧЕСКОГО ПРОБОЯ НА ПРОЦЕССЫ ВЫНУЖДЕННОГО КОМБИНАЦИОННОГО РАССЕЯНИЯ В ВОДЕ В ПОЛЕ ПИКОСЕКУНДНЫХ ЛАЗЕРНЫХ ИМПУЛЬСОВ",
+      "authors": [
+        "В. А. БАБЕНКО",
+        "Н. Ф. БУНКИН",
+        "А. А. СЫЧЕВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s004445101905002x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "комбина",
+        "рассеян"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

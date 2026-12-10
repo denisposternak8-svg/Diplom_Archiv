@@ -1,0 +1,160 @@
+{
+  "IDFE": "568",
+  "name": "Влияние частоты тока на сопротивление сверхпроводника",
+  "query": "Влияние частоты тока на сопротивление сверхпроводника",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.26104/nntik.2023.23.73.006",
+      "title": "ВЛИЯНИЕ КОНФИГУРАЦИИ ЗАЗЕМЛЯЮЩЕГО УСТРОЙСТВА НА СОПРОТИВЛЕНИЕ РАСТЕКАНИЮ ТОКА",
+      "authors": [
+        "А.К. Асанов",
+        "К.М. Мамбетова",
+        "А.А. Омокеева"
+      ],
+      "journal": "НАУКА, НОВЫЕ ТЕХНОЛОГИИ И ИННОВАЦИИ КЫРГЫЗСТАНА",
+      "published": [
+        [
+          2023,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.26104/nntik.2023.23.73.006",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти",
+        "тока"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0023117713050022",
+      "title": "Влияние частоты электрического переменного тока на вязкость каменноугольной смолы",
+      "authors": [
+        "Ш. К. Амерханова",
+        "М. И. Байкенов",
+        "Р. М. Шляпов",
+        "А. С. Уали"
+      ],
+      "journal": "Химия твердого топлива",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0023117713050022",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "тока",
+        "частоты"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.56619/2078-7138-2022-151-3-17-20",
+      "title": "Влияние вибрации стойки на тяговое сопротивление глубокорыхлителя",
+      "authors": [
+        "",
+        "Валерий Петрович Чеботарев",
+        "Денис Александрович Яновский",
+        "",
+        "Александр Александрович Зенов",
+        "",
+        "Дмитрий Николаевич Бондаренко",
+        "",
+        "А. Н. Новик",
+        ""
+      ],
+      "journal": "Журнал «Агропанорама»",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.56619/2078-7138-2022-151-3-17-20",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сопроти"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2019.07.47539.17650",
+      "title": "Влияние образования силицидов на удельное сопротивление кремния",
+      "authors": [
+        "Б.Е. Умирзаков",
+        "Д.А. Ташмухамедова",
+        "Г.Х. Аллаярова",
+        "Ж.Ш. Содикжанов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.07.47539.17650",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "сопроти"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0130308220080060",
+      "title": "Влияние амплитуды и частоты тока возбуждения на оценку коррозии по аналитической модели для магнитного поля поверхности",
+      "authors": [
+        "Фэн Цзян",
+        "Шулин Лю",
+        "Шаоджи Синь"
+      ],
+      "journal": "Дефектоскопия",
+      "published": [
+        [
+          2020,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0130308220080060",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "тока",
+        "частоты"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

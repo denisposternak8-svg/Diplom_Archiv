@@ -1,0 +1,162 @@
+{
+  "IDFE": "268",
+  "name": "Зависимость плотности металлов от температуры при переходечерез точку плавления",
+  "text": "С увеличением температуры вблизи температуры плавления металла наблюдается скачкообразное уменьшение его плотности.",
+  "textInp": "Температура (К). Увеличение. Вблизи температуры плавленияметалла.",
+  "textObj": "Металл.",
+  "textOut": "Плотность (кг/м**3). Скачкообразное уменьшение.",
+  "query": "Зависимость плотности металлов от температуры при переходечерез точку плавления",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25744/vestnik.2025.71.4.004",
+      "title": "РАЗМЕРНАЯ ЗАВИСИМОСТЬ ТЕМПЕРАТУРЫ КОНТАКТНОГО ПЛАВЛЕНИЯ",
+      "authors": [
+        "А.М. БАГОВ",
+        "А.И. ХАСАНОВ"
+      ],
+      "journal": "Вестник Академии наук Чеченской Республики",
+      "published": [
+        [
+          2026,
+          1,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.25744/vestnik.2025.71.4.004",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "плавлен",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665120040149",
+      "title": "Температурная зависимость плотности стабилизированного натриевоборатного стекла при температурах ниже температуры стеклования",
+      "authors": [
+        "Н. С. Юрицын"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665120040149",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "плотнос",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.36684/118-2024-2-2-81-84",
+      "title": "ИССЛЕДОВАНИЕ ТОЛЩИНЫ ПОВЕРХНОСТНОГО СЛОЯ ЖИДКИХ МЕТАЛЛОВ И ЕЁ ЗАВИСИМОСТЬ ОТ ТЕМПЕРАТУРЫ",
+      "authors": [
+        "З.И. Дадашева",
+        "М.А. Магомерзаева",
+        "Д.С.-Х. Керимова"
+      ],
+      "journal": "Научный бюллетень Чеченского государственного университета им. А.А. Кадырова",
+      "published": [
+        [
+          2024,
+          6,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.36684/118-2024-2-2-81-84",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "металло",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s013266511903017x",
+      "title": "Температурная зависимость плотности стабилизированного магниевоалюмоборатного стекла при температурах ниже температуры стеклования",
+      "authors": [
+        "Н. С. Юрицын"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s013266511903017x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "плотнос",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0132665124010058",
+      "title": "Зависимость микротвердости стекол от температуры",
+      "authors": [
+        "Юрий Станиславович Тверьянович"
+      ],
+      "journal": "Физика и химия стекла",
+      "published": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0132665124010058",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0132-6651/article/viewFile/261831/240593",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

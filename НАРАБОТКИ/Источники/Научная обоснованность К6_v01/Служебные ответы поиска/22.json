@@ -1,0 +1,195 @@
+{
+  "IDFE": "22",
+  "name": "Ионизация газов рентгеновским излучением",
+  "query": "X ray ionization gas",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.17587/nmst.20.107-110",
+      "title": "X-ray Tube for Gas Ionization",
+      "authors": [
+        "",
+        "P.A. Eroshkin",
+        "E.Y. Petrunin",
+        "",
+        "E.P. Sheshin",
+        ""
+      ],
+      "journal": "NANO- I MIKROSISTEMNAYA TEHNIKA",
+      "published": [
+        [
+          2018,
+          2,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.17587/nmst.20.107-110",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "gas",
+        "ionizat",
+        "ray"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2116/bunsekikagaku.13.1109",
+      "title": "High sensitive gas chromatography using β-ray ionization detector",
+      "authors": [
+        "Masao MARUYAMA",
+        "Yutaka MOROOKA"
+      ],
+      "journal": "BUNSEKI KAGAKU",
+      "published": [
+        [
+          1964
+        ]
+      ],
+      "url": "https://doi.org/10.2116/bunsekikagaku.13.1109",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "gas",
+        "ionizat",
+        "ray"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1051/0004-6361:20021660",
+      "title": "Gas-phase recombination, grain neutralization and\ncosmic-ray ionization in diffuse gas",
+      "authors": [
+        "H. Liszt"
+      ],
+      "journal": "Astronomy &amp; Astrophysics",
+      "published": [
+        [
+          2003,
+          1,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.1051/0004-6361:20021660",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "gas",
+        "ionizat",
+        "ray"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/144325a0",
+      "title": "Cosmic Ray Ionization Bursts",
+      "authors": [
+        "HUGH CARMICHAEL",
+        "CHANG-NING CHOU"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1939,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1038/144325a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/144325a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/144325a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1939,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1939-08-01T00:00:00Z",
+            "timestamp": -959990400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "ionizat",
+        "ray"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.4940908",
+      "title": "Self-detection of x-ray Fresnel transmissivity using photoelectron-induced gas ionization",
+      "authors": [
+        "Stanislav Stoupin"
+      ],
+      "journal": "Applied Physics Letters",
+      "published": [
+        [
+          2016,
+          1,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.4940908",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/apl/article-pdf/doi/10.1063/1.4940908/14474694/041101_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "gas",
+        "ionizat",
+        "ray"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

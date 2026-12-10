@@ -1,0 +1,168 @@
+{
+  "IDFE": "777",
+  "name": "Возникновение переменной разности потенциалов в ртутно-электролитных капиллярах",
+  "query": "Возникновение переменной разности потенциалов в ртутно-электролитных капиллярах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0016794019040059",
+      "title": "Интерпретация результатов измерения разности потенциалов в озере Байкал",
+      "authors": [
+        "Л. Б. Безруков",
+        "В. П. Заварзина",
+        "И. С. Карпиков",
+        "А. С. Курлович",
+        "Б. К. Лубсандоржиев",
+        "А. К. Межох",
+        "В. П. Моргалюк",
+        "В. В. Синёв"
+      ],
+      "journal": "Геомагнетизм и аэрономия",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0016794019040059",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "потенци",
+        "разност"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2021.11.51542.91-21",
+      "title": "Влияние контактной разности потенциалов на вольт-амперные характеристики в сканирующей туннельной спектроскопии",
+      "authors": [
+        "М.В. Кузьмин",
+        "М.А. Митцев"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2021.11.51542.91-21",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "потенци",
+        "разност"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565217020189",
+      "title": "ОБ ИЗМЕРЕНИИ РАЗНОСТИ ГРАВИТАЦИОННЫХ ПОТЕНЦИАЛОВ ЗЕМЛИ С ПОМОЩЬЮ ПЕРЕВОЗИМЫХ КВАНТОВЫХ ЧАСОВ, \"Доклады Академии наук\"",
+      "authors": [
+        "В.Ф. Фатеев",
+        "А. И. Жариков",
+        "В. П. Сысоев",
+        "Е.А. Рыбаков",
+        "Ф.Р. Смирнов"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565217020189",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2017-01-01T00:00:00Z",
+            "timestamp": 1483228800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://www.libnauka.ru/biblioteka/polzovatelskoe-soglashenie/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "потенци",
+        "разност"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0235711920060061",
+      "title": "Влияние параметров окружающей среды на неразрушающий контроль металлических деталей машин методом контактной разности потенциалов",
+      "authors": [
+        "В. С. Олешко"
+      ],
+      "journal": "Проблемы машиностроения и надежности машин",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0235711920060061",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "потенци",
+        "разност"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21455/si2024.3-3",
+      "title": "Учет влияния экзогенных факторов на изменения разности потенциалов медного и свинцового электродов при поиске предвестников землетрясений",
+      "authors": [],
+      "journal": "СЕЙСМИЧЕСКИЕ ПРИБОРЫ",
+      "published": [
+        [
+          2024
+        ]
+      ],
+      "url": "https://doi.org/10.21455/si2024.3-3",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "потенци",
+        "разност",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "IDFE": "156",
+  "name": "Изменение плотности газа при сжатии (разрежении)",
+  "query": "Изменение плотности газа при сжатии (разрежении)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/jtf.2017.05.44434.1485",
+      "title": "Изменение теплофизических свойств алмаза при изотермическом сжатии",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2017.05.44434.1485",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "сжатии"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2022.03.52100.231",
+      "title": "Изменение теплопроводности многослойного массива углеродных нанотрубок при его поперечном сжатии",
+      "authors": [
+        "А.В. Савин"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2022.03.52100.231",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "сжатии"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2019.06.47635.2293",
+      "title": "Изменение свойств алмаза из -=SUP=-13-=/SUP=-C при изотермическом сжатии",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2019.06.47635.2293",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "изменен",
+        "сжатии"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2017.04.44315.1954",
+      "title": "\"Изменение\" решеточных свойств и температуры плавления гранецентрированной кубической структуры железа при сжатии",
+      "authors": [
+        "М.Н. Магомедов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2017.04.44315.1954",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "изменен",
+        "сжатии"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292114110018",
+      "title": "Об увеличении плотности энергии в плазме пинча при трехмерном сжатии квазисферических проволочных лайнеров",
+      "authors": [
+        "В. В. Александров",
+        "В. А. Гасилов",
+        "Е. В. Грабовский",
+        "А. Н. Грицук",
+        "Я. Н. Лаухин",
+        "К. Н. Митрофанов",
+        "Г. М. Олейник",
+        "О. Г. Ольховская",
+        "П. В. Сасоров",
+        "В. П. Смирнов",
+        "И. Н. Фролов",
+        "А. П. Шевелько"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292114110018",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "плотнос",
+        "сжатии"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

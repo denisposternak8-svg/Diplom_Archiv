@@ -1,0 +1,252 @@
+{
+  "IDFE": "240",
+  "name": "Вентильный фотоэффект",
+  "query": "photovoltaic effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1149/1.3071281",
+      "title": "The Photovoltaic Effect",
+      "authors": [
+        "Colin G. Fink",
+        "Edward Adler"
+      ],
+      "journal": "Transactions of The Electrochemical Society",
+      "published": [
+        [
+          1941,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1149/1.3071281",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1149/1.3071281/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1149/1.3071281/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1149/1.3071281/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1941,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1941-04-01T00:00:00Z",
+            "timestamp": -907372800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/page/copyright"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1941,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1941-04-01T00:00:00Z",
+            "timestamp": -907372800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "photovo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.45.1267",
+      "title": "Mesoscopic photovoltaic effect",
+      "authors": [
+        "J. Liu",
+        "M. A. Pennington",
+        "N. Giordano"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          1992,
+          1,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.45.1267",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1992,
+                1,
+                15
+              ]
+            ],
+            "date-time": "1992-01-15T00:00:00Z",
+            "timestamp": 695433600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photovo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1126/science.aan3256",
+      "title": "Flexo-photovoltaic effect",
+      "authors": [
+        "Ming-Min Yang",
+        "Dong Jik Kim",
+        "Marin Alexe"
+      ],
+      "journal": "Science",
+      "published": [
+        [
+          2018,
+          5,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.1126/science.aan3256",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "photovo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1750942",
+      "title": "The Photovoltaic Effect",
+      "authors": [
+        "Edward Adler"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          1941,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1750942",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/9/6/486/18792179/486_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photovo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s002136401106004x",
+      "title": "Giant photovoltaic effect",
+      "authors": [
+        "O. N. Gadomsky",
+        "K. K. Altunin",
+        "N. M. Ushakov",
+        "D. M. Kulbackii"
+      ],
+      "journal": "JETP Letters",
+      "published": [
+        [
+          2011,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s002136401106004x",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1134/S002136401106004X.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2011-05-01T00:00:00Z",
+            "timestamp": 1304208000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photovo"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

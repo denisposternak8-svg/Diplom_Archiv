@@ -1,0 +1,156 @@
+{
+  "IDFE": "426",
+  "name": "Фотогальванический эффект в средах без центра симметрии",
+  "query": "Фотогальванический эффект в средах без центра симметрии",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0023476118060127",
+      "title": "Магнитофотовольтаические эффекты в кристаллах без центра симметрии",
+      "authors": [
+        "В. М. Фридкин"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0023476118060127",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "без",
+        "симметр",
+        "центра"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2022.08.53138.24a",
+      "title": "Поперечный термомагнитный эффект в двоякопериодических полупроводниковых сверхрешетках без центра инверсии",
+      "authors": [
+        "А.А. Перов",
+        "П.В. Пикунов"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2022.08.53138.24a",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "без",
+        "центра"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0370274x17190122",
+      "title": "Эффект вращения спина нейтрона при дифракции по Лауэ в деформированном прозрачном кристалле без центра симметрии, \"Письма в Журнал экспериментальной и теоретической физики\"",
+      "authors": [
+        "В.В. Воронин",
+        "В.В. Федоров",
+        "С.Ю. Семенихин",
+        "Я.А. Бердников"
+      ],
+      "journal": "Письма в Журнал экспериментальной и теоретической физики",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0370274x17190122",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "без",
+        "симметр",
+        "центра"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044451019030039",
+      "title": "ВРАЩЕНИЕ СПИНА НЕЙТРОНА ПРИ ДИФРАКЦИИ ПО ЛАУЭ В СЛАБОДЕФОРМИРОВАННОМ ПРОЗРАЧНОМ КРИСТАЛЛЕ БЕЗ ЦЕНТРА СИММЕТРИИ",
+      "authors": [
+        "В.В. ВОРОНИН",
+        "В.В. ФЕДОРОВ",
+        "С.Ю. СЕМЕНИХИН",
+        "И.А. КУЗНЕЦОВ",
+        "Я.А. БЕРДНИКОВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044451019030039",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "без",
+        "симметр",
+        "центра"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30837/1563-0064.3.2018.162776",
+      "title": "ФОТОГАЛЬВАНИЧЕСКИЙ ЭФФЕКТ В СИСТЕМАХ С ПРОСТРАНСТВЕННЫМИ ОГРАНИЧЕНИЯМИ",
+      "authors": [
+        "Николай Николаевич Чернышов",
+        "Николай Иванович Слипченко",
+        "Вячеслав Валерьевич Небрат",
+        "Михаил Сергеевич Петулько",
+        "Мохаммед Алкхавалдех"
+      ],
+      "journal": "Радиоэлектроника и информатика",
+      "published": [
+        [
+          2018,
+          6,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.30837/1563-0064.3.2018.162776",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "фотогал"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

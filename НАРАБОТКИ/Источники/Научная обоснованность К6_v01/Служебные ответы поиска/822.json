@@ -1,0 +1,139 @@
+{
+  "IDFE": "822",
+  "name": "Явление анизотропии смачивания деформированных полимеров",
+  "query": "Явление анизотропии смачивания деформированных полимеров",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0044457x13070246",
+      "title": "К теории смачивания",
+      "authors": [
+        "А. И. Тимофеев"
+      ],
+      "journal": "Журнал неорганической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044457x13070246",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "смачива"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18664/1994-7852.138.2013.102372",
+      "title": "ИССЛЕДОВАНИЕ МЕХАНИЗМА СМАЧИВАНИЯ ПОВЕРХНОСТИ СТАЛИ ПО КРАЕВОМУ УГЛУ СМАЧИВАНИЯ",
+      "authors": [
+        "А. В. Афанасьев"
+      ],
+      "journal": "Collected scientific works of Ukrainian State University of Railway Transport",
+      "published": [
+        [
+          2013,
+          5,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.18664/1994-7852.138.2013.102372",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "смачива"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676519080143",
+      "title": "Загадки анизотропии космических лучей",
+      "authors": [
+        "А. Д. Ерлыкин",
+        "С. К. Мачавариани",
+        "А. У. Вольфендейл"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519080143",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "анизотр"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0074.196108c.0627",
+      "title": "Инфракрасные спектры полимеров",
+      "authors": [
+        "A. Elliot"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1961
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0074.196108c.0627",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полимер"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "IDFE": "1159",
+  "name": "Охрана горных выработок при помощи податливого материала",
+  "text": "В массиве горных пород проводится выработка, определяются параметры естественного поля напряжений инаправление действия главных напряжений. Из выработки бурят разгрузочные скважины, направления которых задается под прямым углом к направлению действия главных напряжений. После этого в разгнаправлению действия главных напряжений. После этого в разгпостоянным сопротивлением податливости, например, пневматический баллон из эластичного материала, который наполняют сжатым воздухом для создания отпора горным породам. При погашении выработки баллон вынимается и вторично используется.",
+  "textInp": "Поток вещества. Газ (сжатый воздух). Давление (Па). Высокое.",
+  "textObj": "Массив горных пород, в котором проводится выработка.",
+  "textOut": "Силовое (механическое)воздействие. Напряжение (Па). Уменьшение.",
+  "query": "Охрана горных выработок при помощи податливого материала",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.58805/kazutb.v.4.21-205",
+      "title": "ИССЛЕДОВАНИЕ ТЕХНОЛОГИЧЕСКИХ ПАРАМЕТРОВ ПРИ КРЕПЛЕНИИ  ГОРНЫХ ВЫРАБОТОК",
+      "authors": [
+        "В.Ф. Демин",
+        "Д.Р. Ахматнуров",
+        "Д.С. Сыздыкбаева",
+        "Н.М. Замалиев"
+      ],
+      "journal": "КазУТБ",
+      "published": [
+        [
+          2023,
+          12,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.58805/kazutb.v.4.21-205",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://vestnik.kaztbu.edu.kz/index.php/kazutb/article/download/205/108",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "горных"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/ftprpi20260302",
+      "title": "ЭКСПЕРИМЕНТАЛЬНЫЕ ИССЛЕДОВАНИЯ ДЕФОРМИРОВАНИЯ КОНТУРА ГОРНЫХ ВЫРАБОТОК ПРИ ИЗМЕНЕНИЯХ ВОДОПРИТОКА",
+      "authors": [
+        "В.А. ДРИБАН",
+        "Б.В. ХОХЛОВ",
+        "С.В. ГОЛДИН",
+        "А.В. АНТИПЕНКО"
+      ],
+      "journal": "Физико-технические проблемы разработки полезных ископаемых",
+      "published": [
+        [
+          2026,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.15372/ftprpi20260302",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "горных"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2021.47.12.002",
+      "title": "УСТОЙЧИВОСТЬ ВЫЕМОЧНЫХ ГОРНЫХ ВЫРАБОТОК ПРИ ОТРАБОТКЕ ПЛАСТОВ С ТРУДНООБРУШАЮЩИМИСЯ КРОВЛЯМИ",
+      "authors": [
+        "В.В. Семенцов",
+        "Д.В. Осминин",
+        "Е.В. Нифанов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2021,
+          9,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2021.47.12.002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "горных"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32523/3136-3385-2019-128-3-45-50",
+      "title": "Математическое моделирование геомеханических процессов при взаимном влиянии открытых и подземных горных выработок",
+      "authors": [
+        "М.Б. Нурпеисова",
+        "Е Левин",
+        "Г.М. Кыргизбаева",
+        "Н.С. Доненбаева"
+      ],
+      "journal": "Eurasian Journal of Applied Engineering and Technology (EJAET)",
+      "published": [
+        [
+          2022,
+          7,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.32523/3136-3385-2019-128-3-45-50",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ejaet.enu.kz/index.php/main/article/download/99/85",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "горных"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2020.16.80.002",
+      "title": "ТЕХНОЛОГИЯ КРЕПЛЕНИЯ ГОРНЫХ ВЫРАБОТОК СПИРАЛЬНЫМИ КРЕПЯМИ ПРИ РАЗРАБОТКЕ МОЩНЫХ УГОЛЬНЫХ ПЛАСТОВ",
+      "authors": [
+        "В.А. Карасев",
+        "Ю.А. Масаев",
+        "В.Ю. Масаев"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2020,
+          4,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2020.16.80.002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "выработ",
+        "горных"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

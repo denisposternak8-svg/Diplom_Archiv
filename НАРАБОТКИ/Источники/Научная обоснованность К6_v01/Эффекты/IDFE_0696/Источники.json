@@ -1,0 +1,148 @@
+{
+  "IDFE": "696",
+  "name": "Светоиндуцированное намагничивание (оптическая ориентация)",
+  "text": "Оптическая ориентация - изменение намагниченности парамагнетика под действием циркулярно поляризованного излучения. Поглощение атомами циркулярно поляризованных фотонов приводит к возникновению или изменению намагниченности среды. При достаточно малых скоростях релаксации намагниченности оптическая ориентация может возникать под действием сколь угодно малой намагниченности.Светоиндуцированное намагничивание про зрачной среды (другой тип) наблюдается при воздействии мощного циркулярно поляризованного излучения и наблюдается при амплитудах эл.-маг. поля,при которых заметна роль нелинейной поляризуемости среды. Эффект обратен эффекту Фарадея.",
+  "textInp": "Электромагнитное излучение. Циркулярно поляризованное. Интенсивность излучения (Вт/м**2).",
+  "textObj": "Твердый или газообразный парамагнетик (кристаллы с парамагнитными центрами, пары металлов).",
+  "textOut": "Намагниченность (А/м). Увеличение.",
+  "query": "Светоиндуцированное намагничивание (оптическая ориентация)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.34077/semicond2019-313",
+      "title": "Знакопеременная оптическая ориентация в структурах GaAs:Mn / Кокурин И.А., Силов А.Ю., Аверкиев Н.С.",
+      "authors": [],
+      "journal": "Тезисы докладов XIV РОССИЙСКОЙ КОНФЕРЕНЦИИ ПО ФИЗИКЕ ПОЛУПРОВОДНИКОВ «ПОЛУПРОВОДНИКИ-2019»",
+      "published": [
+        [
+          2019,
+          8,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.34077/semicond2019-313",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "оптичес",
+        "ориента"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403416020069",
+      "title": "НЕПРЯМАЯ ОПТИЧЕСКАЯ ОРИЕНТАЦИЯ АТОМОВ В Hе–Cs ГАЗОРАЗРЯДНОЙ ПЛАЗМЕ: ОБЪЯСНЕНИЕ АНОМАЛЬНОГО ОТНОШЕНИЯ СИГНАЛОВ МАГНИТНОГО РЕЗОНАНСА",
+      "authors": [
+        "С. П. Дмитриев",
+        "Н. А. Доватор",
+        "В. А. Картошкин",
+        "Г. В. Клементьев"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403416020069",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "оптичес",
+        "ориента"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.34077/semicond2019-316",
+      "title": "Оптическая ориентация и выстраивание ионов марганца в A2B6\nполупроводниках в условиях сильного эффекта Яна-Теллера / Барышников К.А.",
+      "authors": [],
+      "journal": "Тезисы докладов XIV РОССИЙСКОЙ КОНФЕРЕНЦИИ ПО ФИЗИКЕ ПОЛУПРОВОДНИКОВ «ПОЛУПРОВОДНИКИ-2019»",
+      "published": [
+        [
+          2019,
+          8,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.34077/semicond2019-316",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "оптичес",
+        "ориента"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1353/imp.2000.0055",
+      "title": "ОРИЕНТАЦИЯ В ТИПОЛОГИИ",
+      "authors": [
+        "Мирослав Хрох"
+      ],
+      "journal": "Ab Imperio",
+      "published": [
+        [
+          2000
+        ]
+      ],
+      "url": "https://doi.org/10.1353/imp.2000.0055",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ориента"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0084.196410d.0325",
+      "title": "Оптическая накачка",
+      "authors": [
+        "T. Karver"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1964
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0084.196410d.0325",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "оптичес"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

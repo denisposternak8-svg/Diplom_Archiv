@@ -1,0 +1,189 @@
+{
+  "IDFE": "44",
+  "name": "Разряд Пеннинга",
+  "query": "Penning discharge",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0042-207x(71)90280-6",
+      "title": "High-voltage Penning discharge",
+      "authors": [],
+      "journal": "Vacuum",
+      "published": [
+        [
+          1971,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0042-207x(71)90280-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1971,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1971-12-01T00:00:00Z",
+            "timestamp": 60393600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "penning"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0032-1028/12/6/002",
+      "title": "Ions heating in Penning discharge",
+      "authors": [
+        "M Fumelli",
+        "R Dei-Cas",
+        "J P Girard",
+        "F P G Valckx"
+      ],
+      "journal": "Plasma Physics",
+      "published": [
+        [
+          1970,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0032-1028/12/6/002",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "penning"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00207217308938498",
+      "title": "Formative time of Penning discharge†",
+      "authors": [
+        "S. I. IVANOV"
+      ],
+      "journal": "International Journal of Electronics",
+      "published": [
+        [
+          1973,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00207217308938498",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "penning"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1761655",
+      "title": "Helical Instability in a Penning Discharge",
+      "authors": [
+        "Donald M. Kerr"
+      ],
+      "journal": "The Physics of Fluids",
+      "published": [
+        [
+          1966,
+          12,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1761655",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/pfl/article-pdf/9/12/2531/12574904/2531_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "dischar",
+        "penning"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/jrproc.1961.287721",
+      "title": "Electrical Characteristics of a Penning Discharge",
+      "authors": [
+        "J. Helmer",
+        "R. Jepsen"
+      ],
+      "journal": "Proceedings of the IRE",
+      "published": [
+        [
+          1961,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1109/jrproc.1961.287721",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1961,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1961-12-01T00:00:00Z",
+            "timestamp": -255139200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "penning"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

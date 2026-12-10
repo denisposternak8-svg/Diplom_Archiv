@@ -1,0 +1,155 @@
+{
+  "IDFE": "771",
+  "name": "Образование ударной волны при взрыве, инициированном теплотой",
+  "text": "При тепловом воздействии на взрывчатое вещество (при увеличении его температуры) происходит возгорание этого вещества, начинаюшееся медленным горением, а затем переходящее во взрыв, распространяющийся во всей химической системе. В результате образуется взрывная ударная волна с резким скачком давления на ее фронте.",
+  "textInp": "Температура (К). Увеличение до температуры возгорания.",
+  "textObj": "Взрывчатое вещество. Порох.",
+  "textOut": "Давление (Па). Скачкообразное увеличение на фронте ударнойволны.",
+  "query": "Образование ударной волны при взрыве, инициированном теплотой",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0040364415050014",
+      "title": "Деформация ударной волны при сильном сжатии несферических пузырьков",
+      "authors": [
+        "А. А. Аганин",
+        "Т. Ф. Халитова"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0040364415050014",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "ударной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2023.16.55968.19643",
+      "title": "Визуализация эволюции тепловых полей при отражении ударной волны от торца канала ударной трубы",
+      "authors": [
+        "И.А. Знаменская",
+        "М.И. Муратов"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2023.16.55968.19643",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волны",
+        "ударной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s2686740020010125",
+      "title": "Условия возникновения ударной волны при кавитации в углеродсодержащих растворах",
+      "authors": [
+        "А. Ю. Днестровский",
+        "С. А. Воропаев",
+        "Н. В. Душенко",
+        "С. Г. Наймушин",
+        "Э. М. Галимов"
+      ],
+      "journal": "Доклады Российской академии наук. Физика, технические науки",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2686740020010125",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "ударной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s2304487x15040045",
+      "title": "Микроволновое излучение при плазменных колебаниях электронов на фронте ударной волны",
+      "authors": [
+        "В. Ф. Федоров"
+      ],
+      "journal": "Вестник НИЯУ МИФИ",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s2304487x15040045",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "ударной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2019.23.48719.18022",
+      "title": "Детонация горючего газового цилиндра при фокусировке падающей ударной волны",
+      "authors": [
+        "П.Ю. Георгиевский",
+        "В.А. Левин",
+        "О.Г. Сутырин"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.23.48719.18022",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "волны",
+        "ударной"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

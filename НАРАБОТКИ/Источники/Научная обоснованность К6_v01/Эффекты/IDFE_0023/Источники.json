@@ -1,0 +1,245 @@
+{
+  "IDFE": "23",
+  "name": "Закон Гука",
+  "text": "Линейная зависимость между напряжениями и деформациями в упругой среде. При продольном растяжении (сжатии) стержня напряжение в поперечном сечении пропорционально относительному удлинению стержня. Коэффициент пропорциональности носит название модуля Юнга. При сдвиге касательное напряжение пропор-Н\nционально деформации сдвига, коэффициент пропорциональности называется модулем сдвига. Закон справедлив для большинства твердых тел при малых деформациях и является основным физическим законом теории упругости.",
+  "textInp": "Силовое (механическое) воздействие. Напряжение (Па). Недолжно превосходить предела упругости объекта.",
+  "textObj": "Твердое тело.",
+  "textOut": "Относительная деформация (величина безразмерная).",
+  "query": "Hooke law",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/0031-9120/6/3/316",
+      "title": "Hooke",
+      "authors": [
+        "E Deeson"
+      ],
+      "journal": "Physics Education",
+      "published": [
+        [
+          1971,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0031-9120/6/3/316",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "hooke"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/424255b",
+      "title": "Updating Hooke",
+      "authors": [
+        "Martin Kemp"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          2003,
+          7,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.1038/424255b",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/424255b.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/424255b.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                7,
+                17
+              ]
+            ],
+            "date-time": "2003-07-17T00:00:00Z",
+            "timestamp": 1058400000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                7,
+                17
+              ]
+            ],
+            "date-time": "2003-07-17T00:00:00Z",
+            "timestamp": 1058400000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hooke"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/scientificamerican1254-94",
+      "title": "Robert Hooke",
+      "authors": [
+        "E. N. da C. Andrade"
+      ],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1954,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican1254-94",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "hooke"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/178336a0",
+      "title": "Robert Hooke",
+      "authors": [
+        "MARIE BOAS"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1956,
+          8,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.1038/178336a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/178336a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/178336a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1956,
+                8,
+                18
+              ]
+            ],
+            "date-time": "1956-08-18T00:00:00Z",
+            "timestamp": -421977600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1956,
+                8,
+                18
+              ]
+            ],
+            "date-time": "1956-08-18T00:00:00Z",
+            "timestamp": -421977600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "hooke"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/nq/s2-x.239.79e",
+      "title": "Colonel hooke",
+      "authors": [
+        "Hochlander"
+      ],
+      "journal": "Notes and Queries",
+      "published": [
+        [
+          1860,
+          7,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.1093/nq/s2-x.239.79e",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "hooke"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T02"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

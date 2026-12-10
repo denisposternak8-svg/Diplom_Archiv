@@ -1,0 +1,181 @@
+{
+  "IDFE": "534",
+  "name": "Электронный парамагнитный резонанс",
+  "text": "ЭПР - избирательное поглощение радиочастотного поля в веществах, содержащих парамагнитные частицы при наложении статического магнитного поля. В постоянном магнитном поле происходит расщепление энергетических уровней на Зеемановские подуровни, переходы между которыми под влиянием электромагнитной волны вызывают появление одной или нескольких линий поглощения. Парамагнетик, поглощая энергию, нагревается.",
+  "textInp": "Вход1: Магнитное поле. Постоянное. Магнитная индукция (Тл).Вход2: Электромагнитное излучение. Радиоволны. Частота колебаний (Гц). Увеличение от 10**4 до 1.5*10**5 мГц.",
+  "textObj": "Парамагнетик (твердое тело, жидкость, газ).",
+  "textOut": "Коэффициент поглощения (м**-1). Резкое увеличение в областирезонансного поглощения.",
+  "query": "Электронный парамагнитный резонанс",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0113.197405k.0188",
+      "title": "Электронный парамагнитный резонанс",
+      "authors": [
+        "E.K. Zavoiskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1974
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0113.197405k.0188",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "парамаг",
+        "резонан",
+        "электро"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0111.197310q.0387",
+      "title": "Электронный парамагнитный резонанс",
+      "authors": [
+        "M.F. Deigen"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1973
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0111.197310q.0387",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "парамаг",
+        "резонан",
+        "электро"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0063.195711d.0533",
+      "title": "Электронный парамагнитный резонанс",
+      "authors": [
+        "S.A. Al'tshuler",
+        "B.M. Kozyrev"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1957
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0063.195711d.0533",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "парамаг",
+        "резонан",
+        "электро"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0093.196711l.0523",
+      "title": "Электронный парамагнитный резонанс",
+      "authors": [
+        "Evgenii K. Zavoiskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1967,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0093.196711l.0523",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "парамаг",
+        "резонан",
+        "электро"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1978.2.08",
+      "title": "ЭЛЕКТРОННЫЙ ПАРАМАГНИТНЫЙ РЕЗОНАНС ХРОМА В СУЛЬФИДЕ КАЛЬЦИЯ",
+      "authors": [
+        "Viktor Seeman",
+        "A. Kuznetsov"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1978,
+          1,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1978.2.08",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-2-1978-184-191_20230427171944.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1978,
+                1,
+                18
+              ]
+            ],
+            "date-time": "1978-01-18T00:00:00Z",
+            "timestamp": 253929600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "парамаг",
+        "резонан",
+        "электро"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

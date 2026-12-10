@@ -1,0 +1,171 @@
+{
+  "IDFE": "1220",
+  "name": "Снижение коррозионной стойкости аморфных сплавов при кристаллизации",
+  "query": "Снижение коррозионной стойкости аморфных сплавов при кристаллизации",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0023476120030030",
+      "title": "Об образовании метастабильных фаз при кристаллизации аморфных сплавов на основе железа",
+      "authors": [
+        "Г. Е. Абросимова",
+        "А. С. Аронин"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023476120030030",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044453724030139",
+      "title": "Особенности кристаллизации аморфных сплавов Al–Ni–Co – редкоземельные металлы",
+      "authors": [
+        "Б. А. Русанов",
+        "В. Е. Сидоров"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2024,
+          10,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044453724030139",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0044-4537/article/viewFile/265507/244418",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2020.06.49332.31m",
+      "title": "Особенности кристаллизации аморфных сплавов TiNiCu с высоким содержанием меди",
+      "authors": [
+        "А.В. Шеляков",
+        "Н.Н. Ситников",
+        "И.А. Хабибуллина",
+        "Р.В. Сундеев",
+        "О.Н. Севрюков"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2020.06.49332.31m",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/vtchem2024.4.16",
+      "title": "ИССЛЕДОВАНИЯ КОРРОЗИОННОЙ СТОЙКОСТИ НИКЕЛЕВЫХ И МАГНИЕВЫХ СПЛАВОВ В УСЛОВИЯХ ЭЛЕКТРОЛИЗНОГО ПРОИЗВОДСТВА ФТОРА",
+      "authors": [
+        "В.Л. Софронов",
+        "Ю.П. Дамм",
+        "Е.Ю. Карташов",
+        "С.А. Ткачук",
+        "К.А. Эйрих"
+      ],
+      "journal": "Вестник Тверского государственного университета. Серия: Химия",
+      "published": [
+        [
+          2024,
+          12,
+          20
+        ]
+      ],
+      "url": "https://doi.org/10.26456/vtchem2024.4.16",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "коррози",
+        "сплавов",
+        "стойкос"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0002337x1912011x",
+      "title": "Особенности кристаллизации и электросопротивление аморфных сплавов Al–Ni–Co–Nd(Sm)",
+      "authors": [
+        "Б. А. Русанов",
+        "В. Е. Сидоров",
+        "П. Швец",
+        "П. Швец ст.",
+        "Д. Яничкович",
+        "С. А. Петрова"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002337x1912011x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аморфны",
+        "кристал",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

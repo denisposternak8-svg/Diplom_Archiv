@@ -1,0 +1,163 @@
+{
+  "IDFE": "974",
+  "name": "Люминесценция кремния",
+  "query": "Люминесценция кремния",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2021.03.50588.228",
+      "title": "ЭПР и люминесценция пористого кремния",
+      "authors": [
+        "Н.Е. Демидова",
+        "Е.С. Демидов",
+        "В.В. Карзанов"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.03.50588.228",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "кремния",
+        "люминес"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.32523/2616-6836-2018-122-1-68-74",
+      "title": "Люминесценция пленок нитрида кремния, имплантированных азотом",
+      "authors": [
+        "Д.О. Мурзалинов",
+        "Л.А. Власукова",
+        "Ф.Ф. Комаров",
+        "А.Т. Акилбеков",
+        "Ш.Г. Гиниятова",
+        "А.К. Даулетбекова",
+        "И. Пархоменко",
+        "А. Мудрый",
+        "Ю. Рябикин"
+      ],
+      "journal": "BULLETIN OF THE L.N. GUMILYOV EURASIAN NATIONAL UNIVERSITY. PHYSICS. ASTRONOMY SERIES",
+      "published": [
+        [
+          2022,
+          7,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.32523/2616-6836-2018-122-1-68-74",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://bulphysast.enu.kz/index.php/physast/article/download/95/65",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "кремния",
+        "люминес"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023476121040214",
+      "title": "Протяженные дефекты в имплантированных кислородом слоях кремния и их люминесценция",
+      "authors": [
+        "В. И. Вдовин",
+        "Л. И. Федина",
+        "А. К. Гутаковский",
+        "А. Е. Калядин",
+        "Е. И. Шек",
+        "К. Ф. Штельмах",
+        "Н. А. Соболев"
+      ],
+      "journal": "Кристаллография",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023476121040214",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кремния",
+        "люминес"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0036.194812a.0417",
+      "title": "Поляризованная люминесценция",
+      "authors": [
+        "P.P. Feofilov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1948
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0036.194812a.0417",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "люминес"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0036.194811i.0372",
+      "title": "Люминесценция атмосферы",
+      "authors": [
+        "I.A. Khvostikov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1948
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0036.194811i.0372",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "люминес"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

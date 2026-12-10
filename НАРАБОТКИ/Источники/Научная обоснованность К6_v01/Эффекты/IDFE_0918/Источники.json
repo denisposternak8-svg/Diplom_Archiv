@@ -1,0 +1,143 @@
+{
+  "IDFE": "918",
+  "name": "Сверхпроводимость плоскости двойникования",
+  "text": "Критические параметры фазового перехода в сверхпроводя-Н\nщее состояние (критическая температура, критические магнит-Н\nные поля) плоскости двойникования ( особого дефекта струк-Н\nтуры - границы между монокристаллическими областями с раз-Н\nличной кристаллографической ориентацией ) отличаются от кри-Н\nтических параметров сверхпроводимости, образовавших плос-Н\nкость двойникования кристаллов - двойников. Эффект обуслов-Н\nлен тем, что плоскость двойникования представляет собой осо-Н\nбый двумерный кристалл, свойства которого отличаются отН\nсвойств трехмерных кристаллов того же материала. Возникнове-Н\nние двойников возможно при пластической деформации, при по-Н\nлиморфных превращениях мартенситного типа, при отжиге нагар-Н\nтованных образцов, при выращивании бикристаллов от соот-Н\nветствующим образом сориентированных затравок. Для описанияН\nсверхпроводимости плоскости двойникования вводится не одна,аН\nтри критических температуры. Hесмотря на то, что критическиеН\nтемпературы сверхпроводимости уединенной плоскости двойнико-Н\nвания близки к критической температуре монокристалла,Н\nсильное обогащение образца плоскостями двойникования весьмаН\nзаметно изменяет наблюдаемую температуру перехода. Для оло-Н\nва, например, при среднем расстоянии между плоскостями двой-Н\nникования порядка 10^-7 м переход наблюдается при температу-Н\nре около 12 К, тогда как для монокристалла критическая тем-Н\nпература равна 3,7 К.",
+  "textInp": "Температура (К). Уменьшение до критической.",
+  "textObj": "Плоскость двойникования трехмерных кристаллов-двойников,Н\nнапример, олова, индия, таллия, рения, ниобия.",
+  "textOut": "Электрическое сопротивление плоскости двойникования (Ом)Уменьшение до 0.",
+  "query": "Сверхпроводимость плоскости двойникования",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0020.193805a.0001",
+      "title": "Сверхпроводимость",
+      "authors": [
+        "D. Shoenberg"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1938,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0020.193805a.0001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сверхпр"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0021.193902i.0243",
+      "title": "Сверхпроводимость",
+      "authors": [
+        "E.Sh. E.Sh."
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1939
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0021.193902i.0243",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сверхпр"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0013.193305a.0639",
+      "title": "Сверхпроводимость",
+      "authors": [
+        "V. Meissner"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1933
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0013.193305a.0639",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сверхпр"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0019.193804b.0448",
+      "title": "Сверхпроводимость",
+      "authors": [
+        "D. Shoenberg"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1938
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0019.193804b.0448",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сверхпр"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0013.193303f.0456",
+      "title": "Сверхпроводимость металлов",
+      "authors": [
+        "N.A. Shishakov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1933
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0013.193303f.0456",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "сверхпр"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,154 @@
+{
+  "IDFE": "105",
+  "name": "Закон Брюстера",
+  "text": "При падении естественного (неполяризованного) света на границу двух диэлектриков под углом Брюстера, отраженный луч оказывается полностью поляризованным в плоскости, пер пендикулярной плоскости падения. Закон устанавливает соот ношение между углом Брюстера и относительным показателем преломления.",
+  "textInp": "Электромагнитное излучение.Естественный свет.Видимое (свет) 1.Длина волны (м).От 4*10**-7 до 7.6*10**-7 м. 2.Угол падения (угол Брюстера) (градус).",
+  "textObj": "Граница раздела двух диэлектриков.",
+  "textOut": "Электромагнитное излучение.Линейно-поляризованное.Видимое (свет).Угол отражения (градус).",
+  "query": "Brewster law",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.2140/memocs.2020.8.29",
+      "title": "On the generalization of the Brewster Law",
+      "authors": [
+        "Fabrizio Davì"
+      ],
+      "journal": "Mathematics and Mechanics of Complex Systems",
+      "published": [
+        [
+          2020,
+          5,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.2140/memocs.2020.8.29",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "brewste"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1364/on.15.6.000014",
+      "title": "Would Brewster recognize today's Brewster angle?",
+      "authors": [
+        "Akhlesh Lakhtakia"
+      ],
+      "journal": "Optics News",
+      "published": [
+        [
+          1989,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1364/on.15.6.000014",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "brewste"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1093/nq/s6-ii.42.310e",
+      "title": "Edward Brewster",
+      "authors": [
+        "J. Cooper Morley"
+      ],
+      "journal": "Notes and Queries",
+      "published": [
+        [
+          1880,
+          10,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.1093/nq/s6-ii.42.310e",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "brewste"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2307/1360893",
+      "title": "Brewster on Lower California Birds William Brewster",
+      "authors": [
+        "Joseph Grinnell"
+      ],
+      "journal": "The Condor",
+      "published": [
+        [
+          1902,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.2307/1360893",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "brewste"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1136/bmj.b928",
+      "title": "Howard Brewster",
+      "authors": [
+        "J. Brewster",
+        "N. Brewster",
+        "D. Brewster"
+      ],
+      "journal": "BMJ",
+      "published": [
+        [
+          2009,
+          3,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1136/bmj.b928",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "brewste"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "error": "HTTPSConnectionPool(host='api.crossref.org', port=443): Max retries exceeded with url: /works?query.title=Brewster+law&rows=5&filter=type%3Ajournal-article&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2CURL%2Clink%2Cabstract%2C",
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

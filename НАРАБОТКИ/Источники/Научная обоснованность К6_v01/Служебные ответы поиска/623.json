@@ -1,0 +1,184 @@
+{
+  "IDFE": "623",
+  "name": "Зaвиcимocть диэлeктpичecкoй пpoницaeмocти ceгнeтoэлeктpикaoт aмплитyды пepeмeннoгo элeктpичecкoгo пoля",
+  "query": "Зaвиcимocть диэлeктpичecкoй пpoницaeмocти ceгнeтoэлeктpикaoт aмплитyды пepeмeннoгo элeктpичecкoгo пoля",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0017-9310(75)90100-3",
+      "title": "Teплooбмeн в эмuляcияч cлaбoпpoвoдящич зидкocтeи пoд вoздeиcтвиeм элeктpичecкoгo пoля",
+      "authors": [],
+      "journal": "International Journal of Heat and Mass Transfer",
+      "published": [
+        [
+          1975,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0017-9310(75)90100-3",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1975-10-01T00:00:00Z",
+            "timestamp": 181353600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "пoля",
+        "элeктpи"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-3115(61)90207-0",
+      "title": "зaвиcимocть пpoNицaeмocти oт плoтNocти b иccкycтвeNNoй oкиcи бepиллия",
+      "authors": [
+        "Дж.C. O'Neйль",
+        "A.B. Xeй",
+        "Л.T. Ливeй"
+      ],
+      "journal": "Journal of Nuclear Materials",
+      "published": [
+        [
+          1961,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-3115(61)90207-0",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1961,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1961-03-01T00:00:00Z",
+            "timestamp": -278899200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "зaвиcим"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0011-2275(66)90018-x",
+      "title": "TeмпeraTuнaя зaвиsимosTь пoля, зaмoroжeннoгo в пoлoм цилиндre из Nb3Sn",
+      "authors": [
+        "F. Lange"
+      ],
+      "journal": "Cryogenics",
+      "published": [
+        [
+          1966,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0011-2275(66)90018-x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1966-06-01T00:00:00Z",
+            "timestamp": -113184000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "пoля"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-3115(61)90208-2",
+      "title": "Cтpyктypнo-kpиcтaлличecкaя зaвиcимocть измepeнии tвepдocти бepиллия пpи пoмoщи индeнтopa co cлaбoй haгpyзкoй",
+      "authors": [
+        "A. Xилл",
+        "Ж.Б.C. Джoнc"
+      ],
+      "journal": "Journal of Nuclear Materials",
+      "published": [
+        [
+          1961,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-3115(61)90208-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1961,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1961-03-01T00:00:00Z",
+            "timestamp": -278899200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "зaвиcим"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "IDFE": "1032",
+  "name": "Зависимость интенсивности термолюминесценции от дозы гаммаизлучения в термолюминесцентных дозиметрах",
+  "query": "Зависимость интенсивности термолюминесценции от дозы гаммаизлучения в термолюминесцентных дозиметрах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/biol.1984.3.04",
+      "title": "ЗАВИСИМОСТЬ ИНТЕНСИВНОСТИ ТРАНСКАПИЛЛЯРНОГО ОБМЕНА ОТ УСЛОВИЙ ДЕПОНИРОВАНИЯ СЕРОТОНИНА",
+      "authors": [
+        "Heino Ainson",
+        "Eva Ainson"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Biology",
+      "published": [
+        [
+          1984,
+          3,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.3176/biol.1984.3.04",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/biol-3-1984-177-186_20230413181627.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1984,
+                3,
+                28
+              ]
+            ],
+            "date-time": "1984-03-28T00:00:00Z",
+            "timestamp": 449280000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2019.08.47999.9130",
+      "title": "Зависимость интенсивности спонтанной люминесценции наностержней ZnO от их длины",
+      "authors": [
+        "А.Н. Грузинцев",
+        "А.Н. Редькин",
+        "Е.Е. Якимов"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2019.08.47999.9130",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207401x17020054",
+      "title": "Пороговая зависимость колебательного возбуждения молекул от интенсивности лазерного излучения, \"Химическая физика\"",
+      "authors": [
+        "Г. Ю. Григорьев",
+        "Л. И. Меньшиков",
+        "П. Л. Меньшиков",
+        "Ш. Ш. Набиев"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x17020054",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "интенси"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17308/geology.2018.3/1635",
+      "title": "Зависимость интенсивности самоизлива рассолов от буровзрывных работ в районе трубки «Интернациональная»",
+      "authors": [
+        "Алексей Михайлович Янников",
+        "Артем Олегович Голованев"
+      ],
+      "journal": "Вестник ВГУ. Серия: Геология",
+      "published": [
+        [
+          2018,
+          5,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.17308/geology.2018.3/1635",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.vsu.ru/geology/article/download/1635/1691",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52261/02346206_2025_4c2_137",
+      "title": "НЕЛИНЕЙНАЯ ЗАВИСИМОСТЬ ИНТЕНСИВНОСТИ ИЗНАШИВАНИЯ ОТ ПЛОТНОСТИ ЗАПОЛНЕНИЯ В FDM-ОБРАЗЦАХ ИЗ ПОЛИЛАКТИДА",
+      "authors": [
+        "Г.Ю. Иванов",
+        "О.И. Кулаков",
+        "А.Д. Фролов"
+      ],
+      "journal": "Проблемы машиностроения и автоматизации",
+      "published": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.52261/02346206_2025_4c2_137",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

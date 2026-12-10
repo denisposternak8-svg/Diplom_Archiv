@@ -1,0 +1,238 @@
+{
+  "IDFE": "130",
+  "name": "Свечение при тлеющем разряде",
+  "text": "Тлеющий разряд - стационарный самостоятельный разряд в газах при низком давлении (по сравнению с атмосферным).За жигание самостоятельного разряда происходит при достижении определенной разности потенциалов электрического поля.Тлею щий разряд сопровождается свечением, которое вызывается ре комбинацией носителей тока и возбуждением молекул газа.Цвет свечения зависит от вида газа.",
+  "textInp": "Электрическое поле.Электрическое напряжение (В).Выше потен циала зажигания.",
+  "textObj": "Газ.",
+  "textOut": "Электромагнитное излучение.Видимое (свет).Световой поток (Лм).",
+  "query": "glow discharge emission",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3323/jcorr1991.42.384",
+      "title": "Glow Discharge Optical Emission Spectrometry (GDS)",
+      "authors": [
+        "Ken-ichi Suzuki"
+      ],
+      "journal": "Zairyo-to-Kankyo",
+      "published": [
+        [
+          1993
+        ]
+      ],
+      "url": "https://doi.org/10.3323/jcorr1991.42.384",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "emissio",
+        "glow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0584-8547(83)80191-8",
+      "title": "Developments in glow discharge emission spectrometry",
+      "authors": [
+        "N.P. Ferreira",
+        "J.A. Strauss",
+        "H.G.C. Human"
+      ],
+      "journal": "Spectrochimica Acta Part B: Atomic Spectroscopy",
+      "published": [
+        [
+          1983,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0584-8547(83)80191-8",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1983,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1983-01-01T00:00:00Z",
+            "timestamp": 410227200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "emissio",
+        "glow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s0021663550442",
+      "title": "Microsecond-pulse glow discharge atomic emission",
+      "authors": [
+        "W. O. Walden",
+        "Wei Hang",
+        "B. W. Smith",
+        "J. D. Winefordner",
+        "W. W. Harrison"
+      ],
+      "journal": "Analytical and Bioanalytical Chemistry",
+      "published": [
+        [
+          1996,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s0021663550442",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s0021663550442.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1996,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1996-06-01T00:00:00Z",
+            "timestamp": 833587200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "emissio",
+        "glow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0584-8547(93)80109-8",
+      "title": "Emission yields in glow discharge optical emission spectroscopy",
+      "authors": [
+        "Zdeněk Weiss"
+      ],
+      "journal": "Spectrochimica Acta Part B: Atomic Spectroscopy",
+      "published": [
+        [
+          1993,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0584-8547(93)80109-8",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1993,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1993-08-01T00:00:00Z",
+            "timestamp": 744163200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "emissio",
+        "glow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/mei.2003.1178109",
+      "title": "Glow discharge optical emission spectrometry [Book Review]",
+      "authors": [
+        "J.J. Shea"
+      ],
+      "journal": "IEEE Electrical Insulation Magazine",
+      "published": [
+        [
+          2003,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1109/mei.2003.1178109",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2003-01-01T00:00:00Z",
+            "timestamp": 1041379200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "emissio",
+        "glow"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

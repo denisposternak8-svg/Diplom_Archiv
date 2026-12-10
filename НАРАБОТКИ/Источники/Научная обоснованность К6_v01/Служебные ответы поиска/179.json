@@ -1,0 +1,170 @@
+{
+  "IDFE": "179",
+  "name": "Текучесть жидкой среды в гравитационном поле (уравнение Бернулли)",
+  "query": "Bernoulli equation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1615/atoz.b.berequ",
+      "title": "BERNOULLI EQUATION",
+      "authors": [
+        "C. Swan"
+      ],
+      "journal": "A-to-Z Guide to Thermodynamics, Heat and Mass Transfer, and Fluids Engineering",
+      "published": [
+        [
+          2006
+        ]
+      ],
+      "url": "https://doi.org/10.1615/atoz.b.berequ",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "bernoul",
+        "equatio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1991671",
+      "title": "The Bernoulli Equation",
+      "authors": [
+        "V. E. Bottom"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1941,
+          6,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1991671",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/9/3/190/11724585/190_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "bernoul",
+        "equatio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1933026",
+      "title": "Extended Bernoulli Equation",
+      "authors": [
+        "A. Klinkenberg",
+        "G. J. Sleutelberg"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1951,
+          10,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1933026",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/19/7/435/11370672/435_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "bernoul",
+        "equatio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2307/2307403",
+      "title": "The Bernoulli Differential Equation",
+      "authors": [
+        "A. Buckley"
+      ],
+      "journal": "The American Mathematical Monthly",
+      "published": [
+        [
+          1953,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.2307/2307403",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "bernoul",
+        "equatio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.2342887",
+      "title": "The Bernoulli-Poiseuille equation",
+      "authors": [
+        "Henry S. Badeer",
+        "Costas E. Synolakis"
+      ],
+      "journal": "The Physics Teacher",
+      "published": [
+        [
+          1989,
+          11,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.2342887",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/27/8/598/11807693/598_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "bernoul",
+        "equatio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

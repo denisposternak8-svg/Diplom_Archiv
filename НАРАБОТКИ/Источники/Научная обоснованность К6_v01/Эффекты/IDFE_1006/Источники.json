@@ -1,0 +1,155 @@
+{
+  "IDFE": "1006",
+  "name": "Алмазные оптические окна",
+  "text": "Алмаз, как оптический материал, имеет высокую прозрачность вН\nвидимой, ультрафиолетовой и инфракрасной областях спектра,Н\nно в ультрафиолетовой области оптическая прочность кристалла ограничена эффектом самофокусировки излучения. В видимой иН\nинфракрасной областях спектра алмаз является одним из наиболее качественных материалов по прозрачности.",
+  "textInp": "Электромагнитное излучение. Ультрафиолетовое, видимое, инфракрасное. Интенсивность излучения (Вт/м**2).",
+  "textObj": "Кристалл алмаза.",
+  "textOut": "Коэффициент пропускания (безразм.).",
+  "query": "Алмазные оптические окна",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.33764/2618-981x-2025-8-21-24",
+      "title": "Технология «умного» окна",
+      "authors": [
+        "С. М. Данилов",
+        "Е. Г. Бобылева",
+        "И. В. Парко"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2025,
+          5,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2025-8-21-24",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "окна"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s004418561303011x",
+      "title": "Гидрофобные алмазные пленки",
+      "authors": [
+        "Л. Ю. Oстровская",
+        "В. Г. Ральченко",
+        "И. И. Власов",
+        "А. А. Хомич",
+        "А. П. Большаков"
+      ],
+      "journal": "Физикохимия поверхности и защита материалов",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s004418561303011x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "алмазны"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565213160093",
+      "title": "Двухспектральные алмазные гибридные фотоприемники",
+      "authors": [
+        "Ю. В. Гуляев",
+        "А. Ю. Митягин",
+        "В. С. Фещенко",
+        "Г. В. Чучева"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565213160093",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "алмазны"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22184/1992-4178.2021.211.10.32.33",
+      "title": "ЦИФРОВАЯ ТРАНСФОРМАЦИЯ: ОТКРЫТЫЕ ОКНА ВОЗМОЖНОСТЕЙ",
+      "authors": [
+        "Я.А. Алейник"
+      ],
+      "journal": "ELECTRONICS: SCIENCE, TECHNOLOGY, BUSINESS",
+      "published": [
+        [
+          2021,
+          12,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1992-4178.2021.211.10.32.33",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "окна"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0075.196111g.0569",
+      "title": "Оптические мазеры",
+      "authors": [
+        "A.L. Schawlow"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1961
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0075.196111g.0569",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "оптичес"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

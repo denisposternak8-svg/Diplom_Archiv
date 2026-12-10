@@ -1,0 +1,159 @@
+{
+  "IDFE": "712",
+  "name": "Влияние температуры на электрическую прочность жидких диэлектриков",
+  "query": "Влияние температуры на электрическую прочность жидких диэлектриков",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftt.2017.01.43972.258",
+      "title": "Влияние механического нагружения на электрическую прочность полимеров",
+      "authors": [
+        "А.И. Слуцкер",
+        "Т.М. Велиев",
+        "И.К. Алиева",
+        "В.А. Алекперов",
+        "Ю.И. Поликарпов",
+        "Д.Д. Каров"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.01.43972.258",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "прочнос",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0544126915010056",
+      "title": "Анализ влияния температуры на импульсную электрическую прочность КМОП-микросхем",
+      "authors": [
+        "К. А. Епифанцев",
+        "П. К. Скоробогатов",
+        "О. А. Герасимчук"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0544126915010056",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "прочнос",
+        "темпера",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2019.01.46972.98-18",
+      "title": "Влияние крутизны фронта импульса напряжения на электрическую прочность полимеров",
+      "authors": [
+        "В.А. Закревский",
+        "В.А. Пахотин",
+        "Н.Т. Сударь"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2019.01.46972.98-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "прочнос",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.61413/zfum5380",
+      "title": "ИССЛЕДОВАНИЕ ВЛИЯНИЕ ФЕНОЛОФОРМАЛЬДЕГИДНОЙ СМОЛЫ НА ЭЛЕКТРИЧЕСКУЮ ПРОЧНОСТЬ ПОЛИЭТИЛЕНА НИЗКОЙ ПЛОТНОСТИ",
+      "authors": [
+        "",
+        "Eldar Godjayev",
+        "Farhad Kerimov",
+        "",
+        "Surayya Mamedova",
+        "",
+        "Sayyara Sadygova",
+        ""
+      ],
+      "journal": "Elmi Əsərlər",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.61413/zfum5380",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "прочнос",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s054412691905003x",
+      "title": "Автоматизация испытаний ЭКБ на импульсную электрическую прочность",
+      "authors": [
+        "Н. С. Дятлов",
+        "К. А. Епифанцев",
+        "П. К. Скоробогатов"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s054412691905003x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "прочнос",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

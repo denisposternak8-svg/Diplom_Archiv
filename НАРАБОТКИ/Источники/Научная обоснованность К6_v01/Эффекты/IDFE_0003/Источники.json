@@ -1,0 +1,208 @@
+{
+  "IDFE": "3",
+  "name": "Давление света",
+  "text": "Свет производит давление на отражающие и поглощающие его тела; световое давление есть результат передачи телам импульса фотонов. В произвольном случае, когда свет падает под углом \"a\" к поверхности, давление света определяется суммарным импульсом поглощающихся и отражающихся фотонов: p=<w>(1+R)* *(cos a)**2, где <w>- среднее значение объемной плотности энергии фотонов; R- коэффициент отражения света. Для зеркально отражающей поверхности p=2<w>. Специфические особенности давления света обнаруживаются в разряженных атомных системах при резонансном рассеянии света высокой эффективности (в лазерах), когда наблюдается резонансное давление света.",
+  "textInp": "Электромагнитное излучение. Видимое (свет). Монохроматическое. Лазерное. Спектр. Объемная плотность энергии фотонов(Дж/м**3). Увеличение.",
+  "textObj": "Твердое тело, газ, частицы, молекулы, атомы, например,Н\nпленка металла, слюды, Ge и Si.",
+  "textOut": "Давление света (Па). Увеличение.",
+  "query": "radiation pressure",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1121/1.1919923",
+      "title": "Radiation pressure",
+      "authors": [
+        "W. B. Joyce"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          1974,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/1.1919923",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/asa/jasa/article-pdf/55/S1/S75/18783377/s75_6_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "pressur",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/1478-7814/19/1/341",
+      "title": "Radiation Pressure",
+      "authors": [
+        "J H Poynting"
+      ],
+      "journal": "Proceedings of the Physical Society of London",
+      "published": [
+        [
+          1903,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1478-7814/19/1/341",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "pressur",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/160532a0",
+      "title": "Radiation Pressure",
+      "authors": [
+        "ALEXANDER R. STOKES"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1947,
+          10,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.1038/160532a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/160532a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/160532a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1947,
+                10,
+                18
+              ]
+            ],
+            "date-time": "1947-10-18T00:00:00Z",
+            "timestamp": -700790400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1947,
+                10,
+                18
+              ]
+            ],
+            "date-time": "1947-10-18T00:00:00Z",
+            "timestamp": -700790400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pressur",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1049/piee.1978.0165",
+      "title": "Radiation pressure",
+      "authors": [
+        "P. Vigoureux"
+      ],
+      "journal": "Proceedings of the Institution of Electrical Engineers",
+      "published": [
+        [
+          1978
+        ]
+      ],
+      "url": "https://doi.org/10.1049/piee.1978.0165",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "pressur",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00107516608205486",
+      "title": "Radiation pressure",
+      "authors": [
+        "P. Vigoureux"
+      ],
+      "journal": "Contemporary Physics",
+      "published": [
+        [
+          1966,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00107516608205486",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "pressur",
+        "radiati"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

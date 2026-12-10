@@ -1,0 +1,211 @@
+{
+  "IDFE": "177",
+  "name": "Закон Видемана-Франца",
+  "text": "Закон Видемана-Франца - соотношение, связывающее электронную теплопроводность и электропроводность твердых тел. Отношение коэффициента электронной теплопроводности к удельной электропроводности при одинаковой температуре (выше температуры Дебая) для всех металлов есть величина постоянная. При увеличении температуры это отношение растет пропорционально Т. Коэффициент пропорциональности L=2.45*10**-8 Ом/К**2 - число Лоренца. Закон применим также к полупроводникам, но число Лоренца, в этом случае, зависит от механизма рассеяния носителей зарадя.",
+  "textInp": "Коэффициент теплопроводности (Вт/(м*К)). Увеличение.",
+  "textObj": "Металлы (за исключением Be и Mn), например, Al, Cu, Pb и др.",
+  "textOut": "Удельная электрическая проводимость (См/м). Увеличение.",
+  "query": "Wiedemann Franz law",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1063/1.1318939",
+      "title": "Ionic Wiedemann–Franz law",
+      "authors": [
+        "J. F. Scott",
+        "H. G. Bohn",
+        "W. Schenk"
+      ],
+      "journal": "Applied Physics Letters",
+      "published": [
+        [
+          2000,
+          10,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1318939",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/apl/article-pdf/77/16/2599/18553027/2599_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "franz",
+        "wiedema"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevb.107.085401",
+      "title": "Wiedemann-Franz law in graphene",
+      "authors": [
+        "Yi-Ting Tu",
+        "Sankar Das Sarma"
+      ],
+      "journal": "Physical Review B",
+      "published": [
+        [
+          2023,
+          2,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevb.107.085401",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                2,
+                2
+              ]
+            ],
+            "date-time": "2023-02-02T00:00:00Z",
+            "timestamp": 1675296000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "franz",
+        "wiedema"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.123420",
+      "title": "Wiedemann–Franz law at boundaries",
+      "authors": [
+        "G. D. Mahan",
+        "M. Bartkowiak"
+      ],
+      "journal": "Applied Physics Letters",
+      "published": [
+        [
+          1999,
+          2,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.123420",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/apl/article-pdf/74/7/953/18539707/953_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "franz",
+        "wiedema"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0921-4526(94)91253-x",
+      "title": "Wiedemann-Franz law in Bi2Sr2CaCu2O8",
+      "authors": [
+        "Xiaoqun Du",
+        "Laszlo Mihaly",
+        "Philip B. Allen"
+      ],
+      "journal": "Physica B: Condensed Matter",
+      "published": [
+        [
+          1994,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0921-4526(94)91253-x",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1994,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1994-02-01T00:00:00Z",
+            "timestamp": 760060800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "franz",
+        "wiedema"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0370-1328/77/5/309",
+      "title": "The Law of Wiedemann and Franz",
+      "authors": [
+        "G V Chester",
+        "A Thellung"
+      ],
+      "journal": "Proceedings of the Physical Society",
+      "published": [
+        [
+          1961,
+          5,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0370-1328/77/5/309",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "franz",
+        "wiedema"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

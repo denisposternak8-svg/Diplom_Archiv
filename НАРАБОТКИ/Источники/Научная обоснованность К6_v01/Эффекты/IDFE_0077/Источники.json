@@ -1,0 +1,197 @@
+{
+  "IDFE": "77",
+  "name": "Магнитное поле постоянного магнита",
+  "text": "Предварительно намагниченные ферро- и ферримагнитные материалы способны сохранять остаточную намагниченность после снятия внешнего магнитного поля, что приводит к воз никновению вокруг них магнитного поля индукции В.",
+  "textInp": "Намагниченность (А/м).",
+  "textObj": "Ферро- и ферримагнетик.",
+  "textOut": "Магнитное поле.Постоянное.Магнитная индукция (Тл).",
+  "query": "permanent magnet magnetic field",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1109/20.477581",
+      "title": "Magnetic field analysis of permanent magnet motors",
+      "authors": [
+        "R. Rabinovici"
+      ],
+      "journal": "IEEE Transactions on Magnetics",
+      "published": [
+        [
+          1996
+        ]
+      ],
+      "url": "https://doi.org/10.1109/20.477581",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "magnet",
+        "permane"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2528/pierc19081603",
+      "title": "MAGNETIC FIELD DISTRIBUTION OF AN ELLIPTICAL PERMANENT MAGNET",
+      "authors": [
+        "Van Tai Nguyen",
+        "Tien-Fu Lu",
+        "William Robertson",
+        "Paul Grimshaw"
+      ],
+      "journal": "Progress In Electromagnetics Research C",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.2528/pierc19081603",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "magnet",
+        "permane"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7498/aps.62.084105",
+      "title": "Inhomogeneity of external magnetic field for permanent magnet",
+      "authors": [
+        "He Yong-Zhou",
+        ""
+      ],
+      "journal": "Acta Physica Sinica",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7498/aps.62.084105",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "magnet",
+        "permane"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3233/jae-141776",
+      "title": "Analysis of the magnetic field created by permanent magnet rings in permanent magnet bearings",
+      "authors": [
+        "Siddappa Iranna Bekinal",
+        "Tumkur Ramakrishna rao Anil",
+        "Soumendu Jana"
+      ],
+      "journal": "International Journal of Applied Electromagnetics and Mechanics",
+      "published": [
+        [
+          2014,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.3233/jae-141776",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.sagepub.com/doi/pdf/10.3233/JAE-141776",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2014,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2014-02-01T00:00:00Z",
+            "timestamp": 1391212800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "magnet",
+        "permane"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/20.50556",
+      "title": "Permanent magnet configurations for magnetic-field-enhanced RIE",
+      "authors": [
+        "J.-P. Yonnet",
+        "A. Picard"
+      ],
+      "journal": "IEEE Transactions on Magnetics",
+      "published": [
+        [
+          1990
+        ]
+      ],
+      "url": "https://doi.org/10.1109/20.50556",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1990,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1990-01-01T00:00:00Z",
+            "timestamp": 631152000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "magnet",
+        "permane"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

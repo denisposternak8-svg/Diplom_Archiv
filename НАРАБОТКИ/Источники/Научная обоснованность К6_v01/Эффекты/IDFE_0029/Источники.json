@@ -1,0 +1,193 @@
+{
+  "IDFE": "29",
+  "name": "Тепловое расширение жидких и газообразных тел",
+  "text": "Тепловое расширение жидкого и газообразного тела - увеличение объема тела в процессе нагревания при постоянном давлении. Расширение жидкостей и газов изотропно и характеризуется температурным коэффициентом объемного расширения b = dV/[V(0)*dT], где dV = [V - V(0)]/V(0) - относительное изменение объема, dT - увеличение температуры. Если в температурном интервале Т(1)-Т(0) коэффициент объемного расширения постоянен, то b = [V(1) - V(0)]/[{T(1) - T(0)}*V(0)] При постоянном b связь между V, V(0), b, T(1)-T(0) имеет вид V = V(0)*[1 + b*{T(1) - T(0)}]. У жидкостей и газов коэффициент b имеет положительный знак и порядок 10**-3 К**-1. Температурный коэффициент объемного расширения зависит от давления и температуры; зависимость b от Т наиболее заметно проявляется у газов. У воды в интервале температур 273 - 277 К наблюдается аномальное явление - коэффициент b cтановится отрицательным (b ў ў-0.064*10**-3 К**-1; р=1.01 Па; Т=273 К). Вода в этом температурном интервале расширяется не при нагревании, а при охлаждении.",
+  "textInp": "Температура (К). Увеличение.",
+  "textObj": "Жидкость, газ.",
+  "textOut": "Относительное изменение объема (величина безразмерная).Увеличение.",
+  "query": "thermal expansion liquids gases",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/scientificamerican01291887-71",
+      "title": "Expansion of Solids, Liquids, and Gases",
+      "authors": [
+        "T. O'conor Sloank"
+      ],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1887,
+          1,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican01291887-71",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "expansi",
+        "gases",
+        "liquids"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ed041pa139.2",
+      "title": "Thermal expansion of gases",
+      "authors": [
+        "W. Robert Barnard"
+      ],
+      "journal": "Journal of Chemical Education",
+      "published": [
+        [
+          1964,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ed041pa139.2",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "expansi",
+        "gases"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/pssb.19660170183",
+      "title": "Thermal Expansion of Solidified Rare Gases",
+      "authors": [
+        "V. G. Manzhelii",
+        "V. G. Gavrilko",
+        "E. I. Voitovich"
+      ],
+      "journal": "physica status solidi (b)",
+      "published": [
+        [
+          1966,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1002/pssb.19660170183",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                3,
+                30
+              ]
+            ],
+            "date-time": "2006-03-30T00:00:00Z",
+            "timestamp": 1143676800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 14698,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "expansi",
+        "gases"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0040-6031(87)88308-9",
+      "title": "Thermal expansion of coal-derived liquids",
+      "authors": [
+        "Stanislaw L. Randzio",
+        "Leon Ter Minassian"
+      ],
+      "journal": "Thermochimica Acta",
+      "published": [
+        [
+          1987,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0040-6031(87)88308-9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1987,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1987-03-01T00:00:00Z",
+            "timestamp": 541555200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "expansi",
+        "liquids"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ed069p943",
+      "title": "Determining the thermal expansion coefficient of gases",
+      "authors": [
+        "Jochen K. Lehmann"
+      ],
+      "journal": "Journal of Chemical Education",
+      "published": [
+        [
+          1992,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ed069p943",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "expansi",
+        "gases"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

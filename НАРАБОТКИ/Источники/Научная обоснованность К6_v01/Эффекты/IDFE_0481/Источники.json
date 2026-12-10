@@ -1,0 +1,164 @@
+{
+  "IDFE": "481",
+  "name": "Влияние магнитного поля на частоту электронных плазменных волн",
+  "text": "Если плазму, в которой распространяются электронные во лны, поместить в магнитное поле, перпендикулярное волновому вектору, то на электроны будет действовать дополнительная сила - сила Лоренца.В результате частота колебаний электро нов в волне возрастает.Квадрат частоты пропорционален квад рату индукции.",
+  "textInp": "Вход 1.Электронные плазменные волны.Плоские.Продольные.Вол новое число (м**-1).Постоянное. Вход 2.Магнитное поле.Однородное.Постоянное.Индукция магни тного поля (Тл).Увеличение до 0.1 - 0.2 Тл.",
+  "textObj": "Классическая идеальная газовая плазма.Однородная.В ограни ченной области пространства.",
+  "textOut": "Электронные плазменные волны.Плоские.Продольные.Частота (с**-1).Увеличение до 10**12 с**-1.",
+  "query": "Влияние магнитного поля на частоту электронных плазменных волн",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676513100232",
+      "title": "Влияние постоянного магнитного поля на усиление интенсивности эванесцентных волн в магнитно-скомпенсированном антиферромагнетике",
+      "authors": [
+        "Д. В. Кулагин",
+        "А. С. Савченко",
+        "О. С. Сухорукова",
+        "А. С. Тарасенко",
+        "С. В. Тарасенко",
+        "В. Г. Шавров"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513100232",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0033849421120081",
+      "title": "Влияние однородности магнитного поля, намагничивающего ферритовую пленку, на точность измерения характеристик спиновых волн",
+      "authors": [
+        "С. В. Герус",
+        "Э. Г. Локк",
+        "А. Ю. Анненков"
+      ],
+      "journal": "Радиотехника и электроника",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0033849421120081",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волн",
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.46573/2658-5030-2024-2-15-22",
+      "title": "ВЛИЯНИЕ МАГНИТНОГО ПОЛЯ НА ХРУПКОЕ РАЗРУШЕНИЕ ФЕРРОМАГНИТНОГО МАТЕРИАЛА",
+      "authors": [
+        "А.Н. БОЛОТОВ"
+      ],
+      "journal": "Вестник Тверского государственного технического университета. Серия Технические науки",
+      "published": [
+        [
+          2024,
+          5,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.46573/2658-5030-2024-2-15-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s004445102012010x",
+      "title": "ВЛИЯНИЕ МАГНИТНОГО ПОЛЯ НА МАГНИТНОЕ СОСТОЯНИЕ МОНОКРИСТАЛЛА GDBACO1.86O5.32",
+      "authors": [
+        "Т. И. АРБУЗОВА",
+        "С. В. НАУМОВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s004445102012010x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2015.7.137",
+      "title": "Влияние магнитного поля на структуру и смазочные свойства наноструктурного магнитного масла",
+      "authors": [
+        "А.Н. Болотов",
+        "Г.Б. Бурдо",
+        "В.В. Новиков",
+        "О.О. Новикова"
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2015,
+          11,
+          19
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2015.7.137",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

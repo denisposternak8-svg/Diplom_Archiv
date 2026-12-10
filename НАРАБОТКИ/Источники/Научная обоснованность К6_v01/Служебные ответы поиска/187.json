@@ -1,0 +1,282 @@
+{
+  "IDFE": "187",
+  "name": "Когезия",
+  "query": "cohesion",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/scientificamerican10021886-8963csupp",
+      "title": "Cohesion and Cohesion Figures",
+      "authors": [
+        "William Ackroyd"
+      ],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1886,
+          10,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican10021886-8963csupp",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "cohesio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1177/104649648501600101",
+      "title": "Cohesion",
+      "authors": [
+        "Stuart Drescher",
+        "Gary Burlingame",
+        "Addie Fuhriman"
+      ],
+      "journal": "Small Group Behavior",
+      "published": [
+        [
+          1985,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1177/104649648501600101",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.sagepub.com/doi/pdf/10.1177/104649648501600101",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1985-02-01T00:00:00Z",
+            "timestamp": 476064000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "cohesio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.5694/j.1326-5377.1934.tb53496.x",
+      "title": "COHESION",
+      "authors": [],
+      "journal": "Medical Journal of Australia",
+      "published": [
+        [
+          1934,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.5694/j.1326-5377.1934.tb53496.x",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.5694/j.1326-5377.1934.tb53496.x",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1934,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1934-06-01T00:00:00Z",
+            "timestamp": -1123027200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1934,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1934-06-01T00:00:00Z",
+            "timestamp": -1123027200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "cohesio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/109010a0",
+      "title": "Cohesion",
+      "authors": [
+        "WILSON TAYLOR"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1922,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1038/109010a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://www.nature.com/articles/109010a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "http://www.nature.com/articles/109010a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1922,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1922-01-01T00:00:00Z",
+            "timestamp": -1514764800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "cohesio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/107786a0",
+      "title": "Cohesion",
+      "authors": [
+        "HERBERT CHATLEY"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1921,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1038/107786a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/107786a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/107786a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1921,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1921-08-01T00:00:00Z",
+            "timestamp": -1527984000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1921,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1921-08-01T00:00:00Z",
+            "timestamp": -1527984000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "cohesio"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "IDFE": "453",
+  "name": "Дисперсия индуцированного двойного лучепреломления в сегне тоэлектриках",
+  "query": "Дисперсия индуцированного двойного лучепреломления в сегне тоэлектриках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/phys.math.tech.1963.4.02",
+      "title": "ОБ ИЗМЕРЕНИИ ДВОЙНОГО ЛУЧЕПРЕЛОМЛЕНИЯ ПОТОКА ОБОБЩЕННЫМ МЕТОДОМ СЕНАРМОНА",
+      "authors": [
+        "Hillar Aben"
+      ],
+      "journal": "Eesti NSV Teaduste Akadeemia Toimetised. Füüsika-, Matemaatika- ja Tehnikateaduste Seeria",
+      "published": [
+        [
+          1963,
+          12,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.tech.1963.4.02",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math.tech-4-1963-369-375_20230324173026.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "двойног",
+        "лучепре"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17586/1023-5086-2018-85-01-03-11",
+      "title": "Оптические характеристики жидкокристаллических модуляторов на основе эффекта управляемого электрическим полем двойного лучепреломления в различных планарных структурах малой толщины",
+      "authors": [],
+      "journal": "Оптический журнал",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.17586/1023-5086-2018-85-01-03-11",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "двойног",
+        "лучепре"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044451021100102",
+      "title": "ДИСПЕРСИЯ ИЗГИБНЫХ МОД В ГРАФЕНЕ",
+      "authors": [
+        "А. Н. ИПАТОВ",
+        "Д. А. ПАРШИН",
+        "Д. А. КОНЮХ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044451021100102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "дисперс"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0008.192803i.0413",
+      "title": "Аномальная дисперсия в области рентгеновских лучей",
+      "authors": [
+        "E.V. Shpol'skii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1928
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0008.192803i.0413",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "дисперс"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/sjfs20230503",
+      "title": "ПРОБЛЕМА ИНДУЦИРОВАННОГО ИММУНИТЕТА ХВОЙНЫХ",
+      "authors": [
+        "Н.В. ПАШЕНОВА",
+        "А.А. ПЕРЦОВАЯ",
+        "Ю.Н. БАРАНЧИКОВ"
+      ],
+      "journal": "Сибирский лесной журнал",
+      "published": [
+        [
+          2023,
+          10,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.15372/sjfs20230503",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "индуцир"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "IDFE": "752",
+  "name": "Усиление и ослабление ультразвука в электрическом поле",
+  "query": "Усиление и ослабление ультразвука в электрическом поле",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1134/s0370274x18210130",
+      "title": "ПОЛУПРОВОДНИКОВАЯ НАНОЧАСТИЦА В ЭЛЕКТРИЧЕСКОМ ПОЛЕ",
+      "authors": [
+        "М.А. КОЖУШНЕР",
+        "Б.В. ЛИДСКИЙ",
+        "В.С. ПОСВЯНСКИЙ",
+        "Л.И. ТРАХТЕНБЕРГ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x18210130",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поле",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30826/ce25180303",
+      "title": "САМОВОСПЛАМЕНЕНИЕ МЕТАНА В ЭЛЕКТРИЧЕСКОМ ПОЛЕ",
+      "authors": [
+        "",
+        "В. С. АРУТЮНОВ",
+        "К. Я. ТРОШИН",
+        "",
+        "А. А. ЗАХАРОВ",
+        "",
+        "А. А. БЕЛЯЕВ",
+        "",
+        "А. В. АРУТЮНОВ",
+        "",
+        "И. О. ШАМШИН",
+        ""
+      ],
+      "journal": "Gorenie i vzryv (Moskva) - Combustion and Explosion",
+      "published": [
+        [
+          2025,
+          8,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.30826/ce25180303",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поле",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034576625060125",
+      "title": "Усиление вынужденного комбинационного рассеяния под действием ультразвука",
+      "authors": [
+        "M.A. Karpov"
+      ],
+      "journal": "Письма в Журнал экспериментальной и теоретической физики / JETP Letters (Journal of Experimental and Theoretical Physics Letters)",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034576625060125",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "ультраз",
+        "усилени"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2020.02.48818.224-19",
+      "title": "Долговечность полимеров в переменном электрическом поле",
+      "authors": [
+        "В.А. Закревский",
+        "В.А. Пахотин",
+        "Н.Т. Сударь"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2020.02.48818.224-19",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поле",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0013.193302c.0209",
+      "title": "Двойное лучепреломление в электрическом и магнитном поле",
+      "authors": [
+        "J.W. Beams"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1933
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0013.193302c.0209",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поле",
+        "электри"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

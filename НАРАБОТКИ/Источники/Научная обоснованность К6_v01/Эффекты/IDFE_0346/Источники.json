@@ -1,0 +1,155 @@
+{
+  "IDFE": "346",
+  "name": "Эффект возникновения \"пузырьковых доменов\" в магнитном поле",
+  "text": "При наложении поля гомеотропная структура кристалла ме няется на структуру \"пузырьковых доменов\" и за счет поворо та оптических осей молекул интенсивность света, прошедшего через жидкий кристалл, увеличивается.",
+  "textInp": "Магнитное поле.Магнитная индукция (Тл).Увеличение.",
+  "textObj": "Смесь холестерического и нематического жидких кристаллов.",
+  "textOut": "Коэфффициент пропускания (величина безразмерная).Изменение.",
+  "query": "Эффект возникновения \"пузырьковых доменов\" в магнитном поле",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/ftp.2022.11.54255.4350",
+      "title": "Эффект компенсации роста времени жизни носителей заряда в полупроводниках в магнитном поле",
+      "authors": [
+        "Т.Т. Муратов"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2022.11.54255.4350",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "магнитн",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367676519120238",
+      "title": "Магнитодиффузионный эффект в системе Fe–Sn в магнитном поле при 730°С",
+      "authors": [
+        "А. В. Покоев",
+        "А. А. Федотов",
+        "С. В. Дивинский"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367676519120238",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.4213/kvant4691",
+      "title": "Торможение в магнитном поле",
+      "authors": [],
+      "journal": "Квант; Kvant",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.4213/kvant4691",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0044.195108h.0616",
+      "title": "О магнитном поле Земли",
+      "authors": [
+        "V.L."
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1951,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0044.195108h.0616",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30837/1563-0064.3.2018.162775",
+      "title": "ФОТОГАЛЬВАНИЧЕСКИЙ ЭФФЕКТ ДЛЯ РАСЧЕТА ПРЕОБРАЗОВАНИЯ СОЛНЕЧНОЙ ЭНЕРГИИ ПРИ СПИНОВОМ РЕЗОНАНСЕ В КВАНТОВОМ МАГНИТНОМ ПОЛЕ",
+      "authors": [
+        "Николай Николаевич Чернышов",
+        "Александр Владимирович Белоусов",
+        "Василий Михайлович Писаренко",
+        "Ирина Александровна Чернышова",
+        "Мохаммед Алкхавалдех",
+        "Егор Андреевич Дорош"
+      ],
+      "journal": "Радиоэлектроника и информатика",
+      "published": [
+        [
+          2018,
+          6,
+          27
+        ]
+      ],
+      "url": "https://doi.org/10.30837/1563-0064.3.2018.162775",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "магнитн",
+        "поле"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

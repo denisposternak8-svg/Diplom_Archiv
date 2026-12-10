@@ -1,0 +1,167 @@
+{
+  "IDFE": "956",
+  "name": "Особенности нанокристаллического состояния компактных металлов, сплавов, керамики",
+  "query": "Особенности нанокристаллического состояния компактных металлов, сплавов, керамики",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.15421/471929",
+      "title": "ОСОБЕННОСТИ ОПРЕДЕЛЕНИЯ НАНОТВЕРДОСТИ МЕТАЛЛОВ И СПЛАВОВ",
+      "authors": [
+        "В.Е. Олишевская",
+        "Д.В. Гаркавенко",
+        "И.В. Сташевская",
+        "М.О. Черкашин"
+      ],
+      "journal": "System design and analysis of aerospace technique characteristics",
+      "published": [
+        [
+          2022,
+          5,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.15421/471929",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://rocketsdesign.dp.ua/index.php/journal/article/download/34/29",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "металло",
+        "особенн",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002337x14120124",
+      "title": "Особенности размола порошка нестехиометрического карбида ниобия до нанокристаллического состояния",
+      "authors": [
+        "А. С. Курлов",
+        "А. И. Гусев"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x14120124",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "нанокри",
+        "особенн",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14498/vsgtu123",
+      "title": "Некоторые особенности поведения металлов и сплавов в неравновесных условиях",
+      "authors": [
+        "Евгений Александрович Амосов",
+        "Eugeniy Alexandrovich Amosov"
+      ],
+      "journal": "Вестник Самарского государственного технического университета. Серия «Физико-математические науки»; Vestnik Samarskogo Gosudarstvennogo Tekhnicheskogo Universiteta. Seriya Fiziko-Matematicheskie Nauki",
+      "published": [
+        [
+          2002
+        ]
+      ],
+      "url": "https://doi.org/10.14498/vsgtu123",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металло",
+        "особенн",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0207352813120196",
+      "title": "Структурные особенности пленок сплавов Ag–Сu, полученных соосаждением распыляемых металлов",
+      "authors": [
+        "В. Н. Володин",
+        "Ю. Ж. Тулеушев",
+        "Е. А. Жаканбаев",
+        "М. В. Здоровец"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования.",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352813120196",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металло",
+        "особенн",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323018020079",
+      "title": "ОСОБЕННОСТИ МЕХАНИЧЕСКОГО СПЛАВЛЕНИЯ ВЫСОКОКОНЦЕНТРИРОВАННЫХ СПЛАВОВ FE-CR, \"Физика металлов и металловедение\"",
+      "authors": [
+        "Е.П. Елсуков",
+        "А.Л. Ульянов",
+        "В.Е. Порсев",
+        "Д.А. Колодкин",
+        "А.В. Загайнов",
+        "О.М. Немцова"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323018020079",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металло",
+        "особенн",
+        "сплавов"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

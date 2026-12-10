@@ -1,0 +1,233 @@
+{
+  "IDFE": "200",
+  "name": "Пружинный маятник",
+  "query": "spring pendulum",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.2139/ssrn.3306010",
+      "title": "Spring Pendulum: A Nonlinear Paradigm",
+      "authors": [
+        "Monica Chandra"
+      ],
+      "journal": "SSRN Electronic Journal",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.2139/ssrn.3306010",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "pendulu",
+        "spring"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf00988873",
+      "title": "Spring suspensions for a pendulum",
+      "authors": [
+        "F. M. Fedchenko",
+        "A. G. Fleer"
+      ],
+      "journal": "Measurement Techniques",
+      "published": [
+        [
+          1966,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00988873",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF00988873.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1966-08-01T00:00:00Z",
+            "timestamp": -107913600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pendulu",
+        "spring"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1115/1.1302304",
+      "title": "Behavior of a Rubber Spring Pendulum",
+      "authors": [
+        "R. Bhattacharyya"
+      ],
+      "journal": "Journal of Applied Mechanics",
+      "published": [
+        [
+          1998,
+          4,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1115/1.1302304",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://asmedigitalcollection.asme.org/appliedmechanics/article-pdf/67/2/332/5466659/332_1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "pendulu",
+        "spring"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.880422",
+      "title": "Pendulum period versus hanging-spring period",
+      "authors": [
+        "David E. Holzwarth",
+        "Jim Malone"
+      ],
+      "journal": "The Physics Teacher",
+      "published": [
+        [
+          2000,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.880422",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/38/1/47/11684565/47_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "pendulu",
+        "spring"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s11071-022-08171-2",
+      "title": "Motion analysis of magnetic spring pendulum",
+      "authors": [
+        "Yong Meng"
+      ],
+      "journal": "Nonlinear Dynamics",
+      "published": [
+        [
+          2022,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s11071-022-08171-2",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s11071-022-08171-2.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s11071-022-08171-2.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                15
+              ]
+            ],
+            "date-time": "2022-12-15T00:00:00Z",
+            "timestamp": 1671062400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                12,
+                15
+              ]
+            ],
+            "date-time": "2022-12-15T00:00:00Z",
+            "timestamp": 1671062400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "pendulu",
+        "spring"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

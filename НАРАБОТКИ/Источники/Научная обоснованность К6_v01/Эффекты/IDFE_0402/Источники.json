@@ -1,0 +1,185 @@
+{
+  "IDFE": "402",
+  "name": "Зависимость интенсивности стоксовых линий гиперкомбинационного рассеяния света от интенсивности возбуждающего излуч-ия",
+  "text": "При облучении оптически нелинейных сред лазерным излучением с частотой омеga [0] в спектре рассеянного излучения наблюдаются линии с частотой омеgа=2*омеgа [0]+-омеgа [К], где омеgа [К] - частота собственных колебаний молекул. Это рассеяние называют гиперкомбинационным (ГКР). Интенсивность стоксовых компонент ГКР с частотой омеgа [С]=2*омеgа [0] омеgа [К] значительно меньше интенсивности стоксовых линий комбинационного рассеяния. Изменение интенсивности лазерного излучения приводит к увеличению интенсивности стоксовых линий ГКР. Зависимость эта носит квадратичный характер.",
+  "textInp": "Электромагнитное излучение. Видимое. Монохроматическое.1)Круговая (циклическая) частота омеga[0] (с**-1). 2)Интенсивность излучения (Вт/м**2). Увеличение до 10**12 Вт/м**2.",
+  "textObj": "Hелинейная рассеивающая среда, например, вода, плавленый кварц, тантолат лития и др.",
+  "textOut": "Электромагнитное излучение. Видимое. Монохроматическое.1)Круговая (циклическая) частота омеga[c]. Интенсивность излучения (Вт/м**2). Увеличение до 10-10**2 Вт/м**2.",
+  "query": "Зависимость интенсивности стоксовых линий гиперкомбинационного рассеяния света от интенсивности возбуждающего излуч-ия",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3176/biol.1984.3.04",
+      "title": "ЗАВИСИМОСТЬ ИНТЕНСИВНОСТИ ТРАНСКАПИЛЛЯРНОГО ОБМЕНА ОТ УСЛОВИЙ ДЕПОНИРОВАНИЯ СЕРОТОНИНА",
+      "authors": [
+        "Heino Ainson",
+        "Eva Ainson"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Biology",
+      "published": [
+        [
+          1984,
+          3,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.3176/biol.1984.3.04",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/biol-3-1984-177-186_20230413181627.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1984,
+                3,
+                28
+              ]
+            ],
+            "date-time": "1984-03-28T00:00:00Z",
+            "timestamp": 449280000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2019.08.47999.9130",
+      "title": "Зависимость интенсивности спонтанной люминесценции наностержней ZnO от их длины",
+      "authors": [
+        "А.Н. Грузинцев",
+        "А.Н. Редькин",
+        "Е.Е. Якимов"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2019.08.47999.9130",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s3034641x2506001x",
+      "title": "САМОЗАХВАТ ЛАЗЕРНОГО СВЕТА РЕЛЯТИВИСТСКОЙ ИНТЕНСИВНОСТИ",
+      "authors": [
+        "В. Ф. Ковалев",
+        "В. Ю. Быченков"
+      ],
+      "journal": "Журнал экспериментальной и теоретической физики / Journal of Experimental and Theoretical Physics",
+      "published": [
+        [
+          2025
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s3034641x2506001x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси",
+        "света"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2019.08.48033.316-18",
+      "title": "Угловые зависимости интенсивности комбинационного рассеяния света на поляритонах в кристалле фосфида галлия",
+      "authors": [
+        "А.В. Иго"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2019.08.48033.316-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси",
+        "рассеян",
+        "света"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17308/geology.2018.3/1635",
+      "title": "Зависимость интенсивности самоизлива рассолов от буровзрывных работ в районе трубки «Интернациональная»",
+      "authors": [
+        "Алексей Михайлович Янников",
+        "Артем Олегович Голованев"
+      ],
+      "journal": "Вестник ВГУ. Серия: Геология",
+      "published": [
+        [
+          2018,
+          5,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.17308/geology.2018.3/1635",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.vsu.ru/geology/article/download/1635/1691",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,186 @@
+{
+  "IDFE": "412",
+  "name": "Зависимость поворота плоскости поляризации света от частотыв оптически-активном полупроводнике",
+  "query": "Зависимость поворота плоскости поляризации света от частотыв оптически-активном полупроводнике",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.36535/0235-5019-2021-08-3",
+      "title": "ГЛОБАЛЬНЫЕ ВАРИАЦИИ УГЛА ПОВОРОТА ПЛОСКОСТИ ПОЛЯРИЗАЦИИ В ДЕЦИМЕТРОВОМ ДИАПАЗОНЕ",
+      "authors": [
+        "А.Г. Гранков",
+        "A.G. Grankov",
+        "А.А. Мильшин",
+        "A.A. Milshin",
+        "Н.К. Шелобанова",
+        "N.K. Shelobanova",
+        "Е.А. Ямпольская",
+        "E.A. Yampolskya"
+      ],
+      "journal": "Проблемы окружающей среды и природных ресурсов",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.36535/0235-5019-2021-08-3",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "плоскос",
+        "поворот",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2019.03.47263.17333",
+      "title": "Оптический эффект вращения плоскости поляризации света в ДНК-содержащих материалах",
+      "authors": [
+        "Н.В. Каманина",
+        "А.А. Каманин",
+        "С.В. Лихоманова"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2019.03.47263.17333",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "оптичес",
+        "плоскос",
+        "поляриз",
+        "света"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1969.3.15",
+      "title": "ЗАВИСИМОСТЬ ПОЛЯРИЗАЦИИ µ-МЕЗОНА В МЕЗОАТОМЕ ОТ ПОСТОЯННЫХ СВЕРХТОНКОГО ВЗАИМОДЕЙСТВИЯ",
+      "authors": [
+        "Eve Tammet"
+      ],
+      "journal": "Proceedings of the Academy of Sciences of the Estonian SSR. Physics. Mathematics",
+      "published": [
+        [
+          1969,
+          1,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1969.3.15",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1969-350-352_20230508175601.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1969,
+                1,
+                4
+              ]
+            ],
+            "date-time": "1969-01-04T00:00:00Z",
+            "timestamp": -31276800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2017.11.45052.22k",
+      "title": "Интерференционное усиление конверсии поляризации света от структур с квантовой ямой",
+      "authors": [
+        "Л.В. Котова",
+        "А.В. Платонов",
+        "В.П. Кочерешко",
+        "С.В. Сорокин",
+        "С.В. Иванов",
+        "Л.Е. Голуб"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2017.11.45052.22k",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поляриз",
+        "света"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.59251/2181-1296.v1.1311.90",
+      "title": "ЗАВИСИМОСТЬ АКУСТООПТИЧЕСКИХ СВОЙСТВ КРИСТАЛЛОВ LiNbO3 ОТ НАПРАВЛЕНИЯ ВОЛНОВОГО ВЕКТОРА СВЕТА",
+      "authors": [
+        "",
+        "Ф Р  Ахмеджанов",
+        "У Ш Абдирахмонов В Н Авдиевич",
+        "Э Н  Курталиев"
+      ],
+      "journal": "2022-yil, 3-son (133/1) ANIQ FANLAR SERIYASI",
+      "published": [
+        [
+          2022,
+          2,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.59251/2181-1296.v1.1311.90",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "света"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

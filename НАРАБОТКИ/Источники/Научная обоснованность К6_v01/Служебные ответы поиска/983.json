@@ -1,0 +1,166 @@
+{
+  "IDFE": "983",
+  "name": "Взаимодействие микроволнового излучения с фотовозбужденнойплазмой в полупроводниках",
+  "query": "Взаимодействие микроволнового излучения с фотовозбужденнойплазмой в полупроводниках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0064.195802c.0315",
+      "title": "Поглощение инфракрасного излучения в полупроводниках",
+      "authors": [
+        "N.Y. Fan"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1958
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0064.195802c.0315",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "полупро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2020.09.49825.17",
+      "title": "Исследование микроволнового поглощения в полупроводниках для устройств умножения частоты и управления выводом излучения непрерывных и импульсных гиротронов",
+      "authors": [
+        "К.В. Маремьянин",
+        "В.В. Паршин",
+        "Е.А. Серов",
+        "В.В. Румянцев",
+        "К.Е. Кудрявцев",
+        "А.А. Дубинов",
+        "А.П. Фокин",
+        "С.С. Морозов",
+        "В.Я. Алешкин",
+        "М.Ю. Глявин",
+        "Г.Г. Денисов",
+        "С.В. Морозов"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2020.09.49825.17",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "микрово",
+        "полупро"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.48081/lscp5714",
+      "title": "\"ФОКУСИРОВКА МИКРОВОЛНОВОГО ИЗЛУЧЕНИЯ  С ПОМОЩЬЮ ЗЕРКАЛЬНЫХ РЕФЛЕКТОРОВ\"",
+      "authors": [
+        "Е. С. Риттер",
+        "А. А. Савостин",
+        "Д. В. Риттер",
+        "К. Т. Кошеков",
+        "Г. В. Савостина"
+      ],
+      "journal": "Bulletin of Toraighyrov University. Energetics  series",
+      "published": [
+        [
+          2022,
+          9,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.48081/lscp5714",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "микрово"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403414060221",
+      "title": "Магнитопропускание и магнитоотражение неполяризованного излучения в магнитных полупроводниках",
+      "authors": [
+        "Ю. П. Сухоруков",
+        "Н. Н. Лошкарёва",
+        "А. В. Телегин",
+        "Е. В. Мостовщикова"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403414060221",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "полупро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftp.2019.09.48124.07",
+      "title": "Сверхтонкое взаимодействие и рекомбинация Шокли--Рида--Холла в полупроводниках",
+      "authors": [
+        "Е.Л. Ивченко",
+        "В.К. Калевич",
+        "A. Kunold",
+        "A. Balocchi",
+        "X. Marie",
+        "T. Amand"
+      ],
+      "journal": "Физика и техника полупроводников",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftp.2019.09.48124.07",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "взаимод",
+        "полупро"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

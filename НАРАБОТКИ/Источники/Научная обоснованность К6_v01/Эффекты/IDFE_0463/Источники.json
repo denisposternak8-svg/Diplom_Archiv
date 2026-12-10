@@ -1,0 +1,170 @@
+{
+  "IDFE": "463",
+  "name": "Влияние магнитного поля на фарадеевское вращение плоскости поляризации лазерного излучения в газовой плазме",
+  "text": "Плоскость поляризации лазерного луча, проходящего через плазму, помещенную в магнитное поле, параллельное лучу, по ворачивается на угол, который увеличивается с ростом индук ции.Этот поворот определяется тем, что показатель преломле ния для лучей с левой и правой поляризацией будет различным поскольку электроны плазмы в магнитном поле закручиваются вправо и по-разному будут действовать на лучи с разными по ляризациями.В результате возникает разность фаз у лучей, приводящая к повороту плоскости поляризации.",
+  "textInp": "Вход 1.Электромагнитное излучение.Лазерное.Линейно-поляризо ванное.Частота (с**-1).Постоянная.Больше плазменной. Вход 2.Магнитное поле.Постоянное.Индукция магнитного поля (Тл).Увеличение от 1 до 15 Тл.",
+  "textObj": "Классическая идеальная плазма.Однородная.Hизкотемператур ная.",
+  "textOut": "Электромагнитное излучение.Лазерное.Линейно-поляризованное. Угол поворота плоскости поляризации (рад).Увеличение от 0 до 0,3 рад.",
+  "query": "Влияние магнитного поля на фарадеевское вращение плоскости поляризации лазерного излучения в газовой плазме",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.33764/2618-981x-2024-8-1-130-136",
+      "title": "Влияние магнитного поля на вращение плоскости поляризации излучения в SPUN волокне",
+      "authors": [
+        "А. А. Чувызгалов",
+        "Д. Г. Гилев",
+        "К. А. Овчинников",
+        "В. А. Максименко",
+        "В. В. Криштоп"
+      ],
+      "journal": "Interexpo GEO-Siberia",
+      "published": [
+        [
+          2024,
+          5,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.33764/2618-981x-2024-8-1-130-136",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вращени",
+        "излучен",
+        "магнитн",
+        "плоскос",
+        "поля",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.6,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2022.12.54083.3034-22",
+      "title": "Влияние поляризации лазерного излучения на эффективность фотоионизации лютеция",
+      "authors": [
+        "А.Б. Дьячков",
+        "А.А. Горкунов",
+        "А.В. Лабозин",
+        "С.М. Миронов",
+        "В.А. Фирсов",
+        "Г.О. Цветков",
+        "В.Я. Панченко"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2022.12.54083.3034-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "лазерно",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0051.195310b.0205",
+      "title": "Магнитное вращение плоскости поляризации на сантиметровых волнах",
+      "authors": [
+        "Andrei L. Mikaelyan"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1953
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0051.195310b.0205",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вращени",
+        "магнитн",
+        "плоскос",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367292118110033",
+      "title": "Влияние длинноволновых возмущений магнитного поля на генерацию аврорального километрового излучения",
+      "authors": [
+        "Т. М. Буринская",
+        "М. М. Шевелев"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367292118110033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "магнитн",
+        "поля"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0003.192304h.0479",
+      "title": "О влиянии магнитного поля на поляризацию резонансного излучения",
+      "authors": [
+        "S.I. Vavilov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1923
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0003.192304h.0479",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "магнитн",
+        "поля",
+        "поляриз"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

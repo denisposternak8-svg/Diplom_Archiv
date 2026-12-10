@@ -1,0 +1,204 @@
+{
+  "IDFE": "765",
+  "name": "Влияние температуры на поглощение ультразвука в твердых телах",
+  "text": "Поглощение звука - как явление необратимого перехода энергии звуковой волны в другие виды энергии - характеризуется коэффициентом поглощения акустических волн a, зависящим от свойств вещества и его термодинамического состояния. Температурная зависимость коэффициента поглощения различается для продольных и сдвиговых звуковых волн и носит сложный характер. Для многих монокристаллов (например, Al(2)O(3)) при температурах Т<10 К а не зависит от Т; в интервале 20<T<100 K коэффициент резко возрастает (от а ~ Т**4 до а ~ Т**9); при Т>100 K поглощение звука вновь почти не зависит от температуры.",
+  "textInp": "Вход 1. Упругие (акустические волны). Продольные,поперечные. Ультразвук. Частота колебаний (Гц).Вход 2. Температура (K). Увеличение от 0 до нескольких сот Кельвинов.",
+  "textObj": "Кристаллическое твердое тело (кварц, TiO(2), Al(2)O(3), сапфир, рутил, гранаты, ниобат лития и др.).",
+  "textOut": "Коэффициент поглощения акустических волн (м**-1). Немонотонное увеличение.",
+  "query": "Влияние температуры на поглощение ультразвука в твердых телах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676513080322",
+      "title": "Поглощение ультразвука в древесине",
+      "authors": [
+        "В. В. Постников",
+        "Н. С. Камалова"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513080322",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поглоще",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.4,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565215340125",
+      "title": "Влияние ультразвука на характеристики сверхпластической деформации",
+      "authors": [
+        "М. М. Мышляев",
+        "В. В. Шпейзман",
+        "В. В. Клубович",
+        "М. М. Кулак",
+        "Г. Лю"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565215340125",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15421/2018_3021",
+      "title": "Влияние ультразвука на поведение серых крыс",
+      "authors": [
+        "A. V. Matsyura",
+        "T. V. Antonenko",
+        "O. M. Ulitina",
+        "Yu. A. Bondarchuk",
+        "I. I. Shakhmatov",
+        "T. A. Karmanova",
+        "I. S. Korgopolova"
+      ],
+      "journal": "Ukrainian Journal of Ecology",
+      "published": [
+        [
+          2018,
+          3,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.15421/2018_3021",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://ojs.mdpu.org.ua/index.php/biol/article/viewFile/2488/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                3,
+                18
+              ]
+            ],
+            "date-time": "2018-03-18T00:00:00Z",
+            "timestamp": 1521331200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.70413/ejar-v02-i11-s1190",
+      "title": "Влияние температуры на характеристики кремния",
+      "authors": [
+        "Жахонгир Зиёитдинов",
+        "Назирахон Таджибаева",
+        "Улугбек Каримбердиев"
+      ],
+      "journal": "Eurasian Journal of Academic Research",
+      "published": [
+        [
+          2022,
+          10,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.70413/ejar-v02-i11-s1190",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                10,
+                31
+              ]
+            ],
+            "date-time": "2022-10-31T00:00:00Z",
+            "timestamp": 1667174400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0040364419020182",
+      "title": "Влияние закалки на скорость ультразвука в сталях",
+      "authors": [
+        "В. В. Рощупкин",
+        "М. М. Ляховицкий",
+        "М. А. Покрасин",
+        "Н. А. Минина"
+      ],
+      "journal": "Теплофизика высоких температур",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0040364419020182",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

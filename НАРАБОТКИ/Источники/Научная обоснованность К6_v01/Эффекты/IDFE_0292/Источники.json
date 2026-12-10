@@ -1,0 +1,240 @@
+{
+  "IDFE": "292",
+  "name": "Фотоупругий (пьезооптический) эффект",
+  "text": "Под воздействием механических напряжений некоторые изо тропные вещества становятся анизотропными.Вещество приобре тает свойства одноосного кристалла.Мерой возникающей опти ческой анизотропии служит разность показателей преломления обыкновенного и необыкновенного лучей .В анизотропном веще стве наблюдается двойное лучепреломление.",
+  "textInp": "Вход 1. Электромагнитное излучение.Видимое.Монохроматичес кое.Линейно-поляризованное.Длина волны (м). Вход 2. Силовое (механическое) воздействие.Напряжение (Па).",
+  "textObj": "Оптически изотропное твердое тело.",
+  "textOut": "Разность показателей преломления обыкновенного и необыкно венного лучей (величина безразмерная).",
+  "query": "photoelasticity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/0020-7225(73)90087-6",
+      "title": "Photoelasticity",
+      "authors": [
+        "Robert Mark"
+      ],
+      "journal": "International Journal of Engineering Science",
+      "published": [
+        [
+          1973,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0020-7225(73)90087-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1973-11-01T00:00:00Z",
+            "timestamp": 120960000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3051413",
+      "title": "Photoelasticity",
+      "authors": [
+        "Walter G. Mayer"
+      ],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1964,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3051413",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/17/2/58/8261434/58_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf02324263",
+      "title": "Photoelasticity",
+      "authors": [
+        "Daniel Post"
+      ],
+      "journal": "Experimental Mechanics",
+      "published": [
+        [
+          1979,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf02324263",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF02324263.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1979,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1979-05-01T00:00:00Z",
+            "timestamp": 294364800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2324/gomu.44.897",
+      "title": "Photoelasticity",
+      "authors": [],
+      "journal": "NIPPON GOMU KYOKAISHI",
+      "published": [
+        [
+          1971
+        ]
+      ],
+      "url": "https://doi.org/10.2324/gomu.44.897",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/166706a0",
+      "title": "Photoelasticity",
+      "authors": [
+        "E. K. FRANKL"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          1950,
+          10,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.1038/166706a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/166706a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/166706a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1950,
+                10,
+                28
+              ]
+            ],
+            "date-time": "1950-10-28T00:00:00Z",
+            "timestamp": -605232000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1950,
+                10,
+                28
+              ]
+            ],
+            "date-time": "1950-10-28T00:00:00Z",
+            "timestamp": -605232000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoel"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

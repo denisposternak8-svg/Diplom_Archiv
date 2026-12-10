@@ -1,0 +1,160 @@
+{
+  "IDFE": "630",
+  "name": "Эффект экситонного поглощения света",
+  "query": "Эффект экситонного поглощения света",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0098.196905d.0081",
+      "title": "Теория поглощения и рассеяния света магнитными кристаллами",
+      "authors": [
+        "T. Moriya"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1969
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0098.196905d.0081",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поглоще",
+        "света"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292115040046",
+      "title": "О погрешностях измерений концентраций частиц методом поглощения света",
+      "authors": [
+        "В. Н. Очкин"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292115040046",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поглоще",
+        "света"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v23i2.240",
+      "title": "Особенности размерно-фононного поглощения света  в цилиндрических проволоках",
+      "authors": [
+        "Б.Э. Эшпулатов",
+        "Д.Ш. Хужанова",
+        "А.Ш. Хужанов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2021,
+          9,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v23i2.240",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://ufj.uz/index.php/ufj/article/download/240/203",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поглоще",
+        "света"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2022.10.53630.3638-22",
+      "title": "Особенности поглощения света в чирпированных одномерных фотонных кристаллах",
+      "authors": [
+        "А.А. Геворгян",
+        "Н.А. Ванюшкин",
+        "И.М. Ефимов",
+        "С.С. Голик",
+        "С.А. Мхитарян",
+        "М.З. Арутюнян",
+        "М.С. Рафаелян"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2022.10.53630.3638-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поглоще",
+        "света"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676518040208",
+      "title": "ВЛИЯНИЕ ЭФФЕКТОВ ПЛАЗМОН-ЭКСИТОННОГО ВЗАИМОДЕЙСТВИЯ НА СПЕКТРЫ ПОГЛОЩЕНИЯ СВЕТА ГИБРИДНЫМИ СИСТЕМАМИ ИЗ ДВУХ И ТРЕХ ТРЕХСЛОЙНЫХ МЕТАЛЛООРГАНИЧЕСКИХ НАНОЧАСТИЦ, \"Известия Российской академии наук. Серия физическая\"",
+      "authors": [
+        "Н. Т. Лам",
+        "А. Д. Кондорский",
+        "В. С. Лебедев"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676518040208",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поглоще",
+        "света",
+        "экситон"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

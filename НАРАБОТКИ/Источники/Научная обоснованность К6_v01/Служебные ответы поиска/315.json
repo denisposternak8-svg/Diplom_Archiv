@@ -1,0 +1,152 @@
+{
+  "IDFE": "315",
+  "name": "Зависимость спонтанной поляризации твердых растворов сегне тополупроводников от концентрации примесей",
+  "query": "Зависимость спонтанной поляризации твердых растворов сегне тополупроводников от концентрации примесей",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22184/1993-7296.fros.2021.15.7.578.590",
+      "title": "Нелинейная зависимость константы Верде от концентрации парамагнитных примесей в сердцевине волоконного световода",
+      "authors": [
+        "С.К. Моршнев",
+        "Н.И. Старостин",
+        "Я.В. Пржиялковский",
+        "А.И. Сазонов"
+      ],
+      "journal": "PHOTONICS Russia",
+      "published": [
+        [
+          2021,
+          11,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.22184/1993-7296.fros.2021.15.7.578.590",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "концент",
+        "примесе"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453714020277",
+      "title": "Зависимость структуры водных растворов нитрата лютеция от концентрации по данным рентгенодифракционного анализа",
+      "authors": [
+        "П. Р. Смирнов",
+        "О. В. Гречин",
+        "В. Н. Тростин"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453714020277",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "концент",
+        "раствор"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453713050245",
+      "title": "Зависимость структуры водных растворов трихлорида самария от концентрации по данным рентгеновской дифракции",
+      "authors": [
+        "П. Р. Смирнов",
+        "О. В. Гречин",
+        "В. Н. Тростин"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453713050245",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "концент",
+        "раствор"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453717060140",
+      "title": "ЗАВИСИМОСТЬ ЭЛЕКТРОННЫХ СПЕКТРОВ ПОГЛОЩЕНИЯ ВОДНЫХ РАСТВОРОВ ИОДА ОТ КОНЦЕНТРАЦИИ, \"Журнал физической химии\"",
+      "authors": [
+        "В.В. Клюбин",
+        "К.А. Клюбина",
+        "К.Н. Маковецкая"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453717060140",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "концент",
+        "раствор"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0044453715040093",
+      "title": "Зависимость электрофизических свойств и кристаллической структуры твердых растворов Ca1 –YTiSi1 –FeO5 от состава",
+      "authors": [
+        "Р. А. Григорян",
+        "Л. А. Григорян"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0044453715040093",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "раствор",
+        "твердых"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "IDFE": "722",
+  "name": "Электротермический мембранный потенциал",
+  "text": "Ионообменная мембрана(ИМ)-это пленочный электролит,состоящий из полимерной пространственной сетки,с которой прочно связаны положительные или отрицательно фиксированные группы.В случае отрицательных фиксированных групп ИМ селективна по отношению к катионам,а положительных-к анионам.Если ИМ разделяет два раствора электролита одинакового состава,но с различными температурами по обе стороны ИМ,то в системе устанавливается ЭДС Е,которая носит название электротермического потенциала.Этот потенциал обусловлен ионным переносом тепла. Для идеально селективных ИМ получено уравнение:dE/dT=-2,303 *R/F*ln(a),где а-активность ионов ИМ.",
+  "textInp": "Разность температур (К).",
+  "textObj": "Гетерогенная система: электролит(1)/ионообменная мембрана/ электролит(2).",
+  "textOut": "Электрическое поле. ЭДС (В).",
+  "query": "Электротермический мембранный потенциал",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0233475513040087",
+      "title": "Мембранный потенциал нейронов таламуса новорожденных крысят",
+      "authors": [
+        "А. В. Яковлев",
+        "К. С. Королева",
+        "Ф. Ф. Валиуллина",
+        "Р. Н. Хазипов"
+      ],
+      "journal": "Биологические мембраны: Журнал мембранной и клеточной биологии",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0233475513040087",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "мембран",
+        "потенци"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0006302919030104",
+      "title": "СОВМЕСТНОЕ ВЛИЯНИЕ ГЛЮКОЗЫ И β-ГИДРОКСИБУТИРАТА НА МЕМБРАННЫЙ ПОТЕНЦИАЛ ВНУТРИСИНАПТОСОМАЛЬНЫХ МИТОХОНДРИЙ",
+      "authors": [
+        "",
+        "ДУБОВСКАЯ Т.Г.",
+        "ГРИНЕВИЧ С.В.",
+        "",
+        "ФЕДОРОВИЧ С.В.",
+        ""
+      ],
+      "journal": "Биофизика",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0006302919030104",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "мембран",
+        "потенци"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s1027813316040154",
+      "title": "Влияние альфа-токоферола и Н\n            <sub>\n              2\n            </sub>\n            О\n            <sub>\n              2\n            </sub>\n            на мембранный потенциал митохондрий и отношение Bax/Bcl-xL в клетках РС12",
+      "authors": [
+        "Ю. А. Власова",
+        "И. О. Захарова",
+        "Н. Ф. Аврова"
+      ],
+      "journal": "Нейрохимия",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s1027813316040154",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "мембран",
+        "потенци"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044461818070071",
+      "title": "ЦИНК-БРОМНЫЙ ЩЕЛОЧНО-СОЛЕВОЙ МЕМБРАННЫЙ ХИМИЧЕСКИЙ ИСТОЧНИК ТОКА",
+      "authors": [
+        "",
+        "Д.Ю. ТУРАЕВ"
+      ],
+      "journal": "Журнал прикладной химии",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044461818070071",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "мембран"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30906/0869-2092-2020-83-6-19-29",
+      "title": "Мембранный рецептор прогестерона PGRMC1 — потенциальная мишень лекарственных средств",
+      "authors": [
+        "Елена Николаевна Карева",
+        "Виля Ахтямовна Булгакова",
+        "Дина Сергеевна Гуторова",
+        "Ольга Михайловна Олейникова",
+        "Ирина Николаевна Кононова",
+        "Александр Анатольевич Горбунов",
+        "Валентина Григорьевна Бреусенко",
+        "Владимир Петрович Фисенко"
+      ],
+      "journal": "Экспериментальная и клиническая фармакология",
+      "published": [
+        [
+          2020,
+          7,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.30906/0869-2092-2020-83-6-19-29",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://ekf.folium.ru/index.php/ekf/article/viewFile/2785/2264",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "мембран",
+        "потенци"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

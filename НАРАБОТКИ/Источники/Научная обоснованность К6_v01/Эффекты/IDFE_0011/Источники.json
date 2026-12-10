@@ -1,0 +1,215 @@
+{
+  "IDFE": "11",
+  "name": "Электростатическая индукция",
+  "text": "Haведение электрического заряда в проводниках или диэлектриках, помещенных в постоянное электрическое поле. Под действием внешнего электрического поля на отдельных участках поверхности проводника (в целом нейтрального) образуются равные по величине наведенные (индуцированные) заряды противоположного знака, диэлектрики в поле поляризуются. Электрический дипольный момент диэлектрика становится отличным от нуля, а на поверхности диэлектрика появляются связанные заряды.",
+  "textInp": "Электрическое поле. Постоянное. Напряженность электрическогополя (В/м).",
+  "textObj": "Проводник, диэлектрик.",
+  "textOut": "Поверхностная плотность электрического заряда (Кл/м**2).",
+  "query": "electrostatic induction",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1016/s0026-0576(98)81038-6",
+      "title": "Electrostatic-induction nozzle",
+      "authors": [],
+      "journal": "Metal Finishing",
+      "published": [
+        [
+          1998,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0026-0576(98)81038-6",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1998,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1998-11-01T00:00:00Z",
+            "timestamp": 909878400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/scientificamerican01151876-46fsupp",
+      "title": "Experiments on Electrostatic Induction",
+      "authors": [
+        "M. Govi"
+      ],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1876,
+          1,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican01151876-46fsupp",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1109/t-pas.1975.31995",
+      "title": "Electrostatic effect induction formulae",
+      "authors": [
+        "D.W. Deno"
+      ],
+      "journal": "IEEE Transactions on Power Apparatus and Systems",
+      "published": [
+        [
+          1975,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1109/t-pas.1975.31995",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1975,
+                9,
+                1
+              ]
+            ],
+            "date-time": "1975-09-01T00:00:00Z",
+            "timestamp": 178761600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/s00170-014-6385-3",
+      "title": "Voltage-induction synchronous electrostatic motor",
+      "authors": [
+        "M. Dadkhah",
+        "Y. Hojjat",
+        "J. U. Jeon",
+        "M. Ghodsi",
+        "M. Modabberifar"
+      ],
+      "journal": "The International Journal of Advanced Manufacturing Technology",
+      "published": [
+        [
+          2014,
+          10,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1007/s00170-014-6385-3",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/s00170-014-6385-3.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2014,
+                10,
+                11
+              ]
+            ],
+            "date-time": "2014-10-11T00:00:00Z",
+            "timestamp": 1412985600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/scientificamerican05261894-325a",
+      "title": "Electrostatic Induction Machines without Sectors",
+      "authors": [],
+      "journal": "Scientific American",
+      "published": [
+        [
+          1894,
+          5,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.1038/scientificamerican05261894-325a",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "electro",
+        "inducti"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [
+    "T01"
+  ],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

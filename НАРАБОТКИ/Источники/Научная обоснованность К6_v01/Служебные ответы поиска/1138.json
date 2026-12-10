@@ -1,0 +1,166 @@
+{
+  "IDFE": "1138",
+  "name": "Разрушение горного массива термическим воздействием горючейжидкости",
+  "query": "Разрушение горного массива термическим воздействием горючейжидкости",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.22184/2499-9407.2020.21.4.54.55",
+      "title": "РАЗРУШЕНИЕ МОНОКРИСТАЛЛА ПОД ВОЗДЕЙСТВИЕМ ТОКА",
+      "authors": [
+        "М. Пахомов",
+        "В. Столяров"
+      ],
+      "journal": "STANKOINSTRUMENT Russia",
+      "published": [
+        [
+          2020,
+          11,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.22184/2499-9407.2020.21.4.54.55",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс",
+        "разруше"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25635/2313-1586.2019.02.035",
+      "title": "АЛГОРИТМИЧЕСКОЕ ОБЕСПЕЧЕНИЕ ВЫДЕЛЕНИЯ ОПАСНЫХ УЧАСТКОВ ГОРНОГО МАССИВА",
+      "authors": [
+        "А.В. Гладырь",
+        "А.В. Сидляр"
+      ],
+      "journal": "Проблемы недропользования",
+      "published": [
+        [
+          2019,
+          7,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.25635/2313-1586.2019.02.035",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горного",
+        "массива"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26516/2541-9641.2022.4.122",
+      "title": "Высокогорные формы рельефа горного массива Мунку-Сардык",
+      "authors": [
+        "",
+        "S.N. Kovalenko",
+        "I.I. Gergenov",
+        ""
+      ],
+      "journal": "Geology and Environment",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.26516/2541-9641.2022.4.122",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "горного",
+        "массива"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25558/vostnii.2023.45.78.001",
+      "title": "МЕТОД ЗОНИРОВАНИЯ ГОРНОГО МАССИВА ПО ФАКТОРУ ГЕОЛОГИЧЕСКИХ УСЛОВИЙ",
+      "authors": [
+        "Ю.М. ИГНАТОВ",
+        "Г.Н. Роут",
+        "И.Л. Харитонов",
+        "М.Ю. Игнатов"
+      ],
+      "journal": "Вестник Научного центра ВостНИИ по промышленной и экологической безопасности",
+      "published": [
+        [
+          2023,
+          12,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25558/vostnii.2023.45.78.001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "горного",
+        "массива"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30906/mitom.2022.6.3-9",
+      "title": "Повышение прочности и хладостойкости низкоуглеродистой стали 12ГБА деформационно-термическим воздействием",
+      "authors": [
+        "С. Н. Сергеев",
+        "И. М. Сафаров",
+        "Р. М. Галеев",
+        "С. В. Гладковский"
+      ],
+      "journal": "Металловедение и термическая обработка металлов",
+      "published": [
+        [
+          2022,
+          6,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.30906/mitom.2022.6.3-9",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://mitom.folium.ru/index.php/mitom/article/viewFile/887/552",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "воздейс",
+        "термиче"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

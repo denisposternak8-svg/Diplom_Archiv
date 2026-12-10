@@ -1,0 +1,239 @@
+{
+  "IDFE": "103",
+  "name": "Полное внутреннее отражение",
+  "text": "Вид отражения электромагнитных волн, при котором вся энергия волн, падающая на границу раздела двух прозрачных сред из среды с большим показателем преломления, полностью отражается обратно в эту среду.Имеет место, когда угол па дения равен или превосходит некоторый предельный (критичес кий) угол.",
+  "textInp": "Электромагнитное излучение.Угол падения (градус).Равен или больше некоторого критического угла.",
+  "textObj": "Граница раздела двух прозрачных сред.",
+  "textOut": "Электромагнитное излучение.Угол отражения (градус).Равен углу падения.",
+  "query": "total internal reflection",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/35001682",
+      "title": "Total internal reflection",
+      "authors": [
+        "Gwyneth Jones"
+      ],
+      "journal": "Nature",
+      "published": [
+        [
+          2000,
+          2,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.1038/35001682",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/35001682.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/35001682.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                2,
+                17
+              ]
+            ],
+            "date-time": "2000-02-17T00:00:00Z",
+            "timestamp": 950745600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                2,
+                17
+              ]
+            ],
+            "date-time": "2000-02-17T00:00:00Z",
+            "timestamp": 950745600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "interna",
+        "reflect",
+        "total"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1080/00368121.1973.9957660",
+      "title": "Total Internal Reflection",
+      "authors": [
+        "Robert J. Brummond"
+      ],
+      "journal": "Science Activities: Classroom Projects and Curriculum Ideas",
+      "published": [
+        [
+          1973,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1080/00368121.1973.9957660",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "interna",
+        "reflect",
+        "total"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1119/1.1986740",
+      "title": "Frustrated Total Internal Reflection",
+      "authors": [
+        "Douglas S. Gale"
+      ],
+      "journal": "American Journal of Physics",
+      "published": [
+        [
+          1972,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1119/1.1986740",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aapt/ajp/article-pdf/40/7/1038/11877424/1038_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "interna",
+        "reflect",
+        "total"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0030-4018(74)90031-5",
+      "title": "Total internal reflection apodizers",
+      "authors": [
+        "G. Dubé"
+      ],
+      "journal": "Optics Communications",
+      "published": [
+        [
+          1974,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0030-4018(74)90031-5",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1974,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1974-11-01T00:00:00Z",
+            "timestamp": 152496000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "interna",
+        "reflect",
+        "total"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1801681",
+      "title": "Total internal reflection scattering",
+      "authors": [
+        "Marco A. C. Potenza",
+        "D. Brogioli",
+        "M. Giglio"
+      ],
+      "journal": "Applied Physics Letters",
+      "published": [
+        [
+          2004,
+          10,
+          4
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1801681",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/apl/article-pdf/85/14/2730/18597063/2730_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "interna",
+        "reflect",
+        "total"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

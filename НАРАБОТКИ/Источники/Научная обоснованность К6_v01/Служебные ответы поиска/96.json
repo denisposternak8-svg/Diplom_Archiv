@@ -1,0 +1,168 @@
+{
+  "IDFE": "96",
+  "name": "Фотопроводимость (фоторезистивный эффект)",
+  "query": "photoconductivity",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1088/0508-3443/9/6/301",
+      "title": "Photoconductivity",
+      "authors": [
+        "D A Wright"
+      ],
+      "journal": "British Journal of Applied Physics",
+      "published": [
+        [
+          1958,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0508-3443/9/6/301",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/0034-4885/28/1/302",
+      "title": "Photoconductivity",
+      "authors": [
+        "T S Moss"
+      ],
+      "journal": "Reports on Progress in Physics",
+      "published": [
+        [
+          1965,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1088/0034-4885/28/1/302",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.3057438",
+      "title": "Photoconductivity",
+      "authors": [],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1961,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.3057438",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/14/2/99/8256182/99_2_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrevlett.63.1896.4",
+      "title": "Virtual Photoconductivity",
+      "authors": [
+        "E. Yablonovitch",
+        "J. P. Heritage",
+        "D. E. Aspnes",
+        "Y. Yafet"
+      ],
+      "journal": "Physical Review Letters",
+      "published": [
+        [
+          1989,
+          10,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrevlett.63.1896.4",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1989,
+                10,
+                23
+              ]
+            ],
+            "date-time": "1989-10-23T00:00:00Z",
+            "timestamp": 625104000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ja01568a091",
+      "title": "Photoconductivity Conference.",
+      "authors": [
+        "A. R. Hutson"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "published": [
+        [
+          1957,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ja01568a091",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "photoco"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

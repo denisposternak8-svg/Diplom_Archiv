@@ -1,0 +1,172 @@
+{
+  "IDFE": "962",
+  "name": "Метод получения нанокристаллических компактных материалов(осаждение на подложку)",
+  "query": "Метод получения нанокристаллических компактных материалов(осаждение на подложку)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s2308112022700079",
+      "title": "ОДНОСТАДИЙНЫЙ МЕТОД ПОЛУЧЕНИЯ ПОЛИМЕР-АЛЮМОСИЛИКАТНЫХ МАТЕРИАЛОВ ДЛЯ ПОКРЫТИЙ НА ОСНОВЕ ГЕТЕРОГЕННЫХ ПОЛИМЕРНЫХ СМЕСЕЙ",
+      "authors": [],
+      "journal": "Высокомолекулярные соединения А",
+      "published": [
+        [
+          2022,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s2308112022700079",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "метод",
+        "получен"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17308/kcmf.2017.19/182",
+      "title": "НОВЫЙ ЭЛЕКТРОХИМИЧЕСКИЙ МЕТОД ПОЛУЧЕНИЯ НАНОСТРУКТУРНЫХ Pt/C МАТЕРИАЛОВ",
+      "authors": [
+        "Вадим Александрович Волочаев",
+        "Иван Николаевич Новомлинский",
+        "Галина Геннадьевна Цветкова",
+        "Владимир Ефимович Гутерман"
+      ],
+      "journal": "Конденсированные среды и межфазные границы",
+      "published": [
+        [
+          2017,
+          11,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.17308/kcmf.2017.19/182",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.vsu.ru/kcmf/article/download/182/71",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "материа",
+        "метод",
+        "получен"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044460x19100147",
+      "title": "СИНТЕЗ НАНОКРИСТАЛЛИЧЕСКИХ МАТЕРИАЛОВ НА ОСНОВЕ СИСТЕМЫ BI2O3-TIO2",
+      "authors": [
+        "",
+        "Н. А. ЛОМАНОВА",
+        "М. В. ТОМКОВИЧ",
+        "",
+        "А. В. ОСИПОВ",
+        ""
+      ],
+      "journal": "Журнал Общей Химии",
+      "published": [
+        [
+          2019,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044460x19100147",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "нанокри"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002337x1512012x",
+      "title": "Гидрохимическое осаждение нанокристаллических порошков сульфида свинца",
+      "authors": [
+        "С. И. Садовников",
+        "А. И. Гусев"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x1512012x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "нанокри",
+        "осажден"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002337x17100104",
+      "title": "ХИМИЧЕСКОЕ ГАЗОФАЗНОЕ ОСАЖДЕНИЕ ТАНТАЛА\nНА ПОДЛОЖКИ ИЗ РАЗЛИЧНЫХ МАТЕРИАЛОВ",
+      "authors": [
+        "О. Гончаров",
+        "C. Трещёв",
+        "В.  Ладьянов",
+        "Р. Файзуллин",
+        "В.  Гуськов",
+        "Л. Балдаев",
+        "О. Гончаров",
+        "C. Трещёв",
+        "В.  Ладьянов",
+        "Р. Файзуллин",
+        "В.  Гуськов",
+        "Л. Балдаев"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x17100104",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "материа",
+        "осажден",
+        "подложк"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

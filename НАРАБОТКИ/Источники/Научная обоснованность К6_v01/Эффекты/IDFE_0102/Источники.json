@@ -1,0 +1,221 @@
+{
+  "IDFE": "102",
+  "name": "Вибрационное перемещение",
+  "text": "Под вибрационным перемещением понимается перемещение твердо-Н\nго тела при наличии колебательных воздействий. Пусть на тело с массой m, лежащее на горизонтальной шероховатой поверхности, действует горизонтальная сила F(0)*sin wt c амплитудой F(0) и частотой w. Если коэффициенты сухого трения f(+) и f(-) при скольжении тела вперед и назад по плоскости одинаковы и равны f, то при F(0)<mgf тело останется неподвижным, а при F(0)>mgf будет совершать симметричные колебания относительно некоторого среднего положения. Если допустить, например, что f(-)>f(+), то симметрия нарушается и при F(0)>mgf(+) тело будет перемещаться вперед. В случае f(-)<f(+) при F(0)>mgf(-) тело будет перемещаться назад. Условием проявления эффекта является существование асимметрии, обеспечивающей преимущественное, накапливающееся перемещение тела в определенном направлении. Выделяют силовую, кинематическую, структурную, градиентную и другие виды асимметрии. Hапример, силовая асимметрия может быть обусловлена наклоном плоскости по отношению к горизонту или неоднородностью модуля силы сопротивления движения вперед и назад.",
+  "textInp": "Силовое (механическое) воздействие. Колебательное. Сила (H).",
+  "textObj": "Твердое тело в контакте с твердой поверхностью.",
+  "textOut": "Перемещение (м).",
+  "query": "vibratory transport",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1109/tase.2008.917021",
+      "title": "Optimal Vibratory Stick-Slip Transport",
+      "authors": [
+        "P. Umbanhowar",
+        "K.M. Lynch"
+      ],
+      "journal": "IEEE Transactions on Automation Science and Engineering",
+      "published": [
+        [
+          2008,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1109/tase.2008.917021",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2008,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2008-07-01T00:00:00Z",
+            "timestamp": 1214870400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "transpo",
+        "vibrato"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/cite.200390272",
+      "title": "Granular Transport on Vibratory Conveyor",
+      "authors": [
+        "R. Grochowski",
+        "S. Strugholtz",
+        "P. Walzel",
+        "C. A. Krülle"
+      ],
+      "journal": "Chemie Ingenieur Technik",
+      "published": [
+        [
+          2003,
+          8,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.1002/cite.200390272",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                8,
+                26
+              ]
+            ],
+            "date-time": "2003-08-26T00:00:00Z",
+            "timestamp": 1061856000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 1,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "transpo",
+        "vibrato"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/ceat.200507054",
+      "title": "Transport and Pattern Formation in Granular Materials on a Vibratory Conveyor",
+      "authors": [
+        "M. Rouijaa",
+        "C. Krülle",
+        "I. Rehberg",
+        "R. Grochowski",
+        "P. Walzel"
+      ],
+      "journal": "Chemical Engineering &amp; Technology",
+      "published": [
+        [
+          2005,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1002/ceat.200507054",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2015-09-01T00:00:00Z",
+            "timestamp": 1441065600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 3895,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "transpo",
+        "vibrato"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1088/1742-5468/2005/02/l02005",
+      "title": "Model for transport of granular matter on an annular vibratory conveyor",
+      "authors": [
+        "Hamid El hor",
+        "Stefan J Linz"
+      ],
+      "journal": "Journal of Statistical Mechanics: Theory and Experiment",
+      "published": [
+        [
+          2005,
+          2,
+          16
+        ]
+      ],
+      "url": "https://doi.org/10.1088/1742-5468/2005/02/l02005",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "transpo",
+        "vibrato"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1121/1.387410",
+      "title": "Vibratory belt cleaner with auxiliary vibratory resonance",
+      "authors": [
+        "Theodore S. Wadensten"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "published": [
+        [
+          1982,
+          2,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1121/1.387410",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/asa/jasa/article-pdf/71/2/525/11596827/525_4_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "vibrato"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

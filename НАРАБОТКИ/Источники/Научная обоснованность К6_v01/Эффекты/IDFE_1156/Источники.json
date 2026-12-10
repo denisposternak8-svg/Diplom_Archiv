@@ -1,0 +1,199 @@
+{
+  "IDFE": "1156",
+  "name": "Ультразвуковая интенсификация процесса выщелачивания",
+  "text": "Под действием мощного ультразвука интенсифицируются массообменные процессы между частицами твердого вещества и жидкостью в суспензии.Это приводит к увеличению градиента концентрации реагирующих веществ на границе раздела фаз и,следовательно,к росту скорости диффузии,которая и определяет скорость выщелачмвания.Для интенсификации процесса выщелачивания наиболее эффективны колебания низкой частоты(около20кГц) при интенсивности несколько Вт/см**2,что связано с максималь ным развитием акустической кавитации в этих условиях.Примене ние УЗ колебаний при выщелачивании позволяет получить продукт выщелачивания,содержащий до 99,5% основного компонента.",
+  "textInp": "Упругие (акустические) волны. Ультразвук.1. Частота (Гц). 2. Интенсивность (Вт/м**2).",
+  "textObj": "Минеральная суспензия, например, руда в выщелачивающем растворе.",
+  "textOut": "Скорость выщелачивания. Увеличение.",
+  "query": "Ультразвуковая интенсификация процесса выщелачивания",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.25699/sssb.2019.25.27642",
+      "title": "Ультразвуковая интенсификация процесса сушки дисперсных материалов",
+      "authors": [
+        "В.Н. Хмелёв",
+        "А.В. Шалунов",
+        "С.С. Зорин",
+        "Р.Н. Голых",
+        "В.А. Нестеров"
+      ],
+      "journal": "Южно-Сибирский научный вестник",
+      "published": [
+        [
+          2019,
+          3,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.25699/sssb.2019.25.27642",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси",
+        "процесс",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26297/0579-3009.2026.2-3.7",
+      "title": "ИНТЕНСИФИКАЦИЯ ПРОЦЕССА ЭКСТРАГИРОВАНИЯ САХАРОЗЫ УЛЬТРАЗВУКОВОЙ ОБРАБОТКОЙ",
+      "authors": [
+        "М.А. Печерица",
+        "Е.Г. Степанова",
+        "Н.Н. Белина",
+        "Р.К. Саркисян"
+      ],
+      "journal": "Известия вузов. Пищевая технология",
+      "published": [
+        [
+          2026,
+          7,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.26297/0579-3009.2026.2-3.7",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси",
+        "процесс",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.2072-8921.2024.02.025",
+      "title": "ИНТЕНСИФИКАЦИЯ ПРОЦЕССА СУШКИ ВАТЫ ПРИ ПОМОЩИ УЛЬТРАЗВУКА",
+      "authors": [
+        "Владимир Николаевич Хмелёв",
+        "Андрей Викторович Шалунов",
+        "Мария Константиновна Кошелева",
+        "Иван Александрович Маняхин",
+        "Сергей Александрович Терентьев",
+        "Виктор Александрович Нестеров",
+        "Николай Александрович Азаров"
+      ],
+      "journal": "Ползуновский вестник",
+      "published": [
+        [
+          2024,
+          7,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.2072-8921.2024.02.025",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси",
+        "процесс",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.75,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.70413/ejar-v02-i12-s1353",
+      "title": "Исследование процесса бактериального выщелачивания золото-мышьяковых концентратов",
+      "authors": [
+        "Сайиб Абдурахманов",
+        "Шахноза Расулова"
+      ],
+      "journal": "Eurasian Journal of Academic Research",
+      "published": [
+        [
+          2022,
+          11,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.70413/ejar-v02-i12-s1353",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                11,
+                23
+              ]
+            ],
+            "date-time": "2022-11-23T00:00:00Z",
+            "timestamp": 1669161600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "выщелач",
+        "процесс"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30890/2567-5273.2019-09-01-010",
+      "title": "ИНТЕНСИФИКАЦИЯ ПРОЦЕССА ПОЛУЧЕНИЯ ЛЬНЯНОЙ ТРЕСТЫ В ИСКУССТВЕННОЙ СРЕДЕ",
+      "authors": [
+        "Сергей Кобяков",
+        "Алла Лысых"
+      ],
+      "journal": "Modern engineering and innovative technologies",
+      "published": [
+        [
+          2018,
+          10,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.30890/2567-5273.2019-09-01-010",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.moderntechno.de/index.php/meit/article/download/meit09-01-010/pdf09-01-010",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси",
+        "процесс"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

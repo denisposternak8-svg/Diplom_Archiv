@@ -1,0 +1,282 @@
+{
+  "IDFE": "2",
+  "name": "Искровой разряд",
+  "text": "Hеустойчивый электрический разряд в газах, возникающий при ионизации газа по всей длине межэлектродного пространства. Характеризуется прохождением электрического тока по зигзагообразным разветвленным узким ярко освещенным каналам. Возникает в том случае, когда непосредственно после пробоя разрядного промежутка напряжение на нем падает в течение очень короткого времени ниже величины напряжения погасания разряда При увеличении мощности источника напряжения переходит обычно в дуговой разряд.",
+  "textInp": "Электрическое поле. Напряженность электрического поля (В/м).",
+  "textObj": "Газ, например, аргон, неон, атмосферный газ.",
+  "textOut": "Электрический ток. Смешанный (электронно-ионный). Сила тока (А). Сила тока достигает сотен ампер (в канале молниисотен тысяч ампер).",
+  "query": "spark discharge",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1038/160110a0",
+      "title": "The Spark Discharge",
+      "authors": [],
+      "journal": "Nature",
+      "published": [
+        [
+          1947,
+          7,
+          26
+        ]
+      ],
+      "url": "https://doi.org/10.1038/160110a0",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/160110a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/160110a0.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1947,
+                7,
+                26
+              ]
+            ],
+            "date-time": "1947-07-26T00:00:00Z",
+            "timestamp": -708048000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1947,
+                7,
+                26
+              ]
+            ],
+            "date-time": "1947-07-26T00:00:00Z",
+            "timestamp": -708048000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "spark"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0016-0032(79)90297-7",
+      "title": "A peculiar spark discharge",
+      "authors": [],
+      "journal": "Journal of the Franklin Institute",
+      "published": [
+        [
+          1879,
+          10
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0016-0032(79)90297-7",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1879,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1879-10-01T00:00:00Z",
+            "timestamp": -2848089600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1879,
+                10,
+                1
+              ]
+            ],
+            "date-time": "1879-10-01T00:00:00Z",
+            "timestamp": -2848089600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "spark"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2355/tetsutohagane1955.48.1_50",
+      "title": "Electrical Spark Discharge Hardening",
+      "authors": [
+        "Masatoshi SUZUKI"
+      ],
+      "journal": "Tetsu-to-Hagane",
+      "published": [
+        [
+          1962
+        ]
+      ],
+      "url": "https://doi.org/10.2355/tetsutohagane1955.48.1_50",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "spark"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1103/physrev.55.663",
+      "title": "Spark Discharge on Surfaces",
+      "authors": [
+        "L. B. Snoddy",
+        "J. W. Beams"
+      ],
+      "journal": "Physical Review",
+      "published": [
+        [
+          1939,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physrev.55.663",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1939,
+                4,
+                1
+              ]
+            ],
+            "date-time": "1939-04-01T00:00:00Z",
+            "timestamp": -970531200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "spark"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/j.elstat.2020.103500",
+      "title": "Evaluation of spark discharge",
+      "authors": [
+        "Jia Liu",
+        "Mingshu Bi",
+        "Haipeng Jiang",
+        "Wei Gao"
+      ],
+      "journal": "Journal of Electrostatics",
+      "published": [
+        [
+          2020,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.1016/j.elstat.2020.103500",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2020-09-01T00:00:00Z",
+            "timestamp": 1598918400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2020-09-01T00:00:00Z",
+            "timestamp": 1598918400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "dischar",
+        "spark"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

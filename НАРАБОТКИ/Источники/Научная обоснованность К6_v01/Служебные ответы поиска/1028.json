@@ -1,0 +1,151 @@
+{
+  "IDFE": "1028",
+  "name": "Распространение звука в алмазных пленках",
+  "query": "Распространение звука в алмазных пленках",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0320791915010116",
+      "title": "Влияние наклонного дна на распространение звука",
+      "authors": [
+        "А. Н. Рутенко",
+        "С. Б. Козицкий",
+        "Д. C. Манульчев"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791915010116",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "распрос"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25791/pfim.05.2024.1311",
+      "title": "РАСПРОСТРАНЕНИЕ ЗВУКА В МАГНИТНОЙ ЖИДКОСТИ, СОДЕРЖАЩЕЙ ЭЛЛИПСОИДАЛЬНЫЕ АГРЕГАТЫ",
+      "authors": [
+        "Д. КУРИЛОВ А"
+      ],
+      "journal": "Прикладная физика и математика",
+      "published": [
+        [
+          2024,
+          10,
+          28
+        ]
+      ],
+      "url": "https://doi.org/10.25791/pfim.05.2024.1311",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "звука",
+        "распрос"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0320791919060029",
+      "title": "Распространение звука в суспензии частиц с вращательной степенью свободы",
+      "authors": [
+        "И. Н. Диденкулов",
+        "А. А. Сагачева"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0320791919060029",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "распрос"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0367676520060071",
+      "title": "Распространение звука в суспензиях: вращательные движения частиц и управление потоками",
+      "authors": [
+        "И. Н. Диденкулов",
+        "Т. С. Корчагина",
+        "Н. В. Прончатов-Рубцов",
+        "А. А. Сагачева"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676520060071",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "распрос"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s032079191803005x",
+      "title": "РАСПРОСТРАНЕНИЕ ЗВУКА В МЕЛКОМ МОРЕ С НЕОДНОРОДНЫМ ГАЗОНАСЫЩЕННЫМ ДНОМ, \"Акустический журнал\"",
+      "authors": [
+        "В.А. Григорьев",
+        "В.Г. Петников",
+        "А.Г. Росляков",
+        "Я. Е. Терёхина"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s032079191803005x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "звука",
+        "распрос"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

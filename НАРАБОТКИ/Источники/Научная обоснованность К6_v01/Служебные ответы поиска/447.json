@@ -1,0 +1,222 @@
+{
+  "IDFE": "447",
+  "name": "Радиометрический эффект",
+  "query": "radiometric force",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1103/physreve.63.017402",
+      "title": "Radiometric force in dusty plasmas",
+      "authors": [
+        "A. M. Ignatov",
+        "Sh. G. Amiranashvili"
+      ],
+      "journal": "Physical Review E",
+      "published": [
+        [
+          2000,
+          12,
+          22
+        ]
+      ],
+      "url": "https://doi.org/10.1103/physreve.63.017402",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2000,
+                12,
+                22
+              ]
+            ],
+            "date-time": "2000-12-22T00:00:00Z",
+            "timestamp": 977443200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://link.aps.org/licenses/aps-default-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "radiome"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1017/jfm.2013.523",
+      "title": "Effect of vane thickness on radiometric force",
+      "authors": [
+        "Austin Ventura",
+        "Natalia Gimelshein",
+        "Sergey Gimelshein",
+        "Andrew Ketsdever"
+      ],
+      "journal": "Journal of Fluid Mechanics",
+      "published": [
+        [
+          2013,
+          10,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.1017/jfm.2013.523",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                10,
+                29
+              ]
+            ],
+            "date-time": "2013-10-29T00:00:00Z",
+            "timestamp": 1383004800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://www.cambridge.org/core/terms"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "force",
+        "radiome"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0042-207x(67)91100-1",
+      "title": "Kinetic theory of molecular radiometric force and radiometer",
+      "authors": [],
+      "journal": "Vacuum",
+      "published": [
+        [
+          1967,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0042-207x(67)91100-1",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1967,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1967-12-01T00:00:00Z",
+            "timestamp": -65836800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "radiome"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/andp.19674740304",
+      "title": "Kinetic Theory of Molecular Radiometric Force and Radiometer",
+      "authors": [
+        "Yau Wu"
+      ],
+      "journal": "Annalen der Physik",
+      "published": [
+        [
+          1967,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1002/andp.19674740304",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2006,
+                3,
+                14
+              ]
+            ],
+            "date-time": "2006-03-14T00:00:00Z",
+            "timestamp": 1142294400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 14317,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "force",
+        "radiome"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7446/jaesa.0303.03",
+      "title": "Solar sail force modeling for spinning solar sail using the radiometric tracking data",
+      "authors": [
+        "Tomohiro Yamaguchi",
+        "Hitoshi Ikeda",
+        "Yuya Mimasu",
+        "Y. Tsuda",
+        "Hitoshi Takeuchi"
+      ],
+      "journal": "Journal of Aerospace Engineering, Sciences and Applications",
+      "published": [
+        [
+          2011,
+          9,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.7446/jaesa.0303.03",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "force",
+        "radiome"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

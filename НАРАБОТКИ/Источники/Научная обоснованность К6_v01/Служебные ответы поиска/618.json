@@ -1,0 +1,154 @@
+{
+  "IDFE": "618",
+  "name": "Переход в стеклообразное состояние",
+  "query": "Переход в стеклообразное состояние",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0002337x20090134",
+      "title": "Переход метастабильных пирротинов в стабильное фазовое состояние",
+      "authors": [
+        "В. В. Онуфриенок",
+        "А. В. Чжан",
+        "Г. В. Бондаренко",
+        "Г. Ю. Юркин"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0002337x20090134",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0016.193603e.0404",
+      "title": "Сверхпроводимость. Магнитные явления, сопровождающие переход в сверхпроводящее состояние",
+      "authors": [
+        "V. Meisner"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193603e.0404",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2022.12.53640.428",
+      "title": "Радиационно-стимулированный фазовый переход в суперионное состояние кристалла TlSe",
+      "authors": [
+        "Р.М. Сардарлы",
+        "Н.А. Алиева",
+        "Ф.Т. Салманов",
+        "С.М. Гахраманова",
+        "Р.Н. Мехтиева",
+        "Р.Ш. Агаева"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2022.12.53640.428",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "переход",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292113100065",
+      "title": "Фазовый переход в металлическое состояние в плотном атомарном водороде (гипотетическом, без молекул)",
+      "authors": [
+        "А. Л. Хомкин",
+        "А. С. Шумихин"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292113100065",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0370274x19060122",
+      "title": "ПЕРЕХОД В МАГНИТНОЕ НЕКОЛЛИНЕАРНОЕ СПИН-ФЛОП СОСТОЯНИЕ В СВЕРХРЕШЕТКЕ FE/PD/GD/PD",
+      "authors": [
+        "Н. О. АНТРОПОВ",
+        "Ю. Н. ХАЙДУКОВ",
+        "Е. А. КРАВЦОВ",
+        "М. В. МАКАРОВА",
+        "В. В. ПРОГЛЯДО",
+        "В. В. УСТИНОВ"
+      ],
+      "journal": "ПИСЬМА В ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0370274x19060122",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "переход",
+        "состоян"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

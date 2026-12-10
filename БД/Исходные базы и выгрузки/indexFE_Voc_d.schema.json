@@ -1,0 +1,14 @@
+[
+    {
+        "name":  "Id",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "Param",
+        "type":  "System.String"
+    },
+    {
+        "name":  "VlozhenWord",
+        "type":  "System.String"
+    }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "name":  "IdUrl",
+        "type":  "System.Int32"
+    },
+    {
+        "name":  "Url",
+        "type":  "System.String"
+    },
+    {
+        "name":  "Title",
+        "type":  "System.String"
+    },
+    {
+        "name":  "Description",
+        "type":  "System.String"
+    },
+    {
+        "name":  "PageRank",
+        "type":  "System.Decimal"
+    }
+]

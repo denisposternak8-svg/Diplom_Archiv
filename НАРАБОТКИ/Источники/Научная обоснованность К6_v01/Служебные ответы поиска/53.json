@@ -1,0 +1,269 @@
+{
+  "IDFE": "53",
+  "name": "Теплопроводность изотропных тел",
+  "query": "thermal conduction isotropic solids",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1063/1.2994996",
+      "title": "Thermal Conduction in Solids",
+      "authors": [
+        "Paul G. Klemens"
+      ],
+      "journal": "Physics Today",
+      "published": [
+        [
+          1978,
+          4,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.2994996",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/physicstoday/article-pdf/31/4/56/8285052/56_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "conduct",
+        "solids"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0017-9310(68)90157-9",
+      "title": "Heat conduction in solids: Temperature-dependent thermal conductivity",
+      "authors": [
+        "Donald F. Hays",
+        "Harriet N. Curd"
+      ],
+      "journal": "International Journal of Heat and Mass Transfer",
+      "published": [
+        [
+          1968,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0017-9310(68)90157-9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1968-02-01T00:00:00Z",
+            "timestamp": -60480000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "conduct",
+        "solids"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1115/1.4011693",
+      "title": "Thermal Stresses in Transversely Isotropic Semi-Infinite Elastic Solids",
+      "authors": [
+        "Brahmadev Sharma"
+      ],
+      "journal": "Journal of Applied Mechanics",
+      "published": [
+        [
+          1958,
+          3,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1115/1.4011693",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://asmedigitalcollection.asme.org/appliedmechanics/article-pdf/25/1/86/6750725/86_1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1958,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1958-03-01T00:00:00Z",
+            "timestamp": -373593600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.asme.org/publications-submissions/publishing-information/legal-policies"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "isotrop",
+        "solids"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1115/1.3247453",
+      "title": "Optimization of Thermal Conductivities of Isotropic and Orthotropic Solids",
+      "authors": [
+        "R. A. Meric"
+      ],
+      "journal": "Journal of Heat Transfer",
+      "published": [
+        [
+          1985,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1115/1.3247453",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://asmedigitalcollection.asme.org/heattransfer/article-pdf/107/3/508/5744952/508_1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "conduct",
+        "isotrop",
+        "solids"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1038/s41563-017-0004-2",
+      "title": "Liquid-like thermal conduction in intercalated layered crystalline solids",
+      "authors": [
+        "B. Li",
+        "H. Wang",
+        "Y. Kawakita",
+        "Q. Zhang",
+        "M. Feygenson",
+        "H. L. Yu",
+        "D. Wu",
+        "K. Ohara",
+        "T. Kikuchi",
+        "K. Shibata",
+        "T. Yamada",
+        "X. K. Ning",
+        "Y. Chen",
+        "J. Q. He",
+        "D. Vaknin",
+        "R. Q. Wu",
+        "K. Nakajima",
+        "M. G. Kanatzidis"
+      ],
+      "journal": "Nature Materials",
+      "published": [
+        [
+          2018,
+          1,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1038/s41563-017-0004-2",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.nature.com/articles/s41563-017-0004-2.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41563-017-0004-2.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                1,
+                15
+              ]
+            ],
+            "date-time": "2018-01-15T00:00:00Z",
+            "timestamp": 1515974400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                1,
+                15
+              ]
+            ],
+            "date-time": "2018-01-15T00:00:00Z",
+            "timestamp": 1515974400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "conduct",
+        "solids"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

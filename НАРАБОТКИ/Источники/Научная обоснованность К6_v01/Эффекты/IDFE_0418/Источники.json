@@ -1,0 +1,181 @@
+{
+  "IDFE": "418",
+  "name": "Влияние длины образца на энергию первой стоксовой компонентывынужденного комбинационного рассеяния в дисперсных средах",
+  "text": "При облучении вещества мощным лазерным излучением (около 10**8-10**9 Вт/см**2) возникает вынужденное комбинационное рассеяние в направлении возбуждающего света. В спектре рассеивания наиболее интенсивной является линия с частотой омеga[1С]=омеga[0]-омеga[К], где омеga[1C]-первая стоксова компонента, омеga[К]-частота колебаний молекул вещества. Энергия этой компоненты зависит от длины образца. В дисперсных средах эта зависимость имеет максимум для некоторой длины.",
+  "textInp": "Вход1: Электромагнитное излучение. Монохроматическое. Видимое. Круговая (циклическая) частота омеga[0] (с**-1).Вход2: Длина объекта (м) в направлении распространения светаУвеличение от 10**-4 до 10**-3 м.",
+  "textObj": "Рассеивающая дисперсная среда (порошки, взвеси, суспензии, эмульсии, например, порошок стильбена.",
+  "textOut": "ЭМИ. Видимое. Монохроматическое. Круговая (циклическая) частота омеga (с**-1). Энергия излучения (Дж). Увеличение домаксимума с последующим уменьшением до постоянного значения.",
+  "query": "Влияние длины образца на энергию первой стоксовой компонентывынужденного комбинационного рассеяния в дисперсных средах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.56304/s2079562926010422",
+      "title": "Влияние термической активации на усиление спектров комбинационного рассеяния диэлектрических микросфер в металлической оболочке",
+      "authors": [
+        "М. С. Шестопалова",
+        "А. К. Сарычев",
+        "А. В. Иванов",
+        "И. В. Быков",
+        "В. А. Олейников",
+        "К. Е. Мочалов"
+      ],
+      "journal": "Ядерная физика и инжиниринг",
+      "published": [
+        [
+          2026
+        ]
+      ],
+      "url": "https://doi.org/10.56304/s2079562926010422",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "комбина",
+        "рассеян"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0044451021050084",
+      "title": "АГЛОМЕРАЦИЯ НАНОПРОВОЛОК НА ПОДЛОЖКЕ ДЛЯ ГИГАНТСКОГО КОМБИНАЦИОННОГО РАССЕЯНИЯ",
+      "authors": [
+        "И. В. РАЗУМОВСКАЯ",
+        "Н. П. КОВАЛЕЦ",
+        "С. А. БЕДИН",
+        "Ю. В. ГРИГОРЬЕВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0044451021050084",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "комбина",
+        "рассеян"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1007/bf01688392",
+      "title": "ВЛИЯНИЕ ПАРНЫХ СИЛ НА ЭНЕРГИЮ ГИГАНТСКОГО РЕЗОНАНСА",
+      "authors": [
+        "L'. Majling"
+      ],
+      "journal": "Czechoslovak Journal of Physics",
+      "published": [
+        [
+          1962,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf01688392",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/BF01688392.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1962,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1962-01-01T00:00:00Z",
+            "timestamp": -252460800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "энергию"
+      ],
+      "title_overlap_ratio": 0.1,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676514080328",
+      "title": "Влияние щелочных металлов на поверхностную энергию плутония",
+      "authors": [
+        "И. Г. Шебзухова",
+        "Л. П. Арефьева"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514080328",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "энергию"
+      ],
+      "title_overlap_ratio": 0.1,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s004445101905002x",
+      "title": "ВЛИЯНИЕ ОПТИЧЕСКОГО ПРОБОЯ НА ПРОЦЕССЫ ВЫНУЖДЕННОГО КОМБИНАЦИОННОГО РАССЕЯНИЯ В ВОДЕ В ПОЛЕ ПИКОСЕКУНДНЫХ ЛАЗЕРНЫХ ИМПУЛЬСОВ",
+      "authors": [
+        "В. А. БАБЕНКО",
+        "Н. Ф. БУНКИН",
+        "А. А. СЫЧЕВ"
+      ],
+      "journal": "ЖУРНАЛ ЭКСПЕРИМЕНТАЛЬНОЙ И ТЕОРЕТИЧЕСКОЙ ФИЗИКИ",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s004445101905002x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "комбина",
+        "рассеян"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

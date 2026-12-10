@@ -1,0 +1,149 @@
+{
+  "IDFE": "410",
+  "name": "Эффект усиления поглощения при скользящем падении света наслабопоглощающий тонкий слой",
+  "query": "Эффект усиления поглощения при скользящем падении света наслабопоглощающий тонкий слой",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0320791916050075",
+      "title": "Дифракция высокочастотной волны на импедансном отрезке при скользящем падении",
+      "authors": [
+        "А. И. Корольков",
+        "А. В. Шанин"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0320791916050075",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "падении",
+        "скользя"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s032079191604002x",
+      "title": "О высокочастотном рассеянии на полосе при почти скользящем падении",
+      "authors": [
+        "И. В. Андронов"
+      ],
+      "journal": "Акустический журнал",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s032079191604002x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "падении",
+        "скользя"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2021.02.50557.234-20",
+      "title": "Электрооптический отклик ячеек с разной толщиной гомеопланарных слоев нематического жидкого кристалла при наклонном падении света на слой",
+      "authors": [
+        "А.А. Каретников",
+        "А.П. Ковшик",
+        "Н.А. Каретников",
+        "Е.И. Рюмцев",
+        "Е.В. Аксенова",
+        "А.В. Сванидзе"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2021.02.50557.234-20",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "падении",
+        "света",
+        "слой"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s020735281601008x",
+      "title": "Моделирование рассеяния нейтральных атомов поверхностью кристалла при скользящем падении",
+      "authors": [
+        "Л. А. Авакян",
+        "Т. И. Жилина",
+        "В. С. Малышевский",
+        "Г. В. Фомин"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s020735281601008x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "падении",
+        "скользя"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403414020184",
+      "title": "Параметрический эффект Допплера при наклонном падении пробного излучения",
+      "authors": [
+        "Н. Н. Розанов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403414020184",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "падении"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

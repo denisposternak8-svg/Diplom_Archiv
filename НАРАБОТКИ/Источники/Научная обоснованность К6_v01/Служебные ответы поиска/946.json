@@ -1,0 +1,151 @@
+{
+  "IDFE": "946",
+  "name": "Аномалии магнитосопротивления ферримагнетиков со \"слабой\"магнитной подрешеткой при парапроцессе",
+  "query": "Аномалии магнитосопротивления ферримагнетиков со \"слабой\"магнитной подрешеткой при парапроцессе",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0320930x20050059",
+      "title": "Моделирование магнитной аномалии, связанной со сложным кратером, на примере кратера Босумтви",
+      "authors": [
+        "М. Ю. Кузьмичева",
+        "Б. А. Иванов"
+      ],
+      "journal": "Астрономический вестник",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0320930x20050059",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аномали",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2018.09.46382.058",
+      "title": "Аномалии магнитной восприимчивости при фазовых переходах второго рода вне точки Кюри",
+      "authors": [
+        "Г.К. Чепурных",
+        "В.А. Чёрная",
+        "О.Г. Медведовская"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2018.09.46382.058",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аномали",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0024497x21010092",
+      "title": "Бертьериновые бокситы Курской магнитной аномалии (КМА)",
+      "authors": [
+        "А. Д. Савко",
+        "М. Ю. Овчинникова",
+        "Н. М. Боева"
+      ],
+      "journal": "Литология и полезные ископаемые",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0024497x21010092",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аномали",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0869565216270293",
+      "title": "ЦИАНОБАКТЕРИИ(?) В ЖЕЛЕЗИСТЫХ КВАРЦИТАХ КУРСКОЙ МАГНИТНОЙ АНОМАЛИИ",
+      "authors": [
+        "А. Ю. Розанов",
+        "М. М. Астафьева",
+        "Л. В. Зайцева",
+        "Н. А. Алфимова",
+        "С. Б. Фелицын"
+      ],
+      "journal": "Доклады Академии наук",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0869565216270293",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "аномали",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2020.10.50009.36-20",
+      "title": "Расчёт сверхтонкой магнитной аномалии в многоэлектронных атомах",
+      "authors": [
+        "Е.А. Коновалова",
+        "Ю.А. Демидов",
+        "М.Г. Козлов"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2020.10.50009.36-20",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "аномали",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

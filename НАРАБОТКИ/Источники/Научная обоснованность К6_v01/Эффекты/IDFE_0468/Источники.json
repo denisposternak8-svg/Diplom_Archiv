@@ -1,0 +1,195 @@
+{
+  "IDFE": "468",
+  "name": "Зависимость давления ударно-сжатой плазмы от интенсивности лазерного излучения",
+  "text": "При облучении плазменной мишени мощным лазерным лучом возникает плазменная \"корона\", которая разбегается с боль шими скоростями и создает направленный к центру мишени им пульс давления.Численные расчеты позволяют найти величину максимального давления за ударной волной как функцию интен сивности излучения.Расчеты указывают на рост давления с увеличением интенсивности как степенной функции, показатель степени которой может быть различным.",
+  "textInp": "Электромагнитное излучение.Лазерное.Импульсное.Интенсив ность (Вт/м**2).Увеличение от 10**17 до 10**20 Вт/м**2.",
+  "textObj": "Плазменная корона, образованная облучением мишени.",
+  "textOut": "Давление (максимальное)(бар).Увеличение от 10**6 до 10**8 бар.",
+  "query": "Зависимость давления ударно-сжатой плазмы от интенсивности лазерного излучения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0207401x17020054",
+      "title": "Пороговая зависимость колебательного возбуждения молекул от интенсивности лазерного излучения, \"Химическая физика\"",
+      "authors": [
+        "Г. Ю. Григорьев",
+        "Л. И. Меньшиков",
+        "П. Л. Меньшиков",
+        "Ш. Ш. Набиев"
+      ],
+      "journal": "Химическая физика",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207401x17020054",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "интенси",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403416120114",
+      "title": "Зависимость интенсивности лазерного излучения от упругой деформации вращающегося оптического диска с отражающим покрытием",
+      "authors": [
+        "В. О. Гладышев",
+        "Д. И. Портнов"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403416120114",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "интенси",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0023291220040102",
+      "title": "Зависимость краевого угла от давления газа",
+      "authors": [
+        "А. И. Русанов"
+      ],
+      "journal": "Коллоидный журнал",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0023291220040102",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s003281622301007x",
+      "title": "ИЗМЕРЕНИЕ РАСПРЕДЕЛЕНИЙ ТЕМПЕРАТУРЫ И ИНТЕНСИВНОСТИ ИНФРАКРАСНОГО ЛАЗЕРНОГО ИЗЛУЧЕНИЯ НА ПОВЕРХНОСТИ ТВЕРДОГО ТЕЛА В ЯЧЕЙКЕ ВЫСОКОГО ДАВЛЕНИЯ",
+      "authors": [
+        "К. М. Булатов",
+        "П. В. Зинин",
+        "П. А. Носов",
+        "Н. А. Храмов"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2023,
+          1,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s003281622301007x",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journals.rcsi.science/0032-8162/article/viewFile/138288/116222",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "давлени",
+        "излучен",
+        "интенси",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.571,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.22353/physics.v29i518.1180",
+      "title": "Зависимость газодинамического явления от температуры и давления",
+      "authors": [
+        "Г. Шилагарди",
+        "П Түвшинтур",
+        "Т Отгончимэг",
+        "Д Улам-Оргих",
+        "С Мөнхцэцэг"
+      ],
+      "journal": "Физик сэтгүүл",
+      "published": [
+        [
+          2022,
+          10,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.22353/physics.v29i518.1180",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journal.num.edu.mn/physics/article/download/1180/1086",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                10,
+                13
+              ]
+            ],
+            "date-time": "2022-10-13T00:00:00Z",
+            "timestamp": 1665619200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "давлени"
+      ],
+      "title_overlap_ratio": 0.143,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,149 @@
+{
+  "IDFE": "389",
+  "name": "Вторичная эмиссия электронов из диэлектриков, усиленнаяэлектрическим полем",
+  "text": "Падающие на диэлектрический эмиттер электроны создают электрическое поле, напряженность которого направлена вглубь эмиттера. Вследствие этого число вторичных электронов значительно увеличивается по отношению к первичным.",
+  "textInp": "Поток электронов. Плотность потока (с**-1*м**-2).",
+  "textObj": "Вторичный диэлектрический эмиттер на металлической подложке, например, MgO.",
+  "textOut": "Поток электронов. Плотность потока (с**-1*м**-2). Увеличение",
+  "query": "Вторичная эмиссия электронов из диэлектриков, усиленнаяэлектрическим полем",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0016.193604d.0467",
+      "title": "Вторичная электронная эмиссия",
+      "authors": [
+        "N.S. Khlebnikov",
+        "V.V. Nalimov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193604d.0467",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вторичн",
+        "электро",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0016.193605e.0689",
+      "title": "Аномальная вторичная эмиссия",
+      "authors": [
+        "N.S. Khlebnikov"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1936
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0016.193605e.0689",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "вторичн",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0002337x17120156",
+      "title": "НИЗКОВОЛЬТНАЯ ПОЛЕВАЯ ЭМИССИЯ ЭЛЕКТРОНОВ ИЗ ПОРИСТОГО СТЕКЛА, МОДИФИЦИРОВАННОГО СЕРЕБРОМ",
+      "authors": [
+        "В.  Пак"
+      ],
+      "journal": "Неорганические материалы",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0002337x17120156",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "электро",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2019.06.47646.274-18",
+      "title": "Туннельная эмиссия электронов из наноструктурированных кремниевых катодных матриц с фтор-углеродным покрытием",
+      "authors": [
+        "Р.К. Яфаров"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2019.06.47646.274-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "электро",
+        "эмиссия"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0027.194502c.0199",
+      "title": "Вырывание электронов электрическим полем",
+      "authors": [
+        "P.I. Lukirskii"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1945
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0027.194502c.0199",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "полем",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

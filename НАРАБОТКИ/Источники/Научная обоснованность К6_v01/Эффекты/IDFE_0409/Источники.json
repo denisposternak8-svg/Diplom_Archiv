@@ -1,0 +1,166 @@
+{
+  "IDFE": "409",
+  "name": "Температурная зависимость напряжения фотопластической деформации в щелочногалоидных кристаллах",
+  "text": "Под действием электромагнитного излучения видимого диапазона в упругодеформированных окрашенных щелочногалоидных кристаллах возникает напряжение пластической деформации, величина которого зависит от температуры.",
+  "textInp": "Вход1: Электромагнитное излучение. Монохроматическое. Видимое. Плотность потока фотонов (с**-1*м**-2).Вход2: Температура (К). Увеличение от 100 до 300 К.",
+  "textObj": "Упругодеформированный окрашенный щелочногалоидный монокристалл, например, KCl, KBr, KI, NaCl.",
+  "textOut": "Напряжение фотопластической деформации (Па). Изменение от 1до 4 Па.",
+  "query": "Температурная зависимость напряжения фотопластической деформации в щелочногалоидных кристаллах",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676513030241",
+      "title": "Температурная зависимость подвижности нетермализованных неравновесных дырок в кристаллах ZnS",
+      "authors": [
+        "Р. М. Магомадов",
+        "Р. Р. Дельмиханов"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676513030241",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кристал",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/ftt.2021.09.51259.26h",
+      "title": "Температурная зависимость напряжения, вызванного спиновым током в гетероструктуре манганит/иридат",
+      "authors": [
+        "Т.А. Шайхулов",
+        "К.Л. Станкевич",
+        "К.И. Константинян",
+        "В.В. Демидов",
+        "Г.А. Овсянников"
+      ],
+      "journal": "Физика твердого тела",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/ftt.2021.09.51259.26h",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "напряже",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0044453719020298",
+      "title": "Температурная зависимость теплоемкости моноэтаноламина",
+      "authors": [
+        "А. В. Тюрин",
+        "И. А. Солонина",
+        "М. Н. Родникова"
+      ],
+      "journal": "Журнал физической химии",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0044453719020298",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.167,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.59251/2181-1296.2023.v3.139.1.2113",
+      "title": "ТЕМПЕРАТУРНАЯ ЗАВИСИМОСТЬ СКОРОСТИ И ЗАТУХАНИЯ АКУСТИЧЕСКИХ ВОЛН В ГАММА ОБЛУЧЕННЫХ КРИСТАЛЛАХ ФТОРИДА ЛИТИЯ",
+      "authors": [
+        "",
+        "Ф.Р Ахмеджанов"
+      ],
+      "journal": "2016-yil, 1-son (95) ANIQ VA TABIIY FANLAR SERIYASI",
+      "published": [
+        [
+          2023,
+          8,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.59251/2181-1296.2023.v3.139.1.2113",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "кристал",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v27i3.599",
+      "title": "Температурная зависимость упругих констант и анизотропия акустического затухания в чистых и легированных кристаллах Y3Al5O12",
+      "authors": [
+        "Ф.Р. Ахмеджанов",
+        "И.Ш. Тошпулатов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2025,
+          10,
+          31
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v27i3.599",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://www.ufj.uz/index.php/ufj/article/download/599/445",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "кристал",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

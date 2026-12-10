@@ -1,0 +1,166 @@
+{
+  "IDFE": "891",
+  "name": "Явление роста и упрочнения металлов (1)",
+  "query": "Явление роста и упрочнения металлов (1)",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0207352816110214",
+      "title": "Особенности роста и стабильность нанопроволок из различных металлов",
+      "authors": [
+        "Д. Л. Загорский",
+        "В. В. Артемов",
+        "В. В. Коротков",
+        "С. С. Кругликов",
+        "С. А. Бедин"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0207352816110214",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металло",
+        "роста"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323017080071",
+      "title": "ОСОБЕННОСТИ ДИСПЕРСИОННОГО УПРОЧНЕНИЯ БРОНЗ СОСТАВА Cu-2.6Ni-0.6Si-0.6Cr, \"Физика металлов и металловедение\"",
+      "authors": [
+        "Н. Т. Карева",
+        "И.Л. Яковлева",
+        "О.В. Самойлова"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2017
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323017080071",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металло",
+        "упрочне"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0015323018020134",
+      "title": "ИССЛЕДОВАНИЕ МЕХАНИЗМА ПОВЕРХНОСТНОГО УПРОЧНЕНИЯ СТАЛЕЙ НАНОУГЛЕРОДНЫМИ МАТЕРИАЛАМИ С ИСПОЛЬЗОВАНИЕМ ЛАЗЕРНОГО НАГРЕВА, \"Физика металлов и металловедение\"",
+      "authors": [
+        "Г. С. Бочаров",
+        "А.В. Елецкий",
+        "О. С. Зилова",
+        "Е. В. Терентьев",
+        "С. Д. Федорович",
+        "О. В. Чудина",
+        "Г.Н. Чурилов"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0015323018020134",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металло",
+        "упрочне"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0002188119020108",
+      "title": "ВЛИЯНИЕ РЕГУЛЯТОРА РОСТА ЭПИН-ЭКСТРА НА РАСТЕНИЯ ПШЕНИЦЫ ПРИ ДЕЙСТВИИ ТЯЖЕЛЫХ МЕТАЛЛОВ",
+      "authors": [
+        "А. С. Лукаткин",
+        "К. А. Грузнова",
+        "Д. И. Башмаков",
+        "А. А. Лукаткин"
+      ],
+      "journal": "Агрохимия",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0002188119020108",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "металло",
+        "роста"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.30906/1999-5636-2016-12-25-31",
+      "title": "Применение регуляторов роста растений для уменьшения содержания тяжёлых металлов в сельскохозяйственной продукции",
+      "authors": [
+        "Владимир Николаевич Петриченко",
+        "C. В. Логинов",
+        "О. С. Туркина"
+      ],
+      "journal": "Аграрная Россия",
+      "published": [
+        [
+          2016,
+          12,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.30906/1999-5636-2016-12-25-31",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://agros.folium.ru/index.php/agros/article/viewFile/2197/2022",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "металло",
+        "роста"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

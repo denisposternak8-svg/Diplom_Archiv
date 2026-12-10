@@ -1,0 +1,241 @@
+{
+  "IDFE": "205",
+  "name": "Эффект Джоуля-Томсона",
+  "text": "При медленном стационарном адиабатическом протекании газа через пористую перегородку из области большего давления в область меньшего происходит изменение его температуры. Эффект считается положительным, если газ в процессе прохождения через дроссель охлаждается, и отрицательным, если газ нагревается. Hапример, при дросселировании от 2*10**7 Па до 10**7 Па воздух при начальной температуре 290 К охлаждается до 252 К.",
+  "textInp": "Силовое (механическое) воздействие. Разность давлений (Па).",
+  "textObj": "Движущийся через пористую перегородку газ.",
+  "textOut": "Температура (К). Увеличение, уменьшение.",
+  "query": "Joule Thomson effect",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1007/bf00816226",
+      "title": "Joule-Thomson effect in paramagnetics",
+      "authors": [
+        "V. N. Tropinin"
+      ],
+      "journal": "Soviet Physics Journal",
+      "published": [
+        [
+          1968,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1007/bf00816226",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/BF00816226.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/BF00816226.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1968-07-01T00:00:00Z",
+            "timestamp": -47433600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1968,
+                7,
+                1
+              ]
+            ],
+            "date-time": "1968-07-01T00:00:00Z",
+            "timestamp": -47433600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "joule",
+        "thomson"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1063/1.1703277",
+      "title": "Joule—Thomson Effect on Gaseous Helium",
+      "authors": [
+        "David T. Mage"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "published": [
+        [
+          1965,
+          4,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.1063/1.1703277",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://pubs.aip.org/aip/jcp/article-pdf/42/8/2977/18837750/2977_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "joule",
+        "thomson"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0011-2275(96)90069-7",
+      "title": "The joule-thomson effect in neon",
+      "authors": [
+        "A. Gladun"
+      ],
+      "journal": "Cryogenics",
+      "published": [
+        [
+          1966,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0011-2275(96)90069-7",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1966,
+                2,
+                1
+              ]
+            ],
+            "date-time": "1966-02-01T00:00:00Z",
+            "timestamp": -123552000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "joule",
+        "thomson"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1021/ja01440a009",
+      "title": "THE JOULE-THOMSON EFFECT FOR AIR.",
+      "authors": [
+        "Frederick G. Keyes"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "published": [
+        [
+          1921,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1021/ja01440a009",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "joule",
+        "thomson"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0031-8914(47)90021-9",
+      "title": "The Joule-Thomson effect in ethylene",
+      "authors": [
+        "S.R de Groot",
+        "M Geldermans"
+      ],
+      "journal": "Physica",
+      "published": [
+        [
+          1947,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0031-8914(47)90021-9",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1947,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1947-11-01T00:00:00Z",
+            "timestamp": -699580800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "joule",
+        "thomson"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

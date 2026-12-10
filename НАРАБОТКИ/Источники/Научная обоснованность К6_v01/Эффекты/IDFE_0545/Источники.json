@@ -1,0 +1,199 @@
+{
+  "IDFE": "545",
+  "name": "Альфвеновские волны в плазме",
+  "text": "Альфвеновские волны - поперечные магнитогидродинамические волны, распространяющиеся в плазме вдоль силовых линий магнитного поля. Альфвеновские волны возникают лишь при наличии магнитного поля и проводящей среды, ведущей себя как единая жидкость или газ. Последнее условие выполняется, если частота колебаний не превышает ионную циклотронную частоту (ограничение сверху по частоте); таким образом альфвеновские волны являются низкочастотными. Скорость альфвеновских волн не зависит от частоты, а определяется лишь напряженностью магнитного поля H и плотностью плазмы r; v(A)=H/(4*пи*r)**0.5.",
+  "textInp": "Вход1. Магнитное поле. Напряженность магнитного поля (А/м). Увеличение.Вход2. Плотность (кг/м**3).",
+  "textObj": "Плазма.",
+  "textOut": "Плазменные ионно-звуковые волны. Поперечные. 1).Круговая(циклическая) частота (с-1). Меньше циклотронной частоты.2).Групповая скорость (м/с). Увеличение.",
+  "query": "Альфвеновские волны в плазме",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s036729211407004x",
+      "title": "Диссипативные поверхностные волны в плазме",
+      "authors": [
+        "И. Н. Карташов",
+        "М. В. Кузелев"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s036729211407004x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "плазме"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2018.02.45466.17034",
+      "title": "Тороидальные альфвеновские моды в плазме токамака Глобус-М",
+      "authors": [
+        "В.К. Гусев",
+        "А.А. Мартынов",
+        "С.Ю. Медведев",
+        "Ю.В. Петров",
+        "М.И. Патров",
+        "А.Ю. Тельнова"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2018.02.45466.17034",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "альфвен",
+        "плазме"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0367292119080080",
+      "title": "Тороидальные альфвеновские моды в плазме сферического токамака Глобус-М",
+      "authors": [
+        "Ю. В. Петров",
+        "Н. Н. Бахарев",
+        "В. В. Буланин",
+        "В. К. Гусев",
+        "Г. С. Курскиев",
+        "А. А. Мартынов",
+        "С. Ю. Медведев",
+        "В. Б. Минаев",
+        "М. И. Патров",
+        "А. В. Петров",
+        "Н. В. Сахаров",
+        "П. Б. Щеголев",
+        "А. Ю. Тельнова",
+        "С. Ю. Толстяков",
+        "А. Ю. Яшин"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0367292119080080",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "альфвен",
+        "плазме"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367292116060019",
+      "title": "Потенциальные поверхностные волны в анизотропной плазме",
+      "authors": [
+        "Ю. М. Алиев",
+        "К. Ю. Вагин",
+        "С. А. Урюпин",
+        "А. А. Фролов"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367292116060019",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "плазме"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26583/vestnik.2022.3",
+      "title": "АКУСТИЧЕСКИЕ ВОЛНЫ В РАЗРЕЖЕННОЙ ВЫСОКОТЕМПЕРАТУРНОЙ ПЛАЗМЕ",
+      "authors": [
+        "Д. Б. Бембитов",
+        "С. Б. Дертеев",
+        "Н. К. Шивидов",
+        "Б. Б. Михаляев"
+      ],
+      "journal": "Вестник НИЯУ МИФИ",
+      "published": [
+        [
+          2023,
+          4,
+          17
+        ]
+      ],
+      "url": "https://doi.org/10.26583/vestnik.2022.3",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://vestnikmephi.elpub.ru/jour/article/viewFile/3/222",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                4,
+                17
+              ]
+            ],
+            "date-time": "2023-04-17T00:00:00Z",
+            "timestamp": 1681689600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://vestnikmephi.elpub.ru/jour/about/editorialPolicies#openAccessPolicy"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "волны",
+        "плазме"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

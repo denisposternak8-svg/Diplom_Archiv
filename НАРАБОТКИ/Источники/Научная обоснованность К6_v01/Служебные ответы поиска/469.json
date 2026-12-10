@@ -1,0 +1,158 @@
+{
+  "IDFE": "469",
+  "name": "Влияние скорости электронов в плазме на частоту рассеянного лазерного излучения",
+  "query": "Влияние скорости электронов в плазме на частоту рассеянного лазерного излучения",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/jtf.2021.05.50682.283-20",
+      "title": "Влияние термополевой эмиссии электронов на формирование аморфных металлических наночастиц в плазме лазерного факела",
+      "authors": [
+        "А.А. Борматов",
+        "В.М. Кожевин",
+        "С.А. Гуревич"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2021
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2021.05.50682.283-20",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "лазерно",
+        "плазме",
+        "электро"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.15372/aoo20250803",
+      "title": "ВЛИЯНИЕ ХАРАКТЕРИСТИК АТМОСФЕРНОЙ ТУРБУЛЕНТНОСТИ НА ЧАСТОТУ ИЗМЕНЕНИЯ ПАРАМЕТРОВ ЛАЗЕРНОГО ИЗЛУЧЕНИЯ. ЧАСТЬ 2. ЛАБОРАТОРНЫЙ ЭКСПЕРИМЕНТ",
+      "authors": [
+        "Ф.Ю. КАНЕВ",
+        "Ю.Г. ГРЕКОВА",
+        "А.Л. РУКОСУЕВ",
+        "И.В. ГАЛАКТИОНОВ",
+        "Ю.В. ШЕЛДАКОВА"
+      ],
+      "journal": "Optika atmosfery i okeana",
+      "published": [
+        [
+          2025,
+          8,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.15372/aoo20250803",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "лазерно",
+        "частоту"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17586/1023-5086-2023-90-07-68-75",
+      "title": "Влияние рассеянного излучения на характеристики качества оптических систем",
+      "authors": [],
+      "journal": "Оптический журнал",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.17586/1023-5086-2023-90-07-68-75",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "рассеян"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2022.12.54083.3034-22",
+      "title": "Влияние поляризации лазерного излучения на эффективность фотоионизации лютеция",
+      "authors": [
+        "А.Б. Дьячков",
+        "А.А. Горкунов",
+        "А.В. Лабозин",
+        "С.М. Миронов",
+        "В.А. Фирсов",
+        "Г.О. Цветков",
+        "В.Я. Панченко"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2022.12.54083.3034-22",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25802/sb.2020.26.84.007",
+      "title": "ВЛИЯНИЕ ЛАЗЕРНОГО ИЗЛУЧЕНИЯ НА ВРЕДОНОСНОСТЬ БОЛЕЗНЕЙ САХАРНОЙ СВЕКЛЫ",
+      "authors": [
+        "О.А. Подвигина",
+        "О.И. Стогниенко",
+        "Е.С. Стогниенко"
+      ],
+      "journal": "Сахарная свекла",
+      "published": [
+        [
+          2020,
+          3,
+          25
+        ]
+      ],
+      "url": "https://doi.org/10.25802/sb.2020.26.84.007",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "излучен",
+        "лазерно"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

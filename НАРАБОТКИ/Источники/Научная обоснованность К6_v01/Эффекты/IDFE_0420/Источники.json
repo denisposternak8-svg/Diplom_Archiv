@@ -1,0 +1,191 @@
+{
+  "IDFE": "420",
+  "name": "Возбуждение поверхностной упругой волны лазерным излучением",
+  "text": "При воздействии сфокусированного на поверхность твердого тела лазерного излучения, сканируемого со скоростью поверхностных волн, происходит возбуждение поверхностной упругой волны.",
+  "textInp": "Электромагнитное излучение. Лазерное. Сфокусированное на поверхность твердого тела. Скорость перемещения луча (м/с).Близкая к скорости поверхностных волн, около 2.9*10**3 м/с.",
+  "textObj": "Heпрозрачное для света твердое тело, например, дюралюминий.",
+  "textOut": "Поверхностные акустические волны. Амплитуда смещения (м).",
+  "query": "Возбуждение поверхностной упругой волны лазерным излучением",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.21883/pjtf.2023.12.55571.19553",
+      "title": "Возбуждение капиллярной волны как механизм образования пор в процессе глубокого проплавления лазерным излучением",
+      "authors": [
+        "Р.Д. Сейдгазов",
+        "Ф.Х. Мирзаде"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2023.12.55571.19553",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "возбужд",
+        "волны",
+        "излучен",
+        "лазерны"
+      ],
+      "title_overlap_ratio": 0.667,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403415010146",
+      "title": "Стабилизация формы уединенной электромагнитной волны в графеновой сверхрешетке высокочастотным лазерным излучением",
+      "authors": [
+        "С. В. Крючков",
+        "Е. И. Кухарь"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403415010146",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "излучен",
+        "лазерны"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2018.03.45597.2367",
+      "title": "Влияние поверхностной обработки фемтосекундным импульсным лазерным излучением на механические свойства субмикрокристаллического титана",
+      "authors": [
+        "Ю.Р. Колобов",
+        "Е.А. Корнеева",
+        "И.Н. Кузьменко",
+        "А.Н. Скоморохов",
+        "С.И. Кудряшов",
+        "А.А. Ионин",
+        "С.В. Макаров",
+        "А.Ю. Колобова",
+        "С.С. Манохин",
+        "В.И. Бетехтин",
+        "А.Г. Кадомцев"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2018.03.45597.2367",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "излучен",
+        "лазерны",
+        "поверхн"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413020049",
+      "title": "Взаимодействие мелкодисперсных частиц алюминия в среде аргона с мощным лазерным излучением различной длины волны",
+      "authors": [
+        "И. А. Бакулин",
+        "В. С. Казакевич"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413020049",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "волны",
+        "излучен",
+        "лазерны"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/phys.math.1990.3.10",
+      "title": "РАССЕЯНИЕ АКУСТИЧЕСКОЙ ВОЛНЫ УПРУГОЙ СФЕРОЙ",
+      "authors": [
+        "Naum Veksler"
+      ],
+      "journal": "Proceedings of the Estonian Academy of Sciences. Physics. Mathematics",
+      "published": [
+        [
+          1990,
+          2,
+          21
+        ]
+      ],
+      "url": "https://doi.org/10.3176/phys.math.1990.3.10",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/phys.math-3-1990-258-267_20230221191232.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1990,
+                2,
+                21
+              ]
+            ],
+            "date-time": "1990-02-21T00:00:00Z",
+            "timestamp": 635558400000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "волны",
+        "упругой"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

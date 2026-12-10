@@ -1,0 +1,191 @@
+{
+  "IDFE": "421",
+  "name": "Зависимость степени поляризации лазерно-индуцированной флуоресценции двухатомных молекул от величины магнитной индукции",
+  "query": "Зависимость степени поляризации лазерно-индуцированной флуоресценции двухатомных молекул от величины магнитной индукции",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0030403416060131",
+      "title": "спектроскопия лазерно-индуцированной флуоресценции вторичной катаракты",
+      "authors": [
+        "Н. А. Маслов",
+        "П. М. Ларионов",
+        "И. А. Рожин",
+        "И. Б. Дружинин",
+        "В. В. Черных"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403416060131",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "индуцир",
+        "лазерно",
+        "флуорес"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.52304/.v22i2.186",
+      "title": "МОНИТОРИНГ СОСТОЯНИЯ РАСТИТЕЛЬНОСТИ ПО СПЕКТРАЛЬНЫМ ПРИЗНАКАМ ЛАЗЕРНО-ИНДУЦИРОВАННОЙ ФЛУОРЕСЦЕНЦИИ",
+      "authors": [
+        "Ш.Н. Эрназаров",
+        "А.С. Рысбаев",
+        "А.А. Мухамедов"
+      ],
+      "journal": "«Узбекский физический журнал»",
+      "published": [
+        [
+          2019,
+          9,
+          18
+        ]
+      ],
+      "url": "https://doi.org/10.52304/.v22i2.186",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://ufj.uz/index.php/ufj/article/download/186/158",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "индуцир",
+        "лазерно",
+        "флуорес"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0544126922020090",
+      "title": "Зависимость магнитной индукции внутри тонкой цилиндрической проволоки из металла от механизма поверхностного рассеяния электронов",
+      "authors": [
+        "Э. В. Завитаев",
+        "О. В. Русаков",
+        "А. И. Уткин",
+        "К. Е. Харитонов"
+      ],
+      "journal": "Микроэлектроника",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0544126922020090",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "индукци",
+        "магнитн"
+      ],
+      "title_overlap_ratio": 0.2,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s036729211809007x",
+      "title": "Измерение параметров плазмы в пробочной ловушке методом лазерно-индуцированной флуоресценции",
+      "authors": [
+        "Д. С. Кутузов",
+        "И. В. Москаленко",
+        "Е. Ю. Брагин",
+        "В. А. Жильцов",
+        "С. В. Янченков"
+      ],
+      "journal": "Физика плазмы",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s036729211809007x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "индуцир",
+        "лазерно",
+        "флуорес"
+      ],
+      "title_overlap_ratio": 0.3,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3176/biol.1994.1.02",
+      "title": "ЗАВИСИМОСТЬ РЕГЕНЕРАЦИИ КАЛЛУСОВ КАРТОФЕЛЯ ОТ УСЛОВИЙ ИНДУКЦИИ",
+      "authors": [
+        "Ülle Kollist",
+        "Elve Tikk"
+      ],
+      "journal": "Proceedings of the Estonian Academy of Sciences. Biology",
+      "published": [
+        [
+          1994,
+          2,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.3176/biol.1994.1.02",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://kirj.ee/wp-content/plugins/kirj/pub/biol-1-1994-12-17_20230203145239.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1994,
+                2,
+                3
+              ]
+            ],
+            "date-time": "1994-02-03T00:00:00Z",
+            "timestamp": 760233600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "индукци"
+      ],
+      "title_overlap_ratio": 0.1,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

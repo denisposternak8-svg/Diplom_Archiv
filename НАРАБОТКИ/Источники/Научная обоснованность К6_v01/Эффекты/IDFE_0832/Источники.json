@@ -1,0 +1,145 @@
+{
+  "IDFE": "832",
+  "name": "Явление акустолюминесценции кристаллов",
+  "text": "Ультразвуковая акустическая волна, распространяясь вН\nкристалле, вызывает излучение кристаллом электромагнитныхН\nволн оптического диапазона. Свечение длится все время, покаН\nв образце распространяется акустическая волна. ВозбуждениеН\nносит пороговый характер, начиная с некоторой амплитуды уль-Н\nтразвука. Hапример, в кристаллах CdS в ультразвуковом диапа-Н\nзоне частот величина пороговой амплитуды 7 ангстрем, что со-Н\nответствует интенсивностям акустической волны при частотеН\n10 мГц порядка 1 Вт/см^2. Излучение обусловлено появлениемН\nв поле акустической волны неравновесных добавочных электро-Н\nнов и дырок в зонах проводимости, валентной и в запрещеннойН\nзоне.Акустолюминесценция кристаллов имеет свои индивидуаль-Н\nные характеристики: пороговый характер возбуждения,спектры,Н\nчастотные свойства интегральной яркости излучения, темпера-Н\nтурные зависимости свечения, поляризацию излучения,отличаю-Н\nщиеся от подобных характеристик других видов люминесценции. Н",
+  "textInp": "Упругие (акустические) волны. Ультразвук. Амплитуда (м).Выше пороговой.",
+  "textObj": "Кристаллический люминофор, например, CdS, CdSe, NaCl,Н\nKCl, ZnS, ZnTe.",
+  "textOut": "Электромагнитное излучение. Видимое, инфракрасное, ультрафиолетовое. Длина волны (м). Спектр.",
+  "query": "Явление акустолюминесценции кристаллов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.3367/ufnr.0006.192602d.0142",
+      "title": "Явление Комптона",
+      "authors": [
+        "L. Shtrum"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1926
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0006.192602d.0142",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18411/trnio-05-2023-205",
+      "title": "Афоризм как лингвистическое явление",
+      "authors": [
+        "Э.С Комикова .,",
+        "Ж.Н. Сарангаева"
+      ],
+      "journal": "ТЕНДЕНЦИИ РАЗВИТИЯ НАУКИ И ОБРАЗОВАНИЯ",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.18411/trnio-05-2023-205",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.33876/2687-119x/2023-32/3-13",
+      "title": "Русский патриотизм как историческое явление",
+      "authors": [
+        "Олег Викторович Кириченко"
+      ],
+      "journal": "Традиции и современность",
+      "published": [
+        [
+          2023,
+          5,
+          29
+        ]
+      ],
+      "url": "https://doi.org/10.33876/2687-119x/2023-32/3-13",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7498/aps.18.670",
+      "title": "НЕИЗОХРОННОЕ ЯВЛЕНИЕ В ИЗОХРОННОМ ЦИКЛОТРОНЕ",
+      "authors": [
+        "方守贤,魏开煜"
+      ],
+      "journal": "Acta Physica Sinica",
+      "published": [
+        [
+          1962
+        ]
+      ],
+      "url": "https://doi.org/10.7498/aps.18.670",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "явление"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0023.194004g.0442",
+      "title": "Дефекты кристаллов",
+      "authors": [
+        "D.B. Gogoberidze"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1940
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0023.194004g.0442",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "кристал"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

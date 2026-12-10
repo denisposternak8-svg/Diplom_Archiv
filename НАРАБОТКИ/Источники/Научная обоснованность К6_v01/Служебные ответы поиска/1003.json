@@ -1,0 +1,148 @@
+{
+  "IDFE": "1003",
+  "name": "Зависимость толщины алмазного детектора ионизирующих излучений от скорости дрейфа носителей",
+  "query": "Зависимость толщины алмазного детектора ионизирующих излучений от скорости дрейфа носителей",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.7868/s0367676514020033",
+      "title": "Зависимость температуры Кюри от толщины ультратонкой пленки",
+      "authors": [
+        "Л. Л. Афремов",
+        "Ю. В. Кириенко",
+        "А. А. Петров"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2014
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676514020033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "толщины"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51194/inasan.2025.10.4.012",
+      "title": "Зависимость шкалы радиовеличины от скорости метеоров",
+      "authors": [
+        "М. Нарзиев"
+      ],
+      "journal": "Научные труды Института астрономии РАН",
+      "published": [
+        [
+          2025,
+          12,
+          9
+        ]
+      ],
+      "url": "https://doi.org/10.51194/inasan.2025.10.4.012",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/pjtf.2022.08.52365.19076",
+      "title": "Зависимость скорости удаления диэлектриков от формы катода",
+      "authors": [
+        "А.А. Зарипов",
+        "Х.Б. Ашуров"
+      ],
+      "journal": "Письма в журнал технической физики",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.21883/pjtf.2022.08.52365.19076",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.18101/2306-2363-2016-2-3-40-46",
+      "title": "ЗАВИСИМОСТЬ ТЕМПЕРАТУРЫ СТЕКЛОВАНИЯ ОТ СКОРОСТИ ОХЛАЖДЕНИЯ РАСПЛАВА",
+      "authors": [
+        "",
+        "Машанов А. А.",
+        "Бадмаев С. С.",
+        "Сандитов Д. С."
+      ],
+      "journal": "Chemistry Physics",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.18101/2306-2363-2016-2-3-40-46",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "скорост"
+      ],
+      "title_overlap_ratio": 0.125,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0032816216010195",
+      "title": "Гетероструктура a-C/<i>n</i>-Si в качестве детектора ионизирующих излучений",
+      "authors": [
+        "К. Э. Авджян",
+        "Л. А. Матевосян",
+        "К. С. Оганян",
+        "Л. Г. Петросян"
+      ],
+      "journal": "Приборы и техника эксперимента",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0032816216010195",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "детекто",
+        "излучен",
+        "ионизир"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

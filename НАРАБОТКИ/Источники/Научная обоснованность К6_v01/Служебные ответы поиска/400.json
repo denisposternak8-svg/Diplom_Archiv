@@ -1,0 +1,145 @@
+{
+  "IDFE": "400",
+  "name": "Температурная зависимость интенсивности антистоксовой компоненты при комбинационном рассеянии света",
+  "query": "Температурная зависимость интенсивности антистоксовой компоненты при комбинационном рассеянии света",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.53403/02340763_2022_2_14",
+      "title": "УНИВЕРСАЛЬНАЯ ЗАВИСИМОСТЬ ОТ ДАВЛЕНИЯ ЧАСТОТЫ КОЛЕБАНИЯ АТОМОВ В ТВЕРДОМ ТЕЛЕ И СДВИГ ЧАСТОТЫ ПРИ КОМБИНАЦИОННОМ РАССЕЯНИИ СВЕТА",
+      "authors": [
+        "Б. А. Надыкто",
+        "О. Б. Надыкто",
+        "А. Б. Надыкто"
+      ],
+      "journal": "Voprosy atomnoi nauki i tekhniki. Seriya: Teoreticheskaya i prikladnaya fizika",
+      "published": [
+        [
+          2022
+        ]
+      ],
+      "url": "https://doi.org/10.53403/02340763_2022_2_14",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "комбина",
+        "рассеян",
+        "света"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0367676516070140",
+      "title": "Генерация псевдоскалярных бозонов при вынужденном комбинационном рассеянии света в диэлектрических средах",
+      "authors": [
+        "В. С. Горелик"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2016
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0367676516070140",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "комбина",
+        "рассеян",
+        "света"
+      ],
+      "title_overlap_ratio": 0.429,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.3367/ufnr.0126.197809g.0152",
+      "title": "Изменение длины волны света при рассеянии",
+      "authors": [
+        "C.V. Raman"
+      ],
+      "journal": "Uspekhi Fizicheskih Nauk",
+      "published": [
+        [
+          1978
+        ]
+      ],
+      "url": "https://doi.org/10.3367/ufnr.0126.197809g.0152",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "рассеян",
+        "света"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s0030403413060196",
+      "title": "Коллективные процессы при вынужденном рассеянии света",
+      "authors": [
+        "В. Г. Сидорович"
+      ],
+      "journal": "Оптика и спектроскопия",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s0030403413060196",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "рассеян",
+        "света"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/os.2020.06.49396.81-20",
+      "title": "Температурная зависимость интенсивности селективного излучения линии R-=SUB=-1-=/SUB=- при лазерно-термическом нагреве рубина",
+      "authors": [
+        "В.М. Марченко",
+        "Ю.А. Шакир"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.21883/os.2020.06.49396.81-20",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "интенси",
+        "темпера"
+      ],
+      "title_overlap_ratio": 0.286,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

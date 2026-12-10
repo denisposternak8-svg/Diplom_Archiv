@@ -1,0 +1,141 @@
+{
+  "IDFE": "514",
+  "name": "Оптико-акустический эффект",
+  "text": "В оптически поглощающих средах при действии лазерного излучения с малой плотностью энергии (такой, чтобы не про исходило изменение агрегатного состояния вещества в области поглощения света) генерируется звук за счет расширения на греваемых оптическим излучением участков среды.",
+  "textInp": "Электромагнитное излучение.Лазерное.Модулированное.Интенси вность излучения (Вт/м**2).",
+  "textObj": "Твердое тело, жидкость, газ.",
+  "textOut": "Упругие (акустические) волны.Монохроматические.Звук.Звуко вое давление (Па).",
+  "query": "Оптико-акустический эффект",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.31857/s0367676522110229",
+      "title": "ЛАЗЕРНЫЙ ОПТИКО-АКУСТИЧЕСКИЙ МЕТОД ОЦЕНКИ ЛОКАЛЬНОЙ МИКРОТРЕЩИНОВАТОСТИ ОБРАЗЦОВ МИНЕРАЛОВ",
+      "authors": [],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2022,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0367676522110229",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич",
+        "оптико"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.31857/s0320791922040128",
+      "title": "ЛАЗЕРНЫЙ ОПТИКО-АКУСТИЧЕСКИЙ МЕТОД ДЛЯ ОБНАРУЖЕНИЯ НАРУШЕНИЙ ПЕРИОДИЧНОСТИ СТРУКТУРЫ УГЛЕПЛАСТИКОВ",
+      "authors": [],
+      "journal": "АКУСТИЧЕСКИЙ ЖУРНАЛ",
+      "published": [
+        [
+          2022,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.31857/s0320791922040128",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич",
+        "оптико"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26006/idg.2018.10.20176",
+      "title": "АКУСТИЧЕСКИЙ ЭФФЕКТ МАССОВЫХ ВЗРЫВОВ ПРИ ШАХТНОЙ РАЗРАБОТКЕ ЖЕЛЕЗОРУДНЫХ МЕСТОРОЖДЕНИЙ",
+      "authors": [
+        "В.И. Куликов"
+      ],
+      "journal": "Dynamic Processes in Geospheres",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.26006/idg.2018.10.20176",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.7868/s036767651510018x",
+      "title": "Аномальный резисто-акустический эффект в пьезоэлектрических структурах, содержащих проводящие слои",
+      "authors": [
+        "И. Е. Кузнецова",
+        "Б. Д. Зайцев"
+      ],
+      "journal": "Известия Российской академии наук. Серия физическая",
+      "published": [
+        [
+          2015
+        ]
+      ],
+      "url": "https://doi.org/10.7868/s036767651510018x",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "акустич"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.17586/1023-5086-2023-90-10-03-12",
+      "title": "Оптико-геометрический эффект пересечения согласованных коникоидов на примере строчной развёртки луча",
+      "authors": [],
+      "journal": "Оптический журнал",
+      "published": [
+        [
+          2023
+        ]
+      ],
+      "url": "https://doi.org/10.17586/1023-5086-2023-90-10-03-12",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "оптико"
+      ],
+      "title_overlap_ratio": 0.5,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

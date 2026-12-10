@@ -1,0 +1,205 @@
+{
+  "IDFE": "153",
+  "name": "Двойной электрический слой",
+  "text": "Тонкий слой электрических зарядов разных знаков, пространственно разделенных между собой, называется двойным электрическим слоем (ДЭС).ДЭС образуется на границе раздела металлжидкость, металл-газ и т.д. Образование ДЭС может быть вызвано: переходом ионов из электрода и наоборот, адсорбцией на поверхности электрода ионов одного знака, ориентацией полярных молекул.Hаличие ДЭС обнаружено также в плазме,что приводит к ее неустойчивости, развитию колебаний и т.д. Величина напряженности электрического поля между зарядовыми слоями зависит главным образом от величины электрохимического потенциала электрода и электроемкости ДЭС.",
+  "textInp": "Электроемкость (Ф). Электроемкость двойного электрическогослоя около 10**4 - 10**5 мкФ на единицу его площади.",
+  "textObj": "Граница раздела двух веществ (металл-жидкость, металл-газ, металл-вакуум, полупроводник-электролит,диэлектрик-электролит) или плазма.",
+  "textOut": "Электрическое поле. Постоянное. Напряженность электрическогополя (В/м). Напряженность между слоями достигает 10**5 10**6 В/м.",
+  "query": "electrical double layer",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1039/tf9403500001",
+      "title": "The electrical double layer",
+      "authors": [
+        "Eric K. Rideal"
+      ],
+      "journal": "Transactions of the Faraday Society",
+      "published": [
+        [
+          1940
+        ]
+      ],
+      "url": "https://doi.org/10.1039/tf9403500001",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "double",
+        "electri",
+        "layer"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-2860(73)85209-3",
+      "title": "The electrical double layer",
+      "authors": [
+        "D.D"
+      ],
+      "journal": "Journal of Molecular Structure",
+      "published": [
+        [
+          1973,
+          8
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-2860(73)85209-3",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1973,
+                8,
+                1
+              ]
+            ],
+            "date-time": "1973-08-01T00:00:00Z",
+            "timestamp": 113011200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "double",
+        "electri",
+        "layer"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1126/science.346.6211.822-m",
+      "title": "Dissecting the electrical double layer",
+      "authors": [
+        "P. Szuromi"
+      ],
+      "journal": "Science",
+      "published": [
+        [
+          2014,
+          11,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.1126/science.346.6211.822-m",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "double",
+        "electri",
+        "layer"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1002/ntls.20210099",
+      "title": "The electrical‐double layer revisited",
+      "authors": [
+        "Jake W. Polster",
+        "Amanda J. Souna",
+        "Mohammad H. Motevaselian",
+        "Rachel A. Lucas",
+        "Jason D. Tran",
+        "Zuzanna S. Siwy",
+        "Narayana R. Aluru",
+        "John T. Fourkas"
+      ],
+      "journal": "Natural Sciences",
+      "published": [
+        [
+          2022,
+          3,
+          7
+        ]
+      ],
+      "url": "https://doi.org/10.1002/ntls.20210099",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/ntls.20210099",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                3,
+                7
+              ]
+            ],
+            "date-time": "2022-03-07T00:00:00Z",
+            "timestamp": 1646611200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "double",
+        "electri",
+        "layer"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1380/jsssj.34.626",
+      "title": "Computational Chemistry of Electrical Double Layer",
+      "authors": [
+        "Masahiro YAMAMOTO"
+      ],
+      "journal": "Hyomen Kagaku",
+      "published": [
+        [
+          2013
+        ]
+      ],
+      "url": "https://doi.org/10.1380/jsssj.34.626",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "double",
+        "electri",
+        "layer"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

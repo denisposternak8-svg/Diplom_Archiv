@@ -1,0 +1,174 @@
+{
+  "IDFE": "1181",
+  "name": "Ультразвуковое снятие реагентных покрытий и поверхностныхпленок с поверхности минералов",
+  "text": "Уьтразвук, действуя на минералы, приводит к удалению с их поверхности различных покрытий и вторичных минеральных пленок. Для очистки обычно применяют низкочастотные ультразвуковые колебания (15-25 кГц) при интенсивности не менее 2 Вт/см**2; продолжительность воздействия ультразвука 1-15 мин.\"Озвучивание\" материалов осуществляется как в водной среде, так и в водных растворах ПАВ, способных растворять удаляемые с поверхности частицы вещества. \"Озвучивание\" позволяет сократить продолжительность процесса очистки в 10-15 раз по сравнению с механической оттиркой, а качество очистки значительно улучшить.",
+  "textInp": "Упругие (акустические) волны. Ультразвук.1. Частота (Гц). 2. Интенсивность (Вт/м**2).",
+  "textObj": "Минералы, например, полевой шпат, кварцевый песок, железная руда в водной среде или в водных растворах ПАВ.",
+  "textOut": "Силовое (механическое) воздействие. Напряжение (Па). Вышепредела прочности.",
+  "query": "Ультразвуковое снятие реагентных покрытий и поверхностныхпленок с поверхности минералов",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.14498/vsgtu342",
+      "title": "Лазерное и лазерно-ультразвуковое упрочнение поверхности металлических пластин",
+      "authors": [
+        "Глеб Дмитриевич Гуреев",
+        "Gleb Dmitrievich Gureev",
+        "Дмитрий Михайлович Гуреев",
+        "Dmitrii Mikhailovich Gureev"
+      ],
+      "journal": "Вестник Самарского государственного технического университета. Серия Физико-математические науки; Vestnik Samarskogo Gosudarstvennogo Tekhnicheskogo Universiteta. Seriya \"Fiziko-Matematicheskie Nauki\"",
+      "published": [
+        [
+          2005
+        ]
+      ],
+      "url": "https://doi.org/10.14498/vsgtu342",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поверхн",
+        "ультраз"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.21883/jtf.2019.02.47077.239-18",
+      "title": "Морфология поверхности и структура плазменных покрытий",
+      "authors": [
+        "А.А. Лепешев",
+        "И.В. Карпов",
+        "А.В. Ушаков",
+        "Г.М. Зеер",
+        "В.Г. Демин",
+        "Е.А. Дорожкина",
+        "О.Н. Карпова",
+        "Л.Ю. Федоров",
+        "А.А. Шайхадинов",
+        "М.В. Брунгардт",
+        "Е.А. Гончарова",
+        "Л.А. Иртюго"
+      ],
+      "journal": "Журнал технической физики",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.21883/jtf.2019.02.47077.239-18",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поверхн",
+        "покрыти"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.25712/astu.2072-8921.2025.02.033",
+      "title": "ПЛЕОХРОИЗМ БЕСЦВЕТНЫХ ПОЛИМЕРНЫХ ПОКРЫТИЙ НА СВЕТООТРАЖАЮЩЕЙ ПОВЕРХНОСТИ",
+      "authors": [
+        "Владислав Юрьевич Верещагин",
+        "Александра Юрьевна Погиба",
+        "Александр Петрович Кондратов"
+      ],
+      "journal": "Ползуновский вестник",
+      "published": [
+        [
+          2025,
+          6,
+          23
+        ]
+      ],
+      "url": "https://doi.org/10.25712/astu.2072-8921.2025.02.033",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "поверхн",
+        "покрыти"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0207352819010098",
+      "title": "Исследования монослойных графеновых покрытий на поверхности SiC",
+      "authors": [
+        "Е. В. Гущина",
+        "М. С. Дунаевский",
+        "С. П. Лебедев",
+        "И. А. Елисеев",
+        "А. А. Лебедев"
+      ],
+      "journal": "Поверхность. Рентгеновские, синхротронные и нейтронные исследования",
+      "published": [
+        [
+          2019
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0207352819010098",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поверхн",
+        "покрыти"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.26456/pcascnn/2016.8.195",
+      "title": "Модификация поверхности апатит-полимерных покрытий ультрафиолетовым облучением",
+      "authors": [
+        "Крутько В.К.",
+        "Кулак А.И.",
+        "Мусская О.Н.",
+        "Уласевич С.А."
+      ],
+      "journal": "Physical and Chemical Aspects of the Study of Clusters, Nanostructures and Nanomaterials",
+      "published": [
+        [
+          2016,
+          12,
+          15
+        ]
+      ],
+      "url": "https://doi.org/10.26456/pcascnn/2016.8.195",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "поверхн",
+        "покрыти"
+      ],
+      "title_overlap_ratio": 0.333,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

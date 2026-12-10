@@ -1,0 +1,165 @@
+{
+  "IDFE": "938",
+  "name": "Повышение усталостной прочности металлов с помощью высокодозовой ионной имплантации",
+  "query": "Повышение усталостной прочности металлов с помощью высокодозовой ионной имплантации",
+  "query_language": "ru",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.18372/2306-1472.8.11936",
+      "title": "Повышение фреттинг-усталостной прочности авиационных материалов",
+      "authors": [
+        "В. В. Шевеля",
+        "Г. С. Калда"
+      ],
+      "journal": "Proceedings of the National Aviation University",
+      "published": [
+        [
+          2001,
+          6,
+          2
+        ]
+      ],
+      "url": "https://doi.org/10.18372/2306-1472.8.11936",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "повышен",
+        "прочнос",
+        "усталос"
+      ],
+      "title_overlap_ratio": 0.375,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.14258/izvasu(2019)4-01",
+      "title": "Особенности массопереноса при ионной имплантации",
+      "authors": [
+        "Риза Батырхановна Абылкалыкова",
+        "Людмила Иосифовна Квеглис",
+        "Бауржан Корабаевич Рахадилов",
+        "Гульсум Сафуановна Бектасова"
+      ],
+      "journal": "Izvestiya of Altai State University",
+      "published": [
+        [
+          2019,
+          9,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.14258/izvasu(2019)4-01",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://izvestiya.asu.ru/article/download/%282019%294-01/5091",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "имплант",
+        "ионной"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.37220/mit.2020.47.1.024",
+      "title": "Расчёты усталостной прочности судовых корпусных конструкций",
+      "authors": [
+        "G.T. Kazanov",
+        "M.V. Nagaeva"
+      ],
+      "journal": "MORSKIE INTELLEKTUAL`NYE TEHNOLOGII",
+      "published": [
+        [
+          2020,
+          2,
+          13
+        ]
+      ],
+      "url": "https://doi.org/10.37220/mit.2020.47.1.024",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "прочнос",
+        "усталос"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.51885/15614212_2020_2_65",
+      "title": "ОСОБЕННОСТИ МАССОПЕРЕНОСА В ТАНТАЛЕ ПРИ ИОННОЙ ИМПЛАНТАЦИИ",
+      "authors": [
+        "Р.Б. Абылкалыкова",
+        "Л.И. Квеглис",
+        "К.Т. Иманжанова",
+        "Б.Д. Нуркенова",
+        "М.С. Жапарова"
+      ],
+      "journal": "Bulletin of D. Serikbayev EKTU",
+      "published": [
+        [
+          2020
+        ]
+      ],
+      "url": "https://doi.org/10.51885/15614212_2020_2_65",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "имплант",
+        "ионной"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1134/s0015323018110074",
+      "title": "К теории атомной диффузии после ионной имплантации",
+      "authors": [
+        "А. Г. Кесарев",
+        "В. В. Кондратьев",
+        "И. Л. Ломаев"
+      ],
+      "journal": "Физика металлов и металловедение",
+      "published": [
+        [
+          2018
+        ]
+      ],
+      "url": "https://doi.org/10.1134/s0015323018110074",
+      "crossref_pdf_links": [],
+      "licenses": [],
+      "abstract_available": false,
+      "title_overlap": [
+        "имплант",
+        "ионной"
+      ],
+      "title_overlap_ratio": 0.25,
+      "lexical_hint": false,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}

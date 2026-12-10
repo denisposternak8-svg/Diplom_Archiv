@@ -1,0 +1,241 @@
+{
+  "IDFE": "107",
+  "name": "Закон смещения Вина",
+  "text": "С увеличением (уменьшением) температуры максимум испускательной способности смещается в область меньших (больших) длин волн. Произведение температуры на длину волны, на которую приходится максимум испускательной способности, есть величина постоянная, равная постоянной Вина.",
+  "textInp": "Температура (К). Увеличение.",
+  "textObj": "Абсолютно черное тело.",
+  "textOut": "Электромагнитное излучение. Инфракрасное, видимое, ультрафиолетовое. Длина волны, на которую приходится максимум испускательной способности (м). Уменьшение от 10**-3 до 10**-8 м.",
+  "query": "Wien displacement law",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1175/1520-0477-49.7.724",
+      "title": "a note on the Wien Displacement Law",
+      "authors": [
+        "William K. Widger"
+      ],
+      "journal": "Bulletin of the American Meteorological Society",
+      "published": [
+        [
+          1968,
+          7,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.1175/1520-0477-49.7.724",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://journals.ametsoc.org/bams/article-pdf/49/7/724/3709108/1520-0477-49_7_724.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "displac",
+        "wien"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s0734-743x(99)00060-3",
+      "title": "A wien displacement law for impact radiation",
+      "authors": [
+        "James K. Baird",
+        "Thomas R. King"
+      ],
+      "journal": "International Journal of Impact Engineering",
+      "published": [
+        [
+          1999,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s0734-743x(99)00060-3",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1999,
+                12,
+                1
+              ]
+            ],
+            "date-time": "1999-12-01T00:00:00Z",
+            "timestamp": 944006400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "displac",
+        "wien"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.56741/bst.v3i03.648",
+      "title": "Exploration of Wien Displacement Law: A Fundamental Concept in Quantum Physics",
+      "authors": [
+        "Yoman Ribeta Ratu Yohakim",
+        "Siti Hamia Maodjud",
+        "Elisabeth Jaa Ngaga",
+        "Adi Jufriansah",
+        "Sahlan"
+      ],
+      "journal": "Bincang Sains dan Teknologi",
+      "published": [
+        [
+          2024,
+          9,
+          24
+        ]
+      ],
+      "url": "https://doi.org/10.56741/bst.v3i03.648",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://journal.iistr.org/index.php/BST/article/download/648/518",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                9,
+                24
+              ]
+            ],
+            "date-time": "2024-09-24T00:00:00Z",
+            "timestamp": 1727136000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "displac",
+        "wien"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-4073(82)90059-0",
+      "title": "An exact expression for the Wien displacement constant",
+      "authors": [
+        "T.Brender Andersen"
+      ],
+      "journal": "Journal of Quantitative Spectroscopy and Radiative Transfer",
+      "published": [
+        [
+          1982,
+          6
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-4073(82)90059-0",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1982,
+                6,
+                1
+              ]
+            ],
+            "date-time": "1982-06-01T00:00:00Z",
+            "timestamp": 391737600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "displac",
+        "wien"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/0022-4073(81)90110-2",
+      "title": "An exact expression for the Wien displacement constant",
+      "authors": [
+        "C.E. Siewert"
+      ],
+      "journal": "Journal of Quantitative Spectroscopy and Radiative Transfer",
+      "published": [
+        [
+          1981,
+          11
+        ]
+      ],
+      "url": "https://doi.org/10.1016/0022-4073(81)90110-2",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1981,
+                11,
+                1
+              ]
+            ],
+            "date-time": "1981-11-01T00:00:00Z",
+            "timestamp": 373420800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "displac",
+        "wien"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ],
+  "selected_source_keys": [],
+  "K6_score": null,
+  "score_reason": "Правила К6 не утверждены. Поисковые кандидаты не являются подтверждениями."
+}

@@ -1,0 +1,245 @@
+{
+  "IDFE": "197",
+  "name": "Гидродинамическая кавитация",
+  "query": "hydrodynamic cavitation",
+  "query_language": "en",
+  "searched_at": "2026-12-01",
+  "status": "searched",
+  "candidates": [
+    {
+      "doi": "10.1002/(sici)1521-4125(199912)22:12<1017::aid-ceat1017>3.0.co;2-l",
+      "title": "Modeling Hydrodynamic Cavitation",
+      "authors": [
+        "P. S. Kumar",
+        "A. B. Pandit"
+      ],
+      "journal": "Chemical Engineering &amp; Technology",
+      "published": [
+        [
+          1999,
+          12
+        ]
+      ],
+      "url": "https://doi.org/10.1002/(sici)1521-4125(199912)22:12<1017::aid-ceat1017>3.0.co;2-l",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2015-09-01T00:00:00Z",
+            "timestamp": 1441065600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 5753,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "cavitat",
+        "hydrody"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1098/rspa.2010.0134",
+      "title": "Luminescence from hydrodynamic cavitation",
+      "authors": [
+        "M. Farhat",
+        "A. Chakravarty",
+        "J. E. Field"
+      ],
+      "journal": "Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+      "published": [
+        [
+          2010,
+          6,
+          30
+        ]
+      ],
+      "url": "https://doi.org/10.1098/rspa.2010.0134",
+      "crossref_pdf_links": [
+        {
+          "URL": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.2010.0134",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2010,
+                6,
+                30
+              ]
+            ],
+            "date-time": "2010-06-30T00:00:00Z",
+            "timestamp": 1277856000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://royalsociety.org/journals/ethics-policies/data-sharing-mining/"
+        }
+      ],
+      "abstract_available": true,
+      "title_overlap": [
+        "cavitat",
+        "hydrody"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.2166/wst.2011.608",
+      "title": "Occurrence of hydrodynamic cavitation",
+      "authors": [
+        "V. R. Nosov",
+        "J. C. Gómez-Mancilla",
+        "J. A. Meda-Campaña"
+      ],
+      "journal": "Water Science and Technology",
+      "published": [
+        [
+          2011,
+          8,
+          1
+        ]
+      ],
+      "url": "https://doi.org/10.2166/wst.2011.608",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://iwaponline.com/wst/article-pdf/64/3/595/444368/595.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "cavitat",
+        "hydrody"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1016/s1350-4177(98)00030-3",
+      "title": "Hydrodynamic cavitation for sonochemical effects",
+      "authors": [
+        "V.S. Moholkar",
+        "P. Senthil Kumar",
+        "A.B. Pandit"
+      ],
+      "journal": "Ultrasonics Sonochemistry",
+      "published": [
+        [
+          1999,
+          3
+        ]
+      ],
+      "url": "https://doi.org/10.1016/s1350-4177(98)00030-3",
+      "crossref_pdf_links": [],
+      "licenses": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1999,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1999-03-01T00:00:00Z",
+            "timestamp": 920246400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1999,
+                3,
+                1
+              ]
+            ],
+            "date-time": "1999-03-01T00:00:00Z",
+            "timestamp": 920246400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        }
+      ],
+      "abstract_available": false,
+      "title_overlap": [
+        "cavitat",
+        "hydrody"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    },
+    {
+      "doi": "10.1115/1.1286560",
+      "title": "Hemolytic Potential of Hydrodynamic Cavitation",
+      "authors": [
+        "Sean D. Chambers",
+        "Robert H. Bartlett",
+        "Steven L. Ceccio"
+      ],
+      "journal": "Journal of Biomechanical Engineering",
+      "published": [
+        [
+          2000,
+          1,
+          5
+        ]
+      ],
+      "url": "https://doi.org/10.1115/1.1286560",
+      "crossref_pdf_links": [
+        {
+          "URL": "http://asmedigitalcollection.asme.org/biomechanical/article-pdf/122/4/321/5512611/321_1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        }
+      ],
+      "licenses": [],
+      "abstract_available": true,
+      "title_overlap": [
+        "cavitat",
+        "hydrody"
+      ],
+      "title_overlap_ratio": 1.0,
+      "lexical_hint": true,
+      "relation_status": "unreviewed",
+      "evidence_type": "not_assessed",
+      "metadata_provider": "Crossref"
+    }
+  ]
+}
